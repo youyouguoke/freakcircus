@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import CharacterPageNav from '@/components/archive/CharacterPageNav';
 import { PLAYTIME_LABEL, CURRENT_VERSION } from '@/lib/site-facts';
+import EvidenceMatrix from '@/components/character/EvidenceMatrix';
+import DecisionLinks from '@/components/character/DecisionLinks';
 
 const accent = 'var(--pierrot)';
 
@@ -201,6 +203,29 @@ export default function PierrotClient({ faqData }: { faqData: { question: string
         </div>
       </section>
 
+      {/* ═══ EVIDENCE MATRIX ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            EVIDENCE MATRIX
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">What Do We Actually Know?</h2>
+          <EvidenceMatrix
+            character="pierrot"
+            accent={accent}
+            rows={[
+              { fact: 'Pierrot is one of the two main character routes (alongside Harlequin), introduced in Day 1', status: 'VERIFIED', detail: 'Two independent Day 1 walkthroughs route through the Day 1 Pierrot/Harlequin content. Source: guide-day1-missing. Checked 2026-09-18.' },
+              { fact: 'The Columbina legend in Day 2 explains his rivalry with Harlequin (Columbina was killed by Harlequin)', status: 'SUPPORTED', detail: 'Day 2 tent content confirmed by the official devlog (Day 2 update released 2025-12-03, source: devlog-almost-there); the legend narrative itself is documented on this page and in community walkthroughs, not directly quoted from an official source. Checked 2026-09-18.' },
+              { fact: 'The current build has 1 confirmed ending ("Missing") plus 4 planned; Pierrot\'s own ending is planned but not implemented', status: 'VERIFIED', detail: 'itch.io official page: v0.2 Prototype lists 1 bad ending under current features and 4 planned endings; Pierrot\'s ending appears under "What is planned?". Source: itch-page. Matches ENDINGS_STATUS_SENTENCE in site-facts. Checked 2026-09-18.' },
+              { fact: 'The only confirmed ending "Missing" (Day 1) is associated with Harlequin\'s route, not Pierrot\'s', status: 'SUPPORTED', detail: 'Two independent Day 1 walkthroughs confirm the "Missing" ending triggers from Day 1 choices and that Day 2 has no endings. Source: guide-day1-missing. Checked 2026-09-18.' },
+              { fact: 'Pierrot\'s dialogue may change across repeated playthroughs (replay-aware behavior)', status: 'COMMUNITY', detail: 'Community reports only — not independently verified and not addressed by the developer.' },
+              { fact: 'Hidden counters or save-file mechanics drive Pierrot\'s behavior', status: 'THEORY', detail: 'Interpretive speculation (e.g., specific memory offsets) with no reproducible evidence and no official statement either way.' },
+            ]}
+          />
+        </div>
+      </section>
+
       {/* ═══ COMMUNITY TIPS ═══ */}
       <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
@@ -274,6 +299,16 @@ export default function PierrotClient({ faqData }: { faqData: { question: string
           </div>
         </div>
       </section>
+
+      <DecisionLinks
+        accent={accent}
+        links={[
+          { label: 'View Route Information', href: '/walkthroughs/pierrot-main-route', note: 'Step-by-step Pierrot route walkthrough' },
+          { label: 'View Ending Status', href: '/guides/endings', note: 'Confirmed vs planned endings across the game' },
+          { label: 'Related Walkthrough', href: '/walkthroughs/day-2', note: 'Day 2 tent routes where the Columbina legend appears' },
+          { label: 'Submit Evidence', href: '/contribute', note: 'Help us verify claims about this character' },
+        ]}
+      />
 
       {/* ═══ FAQ ═══ */}
       <section id="faq" className="bg-archive-black py-20 md:py-28 px-4 md:px-12">

@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
+import EvidenceMatrix from "@/components/character/EvidenceMatrix";
+import DecisionLinks from "@/components/character/DecisionLinks";
 
 const accent = "var(--doctor)";
 
@@ -124,6 +126,24 @@ export default function DoctorClient({ faqData }: { faqData: { question: string;
 
       <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}><span className="inline-block w-6 h-px" style={{ background: accent }} />EVIDENCE MATRIX</div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">What Do We Actually Know?</h2>
+          <EvidenceMatrix
+            character="doctor"
+            rows={[
+              { fact: "Circus physician; properly introduced in Day 2 tent content", status: "VERIFIED", detail: "Official devlog \"Almost there!\" (Nov 2025): the Day 2 update \"will properly introduce you to ... the Doctor\". Source: devlog-almost-there. Checked 2026-09-18." },
+              { fact: "Appears in the Day 1 \"Missing\" bad ending scene", status: "SUPPORTED", detail: "Devlog references players remembering him \"from the Missing bad end\"; the Missing ending predates Day 2 per two independent Day 1 walkthroughs. Checked 2026-09-18." },
+              { fact: "No confirmed ending tied to a dedicated Doctor route", status: "VERIFIED", detail: "itch.io \"Current Features\" lists exactly 1 bad ending; no Doctor route ending is implemented in v0.2. Checked 2026-09-18." },
+              { fact: "Unusual dialogue patterns / possible foreshadowing", status: "COMMUNITY", detail: "Player reports from Day 2 playthroughs. Not independently verified; not addressed by the developer." },
+              { fact: "Meta-awareness of the player or game structure", status: "THEORY", detail: "Interpretive speculation. No official statement exists either way." },
+              { fact: "Hidden files or items related to The Doctor", status: "UNVERIFIED", detail: "Speculated by community members; no reproducible evidence for any specific location or content." },
+            ]}
+          />
+        </div>
+      </section>
+
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
           <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}><span className="inline-block w-6 h-px" style={{ background: accent }} />HIDDEN MECHANICS</div>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">Hidden Dialogue Triggers</h2>
           <div className="space-y-4">
@@ -179,12 +199,22 @@ export default function DoctorClient({ faqData }: { faqData: { question: string;
         <div className="max-w-6xl mx-auto">
           <div className="font-label text-[0.6rem] mb-4" style={{ color: accent }}>RELATED FILES</div>
           <div className="flex flex-wrap gap-2">
-            {[{ l: "All Characters", h: "/characters" }, { l: "Ticket Taker", h: "/ticket-taker" }, { l: "All Theories", h: "/theories" }, { l: "All Endings", h: "/endings" }].map((lnk) => (
+            {[{ l: "All Characters", h: "/characters" }, { l: "Ticket Taker", h: "/characters/ticket-taker" }, { l: "All Theories", h: "/theories" }, { l: "All Endings", h: "/endings" }].map((lnk) => (
               <Link key={lnk.h} href={lnk.h} className="font-label text-[0.55rem] px-3 py-1.5 border border-dark-border text-faint-paper hover:border-circus-red hover:text-paper transition-colors">{lnk.l}</Link>
             ))}
           </div>
         </div>
       </section>
+
+      <DecisionLinks
+        accent={accent}
+        links={[
+          { label: "View Route Information", href: "/walkthroughs/day-2", note: "Day 2 tent routes where the Doctor appears" },
+          { label: "View Ending Status", href: "/guides/endings", note: "Confirmed vs planned endings across the game" },
+          { label: "Day 1 Walkthrough", href: "/walkthroughs/day-1", note: "The \"Missing\" bad ending context" },
+          { label: "Submit Evidence", href: "/contribute", note: "Help us verify claims about this character" },
+        ]}
+      />
 
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-4xl mx-auto">

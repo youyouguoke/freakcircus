@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ENDINGS_CONFIRMED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import EvidenceMatrix from "@/components/character/EvidenceMatrix";
+import DecisionLinks from "@/components/character/DecisionLinks";
 
 const accent = "var(--jester)";
 
@@ -407,6 +409,67 @@ export default function JesterClient({
         </div>
       </section>
 
+      {/* ═══ EVIDENCE MATRIX ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div
+            className="font-label text-[0.6rem] mb-3 flex items-center gap-3"
+            style={{ color: accent }}
+          >
+            <span
+              className="inline-block w-6 h-px"
+              style={{ background: accent }}
+            />
+            EVIDENCE MATRIX
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            What Do We Actually Know?
+          </h2>
+          <EvidenceMatrix
+            character="jester"
+            accent={accent}
+            rows={[
+              {
+                fact: "Jester was introduced as a new interactable character in the Day 2 update",
+                status: "VERIFIED",
+                detail:
+                  "Official devlog \"Almost there!\" (Nov 2025): the Day 2 update formally introduces Ticket Taker, Jester, and the Doctor, with Jester listed as a new interactable character. Day 2 released 2025-12-03. Checked 2026-09-18.",
+              },
+              {
+                fact: "Jester appears in the Day 1 \"Missing\" bad ending scene",
+                status: "SUPPORTED",
+                detail:
+                  "Devlog states players may remember the three \"from the Missing bad end\" on Day 1; the Missing ending predates Day 2 per two independent Day 1 walkthroughs. Checked 2026-09-18.",
+              },
+              {
+                fact: "Jester has no confirmed ending tied to a dedicated route",
+                status: "VERIFIED",
+                detail:
+                  "itch.io \"Current Features\" lists exactly 1 bad ending in v0.2 (the Day 1 \"Missing\" ending) with 4 planned endings; no Jester route ending is implemented. Checked 2026-09-18.",
+              },
+              {
+                fact: "Community-reported Day 2 sightings (Mirror Hall reflections, peripheral appearances)",
+                status: "COMMUNITY",
+                detail:
+                  "Multiple independent player reports, but not verified against the current game build. Community reports.",
+              },
+              {
+                fact: "Placeholder dialogue files labeled 'JESTER_ROUTE' exist in the game data but are empty",
+                status: "COMMUNITY",
+                detail:
+                  "As stated in this case file, based on community datamining; the developer has only listed the route as \"planned\" without a target date. Community reports.",
+              },
+              {
+                fact: "Jester may be the circus's central orchestrator / aware of repeated cycles",
+                status: "THEORY",
+                detail:
+                  "Interpretive speculation from cryptic dialogue; no official statement exists either way.",
+              },
+            ]}
+          />
+        </div>
+      </section>
+
       {/* ═══ RELATED THEORIES ═══ */}
       <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
@@ -520,6 +583,16 @@ export default function JesterClient({
           </div>
         </div>
       </section>
+
+      <DecisionLinks
+        accent={accent}
+        links={[
+          { label: "View Route Information", href: "/walkthroughs/day-2", note: "Day 2 content where Jester was introduced as interactable" },
+          { label: "View Ending Status", href: "/guides/endings", note: "Confirmed vs planned endings across the game" },
+          { label: "Day 1 Walkthrough", href: "/walkthroughs/day-1", note: "The \"Missing\" bad ending context where Jester first appeared" },
+          { label: "Submit Evidence", href: "/contribute", note: "Help us verify claims about this character" },
+        ]}
+      />
 
       {/* ═══ FAQ ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">

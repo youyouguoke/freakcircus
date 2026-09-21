@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ENDINGS_CONFIRMED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import EvidenceMatrix from "@/components/character/EvidenceMatrix";
+import DecisionLinks from "@/components/character/DecisionLinks";
 
 const accent = "var(--ticket-taker)";
 
@@ -368,6 +370,73 @@ export default function TicketTakerClient({
         </div>
       </section>
 
+      {/* ═══ EVIDENCE MATRIX ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div
+            className="font-label text-[0.6rem] mb-3 flex items-center gap-3"
+            style={{ color: accent }}
+          >
+            <span
+              className="inline-block w-6 h-px"
+              style={{ background: accent }}
+            />
+            EVIDENCE MATRIX
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            What Do We Actually Know?
+          </h2>
+          <EvidenceMatrix
+            character="ticket-taker"
+            accent={accent}
+            rows={[
+              {
+                fact: "Properly introduced in the Day 2 update (released 2025-12-03)",
+                status: "VERIFIED",
+                detail:
+                  'Official devlog "Almost there!" (Nov 2025): the Day 2 update formally introduces Ticket Taker alongside Jester and the Doctor. Day 2 release date 2025-12-03 per site facts. Sources: devlog-almost-there, site-facts. Checked 2026-09-18.',
+              },
+              {
+                fact: "Appears in the Day 1 \"Missing\" bad ending scene",
+                status: "SUPPORTED",
+                detail:
+                  'Same devlog references players "probably remembering" Ticket Taker from the Missing bad end; the Missing ending is the one confirmed Day 1 ending per two independent Day 1 walkthroughs. Sources: devlog-almost-there, guide-day1-missing. Checked 2026-09-18.',
+              },
+              {
+                fact: "No confirmed ending tied to a dedicated Ticket Taker route",
+                status: "VERIFIED",
+                detail:
+                  "itch.io \"Current Features\" lists exactly 1 bad ending in v0.2; site-wide ending status is 1 confirmed (\"Missing\", Day 1) + 4 planned. No Ticket Taker route ending is implemented. Source: itch-page. Checked 2026-09-18.",
+              },
+              {
+                fact: "Encountered at the circus entrance and in mirror-related scenes",
+                status: "COMMUNITY",
+                detail:
+                  "Player reports on this page (Field Reports section). Not independently verified against the current game build; not addressed by the developer. Community reports.",
+              },
+              {
+                fact: "Shared identity or deeper connection with Jester or The Doctor",
+                status: "THEORY",
+                detail:
+                  "Community speculation documented in this page's Connections section. No official statement exists either way.",
+              },
+              {
+                fact: "Meta-awareness of the player or game structure",
+                status: "THEORY",
+                detail:
+                  "Interpretive speculation based on the character's boundary positioning. No official statement exists either way.",
+              },
+              {
+                fact: "Whether Ticket Taker has a dedicated route at all",
+                status: "UNKNOWN",
+                detail:
+                  "Profile lists ROUTE: NOT CONFIRMED; no official source confirms or denies a dedicated route in v0.2. Checked 2026-09-18.",
+              },
+            ]}
+          />
+        </div>
+      </section>
+
       {/* ═══ ALL ENDINGS ═══ */}
       <section className="bg-void-black py-16 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
@@ -472,6 +541,32 @@ export default function TicketTakerClient({
           </div>
         </div>
       </section>
+
+      <DecisionLinks
+        accent={accent}
+        links={[
+          {
+            label: "View Route Information",
+            href: "/walkthroughs/day-2",
+            note: "Day 2 content where Ticket Taker is formally introduced",
+          },
+          {
+            label: "Day 1 Walkthrough",
+            href: "/walkthroughs/day-1",
+            note: "The \"Missing\" bad ending context",
+          },
+          {
+            label: "View Ending Status",
+            href: "/guides/endings",
+            note: "Confirmed vs planned endings across the game",
+          },
+          {
+            label: "Submit Evidence",
+            href: "/contribute",
+            note: "Help us verify claims about this character",
+          },
+        ]}
+      />
 
       {/* ═══ FAQ ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">

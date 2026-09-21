@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import EvidenceMatrix from "@/components/character/EvidenceMatrix";
+import DecisionLinks from "@/components/character/DecisionLinks";
 
 const accent = "var(--harlequin)";
 
@@ -143,6 +145,27 @@ export default function HarlequinClient({ faqData }: { faqData: { question: stri
         </div>
       </section>
 
+      {/* ═══ EVIDENCE MATRIX ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}><span className="inline-block w-6 h-px" style={{ background: accent }} />EVIDENCE MATRIX</div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">What Do We Actually Know?</h2>
+          <EvidenceMatrix
+            character="harlequin"
+            accent={accent}
+            rows={[
+              { fact: "One of the two main characters, present since Day 1 of the v0.2 prototype", status: "VERIFIED", detail: "itch.io official page lists the v0.2 Prototype with Day 1 content; Harlequin appears from Day 1 alongside Pierrot. Source: itch-page. Checked 2026-09-18." },
+              { fact: "Has tent-based scenes in Day 2", status: "VERIFIED", detail: "Day 2 officially released 2025-12-03 and this page documents Harlequin's Day 2 tent content. Checked 2026-09-18." },
+              { fact: "Killed Columbina (poisoned and ate her), origin of the rivalry with Pierrot", status: "SUPPORTED", detail: "Presented in-game via the Columbina legend in Day 2 (released 2025-12-03); no developer statement beyond the game itself. Checked 2026-09-18." },
+              { fact: "A planned Harlequin ending is listed on itch.io", status: "VERIFIED", detail: "itch.io \"What is planned?\" section lists a Harlequin ending; not yet implemented in the current build. Source: itch-page. Checked 2026-09-18." },
+              { fact: "Male, 187cm, poisonous green eyes", status: "SUPPORTED", detail: "Physical details cited on this page (gender per VNDB listing, not an official developer source). Community reports; not independently verified against official material." },
+              { fact: "The \"Missing\" ending is tied to Harlequin's route", status: "COMMUNITY", detail: "This site's walkthrough pages describe the association as a community observation; no official source confirms the link. Source: guide/community reports on this site." },
+              { fact: "Replay awareness — the \"You again\" line and shifting dialogue on repeat playthroughs", status: "UNVERIFIED", detail: "Player reports only; whether the line is real in-game content or community fabrication has not been verified. Community reports." },
+            ]}
+          />
+        </div>
+      </section>
+
       {/* ═══ ENDINGS — CONFIRMED/PLANNED TEMPLATE ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
@@ -217,6 +240,16 @@ export default function HarlequinClient({ faqData }: { faqData: { question: stri
           </div>
         </div>
       </section>
+
+      <DecisionLinks
+        accent={accent}
+        links={[
+          { label: "View Route Information", href: "/walkthroughs/harlequin-true-route", note: "Community walkthrough of Harlequin's route and the Missing ending context" },
+          { label: "View Ending Status", href: "/guides/endings", note: "Confirmed vs planned endings across the game" },
+          { label: "Related Walkthrough", href: "/walkthroughs/day-1", note: "Day 1 choices that lead to the \"Missing\" bad ending" },
+          { label: "Submit Evidence", href: "/contribute", note: "Help us verify claims about this character" },
+        ]}
+      />
 
       {/* ═══ FAQ ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
