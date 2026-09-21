@@ -58,8 +58,8 @@ const intents = [
   {
     intent: "I WANT AN ENDING",
     title: "Endings & Routes",
-    desc: `${ENDINGS_CONFIRMED} confirmed + ${ENDINGS_PLANNED} planned endings, each with status, trigger evidence, and source.`,
-    href: "/endings",
+    desc: `${ENDINGS_CONFIRMED} confirmed + ${ENDINGS_PLANNED} planned endings. Every card shows status, character, trigger evidence, and source.`,
+    href: "/guides/endings",
     meta: "EVIDENCE TRACKED",
   },
   {

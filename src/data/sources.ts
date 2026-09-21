@@ -76,6 +76,34 @@ export const SOURCES: readonly Source[] = [
     notes:
       "Two independent fan walkthroughs describe: Day 1 opening \"do nothing\" → Missing ending path resolving at the circus. Consistent with official devlog reference. Used as corroboration, not primary source.",
   },
+  {
+    id: "guide-save-thefreakcircus-my",
+    type: "community",
+    title: "How to Save, Backup, and Resume The Freak Circus (Browser & Standalone)",
+    url: "https://thefreakcircus.my/en/the-freak-circus/save-resume",
+    publishedAt: "2026-05-19",
+    checkedAt: "2026-09-21",
+    notes:
+      "Ren'Py web Export Saves / savegames.zip / import steps. Fan-run portal, not official.",
+  },
+  {
+    id: "guide-save-location-click",
+    type: "community",
+    title: "Where are The Freak Circus save files located?",
+    url: "https://thefreakcircusguide.click/q/save-location",
+    checkedAt: "2026-09-21",
+    notes:
+      "Standard Ren'Py save paths (Windows AppData/Roaming RenPy folder etc.); source labels itself community-observed (checked 2026-06-30).",
+  },
+  {
+    id: "guide-download-freakcircus-online",
+    type: "community",
+    title: "The Freak Circus Download - PC, Mac, Linux & Android",
+    url: "https://freakcircus.online/en/download",
+    checkedAt: "2026-09-21",
+    notes:
+      "Android save path /Android/data/garula.thefreakcircus/files/saves/ (package name matches official itch.io APK).",
+  },
 ] as const;
 
 export function getSource(id: string): Source | undefined {

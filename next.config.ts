@@ -71,6 +71,12 @@ const nextConfig: NextConfig = {
         destination: "/characters/ticket-taker",
         permanent: true,
       },
+      // Save guide canonical URL (V3 Sprint 2: evidence-based rewrite lives under /guides/)
+      {
+        source: "/walkthroughs/save-guide",
+        destination: "/guides/save-resume",
+        permanent: true,
+      },
       // Play page alias
       {
         source: "/play",
