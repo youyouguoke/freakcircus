@@ -23,7 +23,7 @@ const BANNER_COPY: Record<BannerLevel, { bg: string; border: string; icon: strin
     border: "border-circus-red/40",
     icon: "🔴",
     title: "UNVERIFIED CONTENT",
-    body: "This page contains game data that has NOT been confirmed by official sources or cross-referenced databases. Ending names, route details, and character information below may be speculative, community-reported, or inaccurate. Only the \"Missing\" Bad Ending (Day 2) has been independently confirmed.",
+    body: "This page contains game data that has NOT been confirmed by official sources or cross-referenced databases. Ending names, route details, and character information below may be speculative, community-reported, or inaccurate. Only the \"Missing\" Bad Ending (Day 1) has been independently confirmed.",
   },
   medium: {
     bg: "bg-amber-950/20",

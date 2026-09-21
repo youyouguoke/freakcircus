@@ -7,6 +7,7 @@ import { ITCH_IO_URL } from '@/lib/site-facts';
 
 const navLinks = [
   { label: 'Archive', href: '/' },
+  { label: 'Guides', href: '/guides' },
   { label: 'Characters', href: '/characters' },
   { label: 'Walkthroughs', href: '/walkthroughs' },
   { label: 'Endings', href: '/endings' },

@@ -6,7 +6,7 @@ const endings = [
     title: "Missing",
     difficulty: "Unknown",
     character: "MC",
-    desc: "The only confirmed ending. The player character goes missing and is never found. Triggers when trust thresholds are not met by end of Day 2.",
+    desc: "The only confirmed ending (Day 1). The player character goes missing and is never found. Community walkthroughs report it triggers when you choose \"Do nothing\" at the Day 1 opening confrontation.",
     href: "/endings",
     status: "confirmed",
   },

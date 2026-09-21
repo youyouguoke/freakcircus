@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import ContinueExploring from "@/components/ContinueExploring";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
-import { ENDINGS_SUMMARY, CURRENT_VERSION, RELEASED_DAYS_LABEL, PLAYTIME_LABEL, currentBuildSummary } from "@/lib/site-facts";
+import { ENDINGS_SUMMARY, CURRENT_VERSION, RELEASED_DAYS_LABEL, PLAYTIME_LABEL, currentBuildSummary, ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Freak Circus Walkthrough Hub | Day-by-Day Guides, Routes & Endings",
@@ -337,7 +337,7 @@ export default function WalkthroughsPage() {
               },
               {
                 title: "Multiple Playthroughs",
-                desc: "The current build has 1 confirmed ending (Missing). The developer has planned 4 additional endings. You may want multiple runs to explore different routes.",
+                desc: `${ENDINGS_STATUS_SENTENCE} You may want multiple runs to explore different routes.`,
               },
             ].map((tip) => (
               <div key={tip.title} className="glass-card p-6">

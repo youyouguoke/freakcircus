@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 const accent = "var(--doctor)";
 
 const profile = {
   role: "THE PHYSICIAN", status: "ACTIVE", route: "NOT CONFIRMED",
-  firstEncounter: "Medical Tent (Day 1)",
+  firstEncounter: "Day 1 ('Missing' ending scene); Day 2 (tent routes)",
 };
 
 const endings: { name: string; type: string; desc: string }[] = [
@@ -112,7 +113,7 @@ export default function DoctorClient({ faqData }: { faqData: { question: string;
             <div className="archive-card">
               <div className="font-label text-[0.55rem] text-faint-paper mb-4 pb-2 border-b border-dark-border">CLASSIFICATION DATA</div>
               <div className="space-y-4">
-                {[{ l: "DESIGNATION", v: "The Doctor" }, { l: "CLASSIFICATION", v: "Circus Entity" }, { l: "ROLE", v: "Circus Physician" }, { l: "CONFIRMED ENDINGS", v: "None" }, { l: "KNOWN APPEARANCES", v: "Day 2 tent routes" }].map((i) => (
+                {[{ l: "DESIGNATION", v: "The Doctor" }, { l: "CLASSIFICATION", v: "Circus Entity" }, { l: "ROLE", v: "Circus Physician" }, { l: "CONFIRMED ENDINGS", v: "None" }, { l: "KNOWN APPEARANCES", v: "Day 1 'Missing' ending; Day 2 tent routes" }].map((i) => (
                   <div key={i.l} className="flex items-baseline gap-4"><span className="font-label text-[0.5rem] text-faint-paper w-32 shrink-0">{i.l}</span><span className="text-paper text-sm">{i.v}</span></div>
                 ))}
               </div>
@@ -146,7 +147,7 @@ export default function DoctorClient({ faqData }: { faqData: { question: string;
               <span className="font-label text-[0.55rem] px-2 py-0.5 border border-status-unverified/30 text-status-unverified bg-status-unverified/8">NO CONFIRMED ENDINGS</span>
             </div>
             <p className="text-faint-paper text-sm leading-relaxed">The Doctor has no confirmed endings associated with a dedicated route. Whether any endings are specifically tied to The Doctor is unverified.</p>
-            <p className="text-muted-paper text-xs mt-3">The current build has 1 confirmed ending (Missing). The developer has planned 4 additional endings, but none are implemented yet.</p>
+            <p className="text-muted-paper text-xs mt-3">{ENDINGS_STATUS_SENTENCE}</p>
           </div>
         </div>
       </section>

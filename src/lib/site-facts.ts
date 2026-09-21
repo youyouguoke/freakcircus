@@ -131,11 +131,48 @@ export function currentBuildSummary(): string {
 // ✅ CONFIRMED: itch.io "What is planned?" — 4 planned endings:
 //    Pierrot's ending, Harlequin's ending, Protagonist's ending, All together
 // ⚠️ NOTE: Developer states "the script is still a work in progress, so no endings are fully planned yet"
+// ✅ CONFIRMED (2026-09-18 V3 audit): "Missing" is a DAY 1 ending — triggered by
+//    "do nothing" at the Day 1 opening confrontation (devlog "Almost there!" (Nov 2025)
+//    references players remembering Doctor/Jester/Ticket Taker from the Missing bad end,
+//    which predates the Day 2 release; two independent walkthrough references agree).
 export const ENDINGS_CONFIRMED = 1;
-export const ENDINGS_BAD = 1;           // "Missing" (Day 2)
+export const ENDINGS_BAD = 1;           // "Missing" (Day 1) — see ENDING_REGISTRY
 export const ENDINGS_PLANNED = 4;       // Not yet implemented
 export const ENDINGS_UNVERIFIED = 0;
 export const ENDINGS_TOTAL = 1;         // Only 1 exists in current build
+
+// ── Ending Registry (V3 §6) ────────────────────────────────────
+// Single source for every ending's status. Pages read from here.
+export type EndingStatus = "CONFIRMED" | "PLANNED" | "UNVERIFIED" | "UNKNOWN";
+
+export interface EndingFact {
+  id: string;
+  name?: string;
+  status: EndingStatus;
+  characterId?: string;
+  day?: string; // which in-game day the ending belongs to (if known)
+  sourceIds: readonly string[]; // ids into src/data/sources.ts
+  note?: string;
+}
+
+export const ENDING_REGISTRY: readonly EndingFact[] = [
+  {
+    id: "missing",
+    name: "Missing",
+    status: "CONFIRMED",
+    characterId: "harlequin",
+    day: "Day 1",
+    sourceIds: ["itch-page", "devlog-almost-there"],
+    note: "Bad ending. Triggered by \"Do nothing\" at the Day 1 opening confrontation.",
+  },
+  { id: "pierrot-ending", name: "Pierrot's ending", status: "PLANNED", characterId: "pierrot", sourceIds: ["itch-page"] },
+  { id: "harlequin-ending", name: "Harlequin's ending", status: "PLANNED", characterId: "harlequin", sourceIds: ["itch-page"] },
+  { id: "protagonist-ending", name: "Protagonist's ending", status: "PLANNED", characterId: "mc", sourceIds: ["itch-page"] },
+  { id: "all-together-ending", name: "All together (MC with both Pierrot and Harlequin)", status: "PLANNED", characterId: "pierrot+harlequin", sourceIds: ["itch-page"] },
+] as const;
+
+/** Canonical sentence for "current endings status" — pages must use this instead of retyping. */
+export const ENDINGS_STATUS_SENTENCE = `The current build has ${ENDINGS_CONFIRMED} confirmed ending ("Missing"). The developer has listed ${ENDINGS_PLANNED} planned endings on itch.io, but none are implemented yet.`;
 
 // ── Time & Playthroughs ────────────────────────────────────────
 // ◐ COMMUNITY REPORTED — approximate Day 1 + Day 2 playtime

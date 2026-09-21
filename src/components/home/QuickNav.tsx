@@ -3,10 +3,11 @@
 import Link from "next/link";
 
 const sections = [
+  { title: "Player Guides", desc: "Start from what you want to do.", href: "/guides", icon: "🎪" },
   { title: "Characters", desc: "Subject dossiers for all six entities.", href: "/characters", icon: "📋" },
   { title: "Endings", desc: "Every ending, verified and catalogued.", href: "/endings", icon: "🎭" },
   { title: "Walkthroughs", desc: "Every route, every choice mapped.", href: "/walkthroughs", icon: "🗺️" },
-  { title: "Lore", desc: "Timeline, symbols, and hidden clues.", href: "/lore", icon: "📜" },
+  { title: "Day 3 Status", desc: "What's confirmed, what's unknown.", href: "/day-3-release-date", icon: "🎫" },
 ];
 
 export default function QuickNav() {
@@ -23,7 +24,7 @@ export default function QuickNav() {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
           {sections.map((s) => (
             <Link key={s.title} href={s.href} className="group block">
               <div className="archive-card h-full text-center transition-all duration-300 group-hover:border-circus-red/40">

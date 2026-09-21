@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import { CURRENT_VERSION } from "@/lib/site-facts";
+import { CURRENT_VERSION, ENDINGS_CONFIRMED, ENDINGS_PLANNED, ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Freak Circus Resources | Embed Charts, Share Guides & Link Assets",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 const embeddableCharts = [
   {
     title: "All Endings Overview",
-    description: "Verified ending information for The Freak Circus. 1 confirmed ending (Missing) plus 4 planned endings listed by the developer.",
+    description: `Verified ending information for The Freak Circus. ${ENDINGS_CONFIRMED} confirmed ending (Missing) plus ${ENDINGS_PLANNED} planned endings listed by the developer.`,
     url: "https://freak-circus.com/endings",
     embedCode: `<a href="https://freak-circus.com/endings" title="Freak Circus Endings Guide">Freak Circus Endings Guide</a> — <a href="https://freak-circus.com">Freak Circus Hub</a>`,
     tags: ["endings", "guide", "verified"],
@@ -63,7 +63,7 @@ const socialCards = [
   {
     platform: "Reddit",
     title: "The Freak Circus endings — what's actually confirmed vs planned",
-    body: "I've been tracking the ending situation in The Freak Circus. Currently there's only 1 confirmed ending ('Missing'). The developer has listed 4 planned endings on itch.io, but none are implemented yet.\n\nVerified guide: https://freak-circus.com/endings\n\nThis is a fan-maintained archive, not affiliated with the developer. Corrections welcome!",
+    body: `I've been tracking the ending situation in The Freak Circus. ${ENDINGS_STATUS_SENTENCE}\n\nVerified guide: https://freak-circus.com/endings\n\nThis is a fan-maintained archive, not affiliated with the developer. Corrections welcome!`,
     subreddit: "r/visualnovels",
   },
   {
@@ -93,7 +93,7 @@ const socialCards = [
 ];
 
 const quickLinks = [
-  { label: "Endings Guide", href: "/endings", description: "1 confirmed + 4 planned endings" },
+  { label: "Endings Guide", href: "/endings", description: `${ENDINGS_CONFIRMED} confirmed + ${ENDINGS_PLANNED} planned endings` },
   { label: "Character Guides", href: "/characters", description: "Route walkthroughs for every character" },
   { label: "Walkthroughs", href: "/walkthroughs", description: "Day-by-day guides for all routes" },
   { label: "Lore Archive", href: "/lore", description: "Timeline, symbols, and hidden meanings" },

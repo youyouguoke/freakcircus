@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ContinueExploring from "@/components/ContinueExploring";
 import TicketTakerClient from "./TicketTakerClient";
-import { ENDINGS_CONFIRMED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Ticket Taker in The Freak Circus — Character Guide & Route Status",
@@ -36,7 +36,7 @@ const faqData = [
   },
   {
     question: "Does Ticket Taker have endings?",
-    answer: `The current build has ${ENDINGS_TOTAL} documented endings (${ENDINGS_CONFIRMED} confirmed). Whether any are specifically tied to Ticket Taker is unverified. For the complete endings list, see the Endings Archive.`,
+    answer: `${ENDINGS_STATUS_SENTENCE} Whether any are specifically tied to Ticket Taker is unverified. For the complete endings list, see the Endings Archive.`,
   },
   {
     question: "What does Ticket Taker look like?",

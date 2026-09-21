@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export default function FAQSection() {
   const faqs = [
@@ -24,7 +25,7 @@ export default function FAQSection() {
       question: "How many endings are in The Freak Circus?",
       answer: (
         <>
-          The current build has 1 confirmed ending: &quot;Missing&quot; (Bad Ending). The developer has planned 4 additional endings on itch.io, but none are implemented yet. <Link href="/endings" className="text-circus-red hover:underline">View endings →</Link>
+          {ENDINGS_STATUS_SENTENCE} <Link href="/endings" className="text-circus-red hover:underline">View endings →</Link>
         </>
       ),
     },
@@ -48,7 +49,7 @@ export default function FAQSection() {
       question: "What is the confirmed bad ending?",
       answer: (
         <>
-          &quot;Missing&quot; is the only independently confirmed ending. The player character goes missing and is never found. It triggers when trust thresholds are not met by end of Day 2. <Link href="/endings" className="text-circus-red hover:underline">Ending details →</Link>
+          &quot;Missing&quot; is the only independently confirmed ending (Day 1). Community walkthroughs report it triggers when you choose &quot;Do nothing&quot; at the Day 1 opening confrontation. <Link href="/endings" className="text-circus-red hover:underline">Ending details →</Link>
         </>
       ),
     },

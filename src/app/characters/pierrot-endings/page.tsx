@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
+import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Pierrot Endings — What We Know | Freak Circus Hub",
@@ -50,7 +51,7 @@ export default function PierrotEndingsPage() {
                 <ul className="space-y-3 text-on-surface/60 text-sm">
                   <li className="flex items-start gap-2">
                     <span className="text-green-500 mt-1">✓</span>
-                    <span>The game has 4 endings total: 1 confirmed bad ending (&quot;Missing&quot;) + 4 planned endings (not yet in game)</span>
+                    <span>{ENDINGS_STATUS_SENTENCE}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>

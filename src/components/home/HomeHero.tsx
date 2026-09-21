@@ -78,11 +78,14 @@ export default function HomeHero() {
             className={`transition-all duration-1000 delay-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}
           >
             <div className="flex flex-wrap gap-4">
-              <Link href="/characters" className="btn-archive btn-archive--filled">
+              <Link href="/guides" className="btn-archive btn-archive--filled">
+                PLAYER GUIDES
+              </Link>
+              <Link href="/characters" className="btn-archive btn-archive--ghost">
                 ENTER THE ARCHIVE
               </Link>
-              <Link href="/walkthroughs" className="btn-archive btn-archive--ghost">
-                ROUTE GUIDE
+              <Link href="/day-3-release-date" className="btn-archive btn-archive--ghost">
+                DAY 3 STATUS
               </Link>
             </div>
           </div>
