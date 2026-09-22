@@ -15,8 +15,8 @@ import {
 
 export const metadata: Metadata = {
   title: 'The Freak Circus Download — Official itch.io Source | Freak Circus Hub',
-  description: 'Download The Freak Circus from the official itch.io source. Current build, platform safety notes, verification guidance, and official-source warnings.',
-  keywords: ['The Freak Circus download', 'official source', 'itch.io', 'Windows', 'macOS', 'Linux', 'visual novel', 'horror game'],
+  description: 'Download The Freak Circus from the official itch.io source. Current build, Windows / macOS / Linux / Android, platform safety notes, verification guidance, and official-source warnings.',
+  keywords: ['The Freak Circus download', 'official source', 'itch.io', 'Windows', 'macOS', 'Linux', 'Android', 'APK', 'visual novel', 'horror game'],
   openGraph: {
     title: 'The Freak Circus Download — Official itch.io Source',
     description: 'Download The Freak Circus from the official itch.io source with platform safety notes.',
@@ -36,6 +36,7 @@ const platforms = [
   { name: 'Windows', note: 'Open the official itch.io page and choose the current Windows build. If Windows Defender shows a SmartScreen warning, verify the source is the official itch.io page before running the file.' },
   { name: 'macOS', note: 'Open the official itch.io page and choose the current macOS build. If Gatekeeper blocks the app, verify the download source first, then use macOS Privacy & Security settings to open it.' },
   { name: 'Linux', note: 'Open the official itch.io page and choose the current Linux build. Follow the included launch instructions and verify the source before making any file executable.' },
+  { name: 'Android', note: 'The official itch.io page provides the Android APK. Use "Install from unknown sources" only for the official download — third-party APK mirrors are a common malware vector. Step-by-step guide below.', href: '/android-installation' },
 ];
 
 const faqs = [
@@ -70,7 +71,7 @@ export default function DownloadPage() {
             <span className="text-circus-red">THE FREAK CIRCUS</span>
           </h1>
           <p className="text-faint-paper text-lg max-w-xl mb-8">
-            Cross-platform download guide. Get the official demo for Windows, macOS, and Linux from itch.io.
+            Cross-platform download guide. Get the official build for Windows, macOS, Linux, and Android from itch.io.
           </p>
           <a
             href={ITCH_IO_URL}
@@ -112,12 +113,12 @@ export default function DownloadPage() {
                   <p className="text-faint-paper text-sm mt-2">{platform.note}</p>
                 </div>
                 <a
-                  href={ITCH_IO_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={'href' in platform ? platform.href : ITCH_IO_URL}
+                  target={'href' in platform ? undefined : '_blank'}
+                  rel={'href' in platform ? undefined : 'noopener noreferrer'}
                   className="btn-archive shrink-0"
                 >
-                  DOWNLOAD
+                  {'href' in platform ? 'INSTALL GUIDE' : 'DOWNLOAD'}
                 </a>
               </div>
             ))}
