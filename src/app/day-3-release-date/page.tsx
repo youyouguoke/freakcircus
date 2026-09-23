@@ -49,7 +49,7 @@ const faqData = [
   },
   {
     q: "What is the latest development update?",
-    a: "As of September 2026, weekly updates show dialogue programming progressing through branching café and store scenes, with new sprites chosen for Harlequin, Pierrot and Jester. The developer is currently working through a complicated choice-branching section and has not announced a release date, beta, or public build.",
+    a: "As of late September 2026, the latest weekly update (September 18) says one route is almost completely functional, with visual bugs and dialogue errors fixed and at least 3-4 new placeholder sketches in progress. In an August AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year — an aspiration, not a commitment. No official release date, beta access window, or public build has been announced.",
   },
   {
     q: "Can I play Day 3 now?",
@@ -153,6 +153,12 @@ const timelineEvents = [
     status: "Confirmed polish/restructure progress — not a playable-build announcement",
   },
   {
+    date: "2026-08-28",
+    signal: "AMA post: developer says beta testing of the update is taking considerable time; wants to release the update sometime this year but explicitly cannot promise anything",
+    source: "Official TFC Blog (AMA 2, Part 24)",
+    status: "Official release-window statement — aspirational, not a date or guarantee",
+  },
+  {
     date: "2026-08-29",
     signal: "Weekly update: developer worked exclusively on the store and the game, with good progress on the initial part; heavy dialogue translation and setup; new sprites decided for Harlequin, Pierrot and Jester, with screenshots shared",
     source: "Official TFC Blog",
@@ -169,6 +175,12 @@ const timelineEvents = [
     signal: "Weekly update: back from a few days off; good progress on coding, adjustments and fixes; currently working through a complicated section with many choices and branching paths, so testing may take longer; reached one of the developer's favorite parts (screenshot promised for the following week); backgrounds and sprites fixed; Doctor sprite fixes planned once his scenes are reached",
     source: "Official TFC Blog",
     status: "Confirmed programming progress — not a playable-build announcement",
+  },
+  {
+    date: "2026-09-18",
+    signal: "Weekly update: one of the routes is already almost completely functional; visual bugs and dialogue errors fixed; at least 3 or 4 new placeholder sketches started, with variations for some scenes; developer walks through why single bugs (e.g. one boss sprite refusing to appear) can take days to fix",
+    source: "Official TFC Blog",
+    status: "Confirmed programming/art progress — not a playable-build or release-date announcement",
   },
 ];
 
@@ -225,8 +237,8 @@ export default function Day3ReleaseDatePage() {
               <tbody>
                 {[
                   { field: "Released?", value: "Not officially released yet" },
-                  { field: "Latest progress source checked", value: "2026-09-17 — creator Tumblr weekly Day 3 updates through September 12, 2026" },
-                  { field: "Official source reading", value: "Weekly updates (Aug 7 – Sep 12): dialogue programming progressing through branching café and store scenes; new sprites chosen for Harlequin, Pierrot and Jester; currently on a complicated choice-branching section that the developer says will need longer testing; Doctor sprite fixes planned once his scenes are reached" },
+                  { field: "Latest progress source checked", value: "2026-09-23 — official TFC Blog weekly Day 3 update of September 18, 2026" },
+                  { field: "Official source reading", value: "Weekly updates through Sep 18: one route is now almost completely functional; visual bugs and dialogue errors fixed; at least 3-4 new placeholder sketches started with scene variations. In an Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
                   { field: "Confirmed", value: "Development is active. A progress checklist or weekly update is not a playable-build, public-beta, or release-date announcement" },
                   { field: "Unconfirmed", value: "Exact release date, full route changes, ending impact, Chapter 3 wording, public build timing, APKs, mirrors, and reposted downloads" },
                 ].map((row) => (
