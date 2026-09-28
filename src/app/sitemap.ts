@@ -28,12 +28,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/faq", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" as const },
     { path: "/terms-of-service", priority: 0.3, changeFrequency: "yearly" as const },
+    // i18n tree (docs/i18n-plan-v1.md): hreflang lives ONLY in this sitemap, never in EN page heads
+    { path: "/es/", priority: 0.7, changeFrequency: "weekly" as const, lang: "es" as const },
   ];
 
-  return routes.map((route) => ({
-    url: `${baseUrl}${route.path}`,
-    lastModified: new Date(),
-    changeFrequency: route.changeFrequency,
-    priority: route.priority,
-  }));
+  return routes.map((route) => {
+    const entry: MetadataRoute.Sitemap[number] = {
+      url: `${baseUrl}${route.path}`,
+      lastModified: new Date(),
+      changeFrequency: route.changeFrequency,
+      priority: route.priority,
+    };
+    if (route.path === "") {
+      entry.alternates = {
+        languages: { en: `${baseUrl}/`, es: `${baseUrl}/es/`, "x-default": `${baseUrl}/` },
+      };
+    }
+    if (route.lang === "es") {
+      entry.alternates = {
+        languages: { es: `${baseUrl}/es/`, en: `${baseUrl}/`, "x-default": `${baseUrl}/` },
+      };
+    }
+    return entry;
+  });
 }
