@@ -4,11 +4,12 @@ import Link from "next/link";
  * Floating language pill — rendered ONLY on translated pages (per i18n plan §4).
  * EN site chrome is untouched. Bottom-left, opposite the feedback button.
  */
-export default function LanguageSwitcher({ current }: { current: "en" | "es" | "ru" | "vi" }) {
-  const locales: { code: "en" | "es" | "ru"; label: string; href: string }[] = [
+export default function LanguageSwitcher({ current }: { current: "en" | "es" | "ru" | "pt" | "vi" }) {
+  const locales: { code: "en" | "es" | "ru" | "pt"; label: string; href: string }[] = [
     { code: "en", label: "EN", href: "/" },
     { code: "es", label: "ES", href: "/es/" },
     { code: "ru", label: "RU", href: "/ru/" },
+    { code: "pt", label: "PT", href: "/pt/" },
   ];
 
   return (

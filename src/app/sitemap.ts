@@ -6,22 +6,23 @@ const baseUrl = "https://freak-circus.com";
 
 // hreflang clusters (i18n plan §4): sitemap-level ONLY — no EN page <head> is ever modified.
 // Each EN path maps to its translated variants. x-default always points to EN.
-const enToLang: Record<string, { es: string; ru: string }> = {
-  "": { es: "/es/", ru: "/ru/" },
-  "/guides": { es: "/es/guides/", ru: "/ru/guides/" },
-  "/download": { es: "/es/download/", ru: "/ru/download/" },
-  "/faq": { es: "/es/faq/", ru: "/ru/faq/" },
-  "/characters": { es: "/es/characters/", ru: "/ru/characters/" },
-  "/day-3-release-date": { es: "/es/day-3/", ru: "/ru/day-3/" },
+const enToLang: Record<string, { es: string; ru: string; pt: string }> = {
+  "": { es: "/es/", ru: "/ru/", pt: "/pt/" },
+  "/guides": { es: "/es/guides/", ru: "/ru/guides/", pt: "/pt/guides/" },
+  "/download": { es: "/es/download/", ru: "/ru/download/", pt: "/pt/download/" },
+  "/faq": { es: "/es/faq/", ru: "/ru/faq/", pt: "/pt/faq/" },
+  "/characters": { es: "/es/characters/", ru: "/ru/characters/", pt: "/pt/characters/" },
+  "/day-3-release-date": { es: "/es/day-3/", ru: "/ru/day-3/", pt: "/pt/day-3/" },
 };
 
 function cluster(enPath: string) {
-  const { es, ru } = enToLang[enPath];
+  const { es, ru, pt } = enToLang[enPath];
   return {
     languages: {
       en: `${baseUrl}${enPath || "/"}`,
       es: `${baseUrl}${es}`,
       ru: `${baseUrl}${ru}`,
+      pt: `${baseUrl}${pt}`,
       "x-default": `${baseUrl}${enPath || "/"}`,
     },
   };
@@ -30,7 +31,7 @@ function cluster(enPath: string) {
 function enPathForLangPath(langPath: string): string {
   return Object.keys(enToLang).find((k) => {
     const v = enToLang[k];
-    return v.es === langPath || v.ru === langPath;
+    return v.es === langPath || v.ru === langPath || v.pt === langPath;
   }) ?? "";
 }
 
@@ -72,6 +73,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/ru/faq/", priority: 0.7, changeFrequency: "monthly" as const, lang: "ru" as const },
     { path: "/ru/characters/", priority: 0.7, changeFrequency: "weekly" as const, lang: "ru" as const },
     { path: "/ru/day-3/", priority: 0.7, changeFrequency: "weekly" as const, lang: "ru" as const },
+    { path: "/pt/", priority: 0.7, changeFrequency: "weekly" as const, lang: "pt" as const },
+    { path: "/pt/guides/", priority: 0.7, changeFrequency: "monthly" as const, lang: "pt" as const },
+    { path: "/pt/download/", priority: 0.7, changeFrequency: "weekly" as const, lang: "pt" as const },
+    { path: "/pt/faq/", priority: 0.7, changeFrequency: "monthly" as const, lang: "pt" as const },
+    { path: "/pt/characters/", priority: 0.7, changeFrequency: "weekly" as const, lang: "pt" as const },
+    { path: "/pt/day-3/", priority: 0.7, changeFrequency: "weekly" as const, lang: "pt" as const },
   ];
 
   return routes.map((route) => {
