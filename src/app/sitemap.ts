@@ -47,6 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/play-online", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/download", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/faq", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/day-3-release-date", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" as const },
     { path: "/terms-of-service", priority: 0.3, changeFrequency: "yearly" as const },
     // ES tree (docs/i18n-plan-v1.md) — priority 0.7 per plan
