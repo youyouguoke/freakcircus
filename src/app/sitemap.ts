@@ -5,24 +5,33 @@ export const dynamic = "force-static";
 const baseUrl = "https://freak-circus.com";
 
 // hreflang clusters (i18n plan §4): sitemap-level ONLY — no EN page <head> is ever modified.
-// Each EN path maps to its Spanish variant. x-default always points to EN.
-const enToEs: Record<string, string> = {
-  "": "/es/",
-  "/guides": "/es/guides/",
-  "/download": "/es/download/",
-  "/faq": "/es/faq/",
-  "/characters": "/es/characters/",
-  "/day-3-release-date": "/es/day-3/",
+// Each EN path maps to its translated variants. x-default always points to EN.
+const enToLang: Record<string, { es: string; ru: string }> = {
+  "": { es: "/es/", ru: "/ru/" },
+  "/guides": { es: "/es/guides/", ru: "/ru/guides/" },
+  "/download": { es: "/es/download/", ru: "/ru/download/" },
+  "/faq": { es: "/es/faq/", ru: "/ru/faq/" },
+  "/characters": { es: "/es/characters/", ru: "/ru/characters/" },
+  "/day-3-release-date": { es: "/es/day-3/", ru: "/ru/day-3/" },
 };
 
-function cluster(enPath: string, esPath: string) {
+function cluster(enPath: string) {
+  const { es, ru } = enToLang[enPath];
   return {
     languages: {
       en: `${baseUrl}${enPath || "/"}`,
-      es: `${baseUrl}${esPath}`,
+      es: `${baseUrl}${es}`,
+      ru: `${baseUrl}${ru}`,
       "x-default": `${baseUrl}${enPath || "/"}`,
     },
   };
+}
+
+function enPathForLangPath(langPath: string): string {
+  return Object.keys(enToLang).find((k) => {
+    const v = enToLang[k];
+    return v.es === langPath || v.ru === langPath;
+  }) ?? "";
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -50,13 +59,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/day-3-release-date", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" as const },
     { path: "/terms-of-service", priority: 0.3, changeFrequency: "yearly" as const },
-    // ES tree (docs/i18n-plan-v1.md) — priority 0.7 per plan
-    { path: "/es/", priority: 0.7, changeFrequency: "weekly" as const, es: true },
-    { path: "/es/guides/", priority: 0.7, changeFrequency: "monthly" as const, es: true },
-    { path: "/es/download/", priority: 0.7, changeFrequency: "weekly" as const, es: true },
-    { path: "/es/faq/", priority: 0.7, changeFrequency: "monthly" as const, es: true },
-    { path: "/es/characters/", priority: 0.7, changeFrequency: "weekly" as const, es: true },
-    { path: "/es/day-3/", priority: 0.7, changeFrequency: "weekly" as const, es: true },
+    // i18n trees (docs/i18n-plan-v1.md) — priority 0.7 per plan
+    { path: "/es/", priority: 0.7, changeFrequency: "weekly" as const, lang: "es" as const },
+    { path: "/es/guides/", priority: 0.7, changeFrequency: "monthly" as const, lang: "es" as const },
+    { path: "/es/download/", priority: 0.7, changeFrequency: "weekly" as const, lang: "es" as const },
+    { path: "/es/faq/", priority: 0.7, changeFrequency: "monthly" as const, lang: "es" as const },
+    { path: "/es/characters/", priority: 0.7, changeFrequency: "weekly" as const, lang: "es" as const },
+    { path: "/es/day-3/", priority: 0.7, changeFrequency: "weekly" as const, lang: "es" as const },
+    { path: "/ru/", priority: 0.7, changeFrequency: "weekly" as const, lang: "ru" as const },
+    { path: "/ru/guides/", priority: 0.7, changeFrequency: "monthly" as const, lang: "ru" as const },
+    { path: "/ru/download/", priority: 0.7, changeFrequency: "weekly" as const, lang: "ru" as const },
+    { path: "/ru/faq/", priority: 0.7, changeFrequency: "monthly" as const, lang: "ru" as const },
+    { path: "/ru/characters/", priority: 0.7, changeFrequency: "weekly" as const, lang: "ru" as const },
+    { path: "/ru/day-3/", priority: 0.7, changeFrequency: "weekly" as const, lang: "ru" as const },
   ];
 
   return routes.map((route) => {
@@ -66,11 +81,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     };
-    if (route.es) {
-      const enPath = Object.keys(enToEs).find((k) => enToEs[k] === route.path) ?? "";
-      entry.alternates = cluster(enPath, route.path);
-    } else if (route.path in enToEs) {
-      entry.alternates = cluster(route.path, enToEs[route.path]);
+    if (route.lang) {
+      entry.alternates = cluster(enPathForLangPath(route.path));
+    } else if (route.path in enToLang) {
+      entry.alternates = cluster(route.path);
     }
     return entry;
   });

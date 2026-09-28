@@ -5,9 +5,10 @@ import Link from "next/link";
  * EN site chrome is untouched. Bottom-left, opposite the feedback button.
  */
 export default function LanguageSwitcher({ current }: { current: "en" | "es" | "ru" | "vi" }) {
-  const locales: { code: "en" | "es"; label: string; href: string }[] = [
+  const locales: { code: "en" | "es" | "ru"; label: string; href: string }[] = [
     { code: "en", label: "EN", href: "/" },
     { code: "es", label: "ES", href: "/es/" },
+    { code: "ru", label: "RU", href: "/ru/" },
   ];
 
   return (
