@@ -16,10 +16,10 @@ const navLinks = [
 ];
 
 const LANGS = [
-  { code: 'en', label: 'EN', href: '/' },
-  { code: 'es', label: 'ES', href: '/es/' },
-  { code: 'ru', label: 'RU', href: '/ru/' },
-  { code: 'pt', label: 'PT', href: '/pt/' },
+  { code: 'en', label: 'English', short: 'EN', href: '/' },
+  { code: 'es', label: 'Español', short: 'ES', href: '/es/' },
+  { code: 'ru', label: 'Русский', short: 'RU', href: '/ru/' },
+  { code: 'pt', label: 'Português', short: 'PT', href: '/pt/' },
 ] as const;
 
 function langFromPath(pathname: string | null): string {
@@ -30,9 +30,58 @@ function langFromPath(pathname: string | null): string {
   return 'en';
 }
 
+/** Language dropdown — used in header on ALL pages (desktop + mobile). */
+function LangMenu({ currentLang }: { currentLang: string }) {
+  const [open, setOpen] = useState(false);
+  const current = LANGS.find((l) => l.code === currentLang) ?? LANGS[0];
+
+  return (
+    <div className="relative">
+      <button
+        onClick={() => setOpen(!open)}
+        aria-label="Change language"
+        aria-expanded={open}
+        className="flex items-center gap-1.5 rounded-full border border-dark-border bg-void-black/70 px-3 py-1.5 font-label text-[0.6rem] tracking-widest text-paper hover:border-circus-red/60 transition-colors"
+      >
+        <span aria-hidden className="text-circus-red">◍</span>
+        {current.short}
+        <span aria-hidden className={`text-[0.5rem] transition-transform ${open ? 'rotate-180' : ''}`}>▾</span>
+      </button>
+      {open && (
+        <>
+          <div className="fixed inset-0 z-40" onClick={() => setOpen(false)} aria-hidden />
+          <div className="absolute top-full right-0 mt-2 w-36 bg-archive-black border border-dark-border p-1.5 flex flex-col gap-0.5 shadow-2xl z-50">
+            {LANGS.map((l) =>
+              l.code === currentLang ? (
+                <span
+                  key={l.code}
+                  className="rounded px-2.5 py-1.5 text-void-black bg-circus-red font-bold text-[0.65rem] font-label tracking-widest flex items-center justify-between"
+                  aria-current="true"
+                >
+                  {l.label}
+                  <span className="text-[0.55rem] opacity-70">{l.short}</span>
+                </span>
+              ) : (
+                <Link
+                  key={l.code}
+                  href={l.href}
+                  onClick={() => setOpen(false)}
+                  className="rounded px-2.5 py-1.5 text-[0.65rem] font-label tracking-widest text-faint-paper hover:text-paper hover:bg-circus-red/15 transition-colors flex items-center justify-between"
+                >
+                  {l.label}
+                  <span className="text-[0.55rem] opacity-50">{l.short}</span>
+                </Link>
+              )
+            )}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function Navigation() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [langOpen, setLangOpen] = useState(false);
   const pathname = usePathname();
   const currentLang = langFromPath(pathname);
 
@@ -83,62 +132,13 @@ export default function Navigation() {
           <span className="inline-block w-1.5 h-1.5 bg-status-confirmed rounded-full animate-pulse-slow" />
           PLAY ON ITCH.IO
         </a>
-        {/* Language switcher — top-right, all pages (user directive 2026-09-28) */}
-        <div className="flex items-center gap-1 rounded-full border border-dark-border bg-void-black/70 px-2 py-1 font-label text-[0.6rem] tracking-widest">
-          <span aria-hidden className="px-0.5 text-circus-red">◍</span>
-          {LANGS.map((l, i) => (
-            <span key={l.code} className="flex items-center gap-1">
-              {i > 0 && <span className="text-dark-border">·</span>}
-              {l.code === currentLang ? (
-                <span className="rounded-full bg-circus-red px-2 py-0.5 text-void-black font-bold" aria-current="true">
-                  {l.label}
-                </span>
-              ) : (
-                <Link href={l.href} className="px-1.5 py-0.5 text-faint-paper hover:text-paper transition-colors">
-                  {l.label}
-                </Link>
-              )}
-            </span>
-          ))}
-        </div>
+        {/* Language dropdown — top-right, all pages (user directive 2026-09-28) */}
+        <LangMenu currentLang={currentLang} />
       </div>
 
       {/* Mobile: language + hamburger */}
       <div className="flex md:hidden items-center gap-3">
-        <div className="relative">
-          <button
-            onClick={() => setLangOpen(!langOpen)}
-            aria-label="Change language"
-            className="flex items-center gap-1 rounded-full border border-dark-border bg-void-black/70 px-2.5 py-1 font-label text-[0.6rem] tracking-widest text-paper"
-          >
-            <span aria-hidden className="text-circus-red">◍</span>
-            {LANGS.find((l) => l.code === currentLang)?.label ?? 'EN'}
-          </button>
-          {langOpen && (
-            <div className="absolute top-full right-0 mt-2 w-28 bg-archive-black border border-dark-border p-2 flex flex-col gap-1 shadow-2xl">
-              {LANGS.map((l) =>
-                l.code === currentLang ? (
-                  <span
-                    key={l.code}
-                    className="rounded bg-circus-red px-2 py-1 text-void-black font-bold text-[0.6rem] font-label tracking-widest"
-                    aria-current="true"
-                  >
-                    {l.label}
-                  </span>
-                ) : (
-                  <Link
-                    key={l.code}
-                    href={l.href}
-                    onClick={() => setLangOpen(false)}
-                    className="rounded px-2 py-1 text-[0.6rem] font-label tracking-widest text-faint-paper hover:text-paper hover:bg-circus-red/15 transition-colors"
-                  >
-                    {l.label}
-                  </Link>
-                )
-              )}
-            </div>
-          )}
-        </div>
+        <LangMenu currentLang={currentLang} />
         <button
           className="text-muted-paper hover:text-paper transition-colors"
           onClick={() => setMobileOpen(!mobileOpen)}
