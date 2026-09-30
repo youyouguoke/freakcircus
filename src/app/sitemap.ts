@@ -64,6 +64,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/pt/faq", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/pt/characters", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/pt/day-3", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/guides", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/zh/download", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/faq", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/zh/characters", priority: 0.7, changeFrequency: "weekly" as const },
   ];
 
   return routes.map((route) => ({

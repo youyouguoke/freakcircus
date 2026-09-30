@@ -11,27 +11,27 @@
 
 ## 核心术语对照
 
-| 英文 | Español | Русский | Tiếng Việt |
-|---|---|---|---|
-| Day 1 / 2 / 3 | Día 1 / 2 / 3 | День 1 / 2 / 3 | Ngày 1 / 2 / 3（首现附英文） |
-| visual novel | visual novel | визуальная новелла | visual novel |
-| walkthrough | guía / walkthrough | прохождение | hướng dẫn |
-| ending | final | концовка | kết thúc |
-| bad ending | final malo | плохая концовка | kết thúc xấu |
-| route | ruta | рут | tuyến |
-| save file | partida guardada | сохранение | file lưu |
-| Prototype build | versión Prototype | прототип | bản Prototype |
-| fan translation | traducción fan | фанатский перевод | bản dịch fan |
-| official source | fuente oficial | официальный источник | nguồn chính thức |
-| release date | fecha de lanzamiento | дата выхода | ngày phát hành |
-| beta testing | prueba beta | бета-тестирование | thử nghiệm beta |
+| 英文 | Español | Русский | Português | Tiếng Việt | 中文 |
+|---|---|---|---|---|---|
+| Day 1 / 2 / 3 | Día 1 / 2 / 3 | День 1 / 2 / 3 | Dia 1 / 2 / 3 | Ngày 1 / 2 / 3（首现附英文） | Day 1 / 2 / 3 |
+| visual novel | visual novel | визуальная новелла | visual novel | visual novel | 视觉小说 |
+| walkthrough | guía / walkthrough | прохождение | walkthrough | hướng dẫn | 攻略 / walkthrough |
+| ending | final | концовка | final | kết thúc | 结局 |
+| bad ending | final malo | плохая концовка | final ruim | kết thúc xấu | 坏结局 |
+| route | ruta | рут | rota | tuyến | 路线 |
+| save file | partida guardada | сохранение | save | file lưu | 存档 |
+| Prototype build | versión Prototype | прототип | build Prototype | bản Prototype | Prototype 版本 |
+| fan translation | traducción fan | фанатский перевод | tradução de fãs | bản dịch fan | 玩家自发翻译（民间汉化） |
+| official source | fuente oficial | официальный источник | fonte oficial | nguồn chính thức | 官方来源 |
+| release date | fecha de lanzamiento | дата выхода | data de lançamento | ngày phát hành | 发布日期 |
+| beta testing | prueba beta | бета-тестирование | teste beta | thử nghiệm beta | Beta 测试 |
 
 ## 证据状态标签（FACT_STATUS 翻译）
 
-| EN | ES | RU | VI |
-|---|---|---|---|
-| ✓ Confirmed | ✓ Verificado | ✓ Подтверждено | ✓ Đã xác nhận |
-| ◐ Community Reported | ◐ Reportado por la comunidad | ◐ Сообщество сообщает | ◐ Cộng đồng báo cáo |
-| △ Unverified | △ Sin verificar | △ Не проверено | △ Chưa xác minh |
-| 🧠 Theory | 🧠 Teoría | 🧠 Теория | 🧠 Giả thuyết |
-| ⏳ Outdated | ⏳ Desactualizado | ⏳ Устарело | ⏳ Đã lỗi thờ
+| EN | ES | RU | PT | VI | ZH |
+|---|---|---|---|---|---|
+| ✓ Confirmed | ✓ Verificado | ✓ Подтверждено | ✓ Confirmado | ✓ Đã xác nhận | ✓ 已确认 |
+| ◐ Community Reported | ◐ Reportado por la comunidad | ◐ Сообщество сообщает | ◐ Relatado pela comunidade | ◐ Cộng đồng báo cáo | ◐ 社区报告 |
+| △ Unverified | △ Sin verificar | △ Не проверено | △ Não verificado | △ Chưa xác minh | △ 未证实 |
+| 🧠 Theory | 🧠 Teoría | 🧠 Теория | 🧠 Teoria | 🧠 Giả thuyết | 🧠 推测 |
+| ⏳ Outdated | ⏳ Desactualizado | ⏳ Устарело | ⏳ Desatualizado | ⏳ Đã lỗi thờ | ⏳ 已过时 |

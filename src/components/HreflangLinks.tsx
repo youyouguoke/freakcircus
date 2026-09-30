@@ -7,11 +7,11 @@ const BASE = "https://freak-circus.com";
 // 5-way hreflang cluster (i18n plan). /day-3-release-date is excluded on
 // purpose: its metadata is frozen until the 2026-10-09 GSC re-check (V2.1).
 const CLUSTER = ["/", "/download", "/guides", "/faq", "/characters"];
-const LANGS = ["es", "ru", "pt"] as const;
+const LANGS = ["es", "ru", "pt", "zh"] as const;
 
 export default function HreflangLinks() {
   const pathname = usePathname() || "/";
-  const m = pathname.match(/^\/(es|ru|pt)(\/.*)?$/);
+  const m = pathname.match(/^\/(es|ru|pt|zh)(\/.*)?$/);
   const enPath = m
     ? m[2] === "/" || !m[2]
       ? "/"
