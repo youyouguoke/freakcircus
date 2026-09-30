@@ -49,7 +49,7 @@ const faqData = [
   },
   {
     q: "What is the latest development update?",
-    a: "As of late September 2026, the latest weekly update (September 18) says one route is almost completely functional, with visual bugs and dialogue errors fixed and at least 3-4 new placeholder sketches in progress. In an August AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year — an aspiration, not a commitment. No official release date, beta access window, or public build has been announced.",
+    a: "As of late September 2026, the latest weekly update (September 25) says the developer is almost halfway through the content planned for the Day 3 beta test — a self-described estimate, not a schedule. The café scene's choices needed more polish, so programming moved ahead to the next scene, with new sketches and backgrounds planned (backgrounds may be handled by a collaborator while the developer focuses on sprites and coding). The developer also said they plan to release an official paid version on Google Play after another illegal upload, and will announce when it's live. In an August AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year — an aspiration, not a commitment. No official release date, beta access window, or public build has been announced.",
   },
   {
     q: "Can I play Day 3 now?",
@@ -182,6 +182,12 @@ const timelineEvents = [
     source: "Official TFC Blog",
     status: "Confirmed programming/art progress — not a playable-build or release-date announcement",
   },
+  {
+    date: "2026-09-25",
+    signal: "Weekly update: café-scene choices needed more polish, so programming moved ahead to the next scene; more sketches and new backgrounds planned, with backgrounds possibly handled by a collaborator while the developer works on sprites and coding; developer says they are almost halfway through the content planned for the beta test (self-described estimate, not a schedule); week delayed by another illegal Google Play upload — developer plans an official paid Google Play mobile release and will announce when it goes live",
+    source: "Official TFC Blog",
+    status: "Confirmed progress + beta-scope statement — halfway estimate is not a beta or release date",
+  },
 ];
 
 export default function Day3ReleaseDatePage() {
@@ -237,8 +243,8 @@ export default function Day3ReleaseDatePage() {
               <tbody>
                 {[
                   { field: "Released?", value: "Not officially released yet" },
-                  { field: "Latest progress source checked", value: "2026-09-23 — official TFC Blog weekly Day 3 update of September 18, 2026" },
-                  { field: "Official source reading", value: "Weekly updates through Sep 18: one route is now almost completely functional; visual bugs and dialogue errors fixed; at least 3-4 new placeholder sketches started with scene variations. In an Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
+                  { field: "Latest progress source checked", value: "2026-09-30 — official TFC Blog weekly Day 3 update of September 25, 2026" },
+                  { field: "Official source reading", value: "Weekly updates through Sep 25: café-scene choices being polished while programming moved to the next scene; developer estimates being almost halfway through the content planned for beta testing (self-described estimate, not a schedule). In the Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
                   { field: "Confirmed", value: "Development is active. A progress checklist or weekly update is not a playable-build, public-beta, or release-date announcement" },
                   { field: "Unconfirmed", value: "Exact release date, full route changes, ending impact, Chapter 3 wording, public build timing, APKs, mirrors, and reposted downloads" },
                 ].map((row) => (
