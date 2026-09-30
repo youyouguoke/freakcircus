@@ -166,7 +166,7 @@ export default function WalkthroughsPage() {
                 image: "/ticket-taker-entrance.png",
                 chars: ["TBD"],
                 events: ["Higher stakes", "Route locks", "Ending payoffs"],
-                href: "/day-3",
+                href: "/day-3-release-date",
                 cta: "Coming After Release",
                 verified: false,
               },

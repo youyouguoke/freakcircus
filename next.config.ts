@@ -6,8 +6,14 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   async redirects() {
-    return [
-      // Columbina orphan pages → her character page (preserve link equity)
+  return [
+    // Stale duplicate Day 3 page → maintained tracker (V3 audit 2026-09-28, user-approved)
+    {
+      source: "/day-3",
+      destination: "/day-3-release-date",
+      permanent: true,
+    },
+    // Columbina orphan pages → her character page (preserve link equity)
       {
         source: "/walkthroughs/columbina-fractured-route",
         destination: "/characters/columbina",
