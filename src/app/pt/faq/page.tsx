@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "The Freak Circus grátis",
     "The Freak Circus filme ou jogo",
   ],
-  alternates: { canonical: "https://freak-circus.com/pt/faq/" },
+  alternates: { canonical: "https://freak-circus.com/pt/faq" },
 };
 
 const faqs = [

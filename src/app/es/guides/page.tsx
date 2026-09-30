@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "The Freak Circus final Missing",
     "The Freak Circus guardar partida",
   ],
-  alternates: { canonical: "https://freak-circus.com/es/guides/" },
+  alternates: { canonical: "https://freak-circus.com/es/guides" },
 };
 
 const intents = [

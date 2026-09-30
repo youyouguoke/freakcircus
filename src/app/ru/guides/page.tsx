@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "The Freak Circus Missing",
     "The Freak Circus сохранение",
   ],
-  alternates: { canonical: "https://freak-circus.com/ru/guides/" },
+  alternates: { canonical: "https://freak-circus.com/ru/guides" },
 };
 
 const intents = [

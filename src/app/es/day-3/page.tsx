@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "The Freak Circus cuándo sale",
     "The Freak Circus actualización",
   ],
-  alternates: { canonical: "https://freak-circus.com/es/day-3/" },
+  alternates: { canonical: "https://freak-circus.com/es/day-3" },
 };
 
 const confirmed = [

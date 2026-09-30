@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     description:
       "Guia em português de The Freak Circus: download oficial, personagens, finais e status do Dia 3. Feito por fãs, com fontes oficiais.",
     type: "website",
-    url: "https://freak-circus.com/pt/",
+    url: "https://freak-circus.com/pt",
     siteName: "Freak Circus Hub",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "The Freak Circus — guia em português" }],
   },
-  alternates: { canonical: "https://freak-circus.com/pt/" },
+  alternates: { canonical: "https://freak-circus.com/pt" },
 };
 
 const taskCards = [

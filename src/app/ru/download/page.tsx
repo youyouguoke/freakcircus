@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "The Freak Circus бесплатно",
     "Цирк уродов скачать",
   ],
-  alternates: { canonical: "https://freak-circus.com/ru/download/" },
+  alternates: { canonical: "https://freak-circus.com/ru/download" },
 };
 
 const platforms = [

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Jester The Freak Circus",
     "Ticket Taker",
   ],
-  alternates: { canonical: "https://freak-circus.com/es/characters/" },
+  alternates: { canonical: "https://freak-circus.com/es/characters" },
 };
 
 const characters = [

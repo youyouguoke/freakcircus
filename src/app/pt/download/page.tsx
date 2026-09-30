@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "The Freak Circus grátis",
     "The Freak Circus Brasil",
   ],
-  alternates: { canonical: "https://freak-circus.com/pt/download/" },
+  alternates: { canonical: "https://freak-circus.com/pt/download" },
 };
 
 const platforms = [

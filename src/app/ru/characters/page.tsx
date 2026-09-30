@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "Ticket Taker",
     "Цирк уродов персонажи",
   ],
-  alternates: { canonical: "https://freak-circus.com/ru/characters/" },
+  alternates: { canonical: "https://freak-circus.com/ru/characters" },
 };
 
 const characters = [

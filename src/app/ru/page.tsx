@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     description:
       "Гайд на русском по The Freak Circus: официальное скачивание, персонажи, концовки и статус Дня 3. Сделан фанатами, только официальные источники.",
     type: "website",
-    url: "https://freak-circus.com/ru/",
+    url: "https://freak-circus.com/ru",
     siteName: "Freak Circus Hub",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "The Freak Circus — гайд на русском" }],
   },
-  alternates: { canonical: "https://freak-circus.com/ru/" },
+  alternates: { canonical: "https://freak-circus.com/ru" },
 };
 
 const taskCards = [

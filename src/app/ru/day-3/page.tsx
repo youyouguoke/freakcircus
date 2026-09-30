@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "The Freak Circus обновление",
     "Цирк уродов день 3",
   ],
-  alternates: { canonical: "https://freak-circus.com/ru/day-3/" },
+  alternates: { canonical: "https://freak-circus.com/ru/day-3" },
 };
 
 const confirmed = [

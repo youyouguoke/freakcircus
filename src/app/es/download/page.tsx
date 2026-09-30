@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "The Freak Circus itch.io",
     "The Freak Circus gratis",
   ],
-  alternates: { canonical: "https://freak-circus.com/es/download/" },
+  alternates: { canonical: "https://freak-circus.com/es/download" },
 };
 
 const platforms = [

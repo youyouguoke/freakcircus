@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { SiteJsonLd } from "@/components/JsonLd";
+import HreflangLinks from "@/components/HreflangLinks";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -71,6 +72,7 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <head>
         <SiteJsonLd />
+        <HreflangLinks />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"

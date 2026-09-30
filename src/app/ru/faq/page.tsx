@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "The Freak Circus фильм или игра",
     "Цирк уродов игра",
   ],
-  alternates: { canonical: "https://freak-circus.com/ru/faq/" },
+  alternates: { canonical: "https://freak-circus.com/ru/faq" },
 };
 
 const faqs = [
