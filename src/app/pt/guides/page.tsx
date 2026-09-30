@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import LanguageSwitcher from "@/components/i18n/LanguageSwitcher";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 
 export const dynamic = "force-static";
@@ -133,7 +132,6 @@ export default function PtGuides() {
       </section>
 
       <Footer />
-      <LanguageSwitcher current="pt" />
     </main>
   );
 }

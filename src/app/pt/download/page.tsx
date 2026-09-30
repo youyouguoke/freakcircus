@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import LanguageSwitcher from "@/components/i18n/LanguageSwitcher";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import { ITCH_IO_URL } from "@/lib/site-facts";
 
@@ -140,7 +139,6 @@ export default function PtDownload() {
       </section>
 
       <Footer />
-      <LanguageSwitcher current="pt" />
     </main>
   );
 }

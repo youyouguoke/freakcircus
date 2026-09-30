@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import LanguageSwitcher from "@/components/i18n/LanguageSwitcher";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
 
 export const dynamic = "force-static";
@@ -134,7 +133,6 @@ export default function RuCharacters() {
       </section>
 
       <Footer />
-      <LanguageSwitcher current="ru" />
     </main>
   );
 }

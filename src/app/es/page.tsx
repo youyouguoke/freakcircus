@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import LanguageSwitcher from "@/components/i18n/LanguageSwitcher";
 import { ES_LEGEND, ES_FOOTER_NOTE } from "@/i18n/es";
 import { CURRENT_VERSION, ENDINGS_CONFIRMED, ENDINGS_PLANNED, ITCH_IO_URL, PLAYTIME_VALUE } from "@/lib/site-facts";
 
@@ -245,7 +244,6 @@ export default function EsLanding() {
       </section>
 
       <Footer />
-      <LanguageSwitcher current="es" />
     </main>
   );
 }
