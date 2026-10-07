@@ -188,6 +188,18 @@ const timelineEvents = [
     source: "Official TFC Blog",
     status: "Confirmed progress + beta-scope statement — halfway estimate is not a beta or release date",
   },
+  {
+    date: "2026-10-03",
+    signal: "Developer note in place of the weekly update: this week's update skipped because of being overwhelmed with work; coding is making good progress despite the new art needed for the new scenes; new official Japan & Korea X account (@FreakCircusJPKR) announced; possible arrangement for Brazilian fans mentioned as uncertain; new canon comic released (developer describes it as a sad one)",
+    source: "Official TFC Blog (\"Just a Hi!\")",
+    status: "Cadence note + progress statement — not a playable-build or release-date announcement",
+  },
+  {
+    date: "2026-10-05",
+    signal: "Developer statement: confirms he is still the sole creator and developer of TFC; clarifies canon boundaries — only official blogs and official social media count as canon confirmation, moderators' personal blogs are not official; states circus members treat each other like family, are not related by blood, and there are no couples among characters that do not involve the MC; provides support email (support@garulastudio.com)",
+    source: "Official TFC Blog (\"Neko here\")",
+    status: "Official canon-clarification statement — confirms active sole development, not a release signal",
+  },
 ];
 
 export default function Day3ReleaseDatePage() {
@@ -243,8 +255,8 @@ export default function Day3ReleaseDatePage() {
               <tbody>
                 {[
                   { field: "Released?", value: "Not officially released yet" },
-                  { field: "Latest progress source checked", value: "2026-09-30 — official TFC Blog weekly Day 3 update of September 25, 2026" },
-                  { field: "Official source reading", value: "Weekly updates through Sep 25: café-scene choices being polished while programming moved to the next scene; developer estimates being almost halfway through the content planned for beta testing (self-described estimate, not a schedule). In the Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
+                  { field: "Latest progress source checked", value: "2026-10-07 — official TFC Blog posts of October 3 and 5, 2026 (skip-week progress note and developer clarification statement)" },
+                  { field: "Official source reading", value: "The October 3 note replaces the weekly update: coding is making good progress despite new art needed for new scenes, but no new build, beta, or date was announced. In an October 5 statement the developer confirms he is still the sole creator and developer, and clarifies that only official blogs and official social media count as canon confirmation. Through Sep 25: café-scene choices being polished while programming moved to the next scene; developer estimates being almost halfway through the content planned for beta testing (self-described estimate, not a schedule). In the Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
                   { field: "Confirmed", value: "Development is active. A progress checklist or weekly update is not a playable-build, public-beta, or release-date announcement" },
                   { field: "Unconfirmed", value: "Exact release date, full route changes, ending impact, Chapter 3 wording, public build timing, APKs, mirrors, and reposted downloads" },
                 ].map((row) => (
