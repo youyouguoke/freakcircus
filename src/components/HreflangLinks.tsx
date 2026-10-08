@@ -1,13 +1,14 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { ROUTE_LOCALES } from "@/i18n/routes";
 
-const BASE = "https://freak-circus.com";
-
-// 5-way hreflang cluster (i18n plan). /day-3-release-date is excluded on
-// purpose: its metadata is frozen until the 2026-10-09 GSC re-check (V2.1).
-const CLUSTER = ["/", "/download", "/guides", "/faq", "/characters"];
+// hreflang is emitted ONLY for routes in ROUTE_LOCALES (every listed language
+// version actually exists — Google reciprocity stays valid). x-default always
+// points to EN. /zh tree is the full-site pilot (user directive 2026-09-30):
+// extend ROUTE_LOCALES as batches land.
 const LANGS = ["es", "ru", "pt", "zh"] as const;
+const BASE = "https://freak-circus.com";
 
 export default function HreflangLinks() {
   const pathname = usePathname() || "/";
@@ -20,20 +21,18 @@ export default function HreflangLinks() {
       ? pathname.slice(0, -1)
       : pathname;
 
-  if (!CLUSTER.includes(enPath)) return null;
-
-  const urlFor = (lang: "en" | (typeof LANGS)[number] | "x-default") =>
-    lang === "en" || lang === "x-default"
-      ? `${BASE}${enPath}`
-      : `${BASE}/${lang}${enPath === "/" ? "" : enPath}`;
+  const locales = ROUTE_LOCALES[enPath];
+  if (!locales) return null;
 
   return (
     <>
-      <link rel="alternate" hrefLang="en" href={urlFor("en")} />
-      {LANGS.map((l) => (
-        <link key={l} rel="alternate" hrefLang={l} href={urlFor(l)} />
-      ))}
-      <link rel="alternate" hrefLang="x-default" href={urlFor("x-default")} />
+      <link rel="alternate" hrefLang="en" href={`${BASE}${enPath}`} />
+      {LANGS.map((l) =>
+        locales[l] ? (
+          <link key={l} rel="alternate" hrefLang={l} href={`${BASE}${locales[l]}`} />
+        ) : null
+      )}
+      <link rel="alternate" hrefLang="x-default" href={`${BASE}${enPath}`} />
     </>
   );
 }

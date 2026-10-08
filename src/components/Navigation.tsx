@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { ITCH_IO_URL } from '@/lib/site-facts';
+import { localizedPath } from '@/i18n/routes';
 
 const navLinks = [
   { label: 'Archive', href: '/' },
@@ -96,7 +97,7 @@ export default function Navigation() {
     <nav className="nav-archive fixed top-0 w-full z-50 flex justify-between items-center px-4 md:px-12 py-3">
       {/* Logo */}
       <Link
-        href="/"
+        href={localizedPath('/', currentLang)}
         className="flex items-center gap-2.5 group"
       >
         <img
@@ -119,8 +120,8 @@ export default function Navigation() {
         {navLinks.map((link) => (
           <Link
             key={link.href}
-            href={link.href}
-            className={`nav-link ${isActive(link.href) ? 'nav-link--active' : ''}`}
+            href={localizedPath(link.href, currentLang)}
+            className={`nav-link ${isActive(localizedPath(link.href, currentLang)) ? 'nav-link--active' : ''}`}
           >
             {link.label}
           </Link>
@@ -158,8 +159,8 @@ export default function Navigation() {
           {navLinks.map((link) => (
             <Link
               key={link.href}
-              href={link.href}
-              className={`nav-link text-sm ${isActive(link.href) ? 'nav-link--active' : ''}`}
+              href={localizedPath(link.href, currentLang)}
+              className={`nav-link text-sm ${isActive(localizedPath(link.href, currentLang)) ? 'nav-link--active' : ''}`}
               onClick={() => setMobileOpen(false)}
             >
               {link.label}
