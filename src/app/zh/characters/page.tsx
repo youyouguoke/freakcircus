@@ -27,35 +27,35 @@ const characters = [
     archetype: "沉默的病娇",
     status: "✓ 已确认",
     desc: "安静、观察力强，占有欲极强。话很少，但存在感无法忽视。身高 198 cm。金色的眼睛。",
-    enHref: "/characters/pierrot",
+    enHref: "/zh/characters/pierrot",
   },
   {
     name: "Harlequin",
     archetype: "危险的对手",
     status: "✓ 已确认",
     desc: "魅力十足的对手，把每次互动都变成危险的试探。毒绿色的眼睛。与 Day 1 的“Missing”结局相关。",
-    enHref: "/characters/harlequin",
+    enHref: "/zh/characters/harlequin",
   },
   {
     name: "The Doctor",
     archetype: "马戏团医生",
     status: "✓ 已确认",
     desc: "出现在“Missing”结局（Day 1）和 Day 2 医疗帐篷路线中。他的完整设定仍在开发中。",
-    enHref: "/characters/doctor",
+    enHref: "/zh/characters/doctor",
   },
   {
     name: "Jester",
     archetype: "小丑帮成员",
     status: "✓ 已确认",
     desc: "五位主要角色之一。与 The Doctor、Ticket Taker 一同出现在“Missing”场景。其个人路线详情：尚未确认。",
-    enHref: "/characters/jester",
+    enHref: "/zh/characters/jester",
   },
   {
     name: "Ticket Taker",
     archetype: "检票员",
     status: "✓ 已确认",
     desc: "第五位主要角色。他的专属路线是社区记录最少的一条——网上流传的很多内容都是猜测。",
-    enHref: "/characters/ticket-taker",
+    enHref: "/zh/characters/ticket-taker",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function ZhCharacters() {
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
             游戏共有五位主要角色。每个角色的完整指南（含证据矩阵）{" "}
             <Link href="/characters/" className="text-circus-red hover:opacity-80">
-              只有英文版
+              中文完整版已上线
             </Link>{" "}
             ——这里先给出已核实的基本信息。
           </p>
@@ -97,7 +97,7 @@ export default function ZhCharacters() {
                 href={c.enHref}
                 className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
               >
-                完整指南（EN）→
+                查看完整指南 →
               </Link>
             </div>
           ))}
