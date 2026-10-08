@@ -219,7 +219,7 @@ export default function ZhSaveResumeGuide() {
             </ul>
             <p className="text-faint-paper text-xs mt-5">
               我们不用猜测来填补这些空白。如果你有可核实的证据，{" "}
-              <Link href="/contribute" className="text-circus-red hover:underline">欢迎提交 →</Link>
+              <Link href="/zh/contribute" className="text-circus-red hover:underline">欢迎提交 →</Link>
             </p>
           </div>
         </section>

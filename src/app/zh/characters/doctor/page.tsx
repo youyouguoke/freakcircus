@@ -132,7 +132,7 @@ const decisionLinks = [
   { label: "查看路线信息", href: "/walkthroughs/day-2", note: "The Doctor 出场的 Day 2 帐篷路线" },
   { label: "查看结局状态", href: "/guides/endings", note: "全游戏已确认与计划中的结局" },
   { label: "Day 1 攻略", href: "/walkthroughs/day-1", note: "“Missing”坏结局的背景" },
-  { label: "提交证据", href: "/contribute", note: "帮助我们核实关于该角色的说法" },
+  { label: "提交证据", href: "/zh/contribute", note: "帮助我们核实关于该角色的说法" },
 ];
 
 const faqData = [

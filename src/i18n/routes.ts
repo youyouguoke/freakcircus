@@ -46,6 +46,12 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/theories/pierrot-remembers-routes": { zh: "/zh/theories/pierrot-remembers-routes" },
   "/lore": { zh: "/zh/lore" },
   "/lore/mirror-hall": { zh: "/zh/lore/mirror-hall" },
+  // zh pilot P4 (2026-10-08): long-tail cluster; day-3-release-date stays out
+  // (frozen until 2026-10-09)
+  "/android-installation": { zh: "/zh/android-installation" },
+  "/play-online": { zh: "/zh/play-online" },
+  "/resources": { zh: "/zh/resources" },
+  "/contribute": { zh: "/zh/contribute" },
 };
 
 /** Localize an EN route for the current language; falls back to EN. */

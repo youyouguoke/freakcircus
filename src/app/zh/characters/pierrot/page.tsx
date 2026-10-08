@@ -172,7 +172,7 @@ const decisionLinks = [
   { label: "查看路线攻略", href: "/walkthroughs/pierrot-main-route", note: "Pierrot 路线逐步攻略" },
   { label: "查看结局状态", href: "/guides/endings", note: "全游戏已确认 vs 规划中的结局" },
   { label: "相关攻略", href: "/walkthroughs/day-2", note: "Columbina 传说出现的 Day 2 帐篷路线" },
-  { label: "提交证据", href: "/contribute", note: "帮助我们核实关于该角色的说法" },
+  { label: "提交证据", href: "/zh/contribute", note: "帮助我们核实关于该角色的说法" },
 ];
 
 const faqData = [

@@ -90,6 +90,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/zh/theories/pierrot-remembers-routes", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/zh/lore", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/zh/lore/mirror-hall", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/android-installation", priority: 0.6, changeFrequency: "monthly" as const },
+    { path: "/zh/play-online", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/zh/resources", priority: 0.5, changeFrequency: "monthly" as const },
+    { path: "/zh/contribute", priority: 0.5, changeFrequency: "monthly" as const },
   ];
 
   return routes.map((route) => ({

@@ -259,7 +259,7 @@ const decisionLinks = [
   },
   {
     label: "提交证据",
-    href: "/contribute",
+    href: "/zh/contribute",
     note: "帮助我们核实关于该角色的说法",
   },
 ];

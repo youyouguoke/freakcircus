@@ -221,7 +221,7 @@ const decisionLinks = [
   },
   {
     label: "提交证据",
-    href: "/contribute",
+    href: "/zh/contribute",
     note: "帮助我们核实关于本角色的各种说法",
   },
 ];

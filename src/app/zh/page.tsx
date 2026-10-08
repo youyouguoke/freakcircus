@@ -226,7 +226,7 @@ export default function ZhLanding() {
             <a href={ITCH_IO_URL} target="_blank" rel="noopener noreferrer" className="text-faint-paper hover:text-paper">
               官方 ITCH.IO
             </a>
-            <Link href="/contribute" className="text-faint-paper hover:text-paper">
+            <Link href="/zh/contribute" className="text-faint-paper hover:text-paper">
               纠错
             </Link>
           </div>
