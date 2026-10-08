@@ -40,6 +40,12 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/guides/save-resume": { zh: "/zh/guides/save-resume" },
   "/guides/endings": { zh: "/zh/guides/endings" },
   "/endings": { zh: "/zh/endings" },
+  // zh pilot P3 (2026-10-08): columbina catch-up + theories/lore cluster
+  "/characters/columbina": { zh: "/zh/characters/columbina" },
+  "/theories": { zh: "/zh/theories" },
+  "/theories/pierrot-remembers-routes": { zh: "/zh/theories/pierrot-remembers-routes" },
+  "/lore": { zh: "/zh/lore" },
+  "/lore/mirror-hall": { zh: "/zh/lore/mirror-hall" },
 };
 
 /** Localize an EN route for the current language; falls back to EN. */

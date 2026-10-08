@@ -585,7 +585,7 @@ export default function ZhTicketTakerPage() {
               <p className="text-faint-paper text-sm leading-relaxed">
                 完整的社区理论列表请见{" "}
                 <Link
-                  href="/theories"
+                  href="/zh/theories"
                   className="text-paper hover:text-circus-red transition-colors underline underline-offset-2"
                 >
                   理论中心

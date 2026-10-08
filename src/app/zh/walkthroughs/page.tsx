@@ -383,8 +383,8 @@ export default function ZhWalkthroughsPage() {
             {[
               { label: "角色", href: "/zh/characters" },
               { label: "结局", href: "/endings" },
-              { label: "理论推测", href: "/theories" },
-              { label: "设定档案", href: "/lore" },
+              { label: "理论推测", href: "/zh/theories" },
+              { label: "设定档案", href: "/zh/lore" },
             ].map((link) => (
               <Link
                 key={link.label}

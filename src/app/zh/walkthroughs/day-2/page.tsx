@@ -293,7 +293,7 @@ export default function ZhDay2Page() {
             <Link href="/zh/characters/doctor" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Doctor 角色 →</Link>
             <Link href="/zh/characters/jester" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Jester 角色 →</Link>
             <Link href="/zh/characters/ticket-taker" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Ticket Taker →</Link>
-            <Link href="/characters/columbina" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Columbina →</Link>
+            <Link href="/zh/characters/columbina" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Columbina →</Link>
             <Link href="/walkthroughs/day-1" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Day 1 →</Link>
             <Link href="/day-3-release-date" className="text-primary hover:underline text-sm font-[JetBrains_Mono]">Day 3 →</Link>
           </div>

@@ -578,7 +578,7 @@ export default function ZhHarlequinPage() {
               ))}
             </div>
             <div className="mt-6">
-              <Link href="/theories" className="font-label text-[0.55rem] text-primary hover:underline">
+              <Link href="/zh/theories" className="font-label text-[0.55rem] text-primary hover:underline">
                 查看全部理论 →
               </Link>
             </div>

@@ -140,7 +140,7 @@ const exploreItems = [
   { label: "角色介绍", href: "/zh/characters/", icon: "🎭", description: "认识马戏团里的每一位演员" },
   { label: "流程攻略", href: "/walkthroughs", icon: "🎮", description: "逐日、逐选项的攻略（EN）" },
   { label: "中文攻略首页", href: "/zh/guides/", icon: "🧭", description: "按需求查找中文指南" },
-  { label: "背景设定", href: "/lore", icon: "📖", description: "时间线、符号与隐藏含义（EN）" },
+  { label: "背景设定", href: "/zh/lore", icon: "📖", description: "时间线、符号与隐藏含义" },
   { label: "下载", href: "/zh/download/", icon: "⬇️", description: "从 itch.io 获取官方 demo" },
   { label: "Day 3 状态", href: "/day-3-release-date", icon: "📅", description: "Day 3 的官方进度与路线图（EN）" },
 ];

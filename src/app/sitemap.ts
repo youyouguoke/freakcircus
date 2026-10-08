@@ -85,6 +85,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/zh/guides/save-resume", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/zh/guides/endings", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/zh/endings", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/characters/columbina", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/theories", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/theories/pierrot-remembers-routes", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/lore", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/lore/mirror-hall", priority: 0.7, changeFrequency: "weekly" as const },
   ];
 
   return routes.map((route) => ({

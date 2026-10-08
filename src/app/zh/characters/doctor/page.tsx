@@ -405,7 +405,7 @@ export default function ZhDoctorPage() {
             </p>
             <p className="text-faint-paper text-sm leading-relaxed">
               社区理论的完整列表，请见
-              <Link href="/theories" className="text-paper hover:text-circus-red transition-colors underline underline-offset-2">
+              <Link href="/zh/theories" className="text-paper hover:text-circus-red transition-colors underline underline-offset-2">
                 理论中心（Theories Hub）
               </Link>
               。

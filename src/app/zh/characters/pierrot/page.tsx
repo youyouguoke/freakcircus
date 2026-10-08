@@ -162,9 +162,9 @@ const theories = [
 
 const relatedLinks = [
   { label: "Harlequin 角色", href: "/characters/harlequin" },
-  { label: "Columbina（已故）", href: "/characters/columbina" },
+  { label: "Columbina（已故）", href: "/zh/characters/columbina" },
   { label: "全部结局", href: "/endings" },
-  { label: "推测合集", href: "/theories" },
+  { label: "推测合集", href: "/zh/theories" },
   { label: "Pierrot 路线攻略", href: "/walkthroughs/pierrot-main-route" },
 ];
 
@@ -644,7 +644,7 @@ export default function ZhPierrotPage() {
             </div>
             <div className="mt-6">
               <Link
-                href="/theories"
+                href="/zh/theories"
                 className="font-label text-[0.55rem] text-primary hover:underline"
               >
                 查看全部推测 →

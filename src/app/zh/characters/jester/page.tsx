@@ -71,7 +71,7 @@ const connections = [
   },
   {
     name: "Columbina",
-    href: "/characters/columbina",
+    href: "/zh/characters/columbina",
     relation: "背景故事引用",
     detail:
       "Jester 可能引用或与 Columbina 的背景故事存在关联。这是否构成有意义的叙事关联，或仅为偶然，尚未证实。",
