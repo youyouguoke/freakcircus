@@ -56,7 +56,7 @@ const contributionTypes = [
     title: "Share a Discovery",
     description: "Found something hidden in the game files, a new secret, or an undocumented interaction? We'll verify and add it with credit.",
     examples: [
-      "New hidden dialogue after patch 1.04",
+      "New hidden dialogue in the current build",
       "Unused sprite found in game files",
       "New ending condition discovered",
     ],
