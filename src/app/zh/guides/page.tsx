@@ -31,14 +31,14 @@ const intents = [
   {
     title: "我正在玩",
     desc: "Day 1 和 Day 2 完整流程攻略，逐个选项。",
-    href: "/walkthroughs/",
+    href: "/zh/walkthroughs",
     cta: "打开 walkthrough",
     lang: "en",
   },
   {
     title: "我想达成结局",
     desc: "如何达成已确认的“Missing”结局，以及哪些结局仍在规划中。",
-    href: "/guides/endings/",
+    href: "/zh/guides/endings",
     cta: "结局指南",
     lang: "en",
   },
@@ -102,7 +102,7 @@ export default function ZhGuides() {
             <strong className="text-paper">“Do nothing”（什么都不做）</strong>。这是一个坏结局。另外 4 个结局（
             Pierrot、Harlequin、主角线和一个组合结局）开发者已公布，但{" "}
             <strong className="text-paper">尚未在游戏中实装</strong>。{" "}
-            <Link href="/guides/endings/" className="text-circus-red hover:opacity-80">
+            <Link href="/zh/guides/endings" className="text-circus-red hover:opacity-80">
               完整结局指南（EN）→
             </Link>
           </p>
@@ -116,7 +116,7 @@ export default function ZhGuides() {
             <Link href="/zh/" className="text-circus-red hover:opacity-80">
               ← 返回中文首页
             </Link>
-            <Link href="/guides/" className="text-faint-paper hover:text-paper">
+            <Link href="/zh/guides" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION
             </Link>
           </div>

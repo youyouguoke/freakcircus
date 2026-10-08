@@ -20,13 +20,26 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/characters": { es: "/es/characters", ru: "/ru/characters", pt: "/pt/characters", zh: "/zh/characters" },
   "/download": { es: "/es/download", ru: "/ru/download", pt: "/pt/download", zh: "/zh/download" },
   "/faq": { es: "/es/faq", ru: "/ru/faq", pt: "/pt/faq", zh: "/zh/faq" },
-  "/day-3-release-date": { es: "/es/day-3", ru: "/ru/day-3", pt: "/pt/day-3" },
+  // Frozen until 2026-10-09 (V2.1): /day-3-release-date + its es/ru/pt
+  // translations must stay hreflang-free; add the whole family (with zh) in
+  // the post-freeze commit, not before. Row removed 2026-10-08 after it
+  // shipped accidentally in the sticky-nav deploy (ca7ba2be).
   // zh pilot P1 (2026-10-08): the 5 character deep-dives are translated but
   // intentionally NOT hreflang'd — their EN pages are V2.1 metadata-frozen
   // until 2026-10-09 and frozen pages carry zero <head> changes. Add the 5
   // routes here after the freeze lifts.
   "/characters/pierrot-endings": { zh: "/zh/characters/pierrot-endings" },
   "/characters/pierrot-route-guide": { zh: "/zh/characters/pierrot-route-guide" },
+  // zh pilot P2 (2026-10-08): walkthrough & endings cluster
+  "/walkthroughs": { zh: "/zh/walkthroughs" },
+  "/walkthroughs/day-1": { zh: "/zh/walkthroughs/day-1" },
+  "/walkthroughs/day-2": { zh: "/zh/walkthroughs/day-2" },
+  "/walkthroughs/all-endings-guide": { zh: "/zh/walkthroughs/all-endings-guide" },
+  "/walkthroughs/harlequin-true-route": { zh: "/zh/walkthroughs/harlequin-true-route" },
+  "/walkthroughs/pierrot-main-route": { zh: "/zh/walkthroughs/pierrot-main-route" },
+  "/guides/save-resume": { zh: "/zh/guides/save-resume" },
+  "/guides/endings": { zh: "/zh/guides/endings" },
+  "/endings": { zh: "/zh/endings" },
 };
 
 /** Localize an EN route for the current language; falls back to EN. */

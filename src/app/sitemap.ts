@@ -76,6 +76,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/zh/characters/ticket-taker", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/zh/characters/pierrot-endings", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/zh/characters/pierrot-route-guide", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/walkthroughs", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/walkthroughs/day-1", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/walkthroughs/day-2", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/walkthroughs/all-endings-guide", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/walkthroughs/harlequin-true-route", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/walkthroughs/pierrot-main-route", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/guides/save-resume", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/zh/guides/endings", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/zh/endings", priority: 0.7, changeFrequency: "weekly" as const },
   ];
 
   return routes.map((route) => ({
