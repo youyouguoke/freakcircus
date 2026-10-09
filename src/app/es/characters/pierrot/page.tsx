@@ -158,7 +158,7 @@ const decisionLinks = [
   { label: "Ver información de la ruta (EN)", href: "/walkthroughs/pierrot-main-route", note: "Walkthrough paso a paso de la ruta de Pierrot" },
   { label: "Ver estado de los finales (EN)", href: "/guides/endings", note: "Finales confirmados vs planeados en todo el juego" },
   { label: "Walkthrough relacionado (EN)", href: "/walkthroughs/day-2", note: "Rutas de la tienda del Día 2 donde aparece la leyenda de Columbina" },
-  { label: "Enviar evidencia (EN)", href: "/contribute", note: "Ayúdanos a verificar afirmaciones sobre este personaje" },
+  { label: "Enviar evidencia", href: "/es/contribute", note: "Ayúdanos a verificar afirmaciones sobre este personaje" },
 ];
 
 const faqData = [

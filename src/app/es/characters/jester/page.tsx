@@ -730,7 +730,7 @@ export default function EsJesterPage() {
                 },
                 {
                   label: "Enviar evidencia",
-                  href: "/contribute",
+                  href: "/es/contribute",
                   note: "Ayúdanos a verificar afirmaciones sobre este personaje",
                 },
               ].map((l) => (

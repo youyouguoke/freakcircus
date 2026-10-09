@@ -685,7 +685,7 @@ export default function EsTicketTakerPage() {
                 },
                 {
                   label: "Enviar evidencia",
-                  href: "/contribute",
+                  href: "/es/contribute",
                   note: "Ayúdanos a verificar afirmaciones sobre este personaje",
                 },
               ].map((l) => (

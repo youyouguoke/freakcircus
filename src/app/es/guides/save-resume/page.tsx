@@ -222,7 +222,7 @@ export default function EsSaveResumeGuide() {
             </ul>
             <p className="text-faint-paper text-xs mt-5">
               No rellenamos estos huecos con conjeturas. Si tienes evidencia verificable,{" "}
-              <Link href="/contribute" className="text-circus-red hover:underline">envíala (EN) →</Link>
+              <Link href="/es/contribute" className="text-circus-red hover:underline">envíala →</Link>
             </p>
           </div>
         </section>

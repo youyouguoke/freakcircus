@@ -236,7 +236,7 @@ export default function EsLanding() {
             <a href={ITCH_IO_URL} target="_blank" rel="noopener noreferrer" className="text-faint-paper hover:text-paper">
               ITCH.IO OFICIAL
             </a>
-            <Link href="/contribute" className="text-faint-paper hover:text-paper">
+            <Link href="/es/contribute" className="text-faint-paper hover:text-paper">
               CORREGIR ESTA PÁGINA
             </Link>
           </div>

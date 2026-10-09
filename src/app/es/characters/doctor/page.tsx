@@ -334,7 +334,7 @@ export default function EsDoctorPage() {
                 { label: "Ver información de la ruta", href: "/walkthroughs/day-2", note: "Rutas de tienda del Día 2 donde aparece The Doctor" },
                 { label: "Ver estado de los finales", href: "/guides/endings", note: "Finales confirmados vs planificados en todo el juego" },
                 { label: "Guía del Día 1", href: "/walkthroughs/day-1", note: "Contexto del final malo «Missing»" },
-                { label: "Enviar evidencia", href: "/contribute", note: "Ayúdanos a verificar afirmaciones sobre este personaje" },
+                { label: "Enviar evidencia", href: "/es/contribute", note: "Ayúdanos a verificar afirmaciones sobre este personaje" },
               ].map((l) => (
                 <Link key={l.href + l.label} href={l.href} className="group block">
                   <div className="archive-card h-full transition-all duration-300 group-hover:border-circus-red/40">
