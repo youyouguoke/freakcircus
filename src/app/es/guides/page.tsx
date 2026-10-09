@@ -31,14 +31,14 @@ const intents = [
   {
     title: "ESTOY JUGANDO",
     desc: "Walkthroughs completos del Día 1 y el Día 2, elección por elección.",
-    href: "/walkthroughs/",
+    href: "/es/walkthroughs",
     cta: "Abrir walkthroughs",
     lang: "en",
   },
   {
     title: "QUIERO UN FINAL",
     desc: "Cómo conseguir el final confirmado «Missing» y qué finales están planeados.",
-    href: "/guides/endings/",
+    href: "/es/guides/endings",
     cta: "Guía de finales",
     lang: "en",
   },
@@ -109,7 +109,7 @@ export default function EsGuides() {
             en la confrontación inicial, elige <strong className="text-paper">«Do nothing»</strong> (no hacer nada). Es un
             final malo. Los otros 4 finales (de Pierrot, Harlequin, el protagonista y uno conjunto) están anunciados por
             la desarrolladora pero <strong className="text-paper">aún no están en el juego</strong>.{" "}
-            <Link href="/guides/endings/" className="text-circus-red hover:opacity-80">
+            <Link href="/es/guides/endings" className="text-circus-red hover:opacity-80">
               Guía completa de finales (EN) →
             </Link>
           </p>

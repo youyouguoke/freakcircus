@@ -660,7 +660,7 @@ export default function EsJesterPage() {
                 The Freak Circus tiene {ENDINGS_TOTAL} final documentado en
                 total ({ENDINGS_CONFIRMED} confirmado). Consulta el{" "}
                 <Link
-                  href="/endings"
+                  href="/es/endings"
                   className="text-paper hover:text-circus-red transition-colors underline underline-offset-2"
                 >
                   Archivo de Finales
@@ -682,9 +682,9 @@ export default function EsJesterPage() {
                 { l: "Todos los personajes", h: "/characters" },
                 { l: "Ticket Taker", h: "/ticket-taker" },
                 { l: "Todas las teorías", h: "/theories" },
-                { l: "Archivo de Finales", h: "/endings" },
+                { l: "Archivo de Finales", h: "/es/endings" },
                 { l: "Archivo de Lore", h: "/lore" },
-                { l: "Guías", h: "/walkthroughs" },
+                { l: "Guías", h: "/es/walkthroughs" },
               ].map((lnk) => (
                 <Link
                   key={lnk.h}
