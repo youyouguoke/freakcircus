@@ -8,9 +8,9 @@ import { ITCH_IO_URL } from "@/lib/site-facts";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "下载 The Freak Circus — Windows、macOS、Linux 和 Android | 中文指南",
+  title: "下载怪胎马戏团（The Freak Circus）— Windows、macOS、Linux 和 Android 官方渠道",
   description:
-    "如何安全下载 The Freak Circus：itch.io 官方页面、Windows / macOS / Linux / Android（APK）各平台版本、逐步安装教程，以及对非官方镜像的警告。",
+    "如何安全下载怪胎马戏团（The Freak Circus）：itch.io 官方页面、Windows / macOS / Linux / Android（APK）各平台版本、逐步安装教程，以及对非官方镜像的警告。",
   keywords: [
     "The Freak Circus 下载",
     "The Freak Circus APK",

@@ -7,9 +7,9 @@ import { ZH_FOOTER_NOTE } from "@/i18n/zh";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "The Freak Circus 角色介绍 — Pierrot、Harlequin、The Doctor 等 | 中文",
+  title: "怪胎马戏团（The Freak Circus）角色介绍 — Pierrot、Harlequin、The Doctor 等",
   description:
-    "The Freak Circus 五位主要角色：Pierrot、Harlequin、The Doctor、Jester 和 Ticket Taker，以及 Columbina。官方确认信息与社区推测严格分开。",
+    "怪胎马戏团（The Freak Circus）五位主要角色：Pierrot、Harlequin、The Doctor、Jester 和 Ticket Taker，以及 Columbina。官方确认信息与社区推测严格分开。",
   keywords: [
     "The Freak Circus 角色",
     "Pierrot The Freak Circus",

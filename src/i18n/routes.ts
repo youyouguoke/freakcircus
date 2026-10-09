@@ -24,10 +24,16 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   // translations must stay hreflang-free; add the whole family (with zh) in
   // the post-freeze commit, not before. Row removed 2026-10-08 after it
   // shipped accidentally in the sticky-nav deploy (ca7ba2be).
-  // zh pilot P1 (2026-10-08): the 5 character deep-dives are translated but
-  // intentionally NOT hreflang'd — their EN pages are V2.1 metadata-frozen
-  // until 2026-10-09 and frozen pages carry zero <head> changes. Add the 5
-  // routes here after the freeze lifts.
+  // zh pilot P1 (2026-10-08): the 5 character deep-dives were translated with
+  // hreflang held back because their EN pages were V2.1 metadata-frozen.
+  // Freeze lifted 2026-10-09 — rows added now (P5 commit).
+  "/characters/pierrot": { zh: "/zh/characters/pierrot" },
+  "/characters/harlequin": { zh: "/zh/characters/harlequin" },
+  "/characters/doctor": { zh: "/zh/characters/doctor" },
+  "/characters/jester": { zh: "/zh/characters/jester" },
+  "/characters/ticket-taker": { zh: "/zh/characters/ticket-taker" },
+  // Post-freeze (2026-10-09): /day-3-release-date family (es/ru/pt + zh) is
+  // registered in the day-3 commit, not here.
   "/characters/pierrot-endings": { zh: "/zh/characters/pierrot-endings" },
   "/characters/pierrot-route-guide": { zh: "/zh/characters/pierrot-route-guide" },
   // zh pilot P2 (2026-10-08): walkthrough & endings cluster

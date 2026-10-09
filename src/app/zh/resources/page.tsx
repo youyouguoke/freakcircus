@@ -14,7 +14,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "怪胎马戏团资源站 — 可嵌入图表、分享帖与链接目录 | 中文",
   description:
-    "面向 The Freak Circus 内容创作者的免费可嵌入资源：结局图表、角色指南、分级列表和社交媒体卡片。欢迎链接回本档案站。",
+    "面向怪胎马戏团（The Freak Circus）内容创作者的免费可嵌入资源：结局图表、角色指南、分级列表和社交媒体卡片。欢迎链接回本档案站。",
   keywords: [
     "怪胎马戏团 资源",
     "The Freak Circus 嵌入",

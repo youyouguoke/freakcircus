@@ -8,9 +8,9 @@ import { ENDINGS_CONFIRMED, ENDINGS_PLANNED, ITCH_IO_URL, PLAYTIME_VALUE } from 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "The Freak Circus 常见问题（FAQ）| 中文",
+  title: "怪胎马戏团（The Freak Circus）常见问题 FAQ — 中文答疑",
   description:
-    "The Freak Circus 中文 FAQ：这是游戏不是电影、在哪免费下载、支持哪些平台、流程多长、结局、存档、有没有中文、Day 3 什么时候出。",
+    "怪胎马戏团（The Freak Circus）中文 FAQ：这是游戏不是电影、在哪免费下载、支持哪些平台、流程多长、结局、存档、有没有中文、Day 3 什么时候出。",
   keywords: [
     "The Freak Circus 问题",
     "The Freak Circus FAQ",

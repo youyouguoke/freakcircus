@@ -8,19 +8,19 @@ import { CURRENT_VERSION, ENDINGS_CONFIRMED, ENDINGS_PLANNED, ITCH_IO_URL, PLAYT
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "The Freak Circus 中文指南 — 下载、角色与攻略 | Freak Circus Hub",
+  title: "怪胎马戏团（The Freak Circus）中文指南 — 下载、角色与攻略",
   description:
-    "The Freak Circus（怪诞马戏团）中文指南：这是一款游戏而不是电影——游戏介绍、Windows / macOS / Linux / Android 官方下载、角色、结局与 Day 3 的真实开发状态。中文是游戏官方语言之一。粉丝制作，来源可溯。",
+    "怪胎马戏团（The Freak Circus）中文指南：这是一款游戏而不是电影——游戏介绍、Windows / macOS / Linux / Android 官方下载、角色、结局与 Day 3 的真实开发状态。中文是游戏官方语言之一。粉丝制作，来源可溯。",
   keywords: [
     "The Freak Circus 中文",
     "The Freak Circus 下载",
-    "怪诞马戏团 游戏",
+    "怪胎马戏团 游戏",
     "The Freak Circus Day 3",
     "The Freak Circus 攻略",
     "恐怖视觉小说",
   ],
   openGraph: {
-    title: "The Freak Circus 中文指南 — 下载、角色与攻略",
+    title: "怪胎马戏团（The Freak Circus）中文指南 — 下载、角色与攻略",
     description:
       "The Freak Circus 中文指南：官方下载、角色、结局与 Day 3 状态。粉丝制作，来源可溯。",
     type: "website",
