@@ -32,8 +32,9 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/characters/doctor": { zh: "/zh/characters/doctor" },
   "/characters/jester": { zh: "/zh/characters/jester" },
   "/characters/ticket-taker": { zh: "/zh/characters/ticket-taker" },
-  // Post-freeze (2026-10-09): /day-3-release-date family (es/ru/pt + zh) is
-  // registered in the day-3 commit, not here.
+  // Post-freeze (2026-10-09): /day-3-release-date family re-registered with
+  // the full es/ru/pt/zh set now that the V2.1 freeze has lifted.
+  "/day-3-release-date": { es: "/es/day-3", ru: "/ru/day-3", pt: "/pt/day-3", zh: "/zh/day-3-release-date" },
   "/characters/pierrot-endings": { zh: "/zh/characters/pierrot-endings" },
   "/characters/pierrot-route-guide": { zh: "/zh/characters/pierrot-route-guide" },
   // zh pilot P2 (2026-10-08): walkthrough & endings cluster
@@ -63,4 +64,33 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
 /** Localize an EN route for the current language; falls back to EN. */
 export function localizedPath(route: string, lang: string): string {
   return ROUTE_LOCALES[route]?.[lang] ?? route;
+}
+
+/**
+ * Localized path → EN route key. Needed when a translation uses a different
+ * slug than EN (day-3: EN /day-3-release-date vs es/ru/pt /es/day-3 …), so
+ * prefix-stripping alone cannot recover the matrix key from the request path.
+ */
+const LOCALIZED_TO_EN: Record<string, string> = Object.fromEntries(
+  Object.entries(ROUTE_LOCALES).flatMap(([en, locs]) =>
+    Object.values(locs).map((p) => [p, en])
+  )
+);
+
+/**
+ * Resolve a request path to its EN route key in ROUTE_LOCALES, or null when
+ * the route is not in the matrix (no hreflang / no localization).
+ */
+export function resolveRoute(pathname: string): string | null {
+  const m = pathname.match(/^\/(es|ru|pt|zh)(\/.*)?$/);
+  const stripped =
+    m
+      ? m[2] === "/" || !m[2]
+        ? "/"
+        : m[2]
+      : pathname !== "/" && pathname.endsWith("/")
+        ? pathname.slice(0, -1)
+        : pathname;
+  if (ROUTE_LOCALES[stripped]) return stripped;
+  return LOCALIZED_TO_EN[pathname] ?? LOCALIZED_TO_EN[stripped] ?? null;
 }

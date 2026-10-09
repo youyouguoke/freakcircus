@@ -181,7 +181,7 @@ export default function ZhWalkthroughsPage() {
                 image: "/ticket-taker-entrance.png",
                 chars: ["待定"],
                 events: ["更高的风险", "路线锁定", "结局兑现"],
-                href: "/day-3-release-date",
+                href: "/zh/day-3-release-date",
                 cta: "发布后推出",
                 verified: false,
               },

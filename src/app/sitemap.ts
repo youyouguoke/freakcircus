@@ -94,6 +94,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/zh/play-online", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/zh/resources", priority: 0.5, changeFrequency: "monthly" as const },
     { path: "/zh/contribute", priority: 0.5, changeFrequency: "monthly" as const },
+    { path: "/zh/day-3-release-date", priority: 0.7, changeFrequency: "weekly" as const },
   ];
 
   return routes.map((route) => ({

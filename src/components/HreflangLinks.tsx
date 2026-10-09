@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { ROUTE_LOCALES } from "@/i18n/routes";
+import { resolveRoute, ROUTE_LOCALES } from "@/i18n/routes";
 
 // hreflang is emitted ONLY for routes in ROUTE_LOCALES (every listed language
 // version actually exists — Google reciprocity stays valid). x-default always
@@ -12,17 +12,10 @@ const BASE = "https://freak-circus.com";
 
 export default function HreflangLinks() {
   const pathname = usePathname() || "/";
-  const m = pathname.match(/^\/(es|ru|pt|zh)(\/.*)?$/);
-  const enPath = m
-    ? m[2] === "/" || !m[2]
-      ? "/"
-      : m[2]
-    : pathname !== "/" && pathname.endsWith("/")
-      ? pathname.slice(0, -1)
-      : pathname;
+  const enPath = resolveRoute(pathname);
 
+  if (!enPath) return null;
   const locales = ROUTE_LOCALES[enPath];
-  if (!locales) return null;
 
   return (
     <>

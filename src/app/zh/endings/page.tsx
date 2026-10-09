@@ -142,7 +142,7 @@ const exploreItems = [
   { label: "中文攻略首页", href: "/zh/guides/", icon: "🧭", description: "按需求查找中文指南" },
   { label: "背景设定", href: "/zh/lore", icon: "📖", description: "时间线、符号与隐藏含义" },
   { label: "下载", href: "/zh/download/", icon: "⬇️", description: "从 itch.io 获取官方 demo" },
-  { label: "Day 3 状态", href: "/day-3-release-date", icon: "📅", description: "Day 3 的官方进度与路线图（EN）" },
+  { label: "Day 3 状态", href: "/zh/day-3-release-date", icon: "📅", description: "Day 3 的官方进度与路线图" },
 ];
 
 export default function ZhEndings() {
