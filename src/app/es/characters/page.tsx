@@ -27,35 +27,35 @@ const characters = [
     archetype: "Yandere silencioso",
     status: "✓ Confirmado",
     desc: "Callado, observador y profundamente posesivo. Rara vez dice más de lo necesario, pero su presencia es imposible de ignorar. Altura: 198 cm. Ojos dorados.",
-    enHref: "/characters/pierrot",
+    enHref: "/es/characters/pierrot",
   },
   {
     name: "Harlequin",
     archetype: "Rival seductor",
     status: "✓ Confirmado",
     desc: "Un rival carismático que convierte cada interacción en una prueba peligrosa. Ojos verde venenoso. Está vinculado al final «Missing» del Día 1.",
-    enHref: "/characters/harlequin",
+    enHref: "/es/characters/harlequin",
   },
   {
     name: "El Doctor",
     archetype: "Médico del circo",
     status: "✓ Confirmado",
     desc: "Aparece en la escena del final «Missing» (Día 1) y en rutas de la tienda médica en el Día 2. Su rol completo aún se está desarrollando.",
-    enHref: "/characters/doctor",
+    enHref: "/es/characters/doctor",
   },
   {
     name: "Jester",
     archetype: "Bufón",
     status: "✓ Confirmado",
     desc: "Uno de los cinco personajes principales. Aparece junto a El Doctor y Ticket Taker en la escena del «Missing». Detalles de su ruta: aún sin confirmar.",
-    enHref: "/characters/jester",
+    enHref: "/es/characters/jester",
   },
   {
     name: "Ticket Taker",
     archetype: "Taquillero",
     status: "✓ Confirmado",
     desc: "El quinto personaje principal. Su ruta exclusiva es de las menos documentadas por la comunidad — gran parte de lo que circula es especulación.",
-    enHref: "/characters/ticket-taker",
+    enHref: "/es/characters/ticket-taker",
   },
 ];
 
@@ -72,11 +72,10 @@ export default function EsCharacters() {
           </p>
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">PERSONAJES</h1>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
-            El juego tiene cinco personajes principales. Las guías completas de cada uno (con matriz de evidencia){" "}
+            El juego tiene cinco personajes principales. Cada uno ya tiene su guía completa en español (con matriz de evidencia) —{" "}
             <Link href="/characters/" className="text-circus-red hover:opacity-80">
-              están en inglés
-            </Link>{" "}
-            — aquí va lo esencial verificado.
+              o consulta el archivo completo en inglés
+            </Link>.
           </p>
         </div>
       </section>
@@ -97,7 +96,7 @@ export default function EsCharacters() {
                 href={c.enHref}
                 className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
               >
-                GUÍA COMPLETA (EN) →
+                GUÍA COMPLETA →
               </Link>
             </div>
           ))}
@@ -113,6 +112,12 @@ export default function EsCharacters() {
               juego. No es un personaje principal jugable — es parte de la historia.
             </p>
             <p className="text-faint-paper text-xs mt-4">✓ Confirmado</p>
+            <Link
+              href="/es/characters/columbina"
+              className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
+            >
+              GUÍA COMPLETA →
+            </Link>
           </div>
         </div>
 

@@ -27,16 +27,16 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   // zh pilot P1 (2026-10-08): the 5 character deep-dives were translated with
   // hreflang held back because their EN pages were V2.1 metadata-frozen.
   // Freeze lifted 2026-10-09 — rows added now (P5 commit).
-  "/characters/pierrot": { zh: "/zh/characters/pierrot" },
-  "/characters/harlequin": { zh: "/zh/characters/harlequin" },
-  "/characters/doctor": { zh: "/zh/characters/doctor" },
-  "/characters/jester": { zh: "/zh/characters/jester" },
-  "/characters/ticket-taker": { zh: "/zh/characters/ticket-taker" },
+  "/characters/pierrot": { es: "/es/characters/pierrot", zh: "/zh/characters/pierrot" },
+  "/characters/harlequin": { es: "/es/characters/harlequin", zh: "/zh/characters/harlequin" },
+  "/characters/doctor": { es: "/es/characters/doctor", zh: "/zh/characters/doctor" },
+  "/characters/jester": { es: "/es/characters/jester", zh: "/zh/characters/jester" },
+  "/characters/ticket-taker": { es: "/es/characters/ticket-taker", zh: "/zh/characters/ticket-taker" },
   // Post-freeze (2026-10-09): /day-3-release-date family re-registered with
   // the full es/ru/pt/zh set now that the V2.1 freeze has lifted.
   "/day-3-release-date": { es: "/es/day-3", ru: "/ru/day-3", pt: "/pt/day-3", zh: "/zh/day-3-release-date" },
-  "/characters/pierrot-endings": { zh: "/zh/characters/pierrot-endings" },
-  "/characters/pierrot-route-guide": { zh: "/zh/characters/pierrot-route-guide" },
+  "/characters/pierrot-endings": { es: "/es/characters/pierrot-endings", zh: "/zh/characters/pierrot-endings" },
+  "/characters/pierrot-route-guide": { es: "/es/characters/pierrot-route-guide", zh: "/zh/characters/pierrot-route-guide" },
   // zh pilot P2 (2026-10-08): walkthrough & endings cluster
   "/walkthroughs": { zh: "/zh/walkthroughs" },
   "/walkthroughs/day-1": { zh: "/zh/walkthroughs/day-1" },
@@ -48,7 +48,7 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/guides/endings": { zh: "/zh/guides/endings" },
   "/endings": { zh: "/zh/endings" },
   // zh pilot P3 (2026-10-08): columbina catch-up + theories/lore cluster
-  "/characters/columbina": { zh: "/zh/characters/columbina" },
+  "/characters/columbina": { es: "/es/characters/columbina", zh: "/zh/characters/columbina" },
   "/theories": { zh: "/zh/theories" },
   "/theories/pierrot-remembers-routes": { zh: "/zh/theories/pierrot-remembers-routes" },
   "/lore": { zh: "/zh/lore" },
