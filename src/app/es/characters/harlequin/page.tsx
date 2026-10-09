@@ -200,7 +200,7 @@ const relatedLinks = [
   { l: "Personaje Pierrot", h: "/characters/pierrot" },
   { l: "Columbina (Fallecida)", h: "/characters/columbina" },
   { l: "Todos los finales", h: "/endings" },
-  { l: "Teorías", h: "/theories" },
+  { l: "Teorías", h: "/es/theories" },
   { l: "Guía de la ruta de Harlequin", h: "/walkthroughs/harlequin-true-route" },
 ];
 
@@ -515,7 +515,7 @@ export default function EsHarlequinPage() {
               ))}
             </div>
             <div className="mt-6">
-              <Link href="/theories" className="font-label text-[0.55rem] text-primary hover:underline">
+              <Link href="/es/theories" className="font-label text-[0.55rem] text-primary hover:underline">
                 VER TODAS LAS TEORÍAS →
               </Link>
             </div>

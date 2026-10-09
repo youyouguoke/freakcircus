@@ -613,7 +613,7 @@ export default function EsTicketTakerPage() {
               <p className="text-faint-paper text-sm leading-relaxed">
                 Para la lista completa de teorías de la comunidad, consulta el{" "}
                 <Link
-                  href="/theories"
+                  href="/es/theories"
                   className="text-paper hover:text-circus-red transition-colors underline underline-offset-2"
                 >
                   Centro de Teorías
@@ -635,7 +635,7 @@ export default function EsTicketTakerPage() {
                 { l: "Todos los personajes", h: "/characters" },
                 { l: "El Doctor", h: "/characters/doctor" },
                 { l: "Jester", h: "/characters/jester" },
-                { l: "Todas las teorías", h: "/theories" },
+                { l: "Todas las teorías", h: "/es/theories" },
                 { l: "Todos los finales", h: "/endings" },
               ].map((lnk) => (
                 <Link

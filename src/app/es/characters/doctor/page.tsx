@@ -304,7 +304,7 @@ export default function EsDoctorPage() {
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">Teorías de fans</h2>
             <div className="archive-card" style={{ borderLeft: `3px solid ${accent}` }}>
               <p className="text-faint-paper text-sm leading-relaxed mb-4">Miembros de la comunidad han especulado sobre el rol de The Doctor en la narrativa, incluidas teorías sobre conciencia meta y conexiones con la naturaleza del circo. Si alguna de estas teorías es correcta no está verificado.</p>
-              <p className="text-faint-paper text-sm leading-relaxed">Para la lista completa de teorías de la comunidad, consulta el <Link href="/theories" className="text-paper hover:text-circus-red transition-colors underline underline-offset-2"> centro de teorías (EN)</Link>.</p>
+              <p className="text-faint-paper text-sm leading-relaxed">Para la lista completa de teorías de la comunidad, consulta el <Link href="/es/theories" className="text-paper hover:text-circus-red transition-colors underline underline-offset-2"> centro de teorías</Link>.</p>
             </div>
           </div>
         </section>
@@ -313,7 +313,7 @@ export default function EsDoctorPage() {
           <div className="max-w-6xl mx-auto">
             <div className="font-label text-[0.6rem] mb-4" style={{ color: accent }}>ARCHIVOS RELACIONADOS</div>
             <div className="flex flex-wrap gap-2">
-              {[{ l: "Todos los personajes (EN)", h: "/characters" }, { l: "Ticket Taker (EN)", h: "/characters/ticket-taker" }, { l: "Todas las teorías (EN)", h: "/theories" }, { l: "Todos los finales (EN)", h: "/endings" }].map((lnk) => (
+              {[{ l: "Todos los personajes", h: "/es/characters" }, { l: "Ticket Taker", h: "/es/characters/ticket-taker" }, { l: "Todas las teorías", h: "/es/theories" }, { l: "Todos los finales", h: "/es/endings" }].map((lnk) => (
                 <Link key={lnk.h} href={lnk.h} className="font-label text-[0.55rem] px-3 py-1.5 border border-dark-border text-faint-paper hover:border-circus-red hover:text-paper transition-colors">{lnk.l}</Link>
               ))}
             </div>

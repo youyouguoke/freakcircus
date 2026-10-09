@@ -382,8 +382,8 @@ export default function EsWalkthroughsPage() {
             {[
               { label: "Personajes", href: "/es/characters" },
               { label: "Finales", href: "/es/endings" },
-              { label: "Teorías (EN)", href: "/theories" },
-              { label: "Archivo de lore (EN)", href: "/lore" },
+              { label: "Teorías", href: "/es/theories" },
+              { label: "Archivo de lore", href: "/es/lore" },
             ].map((link) => (
               <Link
                 key={link.label}

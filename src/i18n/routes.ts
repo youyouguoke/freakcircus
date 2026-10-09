@@ -49,10 +49,10 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/endings": { es: "/es/endings", zh: "/zh/endings" },
   // zh pilot P3 (2026-10-08): columbina catch-up + theories/lore cluster
   "/characters/columbina": { es: "/es/characters/columbina", zh: "/zh/characters/columbina" },
-  "/theories": { zh: "/zh/theories" },
-  "/theories/pierrot-remembers-routes": { zh: "/zh/theories/pierrot-remembers-routes" },
-  "/lore": { zh: "/zh/lore" },
-  "/lore/mirror-hall": { zh: "/zh/lore/mirror-hall" },
+  "/theories": { es: "/es/theories", zh: "/zh/theories" },
+  "/theories/pierrot-remembers-routes": { es: "/es/theories/pierrot-remembers-routes", zh: "/zh/theories/pierrot-remembers-routes" },
+  "/lore": { es: "/es/lore", zh: "/zh/lore" },
+  "/lore/mirror-hall": { es: "/es/lore/mirror-hall", zh: "/zh/lore/mirror-hall" },
   // zh pilot P4 (2026-10-08): long-tail cluster; day-3-release-date stays out
   // (frozen until 2026-10-09)
   "/android-installation": { zh: "/zh/android-installation" },

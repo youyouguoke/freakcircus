@@ -681,9 +681,9 @@ export default function EsJesterPage() {
               {[
                 { l: "Todos los personajes", h: "/characters" },
                 { l: "Ticket Taker", h: "/ticket-taker" },
-                { l: "Todas las teorías", h: "/theories" },
+                { l: "Todas las teorías", h: "/es/theories" },
                 { l: "Archivo de Finales", h: "/es/endings" },
-                { l: "Archivo de Lore", h: "/lore" },
+                { l: "Archivo de Lore", h: "/es/lore" },
                 { l: "Guías", h: "/es/walkthroughs" },
               ].map((lnk) => (
                 <Link

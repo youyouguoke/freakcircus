@@ -150,7 +150,7 @@ const relatedFiles = [
   { label: "Personaje Harlequin (EN)", href: "/characters/harlequin" },
   { label: "Columbina (Fallecida) (EN)", href: "/characters/columbina" },
   { label: "Todos los finales (EN)", href: "/endings" },
-  { label: "Teorías (EN)", href: "/theories" },
+  { label: "Teorías", href: "/es/theories" },
   { label: "Walkthrough ruta Pierrot (EN)", href: "/walkthroughs/pierrot-main-route" },
 ];
 
@@ -491,7 +491,7 @@ export default function EsPierrotPage() {
             ))}
           </div>
           <div className="mt-6">
-            <Link href="/theories" className="font-label text-[0.55rem] text-primary hover:underline">
+            <Link href="/es/theories" className="font-label text-[0.55rem] text-primary hover:underline">
               VER TODAS LAS TEORÍAS (EN) →
             </Link>
           </div>
