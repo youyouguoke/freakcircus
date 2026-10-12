@@ -27,35 +27,35 @@ const characters = [
     archetype: "Yandere silencioso",
     status: "✓ Confirmado",
     desc: "Quieto, observador e profundamente possessivo. Raramente diz mais do que o necessário, mas sua presença é impossível de ignorar. Altura: 198 cm. Olhos dourados.",
-    enHref: "/characters/pierrot",
+    enHref: "/pt/characters/pierrot",
   },
   {
     name: "Harlequin",
     archetype: "Rival sedutor",
     status: "✓ Confirmado",
     desc: "Um rival carismático que transforma cada interação em um teste perigoso. Olhos verde venenoso. Ligado ao final «Missing» do Dia 1.",
-    enHref: "/characters/harlequin",
+    enHref: "/pt/characters/harlequin",
   },
   {
     name: "O Doutor",
     archetype: "Médico do circo",
     status: "✓ Confirmado",
     desc: "Aparece na cena do final «Missing» (Dia 1) e em rotas da tenda médica no Dia 2. Seu papel completo ainda está em desenvolvimento.",
-    enHref: "/characters/doctor",
+    enHref: "/pt/characters/doctor",
   },
   {
     name: "Jester",
     archetype: "Bob",
     status: "✓ Confirmado",
     desc: "Um dos cinco personagens principais. Aparece junto com O Doutor e Ticket Taker na cena do «Missing». Detalhes de sua rota: ainda não confirmados.",
-    enHref: "/characters/jester",
+    enHref: "/pt/characters/jester",
   },
   {
     name: "Ticket Taker",
     archetype: "Bilheteiro",
     status: "✓ Confirmado",
     desc: "O quinto personagem principal. Sua rota exclusiva é uma das menos documentadas pela comunidade — boa parte do que circula é especulação.",
-    enHref: "/characters/ticket-taker",
+    enHref: "/pt/characters/ticket-taker",
   },
 ];
 
@@ -72,11 +72,10 @@ export default function PtCharacters() {
           </p>
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">PERSONAGENS</h1>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
-            O jogo tem cinco personagens principais. Os guias completos de cada um (com matriz de evidência){" "}
+            O jogo tem cinco personagens principais. Cada um já tem guia completo em português (com matriz de evidência) —{" "}
             <Link href="/characters/" className="text-circus-red hover:opacity-80">
-              estão em inglês
-            </Link>{" "}
-            — aqui vai o essencial verificado.
+              ou consulte o arquivo completo em inglês
+            </Link>.
           </p>
         </div>
       </section>
@@ -97,7 +96,7 @@ export default function PtCharacters() {
                 href={c.enHref}
                 className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
               >
-                GUIA COMPLETO (EN) →
+                GUIA COMPLETO →
               </Link>
             </div>
           ))}
@@ -113,6 +112,12 @@ export default function PtCharacters() {
               jogo. Não é uma personagem principal jogável — faz parte da história.
             </p>
             <p className="text-faint-paper text-xs mt-4">✓ Confirmado</p>
+            <Link
+              href="/pt/characters/columbina"
+              className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
+            >
+              GUIA COMPLETO →
+            </Link>
           </div>
         </div>
 

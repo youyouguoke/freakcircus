@@ -27,16 +27,16 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   // zh pilot P1 (2026-10-08): the 5 character deep-dives were translated with
   // hreflang held back because their EN pages were V2.1 metadata-frozen.
   // Freeze lifted 2026-10-09 — rows added now (P5 commit).
-  "/characters/pierrot": { es: "/es/characters/pierrot", ru: "/ru/characters/pierrot", zh: "/zh/characters/pierrot" },
-  "/characters/harlequin": { es: "/es/characters/harlequin", ru: "/ru/characters/harlequin", zh: "/zh/characters/harlequin" },
-  "/characters/doctor": { es: "/es/characters/doctor", ru: "/ru/characters/doctor", zh: "/zh/characters/doctor" },
-  "/characters/jester": { es: "/es/characters/jester", ru: "/ru/characters/jester", zh: "/zh/characters/jester" },
-  "/characters/ticket-taker": { es: "/es/characters/ticket-taker", ru: "/ru/characters/ticket-taker", zh: "/zh/characters/ticket-taker" },
+  "/characters/pierrot": { es: "/es/characters/pierrot", ru: "/ru/characters/pierrot", pt: "/pt/characters/pierrot", zh: "/zh/characters/pierrot" },
+  "/characters/harlequin": { es: "/es/characters/harlequin", ru: "/ru/characters/harlequin", pt: "/pt/characters/harlequin", zh: "/zh/characters/harlequin" },
+  "/characters/doctor": { es: "/es/characters/doctor", ru: "/ru/characters/doctor", pt: "/pt/characters/doctor", zh: "/zh/characters/doctor" },
+  "/characters/jester": { es: "/es/characters/jester", ru: "/ru/characters/jester", pt: "/pt/characters/jester", zh: "/zh/characters/jester" },
+  "/characters/ticket-taker": { es: "/es/characters/ticket-taker", ru: "/ru/characters/ticket-taker", pt: "/pt/characters/ticket-taker", zh: "/zh/characters/ticket-taker" },
   // Post-freeze (2026-10-09): /day-3-release-date family re-registered with
   // the full es/ru/pt/zh set now that the V2.1 freeze has lifted.
   "/day-3-release-date": { es: "/es/day-3", ru: "/ru/day-3", pt: "/pt/day-3", zh: "/zh/day-3-release-date" },
-  "/characters/pierrot-endings": { es: "/es/characters/pierrot-endings", ru: "/ru/characters/pierrot-endings", zh: "/zh/characters/pierrot-endings" },
-  "/characters/pierrot-route-guide": { es: "/es/characters/pierrot-route-guide", ru: "/ru/characters/pierrot-route-guide", zh: "/zh/characters/pierrot-route-guide" },
+  "/characters/pierrot-endings": { es: "/es/characters/pierrot-endings", ru: "/ru/characters/pierrot-endings", pt: "/pt/characters/pierrot-endings", zh: "/zh/characters/pierrot-endings" },
+  "/characters/pierrot-route-guide": { es: "/es/characters/pierrot-route-guide", ru: "/ru/characters/pierrot-route-guide", pt: "/pt/characters/pierrot-route-guide", zh: "/zh/characters/pierrot-route-guide" },
   // zh pilot P2 (2026-10-08): walkthrough & endings cluster
   "/walkthroughs": { es: "/es/walkthroughs", zh: "/zh/walkthroughs" },
   "/walkthroughs/day-1": { es: "/es/walkthroughs/day-1", zh: "/zh/walkthroughs/day-1" },
@@ -48,7 +48,7 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/guides/endings": { es: "/es/guides/endings", zh: "/zh/guides/endings" },
   "/endings": { es: "/es/endings", zh: "/zh/endings" },
   // zh pilot P3 (2026-10-08): columbina catch-up + theories/lore cluster
-  "/characters/columbina": { es: "/es/characters/columbina", ru: "/ru/characters/columbina", zh: "/zh/characters/columbina" },
+  "/characters/columbina": { es: "/es/characters/columbina", ru: "/ru/characters/columbina", pt: "/pt/characters/columbina", zh: "/zh/characters/columbina" },
   "/theories": { es: "/es/theories", zh: "/zh/theories" },
   "/theories/pierrot-remembers-routes": { es: "/es/theories/pierrot-remembers-routes", zh: "/zh/theories/pierrot-remembers-routes" },
   "/lore": { es: "/es/lore", zh: "/zh/lore" },
