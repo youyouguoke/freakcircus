@@ -28,35 +28,35 @@ const characters = [
     archetype: "Тихий яндере",
     status: "✓ Подтверждено",
     desc: "Тихий, наблюдательный и глубоко собственнический. Говорит не больше необходимого, но его присутствие невозможно игнорировать. Рост: 198 см. Глаза золотые.",
-    enHref: "/characters/pierrot",
+    enHref: "/ru/characters/pierrot",
   },
   {
     name: "Harlequin",
     archetype: "Соблазняющий соперник",
     status: "✓ Подтверждено",
     desc: "Харизматичный соперник, превращающий каждое взаимодействие в опасное испытание. Ядовито-зелёные глаза. Связан с концовкой «Missing» Дня 1.",
-    enHref: "/characters/harlequin",
+    enHref: "/ru/characters/harlequin",
   },
   {
     name: "The Doctor",
     archetype: "Доктор цирка",
     status: "✓ Подтверждено",
     desc: "Появляется в сцене концовки «Missing» (День 1) и в рутах медпункта во Дне 2. Полная роль пока раскрывается.",
-    enHref: "/characters/doctor",
+    enHref: "/ru/characters/doctor",
   },
   {
     name: "Jester",
     archetype: "Шут",
     status: "✓ Подтверждено",
     desc: "Один из пяти главных персонажей. Появляется вместе с The Doctor и Ticket Taker в сцене «Missing». Детали его рута пока не подтверждены.",
-    enHref: "/characters/jester",
+    enHref: "/ru/characters/jester",
   },
   {
     name: "Ticket Taker",
     archetype: "Кассир",
     status: "✓ Подтверждено",
     desc: "Пятый главный персонаж. Его личный рут — один из наименее задокументированных сообществом: большая часть того, что ходит по сети — спекуляции.",
-    enHref: "/characters/ticket-taker",
+    enHref: "/ru/characters/ticket-taker",
   },
 ];
 
@@ -73,11 +73,10 @@ export default function RuCharacters() {
           </p>
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">ПЕРСОНАЖИ</h1>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
-            В игре пять главных персонажей. Полные гайды по каждому (с матрицей доказательств){" "}
+            В игре пять главных персонажей. Полные гайды на русском по каждому (с матрицей доказательств) уже готовы —{" "}
             <Link href="/characters/" className="text-circus-red hover:opacity-80">
-              на английском
-            </Link>{" "}
-            — здесь основное подтверждённое.
+              или смотри полный архив на английском
+            </Link>.
           </p>
         </div>
       </section>
@@ -98,7 +97,7 @@ export default function RuCharacters() {
                 href={c.enHref}
                 className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
               >
-                ПОЛНЫЙ ГАЙД (EN) →
+                ПОЛНЫЙ ГАЙД →
               </Link>
             </div>
           ))}
@@ -114,6 +113,12 @@ export default function RuCharacters() {
               играбельным персонажем — часть истории.
             </p>
             <p className="text-faint-paper text-xs mt-4">✓ Подтверждено</p>
+            <Link
+              href="/ru/characters/columbina"
+              className="font-label text-[0.6rem] tracking-widest text-circus-red mt-3 hover:opacity-80"
+            >
+              ПОЛНЫЙ ГАЙД →
+            </Link>
           </div>
         </div>
 
