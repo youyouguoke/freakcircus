@@ -611,10 +611,10 @@ export default function RuTicketTakerPage() {
             <div className="flex flex-wrap gap-2">
               {[
                 { l: "Все персонажи", h: "/ru/characters/" },
-                { l: "The Doctor (EN)", h: "/characters/doctor" },
-                { l: "Jester (EN)", h: "/characters/jester" },
+                { l: "The Doctor", h: "/ru/characters/doctor" },
+                { l: "Jester", h: "/ru/characters/jester" },
                 { l: "Все теории (EN)", h: "/theories" },
-                { l: "Все концовки (EN)", h: "/endings" },
+                { l: "Все концовки", h: "/ru/endings" },
               ].map((lnk) => (
                 <Link
                   key={lnk.h}

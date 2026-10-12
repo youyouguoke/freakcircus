@@ -485,11 +485,11 @@ export default function PtTicketTakerPage() {
           </div>
           <div className="flex flex-wrap gap-2">
             {[
-              { l: "Todos os personagens (EN)", h: "/characters" },
-              { l: "O Doutor (EN)", h: "/characters/doctor" },
-              { l: "Jester (EN)", h: "/characters/jester" },
+              { l: "Todos os personagens", h: "/pt/characters" },
+              { l: "O Doutor", h: "/pt/characters/doctor" },
+              { l: "Jester", h: "/pt/characters/jester" },
               { l: "Todas as teorias (EN)", h: "/theories" },
-              { l: "Todos os finais (EN)", h: "/endings" },
+              { l: "Todos os finais", h: "/pt/endings" },
             ].map((lnk) => (
               <Link
                 key={lnk.h}

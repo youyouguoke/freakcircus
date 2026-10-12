@@ -471,9 +471,9 @@ export default function RuDoctorPage() {
             <div className="flex flex-wrap gap-2">
               {[
                 { l: "Все персонажи (RU)", h: "/ru/characters" },
-                { l: "Ticket Taker (EN)", h: "/characters/ticket-taker" },
+                { l: "Ticket Taker", h: "/ru/characters/ticket-taker" },
                 { l: "Все теории (EN)", h: "/theories" },
-                { l: "Все концовки (EN)", h: "/endings" },
+                { l: "Все концовки", h: "/ru/endings" },
               ].map((lnk) => (
                 <Link
                   key={lnk.h}

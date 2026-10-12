@@ -147,17 +147,17 @@ const theories = [
 ];
 
 const relatedFiles = [
-  { label: "Персонаж Harlequin (EN)", href: "/characters/harlequin" },
-  { label: "Columbina (погибшая) (EN)", href: "/characters/columbina" },
-  { label: "Все концовки (EN)", href: "/endings" },
+  { label: "Персонаж Harlequin", href: "/ru/characters/harlequin" },
+  { label: "Columbina (погибшая)", href: "/ru/characters/columbina" },
+  { label: "Все концовки", href: "/ru/endings" },
   { label: "Теории (EN)", href: "/theories" },
-  { label: "Прохождение рута Pierrot (EN)", href: "/walkthroughs/pierrot-main-route" },
+  { label: "Прохождение рута Pierrot", href: "/ru/walkthroughs/pierrot-main-route" },
 ];
 
 const decisionLinks = [
-  { label: "Информация о руте (EN)", href: "/walkthroughs/pierrot-main-route", note: "Пошаговое прохождение рута Pierrot" },
-  { label: "Статус концовок (EN)", href: "/guides/endings", note: "Подтверждённые и запланированные концовки во всей игре" },
-  { label: "Связанное прохождение (EN)", href: "/walkthroughs/day-2", note: "Руты магазина Дня 2, где появляется легенда о Columbina" },
+  { label: "Информация о руте", href: "/ru/walkthroughs/pierrot-main-route", note: "Пошаговое прохождение рута Pierrot" },
+  { label: "Статус концовок", href: "/ru/guides/endings", note: "Подтверждённые и запланированные концовки во всей игре" },
+  { label: "Связанное прохождение", href: "/ru/walkthroughs/day-2", note: "Руты магазина Дня 2, где появляется легенда о Columbina" },
   { label: "Отправить улику (EN)", href: "/contribute", note: "Помогите нам проверить утверждения об этом персонаже" },
 ];
 

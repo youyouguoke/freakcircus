@@ -147,17 +147,17 @@ const theories = [
 ];
 
 const relatedFiles = [
-  { label: "Personagem Harlequin (EN)", href: "/characters/harlequin" },
-  { label: "Columbina (Falecida) (EN)", href: "/characters/columbina" },
-  { label: "Todos os finais (EN)", href: "/endings" },
+  { label: "Personagem Harlequin", href: "/pt/characters/harlequin" },
+  { label: "Columbina (Falecida)", href: "/pt/characters/columbina" },
+  { label: "Todos os finais", href: "/pt/endings" },
   { label: "Teorias (EN)", href: "/theories" },
-  { label: "Walkthrough rota Pierrot (EN)", href: "/walkthroughs/pierrot-main-route" },
+  { label: "Walkthrough rota Pierrot", href: "/pt/walkthroughs/pierrot-main-route" },
 ];
 
 const decisionLinks = [
-  { label: "Ver informações da rota (EN)", href: "/walkthroughs/pierrot-main-route", note: "Walkthrough passo a passo da rota de Pierrot" },
-  { label: "Ver status dos finais (EN)", href: "/guides/endings", note: "Finais confirmados vs planejados em todo o jogo" },
-  { label: "Walkthrough relacionado (EN)", href: "/walkthroughs/day-2", note: "Rotas da tenda do Dia 2 onde aparece a lenda de Columbina" },
+  { label: "Ver informações da rota", href: "/pt/walkthroughs/pierrot-main-route", note: "Walkthrough passo a passo da rota de Pierrot" },
+  { label: "Ver status dos finais", href: "/pt/guides/endings", note: "Finais confirmados vs planejados em todo o jogo" },
+  { label: "Walkthrough relacionado", href: "/pt/walkthroughs/day-2", note: "Rotas da tenda do Dia 2 onde aparece a lenda de Columbina" },
   { label: "Guia de personagens", href: "/pt/characters", note: "Os 5 personagens principais em português" },
 ];
 

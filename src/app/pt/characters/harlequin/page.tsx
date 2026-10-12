@@ -197,11 +197,11 @@ const faqData = [
 ];
 
 const relatedLinks = [
-  { l: "Personagem Pierrot (EN)", h: "/characters/pierrot" },
-  { l: "Columbina (Falecida) (EN)", h: "/characters/columbina" },
-  { l: "Todos os finais (EN)", h: "/endings" },
+  { l: "Personagem Pierrot", h: "/pt/characters/pierrot" },
+  { l: "Columbina (Falecida)", h: "/pt/characters/columbina" },
+  { l: "Todos os finais", h: "/pt/endings" },
   { l: "Teorias (EN)", h: "/theories" },
-  { l: "Guia da rota de Harlequin (EN)", h: "/walkthroughs/harlequin-true-route" },
+  { l: "Guia da rota de Harlequin", h: "/pt/walkthroughs/harlequin-true-route" },
 ];
 
 export default function PtHarlequinPage() {

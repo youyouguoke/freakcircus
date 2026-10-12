@@ -634,11 +634,11 @@ export default function PtJesterPage() {
             <div className="flex flex-wrap gap-2">
               {[
                 { l: "Todos os Personagens (PT)", h: "/pt/characters" },
-                { l: "Ticket Taker (EN)", h: "/characters/ticket-taker" },
+                { l: "Ticket Taker", h: "/pt/characters/ticket-taker" },
                 { l: "Todas as Teorias (EN)", h: "/theories" },
-                { l: "Arquivo de Finais (EN)", h: "/endings" },
+                { l: "Arquivo de Finais", h: "/pt/endings" },
                 { l: "Arquivo de Lore (EN)", h: "/lore" },
-                { l: "Guias (EN)", h: "/walkthroughs" },
+                { l: "Guias", h: "/pt/walkthroughs" },
               ].map((lnk) => (
                 <Link
                   key={lnk.h}
@@ -668,9 +668,9 @@ export default function PtJesterPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {[
                 { label: "Todos os Personagens (PT)", href: "/pt/characters", note: "Visão geral verificada dos cinco personagens principais" },
-                { label: "Guia do Dia 2 (EN)", href: "/walkthroughs/day-2", note: "Conteúdo do Dia 2 onde Jester foi introduzido como interativo" },
-                { label: "Status dos Finais (EN)", href: "/guides/endings", note: "Finais confirmados vs planejados em todo o jogo" },
-                { label: "Guia do Dia 1 (EN)", href: "/walkthroughs/day-1", note: 'O contexto do final ruim "Missing" onde Jester apareceu primeiro' },
+                { label: "Guia do Dia 2 (EN)", href: "/pt/walkthroughs/day-2", note: "Conteúdo do Dia 2 onde Jester foi introduzido como interativo" },
+                { label: "Status dos Finais", href: "/pt/guides/endings", note: "Finais confirmados vs planejados em todo o jogo" },
+                { label: "Guia do Dia 1 (EN)", href: "/pt/walkthroughs/day-1", note: 'O contexto do final ruim "Missing" onde Jester apareceu primeiro' },
               ].map((l) => (
                 <Link key={l.href + l.label} href={l.href} className="group block">
                   <div className="archive-card h-full transition-all duration-300 group-hover:border-circus-red/40">

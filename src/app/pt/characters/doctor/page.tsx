@@ -106,9 +106,9 @@ const personalityTraits = [
 
 const relatedLinks = [
   { l: "Todos os personagens", h: "/pt/characters" },
-  { l: "Ticket Taker (EN)", h: "/characters/ticket-taker" },
+  { l: "Ticket Taker", h: "/pt/characters/ticket-taker" },
   { l: "Todas as teorias (EN)", h: "/theories" },
-  { l: "Todos os finais (EN)", h: "/endings" },
+  { l: "Todos os finais", h: "/pt/endings" },
 ];
 
 const decisionLinks = [

@@ -197,11 +197,11 @@ const faqData = [
 ];
 
 const relatedLinks = [
-  { l: "Персонаж Pierrot (EN)", h: "/characters/pierrot" },
-  { l: "Columbina (погибшая) (EN)", h: "/characters/columbina" },
-  { l: "Все концовки (EN)", h: "/endings" },
+  { l: "Персонаж Pierrot", h: "/ru/characters/pierrot" },
+  { l: "Columbina (погибшая)", h: "/ru/characters/columbina" },
+  { l: "Все концовки", h: "/ru/endings" },
   { l: "Теории (EN)", h: "/theories" },
-  { l: "Гайд по руте Harlequin (EN)", h: "/walkthroughs/harlequin-true-route" },
+  { l: "Гайд по руте Harlequin", h: "/ru/walkthroughs/harlequin-true-route" },
 ];
 
 export default function RuHarlequinPage() {

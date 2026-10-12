@@ -110,7 +110,7 @@ export default function RuPierrotEndingsPage() {
           </div>
 
           <div className="mt-12 flex gap-4">
-            <Link href="/characters/pierrot" className="font-mono text-xs text-primary uppercase hover:underline">← Персонаж Pierrot (EN)</Link>
+            <Link href="/ru/characters/pierrot" className="font-mono text-xs text-primary uppercase hover:underline">← Персонаж Pierrot</Link>
             <Link href="/endings" className="font-mono text-xs text-secondary uppercase hover:underline">Все концовки (EN) →</Link>
           </div>
 

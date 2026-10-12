@@ -110,7 +110,7 @@ export default function PtPierrotEndingsPage() {
           </div>
 
           <div className="mt-12 flex gap-4">
-            <Link href="/characters/pierrot" className="font-mono text-xs text-primary uppercase hover:underline">← Personagem Pierrot (EN)</Link>
+            <Link href="/pt/characters/pierrot" className="font-mono text-xs text-primary uppercase hover:underline">← Personagem Pierrot</Link>
             <Link href="/endings" className="font-mono text-xs text-secondary uppercase hover:underline">Todos os finais (EN) →</Link>
           </div>
 
