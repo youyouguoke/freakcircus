@@ -450,6 +450,193 @@ export default function RuTheoriesPage() {
         </div>
       </section>
 
+      {/* ═══ СВЯЗИ ТЕОРИЙ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            СВЯЗИ ТЕОРИЙ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Как связаны теории
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Как основные теории сообщества связаны друг с другом. Все связи спекулятивны.
+          </p>
+          <div className="archive-card p-6">
+            <div className="space-y-4">
+              {theoryConnections.map((c, i) => (
+                <div key={i} className="flex items-center gap-3 text-sm">
+                  <span className="text-faint-paper flex-1 text-right">{c.from}</span>
+                  <span className="font-label text-[0.5rem] px-2 py-0.5 border border-circus-red/30 text-circus-red bg-circus-red/8 shrink-0">
+                    {c.relation}
+                  </span>
+                  <span className="text-faint-paper flex-1">{c.to}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ЧТО МЫ ДЕЙСТВИТЕЛЬНО ЗНАЕМ ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ЧТО МЫ ДЕЙСТВИТЕЛЬНО ЗНАЕМ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Проверенные факты
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Проверенные факты о The Freak Circus, которые лежат в основе теорий сообщества.
+          </p>
+          <div className="grid md:grid-cols-2 gap-4">
+            {verifiedFacts.map((item, i) => (
+              <div key={i} className="archive-card p-4 flex items-start gap-3">
+                <span className="font-label text-[0.5rem] text-status-confirmed border border-status-confirmed/30 bg-status-confirmed/8 px-2 py-0.5 uppercase shrink-0">
+                  {item.category}
+                </span>
+                <span className="text-faint-paper text-sm">{item.fact}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ НЕПРОВЕРЕННЫЕ УТВЕРЖДЕНИЯ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            НЕПРОВЕРЕННЫЕ УТВЕРЖДЕНИЯ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Непроверенные утверждения
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Утверждения, которые циркулируют в сообществе, но НЕ были независимо проверены.
+            Относитесь к ним скептически.
+          </p>
+          <div className="space-y-4">
+            {unverifiedClaims.map((item, i) => (
+              <div key={i} className="archive-card p-6 border-l-4 border-l-amber-500/40">
+                <div className="flex flex-wrap items-center gap-3 mb-2">
+                  <h3 className="font-heading text-lg font-bold text-paper">{item.claim}</h3>
+                  <span className="font-label text-[0.5rem] text-amber-400 uppercase">
+                    НЕ ПРОВЕРЕНО
+                  </span>
+                </div>
+                <p className="text-faint-paper text-sm">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ АНАЛИЗ СИМВОЛОВ ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            АНАЛИЗ СИМВОЛОВ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Повторяющиеся символы
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Повторяющиеся символы в The Freak Circus, которые сообщество выявило. Интерпретации
+            спекулятивны.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {symbolAnalyses.map((s, i) => (
+              <div key={i} className="archive-card p-6">
+                <div className="flex flex-wrap items-center gap-3 mb-2">
+                  <h3 className="font-heading text-lg font-bold text-paper">{s.title}</h3>
+                  <span className={`font-label text-[0.5rem] px-2 py-0.5 ${s.statusClass}`}>
+                    {s.status}
+                  </span>
+                </div>
+                <p className="text-faint-paper text-sm">{s.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ОТКРЫТЫЕ ВОПРОСЫ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ОТКРЫТЫЕ ВОПРОСЫ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Вопросы без ответа
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Вопросы о The Freak Circus, которые сообщество всё ещё исследует.
+          </p>
+          <div className="space-y-3">
+            {openQuestions.map((q, i) => (
+              <div key={i} className="archive-card p-4 flex items-center gap-3">
+                <span className="font-label text-xs text-faint-paper shrink-0">Q{i + 1}</span>
+                <span className="text-faint-paper text-sm">{q}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ПОДТВЕРЖДЁННАЯ ХРОНОЛОГИЯ ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ПОДТВЕРЖДЁННАЯ ХРОНОЛОГИЯ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            Хронология игры и сообщества
+          </h2>
+          <div className="space-y-4">
+            {timelineEvents.map((e, i) => (
+              <div key={i} className="flex items-start gap-4">
+                <span className="font-label text-xs shrink-0 w-16 pt-0.5" style={{ color: accent }}>
+                  {e.year}
+                </span>
+                <span className="text-faint-paper text-sm">{e.event}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ОБСУЖДЕНИЕ СООБЩЕСТВА ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ОБСУЖДЕНИЕ СООБЩЕСТВА
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Что обсуждает сообщество
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Сообщество The Freak Circus активно на Reddit (r/TheFreakCircus), YouTube и Discord.
+            Вот основные темы обсуждений:
+          </p>
+          <div className="space-y-4">
+            {communityTopics.map((item, i) => (
+              <div key={i} className="archive-card p-6">
+                <h3 className="font-heading text-lg font-bold text-paper mb-2">{item.topic}</h3>
+                <p className="text-faint-paper text-sm">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ═══ СВЯЗАННЫЕ КОНЦОВКИ ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
@@ -491,6 +678,82 @@ export default function RuTheoriesPage() {
                 {link.label}
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ОТПРАВИТЬ РАССЛЕДОВАНИЕ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            НОВАЯ ЗАПИСЬ АРХИВА
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            Отправить новое расследование
+          </h2>
+
+          <div className="border border-dark-border bg-void-black p-6 md:p-8">
+            <div className="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  НАЗВАНИЕ ТЕОРИИ
+                </label>
+                <input
+                  type="text"
+                  className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none"
+                  placeholder="Введите название теории..."
+                />
+              </div>
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  ЦЕНТРАЛЬНЫЙ ПЕРСОНАЖ
+                </label>
+                <input
+                  type="text"
+                  className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none"
+                  placeholder="Какой персонаж?"
+                />
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  УРОВЕНЬ УВЕРЕННОСТИ
+                </label>
+                <select className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none">
+                  <option>Принято сообществом</option>
+                  <option>Спорная</option>
+                  <option>Не проверено</option>
+                  <option>Испорчено</option>
+                </select>
+              </div>
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  УСЛОВИЯ ПОВТОРНОГО ПРОХОЖДЕНИЯ (ЕСЛИ ПРИМЕНИМО)
+                </label>
+                <input
+                  type="text"
+                  className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none"
+                  placeholder="Число циклов, требования рута..."
+                />
+              </div>
+            </div>
+
+            <div className="mb-6">
+              <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                РЕЗЮМЕ ДОКАЗАТЕЛЬСТВ
+              </label>
+              <textarea
+                className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none h-32 resize-none"
+                placeholder="Опиши свои доказательства и наблюдения..."
+              ></textarea>
+            </div>
+
+            <button className="px-6 py-3 border border-circus-red text-circus-red hover:bg-circus-red hover:text-void-black transition-colors font-label text-[0.6rem] tracking-widest">
+              ОТПРАВИТЬ РАССЛЕДОВАНИЕ
+            </button>
           </div>
         </div>
       </section>

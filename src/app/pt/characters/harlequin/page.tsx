@@ -205,6 +205,13 @@ const relatedLinks = [
   { l: "Guia da rota de Harlequin", h: "/pt/walkthroughs/harlequin-true-route" },
 ];
 
+const decisionLinks = [
+  { label: "Ver informações da rota", href: "/pt/walkthroughs/harlequin-true-route", note: "Walkthrough comunitário da rota de Harlequin e o contexto do final «Missing»" },
+  { label: "Ver status dos finais", href: "/pt/guides/endings", note: "Finais confirmados vs planejados em todo o jogo" },
+  { label: "Walkthrough relacionado", href: "/pt/walkthroughs/day-1", note: "Escolhas do Dia 1 que levam ao final ruim «Missing»" },
+  { label: "Enviar evidência", href: "/pt/contribute", note: "Ajude-nos a verificar afirmações sobre este personagem" },
+];
+
 export default function PtHarlequinPage() {
   return (
     <main className="min-h-screen bg-void-black text-paper">
@@ -540,6 +547,36 @@ export default function PtHarlequinPage() {
                   className="font-label text-[0.55rem] px-3 py-1.5 border border-dark-border text-faint-paper hover:border-circus-red hover:text-paper transition-colors"
                 >
                   {lnk.l}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ LINKS DE DECISÃO ═══ */}
+        <section className="bg-void-black py-16 px-4 md:px-12">
+          <div className="max-w-6xl mx-auto">
+            <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+              <span className="inline-block w-6 h-px" style={{ background: accent }} />
+              O QUE POSSO FAZER A PARTIR DAQUI?
+            </div>
+            <h2 className="font-heading text-2xl md:text-3xl font-bold text-paper mb-6">
+              Continue sua investigação
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {decisionLinks.map((l) => (
+                <Link key={l.href + l.label} href={l.href} className="group block">
+                  <div className="archive-card h-full transition-all duration-300 group-hover:border-circus-red/40">
+                    <div className="flex items-center justify-between gap-3">
+                      <span className="font-heading text-base text-paper group-hover:text-circus-red transition-colors">
+                        {l.label}
+                      </span>
+                      <span className="text-circus-red text-sm">→</span>
+                    </div>
+                    {l.note && (
+                      <p className="text-faint-paper text-xs mt-2 leading-relaxed">{l.note}</p>
+                    )}
+                  </div>
                 </Link>
               ))}
             </div>

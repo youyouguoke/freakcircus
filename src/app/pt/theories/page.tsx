@@ -640,6 +640,82 @@ export default function PtTheoriesPage() {
         </div>
       </section>
 
+      {/* ═══ ENVIAR UMA NOVA INVESTIGAÇÃO ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            NOVA ENTRADA NO ARQUIVO
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            Enviar uma nova investigação
+          </h2>
+
+          <div className="border border-dark-border bg-void-black p-6 md:p-8">
+            <div className="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  TÍTULO DA TEORIA
+                </label>
+                <input
+                  type="text"
+                  className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none"
+                  placeholder="Escreva o título da teoria..."
+                />
+              </div>
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  PERSONAGEM CENTRAL
+                </label>
+                <input
+                  type="text"
+                  className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none"
+                  placeholder="Qual personagem?"
+                />
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  NÍVEL DE CONFIANÇA
+                </label>
+                <select className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none">
+                  <option>Aceita pela comunidade</option>
+                  <option>Controversa</option>
+                  <option>Não verificada</option>
+                  <option>Corrompida</option>
+                </select>
+              </div>
+              <div>
+                <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                  CONDIÇÕES DE REPETIÇÃO (SE APLICÁVEL)
+                </label>
+                <input
+                  type="text"
+                  className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none"
+                  placeholder="Número de loops, requisitos de rota..."
+                />
+              </div>
+            </div>
+
+            <div className="mb-6">
+              <label className="font-label text-[0.55rem] text-faint-paper block mb-2">
+                RESUMO DE EVIDÊNCIA
+              </label>
+              <textarea
+                className="w-full bg-archive-black border border-dark-border p-3 text-paper text-sm focus:border-circus-red focus:outline-none h-32 resize-none"
+                placeholder="Descreva sua evidência e observações..."
+              ></textarea>
+            </div>
+
+            <button className="px-6 py-3 border border-circus-red text-circus-red hover:bg-circus-red hover:text-void-black transition-colors font-label text-[0.6rem] tracking-widest">
+              ENVIAR INVESTIGAÇÃO
+            </button>
+          </div>
+        </div>
+      </section>
+
       {/* ═══ FAQ ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-4xl mx-auto">

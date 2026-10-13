@@ -519,18 +519,30 @@ export default function RuPierrotPage() {
         </div>
       </section>
 
-      {/* ═══ ССЫЛКИ-РЕШЕНИЯ (статические) ═══ */}
+      {/* ═══ ССЫЛКИ-РЕШЕНИЯ ═══ */}
       <section className="bg-void-black py-16 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
           <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
             <span className="inline-block w-6 h-px" style={{ background: accent }} />
             ЧТО МНЕ ДЕЛАТЬ ДАЛЬШЕ?
           </div>
-          <div className="grid md:grid-cols-2 gap-3 max-w-3xl">
-            {decisionLinks.map((link) => (
-              <Link key={link.href + link.label} href={link.href} className="archive-card block hover:border-circus-red transition-colors">
-                <div className="font-heading text-sm font-bold text-paper mb-1">{link.label}</div>
-                {link.note && <div className="text-faint-paper text-xs leading-relaxed">{link.note}</div>}
+          <h2 className="font-heading text-2xl md:text-3xl font-bold text-paper mb-6">
+            Продолжите своё расследование
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {decisionLinks.map((l) => (
+              <Link key={l.href + l.label} href={l.href} className="group block">
+                <div className="archive-card h-full transition-all duration-300 group-hover:border-circus-red/40">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-heading text-base text-paper group-hover:text-circus-red transition-colors">
+                      {l.label}
+                    </span>
+                    <span className="text-circus-red text-sm">→</span>
+                  </div>
+                  {l.note && (
+                    <p className="text-faint-paper text-xs mt-2 leading-relaxed">{l.note}</p>
+                  )}
+                </div>
               </Link>
             ))}
           </div>

@@ -311,6 +311,176 @@ export default function PtCharacters() {
           </div>
         </div>
 
+        {/* ═══ RELAÇÕES ENTRE PERSONAGENS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            BASEADO EM FONTES VERIFICADAS
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">RELAÇÕES ENTRE PERSONAGENS</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            {relationships.map((r) => (
+              <div key={r.pair} className="border border-dark-border p-5">
+                <div className="flex items-center gap-3 mb-2 flex-wrap">
+                  <h3 className="font-archive text-sm">{r.pair}</h3>
+                  <span
+                    className={`font-label text-[0.55rem] tracking-widest ${
+                      r.tag.includes("Confirmado") ? "text-circus-red" : "text-faint-paper"
+                    }`}
+                  >
+                    {r.tag}
+                  </span>
+                </div>
+                <p className="text-faint-paper text-xs leading-relaxed">{r.desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ INTERESSE DA COMUNIDADE ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            SEGUNDO DISCUSSÕES DA COMUNIDADE E VIEWS DO YOUTUBE
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">INTERESSE DA COMUNIDADE</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            {communityInterest.map((item) => (
+              <div key={item.char} className="border border-dark-border p-4 flex items-start gap-3">
+                <span className="font-label text-[0.6rem] tracking-widest text-circus-red shrink-0 mt-0.5">
+                  {item.char}
+                </span>
+                <span className="text-faint-paper text-xs leading-relaxed">{item.interest}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ ROTAS DE PERSONAGENS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            ROTAS CONFIRMADAS E PERSONAGENS DO DIA 2
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">ROTAS DE PERSONAGENS</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            {routes.map((r) => (
+              <div key={r.name} className="border border-dark-border p-6 flex flex-col">
+                <span className="font-label text-[0.55rem] tracking-widest text-circus-red border border-dark-border px-1.5 py-0.5 mb-3 self-start">
+                  {r.status}
+                </span>
+                <h3 className="font-archive text-xl mb-2">{r.name}</h3>
+                <p className="text-faint-paper text-sm leading-relaxed flex-1">{r.desc}</p>
+                <Link href={r.href} className="font-label text-[0.6rem] tracking-widest text-circus-red mt-4 hover:opacity-80">
+                  VER PERSONAGEM →
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ FINAIS DE PERSONAGENS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            O QUE SABEMOS SOBRE OS FINAIS ASSOCIADOS A CADA PERSONAGEM
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">FINAIS DE PERSONAGENS</h2>
+          <div className="border border-dark-border p-6 space-y-4">
+            {endingsByChar.map((e) => (
+              <div key={e.name} className="flex items-start gap-3">
+                <span className="font-label text-[0.6rem] tracking-widest text-circus-red shrink-0 w-24 mt-0.5">
+                  {e.name}
+                </span>
+                <span className="text-faint-paper text-sm leading-relaxed">{e.desc}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ TEORIAS DA COMUNIDADE ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            NENHUMA CONFIRMADA PELA DESENVOLVEDORA
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">TEORIAS DA COMUNIDADE</h2>
+          <div className="space-y-4">
+            {theories.map((t) => (
+              <div key={t.char} className="border border-dark-border p-5">
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="font-label text-[0.6rem] tracking-widest text-circus-red">{t.char}</span>
+                  <span className="font-label text-[0.55rem] tracking-widest text-faint-paper">🧠 TEORIA</span>
+                </div>
+                <p className="text-faint-paper text-sm leading-relaxed">{t.theory}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ EXPLORE MAIS PERSONAGENS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            CONEXÕES QUE TALVEZ VOCÊ NÃO VIU
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">EXPLORE MAIS PERSONAGENS</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            {recommendations.map((rec) => (
+              <div key={rec.from} className="border border-dark-border p-6">
+                <p className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">
+                  SE VOCÊ GOSTA DE {rec.from.toUpperCase()}, LEIA:
+                </p>
+                <div className="flex flex-wrap gap-3">
+                  {rec.links.map((link) => (
+                    <Link
+                      key={link.name}
+                      href={link.href}
+                      className="px-4 py-2 border border-dark-border text-faint-paper hover:border-circus-red hover:text-circus-red transition-colors font-label text-[0.6rem] tracking-widest"
+                    >
+                      {link.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ PERGUNTAS MAIS BUSCADAS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            RESPOSTAS DIRETAS
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">PERGUNTAS MAIS BUSCADAS</h2>
+          <div className="space-y-4">
+            {searchedQuestions.map((item) => (
+              <div key={item.q} className="border border-dark-border p-6">
+                <h3 className="font-archive text-lg mb-2">{item.q}</h3>
+                <p className="text-faint-paper text-sm leading-relaxed">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ═══ FAQ DE PERSONAGENS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            PERGUNTAS FREQUENTES
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">FAQ DE PERSONAGENS</h2>
+          <div className="space-y-4">
+            {faqs.map((faq) => (
+              <div key={faq.q} className="border border-dark-border p-6">
+                <h3 className="font-archive text-lg mb-2">{faq.q}</h3>
+                <p className="text-faint-paper text-sm leading-relaxed">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
             {PT_FOOTER_NOTE} Revisado em 28 de setembro de 2026.

@@ -586,6 +586,31 @@ export default function PtJesterPage() {
           </div>
         </section>
 
+        {/* ═══ TEORIAS RELACIONADAS ═══ */}
+        <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+          <div className="max-w-6xl mx-auto">
+            <div
+              className="font-label text-[0.6rem] mb-3 flex items-center gap-3"
+              style={{ color: accent }}
+            >
+              <span
+                className="inline-block w-6 h-px"
+                style={{ background: accent }}
+              />
+              CONEXÕES DE TEORIAS
+            </div>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-3">
+              Teorias Relacionadas
+            </h2>
+            <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+              Teorias da comunidade que referenciam ou dependem do
+              comportamento e da presença de Jester. As teorias são mantidas
+              na página de teorias.
+            </p>
+            <div className="grid md:grid-cols-3 gap-4" />
+          </div>
+        </section>
+
         {/* ═══ TODOS OS FINAIS ═══ */}
         <section className="bg-archive-black py-16 px-4 md:px-12">
           <div className="max-w-6xl mx-auto">

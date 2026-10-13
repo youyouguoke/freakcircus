@@ -156,9 +156,9 @@ const relatedFiles = [
 ];
 
 const decisionLinks = [
-  { label: "Ver información de la ruta (EN)", href: "/walkthroughs/pierrot-main-route", note: "Walkthrough paso a paso de la ruta de Pierrot" },
-  { label: "Ver estado de los finales (EN)", href: "/guides/endings", note: "Finales confirmados vs planeados en todo el juego" },
-  { label: "Walkthrough relacionado (EN)", href: "/walkthroughs/day-2", note: "Rutas de la tienda del Día 2 donde aparece la leyenda de Columbina" },
+  { label: "Ver información de la ruta", href: "/es/walkthroughs/pierrot-main-route", note: "Walkthrough paso a paso de la ruta de Pierrot" },
+  { label: "Ver estado de los finales", href: "/es/guides/endings", note: "Finales confirmados vs planeados en todo el juego" },
+  { label: "Walkthrough relacionado", href: "/es/walkthroughs/day-2", note: "Rutas de la tienda del Día 2 donde aparece la leyenda de Columbina" },
   { label: "Enviar evidencia", href: "/es/contribute", note: "Ayúdanos a verificar afirmaciones sobre este personaje" },
 ];
 
@@ -519,18 +519,30 @@ export default function EsPierrotPage() {
         </div>
       </section>
 
-      {/* ═══ ENLACES DE DECISIÓN (estáticos) ═══ */}
+      {/* ═══ ENLACES DE DECISIÓN ═══ */}
       <section className="bg-void-black py-16 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
           <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
             <span className="inline-block w-6 h-px" style={{ background: accent }} />
             ¿QUÉ PUEDO HACER DESDE AQUÍ?
           </div>
-          <div className="grid md:grid-cols-2 gap-3 max-w-3xl">
-            {decisionLinks.map((link) => (
-              <Link key={link.href + link.label} href={link.href} className="archive-card block hover:border-circus-red transition-colors">
-                <div className="font-heading text-sm font-bold text-paper mb-1">{link.label}</div>
-                {link.note && <div className="text-faint-paper text-xs leading-relaxed">{link.note}</div>}
+          <h2 className="font-heading text-2xl md:text-3xl font-bold text-paper mb-6">
+            Continúa tu investigación
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {decisionLinks.map((l) => (
+              <Link key={l.href + l.label} href={l.href} className="group block">
+                <div className="archive-card h-full transition-all duration-300 group-hover:border-circus-red/40">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-heading text-base text-paper group-hover:text-circus-red transition-colors">
+                      {l.label}
+                    </span>
+                    <span className="text-circus-red text-sm">→</span>
+                  </div>
+                  {l.note && (
+                    <p className="text-faint-paper text-xs mt-2 leading-relaxed">{l.note}</p>
+                  )}
+                </div>
               </Link>
             ))}
           </div>

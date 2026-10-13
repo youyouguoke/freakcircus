@@ -599,6 +599,29 @@ export default function ZhJesterPage() {
           </div>
         </section>
 
+        {/* ═══ 相关理论 ═══ */}
+        <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+          <div className="max-w-6xl mx-auto">
+            <div
+              className="font-label text-[0.6rem] mb-3 flex items-center gap-3"
+              style={{ color: accent }}
+            >
+              <span
+                className="inline-block w-6 h-px"
+                style={{ background: accent }}
+              />
+              理论关联
+            </div>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-3">
+              相关理论
+            </h2>
+            <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+              社区中引用或依赖 Jester 行为与出场的理论。理论条目统一收录在理论中心页面。
+            </p>
+            <div className="grid md:grid-cols-3 gap-4" />
+          </div>
+        </section>
+
         {/* ═══ ALL ENDINGS ═══ */}
         <section className="bg-archive-black py-16 px-4 md:px-12">
           <div className="max-w-6xl mx-auto">
