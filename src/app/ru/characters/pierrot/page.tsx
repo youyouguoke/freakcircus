@@ -158,7 +158,7 @@ const decisionLinks = [
   { label: "Информация о руте", href: "/ru/walkthroughs/pierrot-main-route", note: "Пошаговое прохождение рута Pierrot" },
   { label: "Статус концовок", href: "/ru/guides/endings", note: "Подтверждённые и запланированные концовки во всей игре" },
   { label: "Связанное прохождение", href: "/ru/walkthroughs/day-2", note: "Руты магазина Дня 2, где появляется легенда о Columbina" },
-  { label: "Отправить улику (EN)", href: "/contribute", note: "Помогите нам проверить утверждения об этом персонаже" },
+  { label: "Отправить улику", href: "/ru/contribute", note: "Помогите нам проверить утверждения об этом персонаже" },
 ];
 
 const faqData = [

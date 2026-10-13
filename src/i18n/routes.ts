@@ -55,10 +55,10 @@ export const ROUTE_LOCALES: Record<string, Record<string, string>> = {
   "/lore/mirror-hall": { es: "/es/lore/mirror-hall", pt: "/pt/lore/mirror-hall", ru: "/ru/lore/mirror-hall", zh: "/zh/lore/mirror-hall" },
   // zh pilot P4 (2026-10-08): long-tail cluster; day-3-release-date stays out
   // (frozen until 2026-10-09)
-  "/android-installation": { es: "/es/android-installation", zh: "/zh/android-installation" },
-  "/play-online": { es: "/es/play-online", zh: "/zh/play-online" },
-  "/resources": { es: "/es/resources", zh: "/zh/resources" },
-  "/contribute": { es: "/es/contribute", zh: "/zh/contribute" },
+  "/android-installation": { es: "/es/android-installation", pt: "/pt/android-installation", ru: "/ru/android-installation", zh: "/zh/android-installation" },
+  "/play-online": { es: "/es/play-online", pt: "/pt/play-online", ru: "/ru/play-online", zh: "/zh/play-online" },
+  "/resources": { es: "/es/resources", pt: "/pt/resources", ru: "/ru/resources", zh: "/zh/resources" },
+  "/contribute": { es: "/es/contribute", pt: "/pt/contribute", ru: "/ru/contribute", zh: "/zh/contribute" },
 };
 
 /** Localize an EN route for the current language; falls back to EN. */
