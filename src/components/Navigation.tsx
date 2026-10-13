@@ -88,8 +88,9 @@ export default function Navigation() {
   const pathname = usePathname();
   const currentLang = langFromPath(pathname);
 
-  const isActive = (href: string) => {
-    if (href === '/') return pathname === '/';
+  // Archive（语言首页）只做精确匹配，否则 /ru 会命中所有 /ru/* 子页
+  const isActive = (href: string, isHome = false) => {
+    if (isHome) return pathname === href;
     return pathname === href || pathname.startsWith(href + '/');
   };
 
@@ -121,7 +122,7 @@ export default function Navigation() {
           <Link
             key={link.href}
             href={localizedPath(link.href, currentLang)}
-            className={`nav-link ${isActive(localizedPath(link.href, currentLang)) ? 'nav-link--active' : ''}`}
+            className={`nav-link ${isActive(localizedPath(link.href, currentLang), link.href === '/') ? 'nav-link--active' : ''}`}
           >
             {link.label}
           </Link>
@@ -160,7 +161,7 @@ export default function Navigation() {
             <Link
               key={link.href}
               href={localizedPath(link.href, currentLang)}
-              className={`nav-link text-sm ${isActive(localizedPath(link.href, currentLang)) ? 'nav-link--active' : ''}`}
+              className={`nav-link text-sm ${isActive(localizedPath(link.href, currentLang), link.href === '/') ? 'nav-link--active' : ''}`}
               onClick={() => setMobileOpen(false)}
             >
               {link.label}
