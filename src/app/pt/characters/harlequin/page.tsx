@@ -200,7 +200,7 @@ const relatedLinks = [
   { l: "Personagem Pierrot", h: "/pt/characters/pierrot" },
   { l: "Columbina (Falecida)", h: "/pt/characters/columbina" },
   { l: "Todos os finais", h: "/pt/endings" },
-  { l: "Teorias (EN)", h: "/theories" },
+  { l: "Teorias", h: "/pt/theories" },
   { l: "Guia da rota de Harlequin", h: "/pt/walkthroughs/harlequin-true-route" },
 ];
 

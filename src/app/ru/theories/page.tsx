@@ -1,0 +1,460 @@
+import { Metadata } from "next";
+import Link from "next/link";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import { RU_FOOTER_NOTE } from "@/i18n/ru";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  DEVELOPER,
+  ITCH_IO_URL,
+} from "@/lib/site-facts";
+
+export const dynamic = "force-static";
+
+const accent = "var(--circus-red)";
+
+export const metadata: Metadata = {
+  title: "Теории The Freak Circus — анализ хронологии и скрытый лор | Русский",
+  description:
+    "Полный гайд по теориям The Freak Circus. Разбираем теорию цикла Pierrot, теорию осведомлённости Doctor, искажение хронологии, скрытый лор, глитчи памяти и расследования сообщества. Все фанатские теории объяснены с доказательствами и анализом.",
+  keywords: [
+    "The Freak Circus теории",
+    "The Freak Circus лор",
+    "The Freak Circus хронология",
+    "The Freak Circus скрытый смысл",
+    "теория Pierrot",
+    "теория Doctor",
+    "искажение хронологии",
+    "глитч памяти",
+    "скрытый лор",
+    "фанатские теории",
+    "теория цикла",
+    "аномалия повторного прохождения",
+  ],
+  alternates: { canonical: "https://freak-circus.com/ru/theories" },
+  openGraph: {
+    title: "Теории The Freak Circus — анализ хронологии и скрытый лор",
+    description:
+      "Полный гайд по теориям The Freak Circus. Теория цикла Pierrot, осведомлённость Doctor, искажение хронологии, скрытый лор и расследования сообщества.",
+    type: "website",
+    url: "https://freak-circus.com/ru/theories",
+    siteName: "Freak Circus Hub",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Теории The Freak Circus — гайд по лору и фанатским теориям | Freak Circus Hub",
+    description:
+      "Полный гайд по теориям The Freak Circus. Все фанатские теории объяснены с доказательствами и анализом.",
+  },
+};
+
+const heroStats = [
+  { label: "ТЕОРИЙ СООБЩЕСТВА", value: "6" },
+  { label: "ЧАСТИЧНО ПОДТВЕРЖДЕНО", value: "1" },
+  { label: "ПОДТВЕРЖДЕНО РАЗРАБОТЧИЦЕЙ", value: "0" },
+];
+
+const evidenceWall = [
+  { id: "T_04", title: "Цикл Pierrot", href: "#теории" },
+  { id: "T_11", title: "Знает ли Doctor?", href: "#теории" },
+  { id: "T_07", title: "Глитч памяти", href: "#теории" },
+  { id: "T_15", title: "Гайд по всем концовкам", href: "/ru/walkthroughs/all-endings-guide" },
+  { id: "T_22", title: "Теория маски", href: "#теории" },
+  { id: "T_??", title: "Испорчено", href: "#теории" },
+];
+
+const theories = [
+  {
+    id: "T_01",
+    title: "Pierrot и Harlequin — зеркала",
+    status: "🧠 ТЕОРИЯ",
+    statusClass:
+      "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
+    character: "Pierrot / Harlequin",
+    desc: "Некоторые фанаты предполагают, что Pierrot и Harlequin представляют две стороны одной личности: один запечатывает боль внутри, другой выплёскивает её наружу. Легенда о Columbina во Дне 2 частично это подтверждает, но это по-прежнему непроверенная спекуляция.",
+    tags: ["Теория персонажа", "Не проверено"],
+  },
+  {
+    id: "T_02",
+    title: "Цирк — это цикл",
+    status: "🧠 ТЕОРИЯ",
+    statusClass:
+      "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
+    character: "Все",
+    desc: "Некоторые игроки считают, что структура игры (День 1 → День 2 → концовки → повторное прохождение) намекает на повествовательный цикл. Неизвестно, это игровая механика или явление внутри вселенной. Ни один официальный источник это не подтвердил и не опроверг.",
+    tags: ["Мета-теория", "Не проверено"],
+  },
+  {
+    id: "T_03",
+    title: "Смерть Columbina движет всем",
+    status: "◐ ОБОСНОВАНО",
+    statusClass: "text-amber-400 border border-amber-500/30 bg-amber-500/8",
+    character: "Columbina",
+    desc: "Подтверждено, что легенда о Columbina существует во Дне 2 и объясняет соперничество Pierrot и Harlequin. Однако конкретные детали её смерти и её повествовательное значение за пределами соперничества не были независимо проверены.",
+    tags: ["Лор-теория", "Частично подтверждено"],
+  },
+  {
+    id: "T_04",
+    title: "Doctor знает больше, чем показывает",
+    status: "🧠 ТЕОРИЯ",
+    statusClass:
+      "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
+    character: "Doctor",
+    desc: "Члены сообщества предполагают, что Doctor обладает мета-осведомлённостью о событиях игры. Основание — его роль наблюдателя в контенте Дня 2. Ни один конкретный диалог или игровые данные не подтвердили поведение, ломающее четвёртую стену.",
+    tags: ["Теория персонажа", "Не проверено"],
+  },
+  {
+    id: "T_05",
+    title: "Открытые концовки образуют паттерн",
+    status: "🧠 ТЕОРИЯ",
+    statusClass:
+      "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
+    character: "Все",
+    desc: `С ${ENDINGS_PLANNED} запланированными концовками, перечисленными разработчицей (пока не в игре), некоторые фанаты предполагают, что они могут представлять разные тематические ответы цирку (принятие, отказ, превосходство). Это чистая спекуляция: ни один официальный источник не называл и не описывал концовки.`,
+    tags: ["Теория концовок", "Не проверено"],
+  },
+  {
+    id: "T_06",
+    title: "День 3 раскроет правду",
+    status: "🧠 ТЕОРИЯ",
+    statusClass:
+      "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
+    character: "Все",
+    desc: "День 3 подтверждён как запланированный, но не опубликованный. Некоторые фанаты ждут, что он ответит на вопросы Дней 1 и 2, оставшиеся без ответа. Разработчица заявила, что сценарий готов, а программирование продолжается. Конкретные детали контента официально не раскрывались.",
+    tags: ["Будущий контент", "Не проверено"],
+  },
+];
+
+const relatedEndings = [
+  { name: "«Missing» (плохая концовка)", status: "ПОДТВЕРЖДЕНО", statusClass: "text-status-confirmed" },
+  { name: "Концовка Pierrot", status: "ЗАПЛАНИРОВАНО", statusClass: "text-amber-400" },
+  { name: "Концовка Harlequin", status: "ЗАПЛАНИРОВАНО", statusClass: "text-amber-400" },
+  { name: "Концовка Протагониста", status: "ЗАПЛАНИРОВАНО", statusClass: "text-amber-400" },
+  { name: "«Все вместе»", status: "ЗАПЛАНИРОВАНО", statusClass: "text-amber-400" },
+];
+
+const relatedFiles = [
+  { label: "Columbina", href: "/ru/characters/columbina" },
+  { label: "Все персонажи", href: "/ru/characters" },
+  { label: "Все концовки", href: "/ru/endings" },
+  { label: "Прохождения", href: "/ru/walkthroughs" },
+  { label: "Pierrot помнит руты", href: "/ru/theories/pierrot-remembers-routes" },
+  { label: "Лор", href: "/ru/lore" },
+];
+
+const faqData = [
+  {
+    question: "Подтвердила ли разработчица какую-нибудь теорию?",
+    answer: `Нет. Разработчица напрямую не подтвердила и не опровергла ни одну теорию сообщества. Игра находится в активной разработке (${CURRENT_VERSION}), День 3 запланирован, но не опубликован.`,
+  },
+  {
+    question: "Помнит ли Pierrot предыдущие прохождения?",
+    answer:
+      "Это непроверенная теория сообщества. Некоторые игроки сообщают, что диалог Pierrot меняется после нескольких прохождений, но ни скрытый счётчик, ни механика памяти не были независимо проверены. Утверждения о конкретных смещениях в файлах сохранений (например, 0x4A20) — ◐ СООБЩЕСТВО: спекуляция сообщества, не подтверждённая независимой проверкой.",
+  },
+  {
+    question: "Что такое легенда о Columbina?",
+    answer:
+      "Подтверждено, что легенда о Columbina появляется во Дне 2. Она объясняет историю соперничества Pierrot и Harlequin. Columbina — погибший персонаж, убитый Harlequin. Проверено по прохождениям на YouTube.",
+  },
+  {
+    question: "Ответит ли День 3 на вопросы без ответа?",
+    answer:
+      "День 3 подтверждён как запланированный, но пока не опубликованный. Разработчица заявила, что сценарий готов, а программирование продолжается. Конкретные детали контента официально не раскрывались. Неизвестно, решит ли он открытые вопросы сообщества.",
+  },
+  {
+    question: "Сколько концовок в игре?",
+    answer: `В текущей сборке ${ENDINGS_CONFIRMED} подтверждённая концовка: «Missing» (плохая концовка). Разработчица перечислила ${ENDINGS_PLANNED} запланированные концовки на itch.io (Pierrot, Harlequin, Протагонист и «Все вместе»), но ни одна из них пока не реализована. Разработчица заявляет: "the script is still a work in progress, so no endings are fully planned yet" (сценарий всё ещё в разработке, поэтому ни одна концовка пока не спланирована полностью).`,
+  },
+];
+
+export default function RuTheoriesPage() {
+  return (
+    <main className="min-h-screen bg-void-black text-paper">
+      <Navigation />
+
+      {/* ═══ HERO ═══ */}
+      <section className="relative min-h-[55vh] flex items-end overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/hero-theories.webp"
+            alt=""
+            className="w-full h-full object-cover opacity-30 img-cinematic"
+            aria-hidden="true"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-void-black/60 via-void-black/70 to-void-black" />
+          <div className="absolute inset-0 vhs-scanlines opacity-20" />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto w-full px-4 md:px-12 pb-16 pt-32">
+          <div>
+            <div className="font-label text-faint-paper text-[0.6rem] mb-4 flex items-center gap-3">
+              <span className="inline-block w-8 h-px" style={{ background: accent }} />
+              ТЕОРИИ СООБЩЕСТВА
+            </div>
+            <h1
+              className="font-archive text-6xl md:text-8xl leading-[0.85] mb-2"
+              style={{ color: accent }}
+            >
+              ТЕОРИИ
+            </h1>
+            <p className="font-label text-muted-paper text-sm tracking-[0.2em] mb-8">
+              СПЕКУЛЯЦИИ И АНАЛИЗ ФАНАТОВ
+            </p>
+            <p className="text-faint-paper text-sm leading-relaxed max-w-2xl mb-8">
+              Теории сообщества о The Freak Circus — визуальной новелле психологического
+              хоррора 18+ от {DEVELOPER}. Ни одна из этих теорий не подтверждена. День 3
+              запланирован, но не опубликован.
+            </p>
+            <div className="grid grid-cols-3 gap-px bg-dark-border max-w-2xl">
+              {heroStats.map((item) => (
+                <div key={item.label} className="bg-void-black p-4">
+                  <div className="font-display text-3xl mb-1" style={{ color: accent }}>
+                    {item.value}
+                  </div>
+                  <div className="font-label text-[0.5rem] text-faint-paper">{item.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ СТЕНА ДОКАЗАТЕЛЬСТВ ═══ */}
+      <section className="bg-void-black py-16 px-4 md:px-12 border-t border-dark-border/50">
+        <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            СТЕНА ДОКАЗАТЕЛЬСТВ // СОВЕРШЕННО СЕКРЕТНО
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+            {evidenceWall.map((t) => (
+              <Link
+                key={t.id}
+                href={t.href}
+                className="block bg-archive-black border border-dark-border p-6 hover:border-circus-red transition-colors group"
+              >
+                <div className="font-label text-xs text-faint-paper mb-2">search</div>
+                <div className="font-label text-2xl mb-1" style={{ color: accent }}>
+                  {t.id}
+                </div>
+                <div className="font-heading text-sm font-bold text-paper">{t.title}</div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ГЛАВНАЯ ТЕОРИЯ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ГЛАВНАЯ ТЕОРИЯ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Смерть Columbina — ключ
+          </h2>
+          <div className="font-label text-[0.55rem] px-2 py-0.5 border border-amber-500/30 text-amber-400 bg-amber-500/8 inline-block mb-6">
+            ◐ ОБОСНОВАНО
+          </div>
+          <p className="text-faint-paper text-sm leading-relaxed mb-6">
+            Единственная теория с частично проверенной поддержкой: легенда о Columbina во Дне 2
+            подтверждена как объяснение соперничества Pierrot и Harlequin. Columbina была убита
+            Harlequin, и это событие движет центральным конфликтом игры.
+          </p>
+          <div className="archive-card">
+            <h3 className="font-heading text-lg font-bold text-paper mb-3">Что мы знаем</h3>
+            <ul className="space-y-2 text-faint-paper text-sm">
+              <li>• Columbina — погибший персонаж — подтверждено разработчицей</li>
+              <li>• Легенда о Columbina появляется во Дне 2 — подтверждено прохождениями на YouTube</li>
+              <li>• Объясняет, почему Pierrot и Harlequin — соперники — подтверждено несколькими источниками</li>
+              <li>• Конкретные детали её смерти и более широкое значение остаются непроверенными</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ АРХИВ ТЕОРИЙ ═══ */}
+      <section id="теории" className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            АРХИВ ТЕОРИЙ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            6 теорий сообщества
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl">
+            Фанатские теории о The Freak Circus. Ни одна не подтверждена разработчицей. Это
+            спекуляции сообщества, основанные на наблюдениях за геймплеем. Метки{" "}
+            <strong className="text-paper">🧠 ТЕОРИЯ</strong> — интерпретации сообщества:
+            <strong className="text-paper"> их нельзя считать фактами</strong>.
+          </p>
+          <div className="grid md:grid-cols-2 gap-4">
+            {theories.map((t) => (
+              <div key={t.id} className="archive-card">
+                <div className="flex items-center gap-3 mb-3">
+                  <span className="font-label text-xs" style={{ color: accent }}>
+                    {t.id}
+                  </span>
+                  <span className={`font-label text-[0.5rem] px-2 py-0.5 ${t.statusClass}`}>
+                    {t.status}
+                  </span>
+                </div>
+                <h3 className="font-heading text-lg font-bold text-paper mb-2">{t.title}</h3>
+                <div className="font-label text-[0.55rem] text-faint-paper mb-3">
+                  СУБЪЕКТ: {t.character}
+                </div>
+                <p className="text-faint-paper text-sm leading-relaxed mb-4">{t.desc}</p>
+                <div className="flex flex-wrap gap-2">
+                  {t.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="font-label text-[0.5rem] text-faint-paper border border-dark-border px-2 py-0.5"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ СВЯЗАННЫЕ КОНЦОВКИ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            СВЯЗАННЫЕ КОНЦОВКИ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            Статус концовок
+          </h2>
+          <div className="grid md:grid-cols-2 gap-3">
+            {relatedEndings.map((e) => (
+              <Link
+                key={e.name}
+                href="/ru/endings"
+                className="archive-card flex items-center justify-between hover:border-circus-red transition-colors"
+              >
+                <span className="font-heading text-sm font-bold text-paper">{e.name}</span>
+                <span className={`font-label text-[0.55rem] ${e.statusClass}`}>{e.status}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ СВЯЗАННЫЕ ФАЙЛЫ ═══ */}
+      <section className="bg-void-black py-16 px-4 md:px-12">
+        <div className="max-w-6xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-4" style={{ color: accent }}>
+            СВЯЗАННЫЕ ФАЙЛЫ
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {relatedFiles.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="font-label text-[0.55rem] px-3 py-1.5 border border-dark-border text-faint-paper hover:border-circus-red hover:text-paper transition-colors"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ FAQ ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ЧАСТЫЕ ВОПРОСЫ
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            FAQ по теориям
+          </h2>
+          <div className="space-y-3">
+            {faqData.map((f, i) => (
+              <details key={i} className="group archive-card">
+                <summary className="flex justify-between items-center cursor-pointer font-medium text-paper hover:text-circus-red transition-colors list-none">
+                  <span className="pr-4">{f.question}</span>
+                  <span className="font-label text-[0.55rem] text-faint-paper group-open:hidden shrink-0">
+                    [+]
+                  </span>
+                  <span
+                    className="font-label text-[0.55rem] hidden group-open:inline shrink-0"
+                    style={{ color: accent }}
+                  >
+                    [−]
+                  </span>
+                </summary>
+                <div className="mt-4 text-faint-paper text-sm leading-relaxed border-t border-dark-border pt-4">
+                  {f.answer}
+                </div>
+              </details>
+            ))}
+          </div>
+          <p className="text-dim-paper text-xs mt-6">
+            Источник данных о концовках и версии: itch.io ({ITCH_IO_URL}).
+          </p>
+        </div>
+      </section>
+
+      {/* ═══ ФИНАЛ ═══ */}
+      <section className="bg-void-black py-16 px-4 md:px-12 border-t border-dark-border/50">
+        <div className="max-w-6xl mx-auto text-center">
+          <div className="flex flex-wrap gap-3 justify-center mb-4">
+            <span className="font-label text-[0.55rem] px-3 py-1 border border-dark-border text-faint-paper">
+              BRANCH_09
+            </span>
+            <span className="font-label text-[0.55rem] px-3 py-1 border border-dark-border text-faint-paper">
+              LOOP_FAILED
+            </span>
+          </div>
+          <h2
+            className="font-archive text-3xl md:text-5xl mb-4"
+            style={{ color: accent }}
+          >
+            Некоторые теории слишком много объясняют
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-2xl mx-auto">
+            Исследуй скрытые руты, аномалии повторных прохождений и погребённые
+            психологические паттерны в архиве The Freak Circus.
+          </p>
+          <Link
+            href="/lore"
+            className="inline-block px-6 py-3 border border-circus-red font-label text-[0.6rem] tracking-widest hover:bg-circus-red hover:text-void-black transition-colors"
+          >
+            ПРОДОЛЖИТЬ РАССЛЕДОВАНИЕ (EN) →
+          </Link>
+        </div>
+      </section>
+
+      {/* ═══ ПОДВАЛ ═══ */}
+      <section className="max-w-6xl mx-auto px-4 md:px-12 pb-12">
+        <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
+          <p className="text-faint-paper text-xs leading-relaxed">
+            {RU_FOOTER_NOTE} Проверено 13 октября 2026.
+          </p>
+          <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
+            <Link href="/ru/" className="text-circus-red hover:opacity-80">
+              ← НА ГЛАВНУЮ НА РУССКОМ /RU/
+            </Link>
+            <Link href="/theories" className="text-faint-paper hover:text-paper">
+              ENGLISH VERSION →
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}

@@ -472,7 +472,7 @@ export default function RuDoctorPage() {
               {[
                 { l: "Все персонажи (RU)", h: "/ru/characters" },
                 { l: "Ticket Taker", h: "/ru/characters/ticket-taker" },
-                { l: "Все теории (EN)", h: "/theories" },
+                { l: "Все теории", h: "/ru/theories" },
                 { l: "Все концовки", h: "/ru/endings" },
               ].map((lnk) => (
                 <Link

@@ -382,8 +382,8 @@ export default function RuWalkthroughsPage() {
             {[
               { label: "Персонажи", href: "/ru/characters" },
               { label: "Концовки", href: "/ru/endings" },
-              { label: "Теории (EN)", href: "/theories" },
-              { label: "Архив лора (EN)", href: "/lore" },
+              { label: "Теории", href: "/ru/theories" },
+              { label: "Архив лора", href: "/ru/lore" },
             ].map((link) => (
               <Link
                 key={link.label}

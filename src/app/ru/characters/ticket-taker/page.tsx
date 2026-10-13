@@ -613,7 +613,7 @@ export default function RuTicketTakerPage() {
                 { l: "Все персонажи", h: "/ru/characters/" },
                 { l: "The Doctor", h: "/ru/characters/doctor" },
                 { l: "Jester", h: "/ru/characters/jester" },
-                { l: "Все теории (EN)", h: "/theories" },
+                { l: "Все теории", h: "/ru/theories" },
                 { l: "Все концовки", h: "/ru/endings" },
               ].map((lnk) => (
                 <Link

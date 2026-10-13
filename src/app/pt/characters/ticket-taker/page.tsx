@@ -488,7 +488,7 @@ export default function PtTicketTakerPage() {
               { l: "Todos os personagens", h: "/pt/characters" },
               { l: "O Doutor", h: "/pt/characters/doctor" },
               { l: "Jester", h: "/pt/characters/jester" },
-              { l: "Todas as teorias (EN)", h: "/theories" },
+              { l: "Todas as teorias", h: "/pt/theories" },
               { l: "Todos os finais", h: "/pt/endings" },
             ].map((lnk) => (
               <Link

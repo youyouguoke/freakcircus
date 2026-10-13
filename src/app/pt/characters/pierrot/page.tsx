@@ -150,7 +150,7 @@ const relatedFiles = [
   { label: "Personagem Harlequin", href: "/pt/characters/harlequin" },
   { label: "Columbina (Falecida)", href: "/pt/characters/columbina" },
   { label: "Todos os finais", href: "/pt/endings" },
-  { label: "Teorias (EN)", href: "/theories" },
+  { label: "Teorias", href: "/pt/theories" },
   { label: "Walkthrough rota Pierrot", href: "/pt/walkthroughs/pierrot-main-route" },
 ];
 

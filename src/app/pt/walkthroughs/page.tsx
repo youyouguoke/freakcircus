@@ -382,8 +382,8 @@ export default function PtWalkthroughsPage() {
             {[
               { label: "Personagens", href: "/pt/characters" },
               { label: "Finais", href: "/pt/endings" },
-              { label: "Teorias (EN)", href: "/theories" },
-              { label: "Arquivo de lore (EN)", href: "/lore" },
+              { label: "Teorias", href: "/pt/theories" },
+              { label: "Arquivo de lore", href: "/pt/lore" },
             ].map((link) => (
               <Link
                 key={link.label}
