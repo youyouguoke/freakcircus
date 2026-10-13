@@ -55,6 +55,25 @@ const warnings = [
   "Текущая версия — v0.2 (Prototype): День 1 и День 2. День 3 ещё не вышел — не доверяйте сайтам, обещающим «полный Day 3».",
 ];
 
+const faqs = [
+  {
+    q: "Это официальный источник скачивания?",
+    a: `Нет. Эта страница только ссылается на официальную страницу itch.io (${ITCH_IO_URL}). Мы не хостим, не зеркалируем и не распространяем игру.`,
+  },
+  {
+    q: "Скачивание платное?",
+    a: "Нет. Официальная публичная сборка бесплатна через itch.io. Если появится опция «назови свою цену», можно ввести $0.",
+  },
+  {
+    q: "Как убедиться, что скачал настоящую игру?",
+    a: "Скачивайте только с официальной страницы itch.io, проверяйте имя разработчицы и избегайте APK со сторонних сайтов, зеркал, перезалитых сборок и сайтов, обещающих «полный День 3».",
+  },
+  {
+    q: "Что есть в текущей сборке?",
+    a: "Текущая версия — v0.2 (Prototype): доступны День 1 и День 2. Подтверждена 1 концовка; ещё 4 заявлены и пока не реализованы.",
+  },
+];
+
 export default function RuDownload() {
   return (
     <main className="min-h-screen bg-void-black text-paper">
@@ -121,6 +140,97 @@ export default function RuDownload() {
               ⚠ {w}
             </p>
           ))}
+        </div>
+
+        <p className="font-label text-circus-red mb-8">ЧАСТЫЕ ВОПРОСЫ</p>
+        <div className="max-w-3xl space-y-4 mb-12">
+          {faqs.map((faq) => (
+            <details key={faq.q} className="group border border-dark-border open:border-circus-red/50">
+              <summary className="cursor-pointer list-none p-5 font-archive text-base flex items-center justify-between gap-4">
+                {faq.q}
+                <span className="text-circus-red text-xs font-label tracking-widest group-open:rotate-45 transition-transform">
+                  +
+                </span>
+              </summary>
+              <p className="px-5 pb-5 text-faint-paper text-sm leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+
+        <p className="font-label text-circus-red mb-8">ПЕРЕД ИГРОЙ</p>
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">С чего начать</h2>
+        <div className="grid md:grid-cols-3 gap-4 mb-12">
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--pierrot)" }}>
+            <h3 className="font-archive text-lg mb-3">Рекомендуемый первый рут</h3>
+            <p className="text-faint-paper text-sm leading-relaxed mb-4">
+              Начните с рута Пьеро — он знакомит с основными механиками и имеет больше всего гайдов от сообщества.
+            </p>
+            <Link href="/ru/characters/pierrot" className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80">
+              ГАЙД НА ПЬЕРО →
+            </Link>
+          </div>
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--harlequin)" }}>
+            <h3 className="font-archive text-lg mb-3">Советы по сохранениям</h3>
+            <p className="text-faint-paper text-sm leading-relaxed mb-4">
+              Сохраняйтесь перед каждым важным выбором. Некоторые диалоговые опции появляются один раз и влияют на несколько концовок.
+            </p>
+            <Link href="/ru/walkthroughs" className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80">
+              ГАЙДЫ ПО ПРОХОЖДЕНИЮ →
+            </Link>
+          </div>
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--blood-red)" }}>
+            <h3 className="font-archive text-lg mb-3">Предупреждение о контенте</h3>
+            <p className="text-faint-paper text-sm leading-relaxed">
+              The Freak Circus содержит психологический хоррор, тревожные образы и контент для взрослых. 18+.
+            </p>
+          </div>
+        </div>
+
+        <p className="font-label text-circus-red mb-8">СЛЕДУЮЩИЕ ШАГИ</p>
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">Исследуйте архив</h2>
+        <div className="grid md:grid-cols-3 gap-4 mb-12">
+          <Link href="/ru/characters" className="group block">
+            <div className="border border-dark-border p-6 h-full transition-colors group-hover:border-circus-red/50">
+              <div className="text-3xl mb-3">📋</div>
+              <h3 className="font-archive text-lg mb-2 group-hover:text-circus-red transition-colors">Гайды по персонажам</h3>
+              <p className="text-faint-paper text-sm leading-relaxed">
+                Прохождения рутов, анализ личностей, скрытые триггеры и концовки для каждого персонажа.
+              </p>
+            </div>
+          </Link>
+          <Link href="/ru/endings" className="group block">
+            <div className="border border-dark-border p-6 h-full transition-colors group-hover:border-circus-red/50">
+              <div className="text-3xl mb-3">🎭</div>
+              <h3 className="font-archive text-lg mb-2 group-hover:text-circus-red transition-colors">Завершите историю</h3>
+              <p className="text-faint-paper text-sm leading-relaxed">
+                Все концовки, секретные руты и скрытый контент с условиями открытия.
+              </p>
+            </div>
+          </Link>
+          <Link href="/ru/theories" className="group block">
+            <div className="border border-dark-border p-6 h-full transition-colors group-hover:border-circus-red/50">
+              <div className="text-3xl mb-3">🧩</div>
+              <h3 className="font-archive text-lg mb-2 group-hover:text-circus-red transition-colors">Теории сообщества</h3>
+              <p className="text-faint-paper text-sm leading-relaxed">
+                Расследования фанатов, доски с теориями и глубочайший анализ лора от сообщества.
+              </p>
+            </div>
+          </Link>
+        </div>
+
+        <div className="border border-dark-border p-8 text-center mb-12">
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">Скачайте официальную версию</h2>
+          <p className="text-faint-paper text-sm max-w-xl mx-auto mb-6 leading-relaxed">
+            Скачивайте последнюю версию безопасно с официальной страницы itch.io. Бесплатно, аккаунт не нужен.
+          </p>
+          <a
+            href={ITCH_IO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-archive btn-archive--filled"
+          >
+            ПЕРЕЙТИ НА ОФИЦИАЛЬНЫЙ ITCH.IO →
+          </a>
         </div>
 
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">

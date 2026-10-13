@@ -2,6 +2,8 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import ContinueExploring from "@/components/ContinueExploring";
+import QuickPeek from "@/components/QuickPeek";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import { ITCH_IO_URL } from "@/lib/site-facts";
 

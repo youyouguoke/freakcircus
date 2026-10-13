@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -137,6 +138,7 @@ export default function ZhPierrotRouteGuidePage() {
           </div>
         </div>
       </article>
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

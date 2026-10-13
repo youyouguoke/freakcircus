@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
 import { ENDINGS_CONFIRMED, ENDINGS_PLANNED } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -591,6 +592,7 @@ export default function RuDoctorPage() {
         </section>
       </article>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

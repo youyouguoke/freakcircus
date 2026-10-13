@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -152,6 +153,7 @@ export default function PtPierrotMainRoutePage() {
           </div>
         </div>
       </article>
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

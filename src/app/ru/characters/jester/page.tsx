@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
 import { ENDINGS_CONFIRMED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -813,6 +814,7 @@ export default function RuJesterPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="ru" />
       <Footer />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jesterJsonLd) }} />
     </main>

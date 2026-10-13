@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
 import { PLAYTIME_LABEL, DAY2_RELEASE_DATE } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -317,6 +318,7 @@ export default function RuDay2Page() {
         </div>
       </section>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

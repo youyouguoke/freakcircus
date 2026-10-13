@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
 import { PLAYTIME_LABEL, CURRENT_VERSION } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -777,6 +778,7 @@ export default function ZhPierrotPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

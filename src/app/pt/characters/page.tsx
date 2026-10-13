@@ -3,6 +3,13 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
+import {
+  CHARACTERS_COUNT,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  MAIN_CHARACTERS,
+} from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -56,6 +63,189 @@ const characters = [
     status: "✓ Confirmado",
     desc: "O quinto personagem principal. Sua rota exclusiva é uma das menos documentadas pela comunidade — boa parte do que circula é especulação.",
     enHref: "/pt/characters/ticket-taker",
+  },
+];
+
+const relationships = [
+  {
+    pair: "Pierrot ↔ Harlequin",
+    tag: "✓ Confirmado",
+    desc: "A rivalidade central do jogo. A lenda de Columbina revelada no Dia 2 explica por que são rivais — Harlequin matou Columbina, e esse é o conflito que move a história.",
+  },
+  {
+    pair: "Pierrot ↔ Columbina",
+    tag: "✓ Confirmado",
+    desc: "A morte de Columbina afeta Pierrot profundamente. A natureza do relacionamento dos dois antes da morte dela ainda não está totalmente verificada.",
+  },
+  {
+    pair: "Harlequin ↔ Columbina",
+    tag: "✓ Confirmado",
+    desc: "Harlequin matou Columbina. É o ponto de enredo confirmado mais significativo do jogo.",
+  },
+  {
+    pair: "O Doutor ↔ Ticket Taker",
+    tag: "△ Não verificado",
+    desc: "Ambos aparecem nas rotas de tenda do Dia 2. Se existe uma conexão mais profunda entre eles é especulação da comunidade, sem verificação.",
+  },
+  {
+    pair: "Jester ↔ Todos os personagens",
+    tag: "△ Não verificado",
+    desc: "Jester aparece nas rotas de tenda do Dia 2 junto com outros personagens. Seus relacionamentos específicos ainda são pouco documentados.",
+  },
+];
+
+const communityInterest = [
+  { char: "Pierrot", interest: "O mais discutido — central na lenda de Columbina e na rivalidade Pierrot–Harlequin." },
+  { char: "Harlequin", interest: "Segundo mais discutido — lar do final ruim confirmado «Missing»." },
+  { char: "Columbina", interest: "Alto interesse apesar de falecida — sua lenda conduz a história." },
+  { char: "O Doutor", interest: "Interesse moderado — as cenas de horror do Dia 2 geram discussão." },
+  { char: "Jester", interest: "Interesse crescente — papel de narrador no Dia 2, menos documentado que os demais." },
+  { char: "Ticket Taker", interest: "Interesse moderado — primeiro personagem encontrado; o significado do bilhete rosa é debatido." },
+];
+
+const routes = [
+  {
+    name: "Pierrot",
+    status: "Rota confirmada",
+    desc: "O palhaço melancólico. Apresentado no Dia 1, sua história se aprofunda no Dia 2 pelas rotas de tenda e pela lenda de Columbina.",
+    href: "/pt/characters/pierrot",
+  },
+  {
+    name: "Harlequin",
+    status: "Rota confirmada",
+    desc: "O rival sedutor. Tem o final ruim confirmado «Missing» e ramificações de diálogo agressivas e cômicas.",
+    href: "/pt/characters/harlequin",
+  },
+  {
+    name: "O Doutor",
+    status: "Personagem do Dia 2",
+    desc: "O médico do circo, apresentado no Dia 2. Aparece nas cenas de terror da tenda junto com Ticket Taker.",
+    href: "/pt/characters/doctor",
+  },
+  {
+    name: "Jester",
+    status: "Personagem do Dia 2",
+    desc: "Personagem narrador apresentado no Dia 2. Faz parte do conteúdo das rotas de tenda.",
+    href: "/pt/characters/jester",
+  },
+];
+
+const endingsByChar = [
+  {
+    name: "Pierrot",
+    tag: "◐ Reportado",
+    desc: `O desenvolvedor planejou ${ENDINGS_PLANNED} finais, mas nenhum está implementado na versão atual. As condições específicas são desconhecidas.`,
+  },
+  {
+    name: "Harlequin",
+    tag: "✓ Confirmado",
+    desc: "O final ruim «Missing» é confirmado. Também pode estar associado a um final aberto.",
+  },
+  {
+    name: "O Doutor",
+    tag: "△ Não verificado",
+    desc: "Pode estar associado a um final aberto. Não verificado.",
+  },
+  {
+    name: "Jester",
+    tag: "△ Não verificado",
+    desc: "Nenhum final confirmado. O Dia 3 pode adicionar conteúdo específico de Jester.",
+  },
+];
+
+const theories = [
+  {
+    char: "Pierrot",
+    theory: "Alguns jogadores relatam mudanças de diálogo após múltiplas jogadas, sugerindo «consciência de replay» — mas nenhuma mecânica escondida foi verificada.",
+  },
+  {
+    char: "Harlequin",
+    theory: "Membros da comunidade descrevem um sistema de escolhas «agressivo vs. cômico». Se isso leva a finais diferentes, não está verificado.",
+  },
+  {
+    char: "O Doutor",
+    theory: "Há quem especule que O Doutor tem consciência meta do jogo. Baseia-se no papel de observador dele no Dia 2, mas nenhum diálogo específico foi verificado.",
+  },
+  {
+    char: "Columbina",
+    theory: "Sua morte é confirmada. Se sua história tem camadas extras (por exemplo, ela observando de além) é especulação não verificada.",
+  },
+];
+
+const searchedQuestions = [
+  {
+    q: "Quantos personagens tem The Freak Circus?",
+    a: `${CHARACTERS_COUNT} personagens principais: ${MAIN_CHARACTERS.join(", ")}. Columbina é uma personagem falecida mencionada na lore.`,
+  },
+  {
+    q: "Pierrot é malvado?",
+    a: "Pierrot é descrito como um personagem yandere — obsessivo e possessivo. Se ele é «malvado» depende da interpretação. Seu comportamento é impulsionado pela lenda de Columbina.",
+  },
+  {
+    q: "Harlequin é homem ou mulher?",
+    a: "Harlequin é homem. Confirmado pela VNDB.",
+  },
+  {
+    q: "O que aconteceu com Columbina?",
+    a: "Columbina foi morta por Harlequin. Confirmado por múltiplas fontes e é o evento central que impulsiona a rivalidade Pierrot–Harlequin.",
+  },
+  {
+    q: "O Doutor tem rota?",
+    a: "O Doutor aparece nas rotas de tenda do Dia 2. Se ele tem uma rota jogável dedicada com finais específicos não está verificado.",
+  },
+  {
+    q: "Vai ter mais personagens no Dia 3?",
+    a: "O Dia 3 está planejado, mas não lançado. Se vai adicionar novos personagens é desconhecido.",
+  },
+];
+
+const faqs = [
+  {
+    q: "Quem são os personagens principais?",
+    a: "Pierrot e Harlequin são os dois personagens principais apresentados no Dia 1. O Doutor, Jester e Ticket Taker foram adicionados na atualização do Dia 2. Columbina é uma personagem falecida (não jogável).",
+  },
+  {
+    q: "Columbina é jogável?",
+    a: "Não. Columbina é uma personagem falecida, morta por Harlequin. Sua história é contada através da lenda de Columbina no Dia 2.",
+  },
+  {
+    q: "Quantos finais cada personagem tem?",
+    a: `Apenas «Missing» (associado a Harlequin) foi confirmado por nome. O jogo tem ${ENDINGS_CONFIRMED} final confirmado na versão atual, e o desenvolvedor listou ${ENDINGS_PLANNED} finais planejados que ainda não estão implementados. Qual personagem está associado a cada final planejado não está verificado.`,
+  },
+  {
+    q: "Com qual personagem devo começar?",
+    a: "Pierrot e Harlequin estão disponíveis desde o Dia 1. A comunidade não tem consenso sobre por qual começar — ambas as rotas foram desenhadas como pontos de entrada.",
+  },
+  {
+    q: "O Dia 3 vai adicionar novos personagens?",
+    a: "O Dia 3 está planejado, mas não lançado. Se vai adicionar novos personagens ou expandir os existentes é desconhecido.",
+  },
+];
+
+const recommendations = [
+  {
+    from: "Pierrot",
+    text: "Se você gosta de Pierrot, leia:",
+    links: [
+      { name: "Guia de Harlequin", href: "/pt/characters/harlequin" },
+      { name: "Guia de O Doutor", href: "/pt/characters/doctor" },
+    ],
+  },
+  {
+    from: "Harlequin",
+    text: "Se você gosta de Harlequin, leia:",
+    links: [
+      { name: "Guia de Pierrot", href: "/pt/characters/pierrot" },
+      { name: "Guia de O Doutor", href: "/pt/characters/doctor" },
+    ],
+  },
+  {
+    from: "O Doutor",
+    text: "Se você gosta de O Doutor, leia:",
+    links: [
+      { name: "Guia de Pierrot", href: "/pt/characters/pierrot" },
+      { name: "Guia de Harlequin", href: "/pt/characters/harlequin" },
+    ],
   },
 ];
 
@@ -136,6 +326,7 @@ export default function PtCharacters() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

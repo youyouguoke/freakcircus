@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import { ENDINGS_CONFIRMED, ENDINGS_PLANNED } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -140,6 +141,7 @@ export default function PtPierrotRouteGuidePage() {
           </div>
         </div>
       </article>
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

@@ -12,6 +12,7 @@ import {
   RELEASED_DAYS_LABEL,
   PLAYTIME_LABEL,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -397,6 +398,9 @@ export default function ZhWalkthroughsPage() {
           </div>
         </div>
       </section>
+
+      {/* Continue Exploring */}
+      <ContinueExploring lang="zh" />
 
       {/* Footer note bar */}
       <section className="py-8 px-4 md:px-16 border-t border-outline/10">

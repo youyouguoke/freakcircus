@@ -13,6 +13,7 @@ import {
   PLAYTIME_VALUE,
   RELEASED_DAYS,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -367,6 +368,7 @@ export default function RuPlayOnline() {
 
       <QuickPeek theme="surface" />
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
 import { ENDINGS_CONFIRMED, ENDINGS_PLANNED } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -129,6 +130,7 @@ export default function ZhPierrotEndingsPage() {
           </div>
         </div>
       </article>
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

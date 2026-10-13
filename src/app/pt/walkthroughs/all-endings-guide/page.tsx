@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
+import ContinueExploring from "@/components/ContinueExploring";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
 
@@ -233,6 +234,21 @@ export default function PtAllEndingsGuidePage() {
           </div>
         </div>
       </section>
+
+      <ContinueExploring
+        title="Continue explorando"
+        items={[
+          { label: "Personagens", href: "/pt/characters", icon: "🎭", description: "Conheça todos os artistas do circo" },
+          { label: "Walkthroughs", href: "/pt/walkthroughs", icon: "🎮", description: "Guias dia a dia para cada rota" },
+          { label: "Finais", href: "/pt/endings", icon: "🎪", description: "Todos os finais explicados com condições de desbloqueio" },
+          { label: "Arquivo de lore", href: "/pt/lore", icon: "📖", description: "Linha do tempo, símbolos e significados ocultos" },
+          { label: "Teorias", href: "/pt/theories", icon: "🧩", description: "Investigações da comunidade e teorias de fãs" },
+          { label: "Baixar", href: "/pt/download", icon: "⬇️", description: "Obtenha a demo oficial no itch.io" },
+          { label: "Contribuir", href: "/pt/contribute", icon: "✏️", description: "Envie teorias, correções e descobertas" },
+          { label: "Recursos", href: "/pt/resources", icon: "🔗", description: "Gráficos incorporáveis, posts sociais e assets de link" },
+          { label: "Status do Dia 3", href: "/pt/day-3-release-date", icon: "📅", description: "Status oficial, roteiro e cronograma do Dia 3" },
+        ]}
+      />
 
       <Footer />
     </main>

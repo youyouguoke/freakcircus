@@ -4,6 +4,7 @@ import { CURRENT_VERSION, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -267,6 +268,7 @@ export default function PtContributePage() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

@@ -3,7 +3,14 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  ITCH_IO_URL,
+  RELEASED_DAYS_LABEL,
+} from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -37,6 +44,26 @@ const platforms = [
   {
     name: "Android（APK）",
     note: "itch.io 提供官方 APK。安装方法：仅为这一个文件临时开启“允许安装未知来源应用”，安装完成后立刻关闭。不要使用任何第三方 APK。",
+    href: "/zh/android-installation",
+  },
+];
+
+const faqs = [
+  {
+    question: "这是官方下载渠道吗？",
+    answer: `不是。本站只链接到 itch.io 官方页面（${ITCH_IO_URL}）。我们不托管、镜像或重新分发游戏。`,
+  },
+  {
+    question: "下载收费吗？",
+    answer: "不收。itch.io 上的官方公开版本免费。如果出现“自定价格（name your price）”选项，输入 $0 即可。",
+  },
+  {
+    question: "如何确认下载的是正版？",
+    answer: "只从 itch.io 官方页面下载，核对创作者名称，避免第三方 APK、镜像站、转存版本，以及任何声称提供泄露 Day 3 内容的网站。",
+  },
+  {
+    question: "当前版本包含什么内容？",
+    answer: `当前版本为 ${CURRENT_VERSION}，已开放 ${RELEASED_DAYS_LABEL}。目前有 ${ENDINGS_CONFIRMED} 个已确认结局，${ENDINGS_PLANNED} 个计划结局尚未实装。`,
   },
 ];
 
@@ -91,14 +118,21 @@ export default function ZhDownload() {
             <div key={p.name} className="border border-dark-border p-6">
               <h2 className="font-archive text-xl mb-3">{p.name}</h2>
               <p className="text-faint-paper text-sm leading-relaxed mb-4">{p.note}</p>
-              <a
-                href={ITCH_IO_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80"
-              >
-                在 ITCH.IO 下载 ↗
-              </a>
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href={ITCH_IO_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80"
+                >
+                  在 ITCH.IO 下载 ↗
+                </a>
+                {"href" in p && p.href && (
+                  <Link href={p.href} className="font-label text-[0.6rem] tracking-widest text-faint-paper hover:text-paper">
+                    安装教程 →
+                  </Link>
+                )}
+              </div>
             </div>
           ))}
         </div>
@@ -122,6 +156,84 @@ export default function ZhDownload() {
           ))}
         </div>
 
+        <p className="font-label text-circus-red mb-8">常见问题</p>
+        <div className="max-w-3xl space-y-3 mb-12">
+          {faqs.map((faq, i) => (
+            <details key={i} className="group border border-dark-border p-5">
+              <summary className="flex justify-between items-center cursor-pointer font-medium text-paper hover:text-circus-red transition-colors list-none">
+                <span className="pr-4">{faq.question}</span>
+                <span className="font-label text-[0.55rem] text-faint-paper group-open:hidden shrink-0">[+]</span>
+                <span className="font-label text-[0.55rem] text-circus-red hidden group-open:inline shrink-0">[−]</span>
+              </summary>
+              <div className="mt-4 text-faint-paper text-sm leading-relaxed border-t border-dark-border pt-4">
+                {faq.answer}
+              </div>
+            </details>
+          ))}
+        </div>
+
+        <p className="font-label text-circus-red mb-8">开始游戏前</p>
+        <div className="grid md:grid-cols-3 gap-4 mb-12">
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--pierrot)" }}>
+            <h2 className="font-archive text-xl mb-3">推荐首通路线</h2>
+            <p className="text-faint-paper text-sm leading-relaxed mb-4">从 Pierrot 路线开始——它会介绍核心机制，且社区文档最完整。</p>
+            <Link href="/zh/characters/pierrot" className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80">
+              PIERROT 攻略 →
+            </Link>
+          </div>
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--harlequin)" }}>
+            <h2 className="font-archive text-xl mb-3">存档提示</h2>
+            <p className="text-faint-paper text-sm leading-relaxed mb-4">在每次重大选择前存档。部分对话选项只出现一次，并会影响多个结局。</p>
+            <Link href="/zh/walkthroughs" className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80">
+              流程攻略 →
+            </Link>
+          </div>
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--blood-red)" }}>
+            <h2 className="font-archive text-xl mb-3">内容警告</h2>
+            <p className="text-faint-paper text-sm leading-relaxed">怪胎马戏团包含心理恐怖主题、令人不安的画面和成人内容。评级 18+。</p>
+          </div>
+        </div>
+
+        <p className="font-label text-circus-red mb-8">下一步</p>
+        <div className="grid md:grid-cols-3 gap-4 mb-12">
+          <Link href="/zh/characters" className="group block">
+            <div className="border border-dark-border p-6 h-full text-center transition-all duration-300 group-hover:border-circus-red/40">
+              <div className="text-3xl mb-3">📋</div>
+              <h2 className="font-archive text-xl mb-3 group-hover:text-circus-red transition-colors">角色攻略</h2>
+              <p className="text-faint-paper text-sm leading-relaxed">每个角色的路线攻略、性格分析、隐藏触发条件和结局。</p>
+            </div>
+          </Link>
+          <Link href="/zh/endings" className="group block">
+            <div className="border border-dark-border p-6 h-full text-center transition-all duration-300 group-hover:border-circus-red/40">
+              <div className="text-3xl mb-3">🎭</div>
+              <h2 className="font-archive text-xl mb-3 group-hover:text-circus-red transition-colors">完整结局</h2>
+              <p className="text-faint-paper text-sm leading-relaxed">全部结局、秘密路线和隐藏内容，附解锁条件说明。</p>
+            </div>
+          </Link>
+          <Link href="/zh/theories" className="group block">
+            <div className="border border-dark-border p-6 h-full text-center transition-all duration-300 group-hover:border-circus-red/40">
+              <div className="text-3xl mb-3">🧩</div>
+              <h2 className="font-archive text-xl mb-3 group-hover:text-circus-red transition-colors">社区理论</h2>
+              <p className="text-faint-paper text-sm leading-relaxed">玩家调查、推理板，以及社区最深度的剧情分析。</p>
+            </div>
+          </Link>
+        </div>
+
+        <div className="max-w-3xl mx-auto text-center border border-dark-border p-8 mb-12">
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">获取官方版本</h2>
+          <p className="text-faint-paper text-sm leading-relaxed mb-6">
+            从 itch.io 官方页面安全下载最新版本。免费，无需账号。
+          </p>
+          <a
+            href={ITCH_IO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-archive btn-archive--filled"
+          >
+            前往 ITCH.IO 官方页面 →
+          </a>
+        </div>
+
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
             {ZH_FOOTER_NOTE} 复核于 2026 年 9 月 30 日。
@@ -137,6 +249,7 @@ export default function ZhDownload() {
         </div>
       </section>
 
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

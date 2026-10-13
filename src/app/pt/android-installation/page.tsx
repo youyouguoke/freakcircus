@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import { CURRENT_VERSION, ITCH_IO_URL, LAST_VERIFIED_LABEL, PLATFORMS } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -268,6 +269,7 @@ export default function PtAndroidInstallationPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

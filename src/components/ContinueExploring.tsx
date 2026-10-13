@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localizedPath } from "@/i18n/routes";
 
 interface ExploreItem {
   label: string;
@@ -64,23 +65,96 @@ const defaultItems: ExploreItem[] = [
   },
 ];
 
+/* 本地化字典：label/description 按语言翻译，href 走 localizedPath 映射 */
+const I18N: Record<string, { title: string; items: { label: string; description: string }[] }> = {
+  zh: {
+    title: "继续探索",
+    items: [
+      { label: "角色", description: "认识马戏团里的每一位表演者" },
+      { label: "攻略", description: "每条路线的逐日攻略" },
+      { label: "结局", description: "所有结局及解锁条件解析" },
+      { label: "世界观档案", description: "时间线、符号与隐藏含义" },
+      { label: "推测", description: "社区调查与粉丝理论" },
+      { label: "下载", description: "从 itch.io 获取官方 demo" },
+      { label: "投稿", description: "提交推测、纠错与新发现" },
+      { label: "资源", description: "可嵌入图表、社媒文案与链接素材" },
+      { label: "Day 3 动态", description: "Day 3 的官方状态、路线图与时间表" },
+    ],
+  },
+  es: {
+    title: "Sigue explorando",
+    items: [
+      { label: "Personajes", description: "Conoce a cada artista del circo" },
+      { label: "Guías", description: "Guías día por día para cada ruta" },
+      { label: "Finales", description: "Todos los finales explicados con condiciones" },
+      { label: "Archivo de lore", description: "Cronología, símbolos y significados ocultos" },
+      { label: "Teorías", description: "Investigaciones y teorías de la comunidad" },
+      { label: "Descargar", description: "Consigue la demo oficial en itch.io" },
+      { label: "Contribuir", description: "Envía teorías, correcciones y descubrimientos" },
+      { label: "Recursos", description: "Gráficos embebibles, posts y enlaces" },
+      { label: "Estado del Día 3", description: "Estado oficial, hoja de ruta y cronograma" },
+    ],
+  },
+  ru: {
+    title: "Продолжить исследование",
+    items: [
+      { label: "Персонажи", description: "Познакомьтесь с каждым артистом цирка" },
+      { label: "Гайды", description: "Прохождения по дням для каждого рута" },
+      { label: "Концовки", description: "Все концовки с условиями получения" },
+      { label: "Архив лора", description: "Хронология, символы и скрытые смыслы" },
+      { label: "Теории", description: "Расследования и теории сообщества" },
+      { label: "Скачать", description: "Официальная демо-версия на itch.io" },
+      { label: "Помочь проекту", description: "Пришлите теории, исправления и находки" },
+      { label: "Ресурсы", description: "Встраиваемые графики, посты и ссылки" },
+      { label: "Статус Дня 3", description: "Официальный статус, роадмап и сроки" },
+    ],
+  },
+  pt: {
+    title: "Continue explorando",
+    items: [
+      { label: "Personagens", description: "Conheça cada artista do circo" },
+      { label: "Guias", description: "Guias dia a dia para cada rota" },
+      { label: "Finais", description: "Todos os finais explicados com condições" },
+      { label: "Arquivo de lore", description: "Cronologia, símbolos e significados ocultos" },
+      { label: "Teorias", description: "Investigações e teorias da comunidade" },
+      { label: "Baixar", description: "Obtenha a demo oficial no itch.io" },
+      { label: "Contribuir", description: "Envie teorias, correções e descobertas" },
+      { label: "Recursos", description: "Gráficos incorporáveis, posts e links" },
+      { label: "Status do Dia 3", description: "Status oficial, roteiro e cronograma do Dia 3" },
+    ],
+  },
+};
+
 interface ContinueExploringProps {
   title?: string;
   items?: ExploreItem[];
+  lang?: string;
 }
 
 export default function ContinueExploring({
-  title = "Continue Exploring",
-  items = defaultItems,
+  title,
+  items,
+  lang = "en",
 }: ContinueExploringProps) {
+  const dict = I18N[lang];
+  const resolvedTitle = title ?? dict?.title ?? "Continue Exploring";
+  const resolvedItems: ExploreItem[] =
+    items ??
+    defaultItems.map((item, i) => ({
+      ...item,
+      href: localizedPath(item.href, lang),
+      label: dict?.items[i]?.label ?? item.label,
+      description: dict?.items[i]?.description ?? item.description,
+    }));
+
   return (
     <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
       <div className="max-w-5xl mx-auto">
         <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-6">
-          {title}
+          {resolvedTitle}
         </h2>
         <div className="grid md:grid-cols-3 gap-4">
-          {items.map((item) => (
+          {resolvedItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}

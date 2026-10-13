@@ -162,9 +162,9 @@ export default function PtEndingsPage() {
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">
             Guia de finais
           </h1>
-          <p className="font-label text-faint-paper text-sm tracking-widest mb-6 uppercase">
+          <h2 className="font-label text-faint-paper text-sm tracking-widest mb-6 uppercase">
             The Freak Circus Endings — What We Know So Far
-          </p>
+          </h2>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
             The Freak Circus, de Neko Bueno, tem atualmente {ENDINGS_CONFIRMED} final confirmado:
             «Missing» (final ruim). A desenvolvedora planejou {ENDINGS_PLANNED} finais adicionais
@@ -444,6 +444,53 @@ export default function PtEndingsPage() {
               <div className="text-paper text-sm font-medium">{guide.name}</div>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* Archive index */}
+      <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
+        <div className="mb-8">
+          <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-3 flex items-center gap-3">
+            <span className="inline-block w-6 h-px bg-circus-red" />
+            ÍNDICE COMPLETO
+          </div>
+          <h2 className="font-archive text-2xl md:text-3xl text-paper">Índice do arquivo</h2>
+        </div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div>
+            <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">PERSONAGENS</h3>
+            <ul className="space-y-2">
+              <li><Link href="/pt/characters/pierrot" className="text-faint-paper text-sm hover:text-paper transition-colors">Pierrot</Link></li>
+              <li><Link href="/pt/characters/harlequin" className="text-faint-paper text-sm hover:text-paper transition-colors">Harlequin</Link></li>
+              <li><Link href="/pt/characters/doctor" className="text-faint-paper text-sm hover:text-paper transition-colors">O Doutor</Link></li>
+              <li><Link href="/pt/characters/jester" className="text-faint-paper text-sm hover:text-paper transition-colors">Jester</Link></li>
+              <li><Link href="/pt/characters/ticket-taker" className="text-faint-paper text-sm hover:text-paper transition-colors">Ticket Taker</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">FINAIS</h3>
+            <ul className="space-y-2">
+              <li><Link href="/pt/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">«Missing» (confirmado)</Link></li>
+              <li><Link href="/pt/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">Visão geral de todos os finais</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">LORE</h3>
+            <ul className="space-y-2">
+              <li><Link href="/lore/founding-myth" className="text-faint-paper text-sm hover:text-paper transition-colors">Mito da fundação (EN)</Link></li>
+              <li><Link href="/pt/lore/mirror-hall" className="text-faint-paper text-sm hover:text-paper transition-colors">Salão de Espelhos</Link></li>
+              <li><Link href="/lore/mask-ceremony" className="text-faint-paper text-sm hover:text-paper transition-colors">Cerimônia da máscara (EN)</Link></li>
+              <li><Link href="/lore/first-circus-fire" className="text-faint-paper text-sm hover:text-paper transition-colors">Primeiro incêndio do circo (EN)</Link></li>
+              <li><Link href="/lore/silent-exit" className="text-faint-paper text-sm hover:text-paper transition-colors">Saída silenciosa (EN)</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">TEORIAS</h3>
+            <ul className="space-y-2">
+              <li><Link href="/pt/theories/pierrot-remembers-routes" className="text-faint-paper text-sm hover:text-paper transition-colors">O Pierrot lembra</Link></li>
+              <li><Link href="/pt/theories" className="text-faint-paper text-sm hover:text-paper transition-colors">Todas as teorias</Link></li>
+            </ul>
+          </div>
         </div>
       </section>
 

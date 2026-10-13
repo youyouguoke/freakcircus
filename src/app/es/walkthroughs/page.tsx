@@ -12,6 +12,7 @@ import {
   ENDINGS_BAD,
   ENDINGS_PLANNED,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -414,6 +415,7 @@ export default function EsWalkthroughsPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

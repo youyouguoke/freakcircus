@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
 import { CURRENT_VERSION } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -255,6 +256,7 @@ export default function RuSaveResumeGuide() {
         </div>
       </article>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

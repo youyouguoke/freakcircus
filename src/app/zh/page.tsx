@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ZH_LEGEND, ZH_FOOTER_NOTE } from "@/i18n/zh";
 import { CURRENT_VERSION, ENDINGS_CONFIRMED, ENDINGS_PLANNED, ITCH_IO_URL, PLAYTIME_VALUE } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -233,6 +234,7 @@ export default function ZhLanding() {
         </div>
       </section>
 
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

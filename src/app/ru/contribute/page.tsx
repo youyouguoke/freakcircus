@@ -4,6 +4,7 @@ import { CURRENT_VERSION, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -267,6 +268,7 @@ export default function RuContributePage() {
         </div>
       </section>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

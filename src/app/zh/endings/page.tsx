@@ -441,6 +441,55 @@ export default function ZhEndings() {
         </div>
       </section>
 
+      {/* Archive index */}
+      <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
+        <div className="mb-10">
+          <div className="font-label text-circus-red text-[0.6rem] mb-3 flex items-center gap-3">
+            <span className="inline-block w-6 h-px bg-circus-red" />
+            完整索引
+          </div>
+          <h2 className="font-archive text-3xl md:text-4xl text-paper">
+            档案索引
+          </h2>
+        </div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div>
+            <h3 className="font-label text-[0.6rem] tracking-widest text-paper mb-4 pb-2 border-b border-dark-border">角色</h3>
+            <ul className="space-y-2">
+              <li><Link href="/zh/characters/pierrot" className="text-faint-paper text-sm hover:text-paper transition-colors">Pierrot</Link></li>
+              <li><Link href="/zh/characters/harlequin" className="text-faint-paper text-sm hover:text-paper transition-colors">Harlequin</Link></li>
+              <li><Link href="/zh/characters/doctor" className="text-faint-paper text-sm hover:text-paper transition-colors">The Doctor</Link></li>
+              <li><Link href="/zh/characters/jester" className="text-faint-paper text-sm hover:text-paper transition-colors">Jester</Link></li>
+              <li><Link href="/zh/characters/ticket-taker" className="text-faint-paper text-sm hover:text-paper transition-colors">Ticket Taker</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-label text-[0.6rem] tracking-widest text-paper mb-4 pb-2 border-b border-dark-border">结局</h3>
+            <ul className="space-y-2">
+              <li><Link href="/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">Missing（已确认）</Link></li>
+              <li><Link href="/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">全部结局一览</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-label text-[0.6rem] tracking-widest text-paper mb-4 pb-2 border-b border-dark-border">世界观</h3>
+            <ul className="space-y-2">
+              <li><Link href="/lore/founding-myth" className="text-faint-paper text-sm hover:text-paper transition-colors">创世神话</Link></li>
+              <li><Link href="/zh/lore/mirror-hall" className="text-faint-paper text-sm hover:text-paper transition-colors">镜厅</Link></li>
+              <li><Link href="/lore/mask-ceremony" className="text-faint-paper text-sm hover:text-paper transition-colors">面具仪式</Link></li>
+              <li><Link href="/lore/first-circus-fire" className="text-faint-paper text-sm hover:text-paper transition-colors">初代马戏团大火</Link></li>
+              <li><Link href="/lore/silent-exit" className="text-faint-paper text-sm hover:text-paper transition-colors">静默退场</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-label text-[0.6rem] tracking-widest text-paper mb-4 pb-2 border-b border-dark-border">推测</h3>
+            <ul className="space-y-2">
+              <li><Link href="/zh/theories/pierrot-remembers-routes" className="text-faint-paper text-sm hover:text-paper transition-colors">“Pierrot 记得”路线推测</Link></li>
+              <li><Link href="/zh/theories" className="text-faint-paper text-sm hover:text-paper transition-colors">全部推测</Link></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Continue exploring */}
       <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
         <h2 className="font-archive text-2xl md:text-3xl mb-6">继续探索</h2>

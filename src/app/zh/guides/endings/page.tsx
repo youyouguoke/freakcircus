@@ -8,6 +8,7 @@ import {
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -199,6 +200,7 @@ export default function ZhGuidesEndingsPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

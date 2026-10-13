@@ -3,7 +3,14 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  ITCH_IO_URL,
+  RELEASED_DAYS_LABEL,
+} from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -52,6 +59,27 @@ const warnings = [
   "No existen mirrors oficiales. Cualquier otro sitio que ofrezca «The Freak Circus APK» o instaladores puede contener versiones viejas, modificadas o malware.",
   "El juego tiene +18 años por contenido de terror psicológico.",
   "La versión actual es v0.2 (Prototype): incluye el Día 1 y el Día 2. El Día 3 todavía no está disponible — desconfía de cualquier sitio que prometa «Day 3 completo».",
+];
+
+const faqs = [
+  {
+    question: "¿Es esta la fuente oficial de descarga?",
+    answer: `No. Esta página enlaza a la página oficial de itch.io (${ITCH_IO_URL}). No alojamos, espejamos ni redistribuimos el juego.`,
+  },
+  {
+    question: "¿La descarga cuesta algo?",
+    answer:
+      "No. El build público oficial es gratuito a través de itch.io. Si aparece la opción de «nombre tu precio», puedes introducir $0.",
+  },
+  {
+    question: "¿Cómo verifico que descargué el juego real?",
+    answer:
+      "Descarga solo desde la página oficial de itch.io, verifica el nombre de la creadora y evita APKs, mirrors, builds republicados o sitios que prometan contenido filtrado del Día 3.",
+  },
+  {
+    question: "¿Qué contenido incluye el build actual?",
+    answer: `El build actual es ${CURRENT_VERSION} con ${RELEASED_DAYS_LABEL} disponibles. Tiene ${ENDINGS_CONFIRMED} final confirmado y ${ENDINGS_PLANNED} finales planificados que aún no están implementados.`,
+  },
 ];
 
 export default function EsDownload() {
@@ -124,6 +152,96 @@ export default function EsDownload() {
           ))}
         </div>
 
+        <p className="font-label text-circus-red mb-8">PREGUNTAS FRECUENTES</p>
+        <div className="max-w-3xl space-y-3 mb-12">
+          {faqs.map((faq, i) => (
+            <details key={i} className="group border border-dark-border p-5">
+              <summary className="flex justify-between items-center cursor-pointer font-medium text-paper hover:text-circus-red transition-colors list-none">
+                <span className="pr-4">{faq.question}</span>
+                <span className="font-label text-[0.55rem] text-faint-paper group-open:hidden shrink-0">[+]</span>
+                <span className="font-label text-[0.55rem] text-circus-red hidden group-open:inline shrink-0">[−]</span>
+              </summary>
+              <div className="mt-4 text-faint-paper text-sm leading-relaxed border-t border-dark-border pt-4">
+                {faq.answer}
+              </div>
+            </details>
+          ))}
+        </div>
+
+        <p className="font-label text-circus-red mb-8">ANTES DE JUGAR</p>
+        <div className="grid md:grid-cols-3 gap-4 max-w-5xl mb-12">
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--pierrot)" }}>
+            <h2 className="font-archive text-lg mb-3">Ruta recomendada la primera vez</h2>
+            <p className="text-faint-paper text-sm mb-4 leading-relaxed">
+              Empieza con la ruta de Pierrot: introduce las mecánicas básicas y es la que más documentación tiene en la comunidad.
+            </p>
+            <Link href="/es/characters/pierrot" className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80">
+              GUÍA DE PIERROT →
+            </Link>
+          </div>
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--harlequin)" }}>
+            <h2 className="font-archive text-lg mb-3">Consejos de guardado</h2>
+            <p className="text-faint-paper text-sm mb-4 leading-relaxed">
+              Guarda antes de cada elección importante. Algunas opciones de diálogo solo aparecen una vez y afectan a múltiples finales.
+            </p>
+            <Link href="/es/walkthroughs" className="font-label text-[0.6rem] tracking-widest text-circus-red hover:opacity-80">
+              GUÍA PASO A PASO →
+            </Link>
+          </div>
+          <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--blood-red)" }}>
+            <h2 className="font-archive text-lg mb-3">Advertencia de contenido</h2>
+            <p className="text-faint-paper text-sm leading-relaxed">
+              The Freak Circus contiene temas de terror psicológico, imágenes perturbadoras y contenido para adultos. Clasificado 18+.
+            </p>
+          </div>
+        </div>
+
+        <p className="font-label text-circus-red mb-8">SIGUIENTES PASOS</p>
+        <div className="grid md:grid-cols-3 gap-4 max-w-5xl mb-12">
+          <Link href="/es/characters" className="group block">
+            <div className="border border-dark-border p-6 h-full text-center transition-all duration-300 group-hover:border-circus-red/40">
+              <div className="text-3xl mb-3">📋</div>
+              <h2 className="font-archive text-lg mb-3 group-hover:text-circus-red transition-colors">Guías de personajes</h2>
+              <p className="text-faint-paper text-sm leading-relaxed">
+                Rutas paso a paso, análisis de personalidad, disparadores ocultos y finales de cada personaje.
+              </p>
+            </div>
+          </Link>
+          <Link href="/es/endings" className="group block">
+            <div className="border border-dark-border p-6 h-full text-center transition-all duration-300 group-hover:border-circus-red/40">
+              <div className="text-3xl mb-3">🎭</div>
+              <h2 className="font-archive text-lg mb-3 group-hover:text-circus-red transition-colors">Completa la historia</h2>
+              <p className="text-faint-paper text-sm leading-relaxed">
+                Todos los finales, rutas secretas y contenido oculto explicados con sus condiciones de desbloqueo.
+              </p>
+            </div>
+          </Link>
+          <Link href="/es/theories" className="group block">
+            <div className="border border-dark-border p-6 h-full text-center transition-all duration-300 group-hover:border-circus-red/40">
+              <div className="text-3xl mb-3">🧩</div>
+              <h2 className="font-archive text-lg mb-3 group-hover:text-circus-red transition-colors">Teorías de la comunidad</h2>
+              <p className="text-faint-paper text-sm leading-relaxed">
+                Investigaciones de fans, teorías y el análisis de lore más profundo de la comunidad.
+              </p>
+            </div>
+          </Link>
+        </div>
+
+        <div className="border border-dark-border p-8 text-center max-w-3xl mx-auto mb-12">
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">Consigue la demo oficial</h2>
+          <p className="text-faint-paper text-sm mb-8 leading-relaxed">
+            Descarga la última versión de forma segura desde la página oficial de itch.io. Gratis, sin necesidad de cuenta.
+          </p>
+          <a
+            href={ITCH_IO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-archive btn-archive--filled text-base py-3 px-8"
+          >
+            IR A LA PÁGINA OFICIAL DE ITCH.IO →
+          </a>
+        </div>
+
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
             {ES_FOOTER_NOTE} Revisado el 23 de septiembre de 2026.
@@ -139,6 +257,7 @@ export default function EsDownload() {
         </div>
       </section>
 
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

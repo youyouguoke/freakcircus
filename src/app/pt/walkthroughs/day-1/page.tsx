@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import { ITCH_IO_URL } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -333,6 +334,7 @@ export default function PtDay1Page() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

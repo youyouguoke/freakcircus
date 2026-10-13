@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -130,6 +131,7 @@ export default function RuGuides() {
         </div>
       </section>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

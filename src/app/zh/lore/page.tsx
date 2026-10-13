@@ -176,6 +176,48 @@ const exploreLinks = [
   { label: "攻略", desc: "Day 1 与 Day 2 指南", href: "/zh/walkthroughs" },
   { label: "下载", desc: "获取游戏", href: "/zh/download" },
   { label: "常见问题", desc: "FAQ 与快速答案", href: "/zh/faq" },
+  { label: "理论", desc: "社区推测与调查", href: "/zh/theories" },
+  { label: "在线试玩", desc: "在浏览器中游玩", href: "/zh/play-online" },
+  { label: "投稿", desc: "提交理论、修正与发现", href: "/zh/contribute" },
+  { label: "资源", desc: "可嵌入图表、社交素材与链接资产", href: "/zh/resources" },
+  { label: "Day 3 状态", desc: "Day 3 的官方状态、路线图与时间表", href: "/zh/day-3-release-date" },
+];
+
+const archiveIndex = [
+  {
+    title: "角色",
+    items: [
+      { name: "Pierrot", href: "/zh/characters/pierrot" },
+      { name: "Harlequin", href: "/zh/characters/harlequin" },
+      { name: "The Doctor", href: "/zh/characters/doctor" },
+      { name: "Jester", href: "/zh/characters/jester" },
+      { name: "Ticket Taker", href: "/zh/characters/ticket-taker" },
+    ],
+  },
+  {
+    title: "结局",
+    items: [
+      { name: "Missing（已确认）", href: "/zh/endings" },
+      { name: "全部结局概览", href: "/zh/endings" },
+    ],
+  },
+  {
+    title: "剧情",
+    items: [
+      { name: "镜厅", href: "/zh/lore/mirror-hall" },
+      { name: "创世神话", href: "/lore/founding-myth" },
+      { name: "面具仪式", href: "/lore/mask-ceremony" },
+      { name: "首场马戏团大火", href: "/lore/first-circus-fire" },
+      { name: "寂静离场", href: "/lore/silent-exit" },
+    ],
+  },
+  {
+    title: "理论",
+    items: [
+      { name: "Pierrot Remembers", href: "/zh/theories/pierrot-remembers-routes" },
+      { name: "全部理论", href: "/zh/theories" },
+    ],
+  },
 ];
 
 export default function ZhLore() {
@@ -361,6 +403,31 @@ export default function ZhLore() {
               <h3 className="font-archive text-base mb-1">{link.label}</h3>
               <p className="text-faint-paper text-xs">{link.desc}</p>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">档案索引</h2>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {archiveIndex.map((section) => (
+            <div key={section.title}>
+              <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">
+                {section.title}
+              </h3>
+              <ul className="space-y-2">
+                {section.items.map((item) => (
+                  <li key={item.name}>
+                    <Link
+                      href={item.href}
+                      className="text-faint-paper text-sm hover:text-paper transition-colors"
+                    >
+                      {item.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </section>

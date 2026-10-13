@@ -3,7 +3,17 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
-import { ENDINGS_CONFIRMED, ENDINGS_PLANNED, ITCH_IO_URL, PLAYTIME_VALUE } from "@/lib/site-facts";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  HARLEQUIN_DESCRIPTION,
+  ITCH_IO_URL,
+  PIERROT_DESCRIPTION,
+  PLAYTIME_VALUE,
+  RELEASED_DAYS_LABEL,
+} from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -34,12 +44,48 @@ const faqs = [
     a: "Windows, macOS, Linux e Android (APK oficial), todos pelo itch.io. Também há versão jogável direto no navegador na página do itch.io. Guia: /pt/download/.",
   },
   {
+    q: "Qual é a versão atual do jogo?",
+    a: `✓ A build pública atual é ${CURRENT_VERSION}, com ${RELEASED_DAYS_LABEL} disponíveis e o Dia 3 planejado (ainda sem data).`,
+  },
+  {
+    q: "The Freak Circus é 18+?",
+    a: "✓ Sim. É classificado como 18+ por terror psicológico, temas maduros, imagens perturbadoras e conteúdo relacionado.",
+  },
+  {
     q: "Quanto tempo leva?",
     a: `◐ Aproximadamente ${PLAYTIME_VALUE} para o Dia 1 + Dia 2 juntos, segundo relatos da comunidade. É uma estimativa, não um dado oficial.`,
   },
   {
+    q: "Como funcionam as escolhas?",
+    a: "◐ O jogo apresenta escolhas de diálogo e de rota. Relatos da comunidade indicam que algumas escolhas afetam cenas e desfechos de rota, mas as mecânicas exatas e os gatilhos ocultos não foram totalmente verificados na build atual.",
+  },
+  {
+    q: "As escolhas afetam os finais?",
+    a: `◐ A build atual tem ${ENDINGS_CONFIRMED} final confirmado («Missing»). Relatos da comunidade sugerem que escolhas podem afetar desfechos de rota, mas as condições exatas de disparo de finais permanecem não verificadas.`,
+  },
+  {
     q: "Quantos finais tem?",
     a: `Na versão atual há ${ENDINGS_CONFIRMED} final implementado («Missing», um final ruim do Dia 1 que se obtém escolhendo «Do nothing» no início). A desenvolvedora anunciou mais ${ENDINGS_PLANNED}, mas nenhum está no jogo ainda.`,
+  },
+  {
+    q: "Quais finais estão planejados?",
+    a: `✓ ${ENDINGS_PLANNED} finais estão listados como planejados pela desenvolvedora: final do Pierrot; final do Harlequin; final do Protagonista; e «todos juntos» (MC com Pierrot e Harlequin). Nenhum deles está implementado na build atual.`,
+  },
+  {
+    q: "Quem é Pierrot?",
+    a: `✓ ${PIERROT_DESCRIPTION} Ele é um dos personagens principais do jogo.`,
+  },
+  {
+    q: "Quem é Harlequin?",
+    a: `✓ ${HARLEQUIN_DESCRIPTION} Ele é o rival de palco de Pierrot. O conteúdo da rota dele está presente na build atual, embora alguns detalhes de cenas relatados pela comunidade (◐) ainda não tenham sido verificados.`,
+  },
+  {
+    q: "Quem é Jester?",
+    a: "△ Jester é um personagem trapaceiro/observador associado a cenas periféricas do Dia 2. Mecânicas específicas, status de rota e significado meta-narrativo permanecem não verificados.",
+  },
+  {
+    q: "Quem é Ticket Taker?",
+    a: "✓ Ticket Taker é o guarda do portão de entrada do circo, introduzido no Dia 1 e expandido no Dia 2. Se ele tem rota dedicada ou finais próprios ainda não foi verificado (△).",
   },
   {
     q: "Como funciona o salvamento?",
@@ -56,6 +102,10 @@ const faqs = [
   {
     q: "É seguro baixar o APK de outros sites?",
     a: `Não. A única fonte oficial é ${ITCH_IO_URL}. Espelhos de APK podem ter versões antigas ou modificadas. Se você já baixou de outro lugar, compare o nome do arquivo com o da página oficial.`,
+  },
+  {
+    q: "Tem spoilers neste site?",
+    a: "✓ Sim. Este arquivo é para quem já começou o jogo ou quer explicitamente spoilers e análise de teorias.",
   },
 ];
 
@@ -106,6 +156,7 @@ export default function PtFaq() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

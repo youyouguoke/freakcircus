@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
 import { CURRENT_VERSION } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -255,6 +256,7 @@ export default function EsSaveResumeGuide() {
         </div>
       </article>
 
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

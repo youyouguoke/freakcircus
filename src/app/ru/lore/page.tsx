@@ -207,6 +207,55 @@ const exploreLinks = [
   { label: "Зеркальный зал", desc: "Разбор лора зеркального зала", href: "/ru/lore/mirror-hall" },
 ];
 
+const archiveIndex = [
+  {
+    title: "Персонажи",
+    items: [
+      { name: "Pierrot", href: "/ru/characters/pierrot" },
+      { name: "Harlequin", href: "/ru/characters/harlequin" },
+      { name: "Доктор", href: "/ru/characters/doctor" },
+      { name: "Jester", href: "/ru/characters/jester" },
+      { name: "Ticket Taker", href: "/ru/characters/ticket-taker" },
+    ],
+  },
+  {
+    title: "Концовки",
+    items: [
+      { name: "«Missing» (подтверждена)", href: "/ru/endings" },
+      { name: "Все концовки: обзор", href: "/ru/endings" },
+    ],
+  },
+  {
+    title: "Лор",
+    items: [
+      { name: "Миф о создании", href: "/ru/lore/founding-myth" },
+      { name: "Зеркальный зал", href: "/ru/lore/mirror-hall" },
+      { name: "Церемония масок", href: "/ru/lore/mask-ceremony" },
+      { name: "Первый пожар цирка", href: "/ru/lore/first-circus-fire" },
+      { name: "Тихий выход", href: "/ru/lore/silent-exit" },
+    ],
+  },
+  {
+    title: "Теории",
+    items: [
+      { name: "«Pierrot помнит» руты", href: "/ru/theories/pierrot-remembers-routes" },
+      { name: "Все теории", href: "/ru/theories" },
+    ],
+  },
+];
+
+const continueExploring = [
+  { icon: "🎭", label: "Персонажи", desc: "Познакомьтесь с каждым артистом цирка", href: "/ru/characters" },
+  { icon: "🎮", label: "Гайды", desc: "Прохождения по дням для каждого рута", href: "/ru/walkthroughs" },
+  { icon: "🎪", label: "Концовки", desc: "Все концовки с условиями получения", href: "/ru/endings" },
+  { icon: "📖", label: "Архив лора", desc: "Хронология, символы и скрытые смыслы", href: "/ru/lore" },
+  { icon: "🧩", label: "Теории", desc: "Расследования и теории сообщества", href: "/ru/theories" },
+  { icon: "⬇️", label: "Скачать", desc: "Официальная демо-версия на itch.io", href: "/ru/download" },
+  { icon: "✏️", label: "Помочь проекту", desc: "Пришлите теории, исправления и находки", href: "/ru/contribute" },
+  { icon: "🔗", label: "Ресурсы", desc: "Встраиваемые графики, посты и ссылки", href: "/ru/resources" },
+  { icon: "📅", label: "Статус Дня 3", desc: "Официальный статус, роадмап и сроки", href: "/ru/day-3" },
+];
+
 export default function RuLore() {
   return (
     <main className="min-h-screen bg-void-black text-paper">
@@ -393,6 +442,49 @@ export default function RuLore() {
             <Link key={link.href} href={link.href} className="border border-dark-border p-5 hover:border-circus-red transition-colors">
               <h3 className="font-archive text-base mb-1">{link.label}</h3>
               <p className="text-faint-paper text-xs">{link.desc}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
+        <p className="font-label text-circus-red text-[0.6rem] mb-3 flex items-center gap-3">
+          <span className="inline-block w-6 h-px bg-circus-red" />
+          ПОЛНЫЙ УКАЗАТЕЛЬ
+        </p>
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">Архивный указатель</h2>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {archiveIndex.map((section) => (
+            <div key={section.title}>
+              <h3 className="font-archive text-sm mb-4 pb-2 border-b border-dark-border">
+                {section.title.toUpperCase()}
+              </h3>
+              <ul className="space-y-2">
+                {section.items.map((item) => (
+                  <li key={item.name}>
+                    <Link href={item.href} className="text-faint-paper text-sm hover:text-paper transition-colors">
+                      {item.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-4xl mx-auto px-4 md:px-12 py-12">
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">Продолжить исследование</h2>
+        <div className="grid md:grid-cols-3 gap-4">
+          {continueExploring.map((item) => (
+            <Link key={item.href} href={item.href} className="border border-dark-border p-5 hover:border-circus-red transition-colors">
+              <div className="flex items-start gap-3">
+                <span className="text-2xl">{item.icon}</span>
+                <div>
+                  <h3 className="font-archive text-base mb-1">{item.label}</h3>
+                  <p className="text-faint-paper text-xs">{item.desc}</p>
+                </div>
+              </div>
             </Link>
           ))}
         </div>

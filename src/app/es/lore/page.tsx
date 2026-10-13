@@ -11,6 +11,7 @@ import {
   MAIN_CHARACTERS,
   PLAYTIME_VALUE,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -408,6 +409,7 @@ export default function EsLore() {
         </div>
       </section>
 
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

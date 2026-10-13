@@ -8,7 +8,9 @@ import {
   CURRENT_VERSION,
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
+  RELEASED_DAYS_LABEL,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -311,6 +313,7 @@ export default function ZhTheoriesPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="zh" />
       <Footer />
     </main>
   );

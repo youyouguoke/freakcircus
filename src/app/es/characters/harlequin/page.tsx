@@ -9,6 +9,7 @@ import {
   HARLEQUIN_GENDER,
   HARLEQUIN_DESCRIPTION,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -596,6 +597,7 @@ export default function EsHarlequinPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

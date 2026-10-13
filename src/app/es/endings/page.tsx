@@ -162,9 +162,9 @@ export default function EsEndings() {
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">
             Guía de finales
           </h1>
-          <p className="font-label text-faint-paper text-sm tracking-widest mb-6 uppercase">
-            The Freak Circus Endings — What We Know So Far
-          </p>
+          <h2 className="font-label text-faint-paper text-sm tracking-widest mb-6 uppercase">
+            Lo que sabemos hasta ahora — The Freak Circus Endings
+          </h2>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
             The Freak Circus, de Neko Bueno, tiene actualmente {ENDINGS_CONFIRMED} final confirmado:
             «Missing» (final malo). La desarrolladora ha planeado {ENDINGS_PLANNED} finales adicionales

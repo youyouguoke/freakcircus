@@ -11,6 +11,7 @@ import {
   PLANNED_ENDINGS_LIST,
   CURRENT_VERSION,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -482,6 +483,7 @@ export default function RuEndings() {
         </div>
       </section>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

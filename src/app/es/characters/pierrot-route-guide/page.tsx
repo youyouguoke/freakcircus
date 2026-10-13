@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -139,6 +140,7 @@ export default function EsPierrotRouteGuidePage() {
           </div>
         </div>
       </article>
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

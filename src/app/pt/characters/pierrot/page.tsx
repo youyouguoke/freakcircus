@@ -13,6 +13,7 @@ import {
   ENDINGS_PLANNED,
   ITCH_IO_URL,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -586,6 +587,7 @@ export default function PtPierrotPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

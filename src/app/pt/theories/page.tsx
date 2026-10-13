@@ -9,7 +9,9 @@ import {
   ENDINGS_PLANNED,
   DEVELOPER,
   ITCH_IO_URL,
+  RELEASED_DAYS_LABEL,
 } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -325,6 +327,274 @@ export default function PtTheoriesPage() {
         </div>
       </section>
 
+      {/* ═══ CONEXÕES ENTRE TEORIAS ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            MAPA DE CONEXÕES
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Conexões entre teorias
+          </h2>
+          <p className="text-faint-paper text-sm mb-8">
+            Como as principais teorias da comunidade se relacionam entre si. Todas as conexões são
+            especulativas, exceto onde indicado como verificado.
+          </p>
+          <div className="archive-card">
+            <div className="space-y-4">
+              {[
+                { from: "A morte de Columbina", to: "Rivalidade Pierrot–Harlequin", relation: "explica", verified: true },
+                { from: "Rivalidade Pierrot–Harlequin", to: "Teoria dos múltiplos finais", relation: "sugere", verified: false },
+                { from: "Rotas das barracas no Dia 2", to: "Finais específicos por personagem", relation: "apoia", verified: false },
+                { from: `${ENDINGS_PLANNED} finais planejados (ainda não no jogo)`, to: "Teoria de finais por rota", relation: "implica", verified: false },
+                { from: "Dia 3 planejado", to: "Mais finais por vir", relation: "confirmado pela desenvolvedora", verified: true },
+              ].map((c, i) => (
+                <div key={i} className="flex items-center gap-3 text-sm">
+                  <span className="text-faint-paper flex-1 text-right">{c.from}</span>
+                  <span
+                    className={`font-label text-[0.5rem] px-2 py-0.5 shrink-0 ${
+                      c.verified
+                        ? "text-status-confirmed border border-status-confirmed/30 bg-status-confirmed/8"
+                        : "text-amber-400 border border-amber-500/30 bg-amber-500/8"
+                    }`}
+                  >
+                    {c.verified ? "✓ CONFIRMADO" : "◐ COM BASE"}
+                  </span>
+                  <span className="text-faint-paper flex-1">{c.to}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ O QUE SABEMOS DE FATO ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            QUADRO DE FATOS VERIFICADOS
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            O que sabemos de fato
+          </h2>
+          <p className="text-faint-paper text-sm mb-8">
+            Fatos verificados sobre The Freak Circus que servem de base para as teorias da comunidade.
+          </p>
+          <div className="grid md:grid-cols-2 gap-4">
+            {[
+              { category: "Personagens", fact: "Pierrot e Harlequin são os dois personagens principais (Dia 1)" },
+              { category: "Personagens", fact: "Jester, Doctor e Ticket Taker aparecem no Dia 2" },
+              { category: "Lore", fact: "Columbina está morta — assassinada por Harlequin" },
+              { category: "Lore", fact: "A lenda de Columbina explica a rivalidade entre Pierrot e Harlequin" },
+              { category: "Finais", fact: `${ENDINGS_CONFIRMED} final confirmado: \"Missing\" (final ruim)` },
+              { category: "Finais", fact: `${ENDINGS_PLANNED} finais planejados listados no itch.io (o do Pierrot, o do Harlequin, o do Protagonista e Todos juntos) — ainda não implementados` },
+              { category: "Estrutura", fact: `${RELEASED_DAYS_LABEL} lançados, Dia 3 planejado` },
+              { category: "Estrutura", fact: `O jogo está na versão ${CURRENT_VERSION}, em desenvolvimento ativo` },
+            ].map((item, i) => (
+              <div key={i} className="archive-card flex items-start gap-3">
+                <span className="font-label text-[0.5rem] text-status-confirmed border border-status-confirmed/30 bg-status-confirmed/8 px-2 py-0.5 uppercase shrink-0">
+                  ✓ {item.category}
+                </span>
+                <span className="text-faint-paper text-sm">{item.fact}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ALEGAÇÕES NÃO VERIFICADAS ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            ARQUIVO CORROMPIDO
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Alegações não verificadas
+          </h2>
+          <p className="text-faint-paper text-sm mb-8">
+            Alegações que circulam na comunidade, mas NÃO foram verificadas de forma independente.
+            Trate-as com ceticismo.
+          </p>
+          <div className="space-y-4">
+            {[
+              {
+                claim: "Mecânicas ocultas de arquivo de save",
+                desc: "Alguns jogadores afirmam que o jogo rastreia dados entre partidas usando contadores ocultos nos arquivos de save. As alegações sobre offsets concretos (por exemplo, um contador no offset 0x4A20) são especulação não confirmada da comunidade — nenhuma verificação independente existe.",
+              },
+              {
+                claim: "Diálogo com quebra da quarta parede",
+                desc: "Relatos de personagens se referindo ao jogador (não ao protagonista) ou a partidas anteriores. Podem ser diálogos lembrados incorretamente ou mito da comunidade.",
+              },
+              {
+                claim: "Conteúdo não usado minerado dos arquivos",
+                desc: "Alegações sobre arquivos não usados do jogo contendo finais cortados, rotas ocultas ou mensagens da desenvolvedora. Nenhum resultado de mineração de dados verificado foi publicado.",
+              },
+              {
+                claim: "Mudanças na arquitetura entre partidas",
+                desc: "Alguns jogadores relatam que os ambientes do jogo mudam após várias partidas. Pode ser viés de confirmação ou mecânicas ocultas genuínas — sem verificação independente.",
+              },
+            ].map((item, i) => (
+              <div key={i} className="archive-card border-l-4" style={{ borderLeftColor: "rgba(245,158,11,0.3)" }}>
+                <div className="flex items-center gap-3 mb-2 flex-wrap">
+                  <h3 className="font-heading text-lg font-bold text-paper">{item.claim}</h3>
+                  <span className="font-label text-[0.5rem] px-2 py-0.5 text-faint-paper border border-dark-border">
+                    △ NÃO VERIFICADO
+                  </span>
+                </div>
+                <p className="text-faint-paper text-sm">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ANÁLISE DE SÍMBOLOS ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            LEITURA SIMBÓLICA
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Análise de símbolos
+          </h2>
+          <p className="text-faint-paper text-sm mb-8">
+            Símbolos recorrentes em The Freak Circus identificados pela comunidade. As interpretações
+            são especulativas (△ NÃO VERIFICADO), salvo onde o momento narrativo em si está confirmado.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              {
+                title: "O Espelho",
+                desc: "A cena do espelho no Dia 2 é um momento de história confirmado. Membros da comunidade interpretam espelhos como autorreflexão, dualidade de identidade e a rivalidade Pierrot–Harlequin — interpretação △ NÃO VERIFICADO.",
+              },
+              {
+                title: "O Bilhete Rosa",
+                desc: "O bilhete rosa aparece no Dia 1, na cena do café. Seu significado além de ser um elemento de enredo é desconhecido. A especulação da comunidade sobre simbolismo de cores não foi verificada.",
+              },
+              {
+                title: "As Barracas de Circo",
+                desc: "O Dia 2 introduz rotas baseadas em barracas. Cada barraca parece conter conteúdo de personagens diferentes. Se as barracas têm significado simbólico além de sua função narrativa, é desconhecido.",
+              },
+              {
+                title: "A Lenda de Columbina",
+                desc: "A história de Columbina é o elemento mais simbolicamente rico confirmado no jogo. Sua morte pelas mãos de Harlequin impulsiona o conflito central e já foi interpretada como representação de inocência perdida — interpretação △ NÃO VERIFICADO.",
+              },
+            ].map((s, i) => (
+              <div key={i} className="archive-card">
+                <h3 className="font-heading text-lg font-bold text-paper mb-2">{s.title}</h3>
+                <p className="text-faint-paper text-sm">{s.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ PERGUNTAS EM ABERTO ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            CASOS ABERTOS
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Perguntas em aberto
+          </h2>
+          <p className="text-faint-paper text-sm mb-8">
+            Perguntas sem resposta sobre The Freak Circus que a comunidade ainda investiga.
+          </p>
+          <div className="space-y-4">
+            {[
+              `Quais são os ${ENDINGS_PLANNED} finais planejados?`,
+              "O jogo rastreia o comportamento do jogador entre partidas?",
+              "O que o Dia 3 adicionará à história?",
+              "Existe um final \"verdadeiro\" que exige completar todas as rotas?",
+              "Qual é o significado da cena do espelho no Dia 2?",
+              "Existem mecânicas ocultas que ainda não foram descobertas?",
+            ].map((q, i) => (
+              <div key={i} className="archive-card p-4 flex items-center gap-3">
+                <span className="font-label text-xs text-faint-paper shrink-0">Q{i + 1}</span>
+                <span className="text-faint-paper text-sm">{q}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ CRONOLOGIA VERIFICADA ═══ */}
+      <section className="bg-void-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            LINHA DO TEMPO // VERIFICADA
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
+            Cronologia verificada
+          </h2>
+          <div className="space-y-4">
+            {[
+              { year: "2024", event: "Lançamento inicial de The Freak Circus — conteúdo do Dia 1 disponível com Pierrot e Harlequin" },
+              { year: "2024-25", event: "Atualização do Dia 2 — adiciona rotas de barracas, a lenda de Columbina e os personagens Jester/Doctor/Ticket Taker" },
+              { year: "2025", event: "A comunidade confirma \"Missing\" como o único final nomeado" },
+              { year: "2025-26", event: `A desenvolvedora lista ${ENDINGS_PLANNED} finais planejados no itch.io — nenhum implementado ainda` },
+              { year: "2026", event: "Dia 3 planejado, mas ainda não lançado — a desenvolvedora declara o roteiro terminado e a programação em andamento" },
+            ].map((e, i) => (
+              <div key={i} className="flex items-start gap-4">
+                <span className="font-label text-xs shrink-0 w-16" style={{ color: accent }}>
+                  {e.year}
+                </span>
+                <span className="text-faint-paper text-sm">{e.event}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ DISCUSSÃO DA COMUNIDADE ═══ */}
+      <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
+        <div className="max-w-4xl mx-auto">
+          <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
+            <span className="inline-block w-6 h-px" style={{ background: accent }} />
+            SALA DE INVESTIGAÇÃO
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
+            Discussão da comunidade
+          </h2>
+          <p className="text-faint-paper text-sm mb-8">
+            A comunidade de The Freak Circus está ativa no Reddit (r/TheFreakCircus), no YouTube e no
+            Discord. Estes são os principais tópicos de discussão:
+          </p>
+          <div className="space-y-4">
+            {[
+              {
+                topic: `Quais são os ${ENDINGS_PLANNED} finais planejados?`,
+                desc: `A pergunta mais discutida. A desenvolvedora listou ${ENDINGS_PLANNED} finais planejados no itch.io (o do Pierrot, o do Harlequin, o do Protagonista e Todos juntos). Nenhum está implementado no build atual.`,
+              },
+              {
+                topic: "Significado da cena do espelho",
+                desc: "A cena do espelho no Dia 2 está confirmada como existente. A comunidade debate seu significado narrativo e se ela esconde mecânicas ocultas.",
+              },
+              {
+                topic: "Expectativas para o Dia 3",
+                desc: "Com o Dia 3 confirmado como planejado, a comunidade especula sobre quais conteúdos, finais e revelações ele trará.",
+              },
+              {
+                topic: "A história completa de Columbina",
+                desc: "Embora a morte de Columbina esteja confirmada, os detalhes completos de sua história e seu impacto na narrativa seguem sendo objeto de investigação pela comunidade.",
+              },
+            ].map((item, i) => (
+              <div key={i} className="archive-card">
+                <h3 className="font-heading text-lg font-bold text-paper mb-2">{item.topic}</h3>
+                <p className="text-faint-paper text-sm">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ═══ FINAIS RELACIONADOS ═══ */}
       <section className="bg-archive-black py-20 md:py-28 px-4 md:px-12">
         <div className="max-w-6xl mx-auto">
@@ -454,6 +724,7 @@ export default function PtTheoriesPage() {
         </div>
       </section>
 
+      <ContinueExploring lang="pt" />
       <Footer />
     </main>
   );

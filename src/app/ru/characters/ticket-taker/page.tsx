@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import DecisionLinks from "@/components/character/DecisionLinks";
 import { ENDINGS_CONFIRMED, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -712,6 +713,7 @@ export default function RuTicketTakerPage() {
         </section>
       </article>
 
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

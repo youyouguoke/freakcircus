@@ -192,6 +192,55 @@ const exploreLinks = [
   { label: "Sala dos espelhos", desc: "Análise do lore da sala dos espelhos", href: "/pt/lore/mirror-hall" },
 ];
 
+const archiveIndex = [
+  {
+    title: "Personagens",
+    items: [
+      { name: "Pierrot", href: "/pt/characters/pierrot" },
+      { name: "Harlequin", href: "/pt/characters/harlequin" },
+      { name: "The Doctor", href: "/pt/characters/doctor" },
+      { name: "Jester", href: "/pt/characters/jester" },
+      { name: "Ticket Taker", href: "/pt/characters/ticket-taker" },
+    ],
+  },
+  {
+    title: "Finais",
+    items: [
+      { name: "Missing (Confirmado)", href: "/pt/endings" },
+      { name: "Visão geral de todos os finais", href: "/pt/endings" },
+    ],
+  },
+  {
+    title: "Lore",
+    items: [
+      { name: "Mito da fundação", href: "/pt/lore" },
+      { name: "Sala dos espelhos", href: "/pt/lore/mirror-hall" },
+      { name: "Cerimônia das máscaras", href: "/pt/lore" },
+      { name: "Primeiro incêndio do circo", href: "/pt/lore" },
+      { name: "Saída silenciosa", href: "/pt/lore" },
+    ],
+  },
+  {
+    title: "Teorias",
+    items: [
+      { name: "Pierrot lembra", href: "/pt/theories/pierrot-remembers-routes" },
+      { name: "Todas as teorias", href: "/pt/theories" },
+    ],
+  },
+];
+
+const continueExploring = [
+  { icon: "🎭", label: "Personagens", desc: "Conheça cada artista do circo", href: "/pt/characters" },
+  { icon: "🎮", label: "Guias", desc: "Guias dia a dia para cada rota", href: "/pt/walkthroughs" },
+  { icon: "🎪", label: "Finais", desc: "Todos os finais explicados com condições", href: "/pt/endings" },
+  { icon: "📖", label: "Arquivo de lore", desc: "Cronologia, símbolos e significados ocultos", href: "/pt/lore" },
+  { icon: "🧩", label: "Teorias", desc: "Investigações e teorias da comunidade", href: "/pt/theories" },
+  { icon: "⬇️", label: "Baixar", desc: "Obtenha a demo oficial no itch.io", href: "/pt/download" },
+  { icon: "✏️", label: "Contribuir", desc: "Envie teorias, correções e descobertas", href: "/pt/contribute" },
+  { icon: "🔗", label: "Recursos", desc: "Gráficos incorporáveis, posts e links", href: "/pt/resources" },
+  { icon: "📅", label: "Status do Dia 3", desc: "Status oficial, roteiro e cronograma do Dia 3", href: "/pt/day-3" },
+];
+
 export default function PtLore() {
   return (
     <main className="min-h-screen bg-void-black text-paper">
@@ -373,12 +422,55 @@ export default function PtLore() {
       </section>
 
       <section className="max-w-4xl mx-auto px-4 md:px-12 py-12">
-        <h2 className="font-archive text-2xl md:text-3xl mb-8">Continue explorando</h2>
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">Explore mais</h2>
         <div className="grid md:grid-cols-3 gap-4">
           {exploreLinks.map((link) => (
             <Link key={link.href} href={link.href} className="border border-dark-border p-5 hover:border-circus-red transition-colors">
               <h3 className="font-archive text-base mb-1">{link.label}</h3>
               <p className="text-faint-paper text-xs">{link.desc}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
+        <div className="mb-8">
+          <p className="font-label text-circus-red text-[0.6rem] mb-3 flex items-center gap-3">
+            <span className="inline-block w-6 h-px bg-circus-red" />
+            ÍNDICE COMPLETO
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl">Índice do arquivo</h2>
+        </div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {archiveIndex.map((section) => (
+            <div key={section.title}>
+              <h3 className="font-archive text-sm mb-4 pb-2 border-b border-dark-border">
+                {section.title.toUpperCase()}
+              </h3>
+              <ul className="space-y-2">
+                {section.items.map((item) => (
+                  <li key={item.name}>
+                    <Link href={item.href} className="text-faint-paper text-sm hover:text-paper transition-colors">
+                      {item.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
+        <h2 className="font-archive text-2xl md:text-3xl mb-8">Continue explorando</h2>
+        <div className="grid md:grid-cols-3 gap-4">
+          {continueExploring.map((item) => (
+            <Link key={item.href} href={item.href} className="border border-dark-border p-5 hover:border-circus-red transition-colors flex items-start gap-3">
+              <span className="text-2xl">{item.icon}</span>
+              <div>
+                <h3 className="font-archive text-base mb-1">{item.label}</h3>
+                <p className="text-faint-paper text-xs">{item.desc}</p>
+              </div>
             </Link>
           ))}
         </div>

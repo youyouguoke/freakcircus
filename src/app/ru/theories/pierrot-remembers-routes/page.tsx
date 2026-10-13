@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -146,6 +147,7 @@ export default function RuPierrotAnalysisPage() {
           </div>
         </div>
       </article>
+      <ContinueExploring lang="ru" />
       <Footer />
     </main>
   );

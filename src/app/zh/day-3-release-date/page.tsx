@@ -5,6 +5,7 @@ import Link from "next/link";
 import Day3Subscribe from "@/components/Day3Subscribe";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
 import { CURRENT_VERSION, ENDINGS_PLANNED, RELEASED_DAYS_LABEL } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -407,6 +408,7 @@ export default function ZhDay3ReleaseDatePage() {
         </div>
       </section>
 
+      <ContinueExploring lang="zh" />
       <Footer />
       <script
         type="application/ld+json"

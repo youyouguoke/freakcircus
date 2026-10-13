@@ -4,6 +4,7 @@ import { CURRENT_VERSION, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -267,6 +268,7 @@ export default function EsContributePage() {
         </div>
       </section>
 
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );

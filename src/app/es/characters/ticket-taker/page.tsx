@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
 import { ENDINGS_CONFIRMED, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
 
@@ -767,6 +768,7 @@ export default function EsTicketTakerPage() {
           </div>
         </section>
       </article>
+      <ContinueExploring lang="es" />
       <Footer />
     </main>
   );
