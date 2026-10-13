@@ -13,11 +13,11 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团资源站 — 可嵌入图表、分享帖与链接目录 | 中文",
+  title: "怪诞马戏团资源站 — 可嵌入图表、分享帖与链接目录 | 中文",
   description:
-    "面向怪胎马戏团（The Freak Circus）内容创作者的免费可嵌入资源：结局图表、角色指南、分级列表和社交媒体卡片。欢迎链接回本档案站。",
+    "面向怪诞马戏团（The Freak Circus）内容创作者的免费可嵌入资源：结局图表、角色指南、分级列表和社交媒体卡片。欢迎链接回本档案站。",
   keywords: [
-    "怪胎马戏团 资源",
+    "怪诞马戏团 资源",
     "The Freak Circus 嵌入",
     "The Freak Circus 图表",
     "The Freak Circus 分级列表",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "可嵌入 指南",
   ],
   openGraph: {
-    title: "怪胎马戏团资源站 — 免费可嵌入内容",
+    title: "怪诞马戏团资源站 — 免费可嵌入内容",
     description:
       "面向内容创作者的免费可嵌入资源：结局图表、角色指南和社交媒体卡片。",
     type: "website",
@@ -102,7 +102,7 @@ const socialCards = [
   },
   {
     platform: "Tumblr",
-    title: "怪胎马戏团角色分析 — 为什么 Pierrot 是最复杂的恐怖视觉小说主角",
+    title: "怪诞马戏团角色分析 — 为什么 Pierrot 是最复杂的恐怖视觉小说主角",
     body: "The Freak Circus 里的 Pierrot 不只是一个悲伤的小丑——他是一个似乎能“记住”你跨周目选择的角色。社区记录了引用先前游玩过程的对话变化。\n\n完整分析：https://freak-circus.com/characters/pierrot\n\n这部作品的元叙事着实令人不安。游戏在 itch.io 上免费。\n\n#freakcircus #pierrot #visualnovel #horrorgame #characteranalysis",
     tags: ["freakcircus", "pierrot", "characteranalysis"],
   },

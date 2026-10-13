@@ -15,9 +15,9 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团（The Freak Circus）常见问题 FAQ — 中文答疑",
+  title: "怪诞马戏团（The Freak Circus）常见问题 FAQ — 中文答疑",
   description:
-    "怪胎马戏团（The Freak Circus）中文 FAQ：这是游戏不是电影、在哪免费下载、支持哪些平台、是否 18+、流程多长、选择系统、角色介绍、结局、存档、有没有中文、Day 3 什么时候出、剧透提示。",
+    "怪诞马戏团（The Freak Circus）中文 FAQ：这是游戏不是电影、在哪免费下载、支持哪些平台、是否 18+、流程多长、选择系统、角色介绍、结局、存档、有没有中文、Day 3 什么时候出、剧透提示。",
   keywords: [
     "The Freak Circus 问题",
     "The Freak Circus FAQ",

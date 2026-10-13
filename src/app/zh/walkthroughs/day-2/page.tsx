@@ -9,11 +9,11 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Day 2 攻略 | 怪胎马戏团 The Freak Circus — Doctor、Jester 与新角色 | 中文",
+  title: "Day 2 攻略 | 怪诞马戏团 The Freak Circus — Doctor、Jester 与新角色 | 中文",
   description:
-    "怪胎马戏团（The Freak Circus）Day 2 中文攻略：Doctor、Jester 与 Ticket Taker 的扩展剧情。帐篷内容、镜厅（Mirror Hall）、紫帐篷木偶戏与 Columbina 的身世揭露。",
+    "怪诞马戏团（The Freak Circus）Day 2 中文攻略：Doctor、Jester 与 Ticket Taker 的扩展剧情。帐篷内容、镜厅（Mirror Hall）、紫帐篷木偶戏与 Columbina 的身世揭露。",
   keywords: [
-    "怪胎马戏团 Day 2",
+    "怪诞马戏团 Day 2",
     "Freak Circus day 2 攻略",
     "Doctor 出场",
     "Jester 目击",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "镜厅 Mirror Hall",
   ],
   openGraph: {
-    title: "Day 2 攻略 | 怪胎马戏团 The Freak Circus — Doctor、Jester 与新角色",
+    title: "Day 2 攻略 | 怪诞马戏团 The Freak Circus — Doctor、Jester 与新角色",
     description:
       "Day 2 攻略：Doctor、Jester、Ticket Taker 剧情扩展。帐篷内容与 Columbina 身世揭露。",
     type: "article",
@@ -57,7 +57,7 @@ export default function ZhDay2Page() {
             Day 2 攻略
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Day 2 引入了三位新角色——Doctor、Jester，以及戏份大幅扩展的 Ticket Taker。包含帐篷剧情、镜厅（Mirror Hall）场景，以及 Columbina 身世的揭露。本页为怪胎马戏团（The Freak Circus）Day 2 的中文攻略。
+            Day 2 引入了三位新角色——Doctor、Jester，以及戏份大幅扩展的 Ticket Taker。包含帐篷剧情、镜厅（Mirror Hall）场景，以及 Columbina 身世的揭露。本页为怪诞马戏团（The Freak Circus）Day 2 的中文攻略。
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">

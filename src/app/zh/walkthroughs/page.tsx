@@ -18,12 +18,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title:
-    "The Freak Circus（怪胎马戏团）攻略中心 — 逐日流程、角色路线与结局 | 中文",
+    "The Freak Circus（怪诞马戏团）攻略中心 — 逐日流程、角色路线与结局 | 中文",
   description:
-    "The Freak Circus（怪胎马戏团）中文攻略中心：Day 1 与 Day 2 逐日流程、Pierrot 与 Harlequin 路线情报、已确认结局“Missing”详情，以及社区实用提示。",
+    "The Freak Circus（怪诞马戏团）中文攻略中心：Day 1 与 Day 2 逐日流程、Pierrot 与 Harlequin 路线情报、已确认结局“Missing”详情，以及社区实用提示。",
   keywords: [
     "The Freak Circus 攻略",
-    "怪胎马戏团 攻略",
+    "怪诞马戏团 攻略",
     "Day 1 攻略",
     "Day 2 攻略",
     "路线指南",
@@ -57,10 +57,10 @@ export default function ZhWalkthroughsPage() {
             </span>
           </div>
           <h1 className="font-display text-4xl md:text-5xl text-on-surface mb-6 uppercase tracking-tight">
-            怪胎马戏团攻略中心
+            怪诞马戏团攻略中心
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-10 leading-relaxed">
-            The Freak Circus（怪胎马戏团）的社区攻略 —— Neko Bueno 开发的
+            The Freak Circus（怪诞马戏团）的社区攻略 —— Neko Bueno 开发的
             18+ 心理恐怖视觉小说。当前版本 {CURRENT_VERSION}，已开放{" "}
             {RELEASED_DAYS_LABEL}，Day 3 正在规划中。
           </p>

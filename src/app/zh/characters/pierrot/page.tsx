@@ -11,12 +11,12 @@ export const dynamic = "force-static";
 const accent = "var(--pierrot)";
 
 export const metadata: Metadata = {
-  title: "Pierrot 角色深挖 — 怪胎马戏团（The Freak Circus）角色与路线指南 | 中文",
+  title: "Pierrot 角色深挖 — 怪诞马戏团（The Freak Circus）角色与路线指南 | 中文",
   description:
-    "Pierrot 是怪胎马戏团（The Freak Circus）的两位主角之一。了解他的 Day 1–2 路线、已确认事实、结局状态，以及他与 Harlequin 恩怨背后的故事。",
+    "Pierrot 是怪诞马戏团（The Freak Circus）的两位主角之一。了解他的 Day 1–2 路线、已确认事实、结局状态，以及他与 Harlequin 恩怨背后的故事。",
   keywords: [
     "The Freak Circus Pierrot",
-    "怪胎马戏团 Pierrot",
+    "怪诞马戏团 Pierrot",
     "Pierrot 角色",
     "Pierrot 路线攻略",
     "沉默的病娇",
@@ -24,16 +24,16 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://freak-circus.com/zh/characters/pierrot" },
   openGraph: {
-    title: "Pierrot 角色深挖 — 怪胎马戏团（The Freak Circus）| 中文指南",
+    title: "Pierrot 角色深挖 — 怪诞马戏团（The Freak Circus）| 中文指南",
     description:
-      "Pierrot 是怪胎马戏团（The Freak Circus）的两位主角之一。了解他的 Day 1–2 路线、已确认事实、结局状态，以及他与 Harlequin 恩怨背后的故事。",
+      "Pierrot 是怪诞马戏团（The Freak Circus）的两位主角之一。了解他的 Day 1–2 路线、已确认事实、结局状态，以及他与 Harlequin 恩怨背后的故事。",
     type: "website",
     url: "https://freak-circus.com/zh/characters/pierrot",
     siteName: "Freak Circus Hub",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pierrot 角色档案与路线指南 | 怪胎马戏团（The Freak Circus）中文",
+    title: "Pierrot 角色档案与路线指南 | 怪诞马戏团（The Freak Circus）中文",
     description:
       "Pierrot 角色档案：198cm，金色的眼睛，沉默的病娇。两位主角路线之一。",
   },
@@ -327,7 +327,7 @@ export default function ZhPierrotPage() {
                   </p>
                 </div>
                 <p className="text-faint-paper text-sm leading-relaxed mb-4">
-                  Pierrot 是怪胎马戏团（The Freak
+                  Pierrot 是怪诞马戏团（The Freak
                   Circus）的两位主角之一，Day 1
                   登场。官方描述为安静、观察力强、占有欲极强。Day 2 的
                   Columbina 传说揭示了他与 Harlequin 恩怨背后的往事。

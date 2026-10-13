@@ -9,18 +9,18 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Android 版安装教程 — The Freak Circus（怪胎马戏团）APK 下载与安装 | 中文",
+  title: "Android 版安装教程 — The Freak Circus（怪诞马戏团）APK 下载与安装 | 中文",
   description:
-    "在 Android 手机上安装 The Freak Circus（怪胎马戏团）：从 itch.io 官方页面下载 APK、开启“允许安装未知来源应用”、按步骤完成安装。附已知问题、常见问题与安全提示。",
+    "在 Android 手机上安装 The Freak Circus（怪诞马戏团）：从 itch.io 官方页面下载 APK、开启“允许安装未知来源应用”、按步骤完成安装。附已知问题、常见问题与安全提示。",
   keywords: [
     "The Freak Circus Android",
     "The Freak Circus APK 下载",
     "The Freak Circus 安装",
-    "怪胎马戏团 安卓",
-    "怪胎马戏团 APK",
+    "怪诞马戏团 安卓",
+    "怪诞马戏团 APK",
   ],
   openGraph: {
-    title: "Android 版安装教程 — The Freak Circus（怪胎马戏团）APK 下载与安装",
+    title: "Android 版安装教程 — The Freak Circus（怪诞马戏团）APK 下载与安装",
     description: "从 itch.io 下载官方 APK，在你的 Android 手机上安装 The Freak Circus。",
     type: "website",
     url: "https://freak-circus.com/zh/android-installation",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Android 版安装教程 — The Freak Circus（怪胎马戏团）APK 下载与安装",
+    title: "Android 版安装教程 — The Freak Circus（怪诞马戏团）APK 下载与安装",
     description: "从 itch.io 下载官方 APK，在你的 Android 手机上安装。",
   },
   alternates: { canonical: "https://freak-circus.com/zh/android-installation" },

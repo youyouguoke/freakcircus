@@ -8,9 +8,9 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团（The Freak Circus）攻略 — 流程、结局与存档",
+  title: "怪诞马戏团（The Freak Circus）攻略 — 流程、结局与存档",
   description:
-    "怪胎马戏团（The Freak Circus）中文攻略：Day 1 和 Day 2 完整流程、如何达成“Missing”结局、存档机制、角色指南。全部带证据等级标注。",
+    "怪诞马戏团（The Freak Circus）中文攻略：Day 1 和 Day 2 完整流程、如何达成“Missing”结局、存档机制、角色指南。全部带证据等级标注。",
   keywords: [
     "The Freak Circus 攻略",
     "The Freak Circus walkthrough",

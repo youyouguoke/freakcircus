@@ -13,12 +13,12 @@ const accent = "var(--doctor)";
 const endingsStatusZh = `当前版本共有 ${ENDINGS_CONFIRMED} 个已确认结局（"Missing"）。开发者在 itch.io 上列出了 ${ENDINGS_PLANNED} 个计划结局，但都尚未实装。`;
 
 export const metadata: Metadata = {
-  title: "The Doctor 角色深挖 — 怪胎马戏团（The Freak Circus）角色指南与路线状态 | 中文",
+  title: "The Doctor 角色深挖 — 怪诞马戏团（The Freak Circus）角色指南与路线状态 | 中文",
   description:
-    "The Doctor 是怪胎马戏团（The Freak Circus）Day 2 内容中的马戏团医生。查看他的已知出场、角色信息，以及当前的路线与结局状态。",
+    "The Doctor 是怪诞马戏团（The Freak Circus）Day 2 内容中的马戏团医生。查看他的已知出场、角色信息，以及当前的路线与结局状态。",
   keywords: [
     "The Freak Circus Doctor",
-    "怪胎马戏团 The Doctor",
+    "怪诞马戏团 The Doctor",
     "The Doctor 角色",
     "Freak Circus 角色",
     "Day 2 角色",

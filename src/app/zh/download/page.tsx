@@ -15,9 +15,9 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "下载怪胎马戏团（The Freak Circus）— Windows、macOS、Linux 和 Android 官方渠道",
+  title: "下载怪诞马戏团（The Freak Circus）— Windows、macOS、Linux 和 Android 官方渠道",
   description:
-    "如何安全下载怪胎马戏团（The Freak Circus）：itch.io 官方页面、Windows / macOS / Linux / Android（APK）各平台版本、逐步安装教程，以及对非官方镜像的警告。",
+    "如何安全下载怪诞马戏团（The Freak Circus）：itch.io 官方页面、Windows / macOS / Linux / Android（APK）各平台版本、逐步安装教程，以及对非官方镜像的警告。",
   keywords: [
     "The Freak Circus 下载",
     "The Freak Circus APK",
@@ -190,7 +190,7 @@ export default function ZhDownload() {
           </div>
           <div className="border border-dark-border p-6" style={{ borderLeft: "3px solid var(--blood-red)" }}>
             <h2 className="font-archive text-xl mb-3">内容警告</h2>
-            <p className="text-faint-paper text-sm leading-relaxed">怪胎马戏团包含心理恐怖主题、令人不安的画面和成人内容。评级 18+。</p>
+            <p className="text-faint-paper text-sm leading-relaxed">怪诞马戏团包含心理恐怖主题、令人不安的画面和成人内容。评级 18+。</p>
           </div>
         </div>
 

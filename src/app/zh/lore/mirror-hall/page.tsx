@@ -8,9 +8,9 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "镜厅场景解析 — 怪胎马戏团（The Freak Circus）Day 2 关键剧情 | 中文",
+  title: "镜厅场景解析 — 怪诞马戏团（The Freak Circus）Day 2 关键剧情 | 中文",
   description:
-    "怪胎马戏团（The Freak Circus）The Freak Circus Day 2 的镜厅场景（Mirror Scene）——关于这一已确认剧情节点我们知道了什么，以及社区的各种解读。",
+    "怪诞马戏团（The Freak Circus）The Freak Circus Day 2 的镜厅场景（Mirror Scene）——关于这一已确认剧情节点我们知道了什么，以及社区的各种解读。",
   keywords: [
     "The Freak Circus 镜厅",
     "Day 2 镜子场景",

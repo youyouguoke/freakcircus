@@ -9,31 +9,31 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Pierrot 角色分析 — 社区讨论 | The Freak Circus（怪胎马戏团）中文",
+  title: "Pierrot 角色分析 — 社区讨论 | The Freak Circus（怪诞马戏团）中文",
   description:
-    "社区对 The Freak Circus（怪胎马戏团）中 Pierrot 角色的分析。探讨他的病娇属性、与 Harlequin 的对立关系，以及 Columbina 传说。",
+    "社区对 The Freak Circus（怪诞马戏团）中 Pierrot 角色的分析。探讨他的病娇属性、与 Harlequin 的对立关系，以及 Columbina 传说。",
   keywords: [
     "Pierrot 理论",
     "Pierrot 角色分析",
     "The Freak Circus Pierrot",
-    "怪胎马戏团 Pierrot",
+    "怪诞马戏团 Pierrot",
   ],
   alternates: {
     canonical: "https://freak-circus.com/zh/theories/pierrot-remembers-routes",
   },
   openGraph: {
-    title: "Pierrot 角色分析 — 社区讨论 | The Freak Circus（怪胎马戏团）中文",
+    title: "Pierrot 角色分析 — 社区讨论 | The Freak Circus（怪诞马戏团）中文",
     description:
-      "社区对 The Freak Circus（怪胎马戏团）中 Pierrot 角色的分析。探讨他的病娇属性、与 Harlequin 的对立关系，以及 Columbina 传说。",
+      "社区对 The Freak Circus（怪诞马戏团）中 Pierrot 角色的分析。探讨他的病娇属性、与 Harlequin 的对立关系，以及 Columbina 传说。",
     type: "article",
     url: "https://freak-circus.com/zh/theories/pierrot-remembers-routes",
     siteName: "Freak Circus Hub",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pierrot 角色分析 — 社区讨论 | The Freak Circus（怪胎马戏团）中文",
+    title: "Pierrot 角色分析 — 社区讨论 | The Freak Circus（怪诞马戏团）中文",
     description:
-      "社区对 The Freak Circus（怪胎马戏团）中 Pierrot 角色的分析。探讨他的病娇属性、与 Harlequin 的对立关系，以及 Columbina 传说。",
+      "社区对 The Freak Circus（怪诞马戏团）中 Pierrot 角色的分析。探讨他的病娇属性、与 Harlequin 的对立关系，以及 Columbina 传说。",
   },
 };
 
@@ -50,7 +50,7 @@ export default function ZhPierrotAnalysisPage() {
             Pierrot — 社区分析
           </h1>
           <p className="text-on-surface-variant text-lg mb-8">
-            社区对 The Freak Circus（怪胎马戏团）中 Pierrot 角色的讨论与分析。
+            社区对 The Freak Circus（怪诞马戏团）中 Pierrot 角色的讨论与分析。
           </p>
 
           <UnverifiedBanner level="medium" />
@@ -61,7 +61,7 @@ export default function ZhPierrotAnalysisPage() {
                 Pierrot 是谁？
               </h2>
               <p className="text-on-surface-variant text-sm mb-4">
-                Pierrot 是 The Freak Circus（怪胎马戏团）的两位主要角色之一，于 Day 1
+                Pierrot 是 The Freak Circus（怪诞马戏团）的两位主要角色之一，于 Day 1
                 中以沉默、忧郁的形象登场。他被描述为 &quot;yandere&quot;（病娇）型角色——对玩家角色表现出
                 执着与占有欲。他的对手是 Harlequin，二人之间的冲突在 Day 2 中由
                 Columbina 传说作出解释。

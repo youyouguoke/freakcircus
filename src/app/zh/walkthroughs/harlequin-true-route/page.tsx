@@ -9,32 +9,32 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Harlequin 路线指南 — 社区攻略 | The Freak Circus（怪胎马戏团）中文",
+  title: "Harlequin 路线指南 — 社区攻略 | The Freak Circus（怪诞马戏团）中文",
   description:
-    "The Freak Circus（怪胎马戏团）Harlequin 路线的社区攻略。涵盖 Day 1 的初登场、已确认的 &quot;Missing&quot; 坏结局，以及社区对 Harlequin 故事线已发现的内容。",
+    "The Freak Circus（怪诞马戏团）Harlequin 路线的社区攻略。涵盖 Day 1 的初登场、已确认的 &quot;Missing&quot; 坏结局，以及社区对 Harlequin 故事线已发现的内容。",
   keywords: [
     "Harlequin 路线",
     "Harlequin 攻略",
     "The Freak Circus Harlequin",
-    "怪胎马戏团 Harlequin",
+    "怪诞马戏团 Harlequin",
     "Missing 结局",
   ],
   alternates: {
     canonical: "https://freak-circus.com/zh/walkthroughs/harlequin-true-route",
   },
   openGraph: {
-    title: "Harlequin 路线指南 — 社区攻略 | The Freak Circus（怪胎马戏团）中文",
+    title: "Harlequin 路线指南 — 社区攻略 | The Freak Circus（怪诞马戏团）中文",
     description:
-      "The Freak Circus（怪胎马戏团）Harlequin 路线的社区攻略。涵盖 Day 1 的初登场、已确认的 &quot;Missing&quot; 坏结局，以及社区对 Harlequin 故事线已发现的内容。",
+      "The Freak Circus（怪诞马戏团）Harlequin 路线的社区攻略。涵盖 Day 1 的初登场、已确认的 &quot;Missing&quot; 坏结局，以及社区对 Harlequin 故事线已发现的内容。",
     type: "website",
     url: "https://freak-circus.com/zh/walkthroughs/harlequin-true-route",
     siteName: "Freak Circus Hub",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Harlequin 路线指南 — 社区攻略 | The Freak Circus（怪胎马戏团）中文",
+    title: "Harlequin 路线指南 — 社区攻略 | The Freak Circus（怪诞马戏团）中文",
     description:
-      "The Freak Circus（怪胎马戏团）Harlequin 路线的社区攻略。涵盖 Day 1 的初登场、&quot;Missing&quot; 坏结局与社区发现。",
+      "The Freak Circus（怪诞马戏团）Harlequin 路线的社区攻略。涵盖 Day 1 的初登场、&quot;Missing&quot; 坏结局与社区发现。",
   },
 };
 
@@ -51,7 +51,7 @@ export default function ZhHarlequinRoutePage() {
             Harlequin 路线指南
           </h1>
           <p className="text-on-surface-variant text-lg mb-8">
-            The Freak Circus（怪胎马戏团）中魅力十足的对手——两位主要角色路线之一。
+            The Freak Circus（怪诞马戏团）中魅力十足的对手——两位主要角色路线之一。
             已确认的 &quot;Missing&quot; 坏结局就出自这条路线。
           </p>
 

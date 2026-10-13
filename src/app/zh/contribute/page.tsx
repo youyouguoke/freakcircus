@@ -9,9 +9,9 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "为怪胎马戏团（The Freak Circus）档案库投稿 | 社区理论、攻略与勘误 | 中文",
+  title: "为怪诞马戏团（The Freak Circus）档案库投稿 | 社区理论、攻略与勘误 | 中文",
   description:
-    "一起扩充怪胎马戏团（The Freak Circus）档案库。投稿理论、勘误攻略、分享隐藏发现，或贡献流程攻略。社区让马戏团继续运转。",
+    "一起扩充怪诞马戏团（The Freak Circus）档案库。投稿理论、勘误攻略、分享隐藏发现，或贡献流程攻略。社区让马戏团继续运转。",
   keywords: [
     "Freak Circus 投稿",
     "Freak Circus 社区",

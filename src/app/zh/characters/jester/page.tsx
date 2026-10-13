@@ -11,19 +11,19 @@ export const dynamic = "force-static";
 const accent = "var(--jester)";
 
 export const metadata: Metadata = {
-  title: "Jester（The Freak Circus）— 角色指南与路线状态 | 怪胎马戏团",
+  title: "Jester（The Freak Circus）— 角色指南与路线状态 | 怪诞马戏团",
   description:
-    "Jester 是怪胎马戏团（The Freak Circus）Day 2 中的角色，目前没有已确认的可玩路线或结局。查看已知出场、已核实状态与社区报告。",
+    "Jester 是怪诞马戏团（The Freak Circus）Day 2 中的角色，目前没有已确认的可玩路线或结局。查看已知出场、已核实状态与社区报告。",
   keywords: [
     "The Freak Circus Jester",
-    "怪胎马戏团 Jester",
+    "怪诞马戏团 Jester",
     "Jester 角色指南",
     "The Freak Circus 角色",
   ],
   openGraph: {
     title: "Jester（The Freak Circus）— 角色指南与路线状态",
     description:
-      "Jester 是怪胎马戏团（The Freak Circus）Day 2 中的角色，目前没有已确认的可玩路线或结局。查看已知出场、已核实状态与社区报告。",
+      "Jester 是怪诞马戏团（The Freak Circus）Day 2 中的角色，目前没有已确认的可玩路线或结局。查看已知出场、已核实状态与社区报告。",
     type: "article",
     url: "https://freak-circus.com/zh/characters/jester",
   },

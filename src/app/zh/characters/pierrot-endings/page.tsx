@@ -9,30 +9,30 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Pierrot 结局 — 已知信息 | 怪胎马戏团中文资料站",
+  title: "Pierrot 结局 — 已知信息 | 怪诞马戏团中文资料站",
   description:
-    "怪胎马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认——其余均为未命名的开放式结局。",
+    "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认——其余均为未命名的开放式结局。",
   keywords: [
     "Pierrot 结局",
-    "怪胎马戏团 Pierrot 结局",
+    "怪诞马戏团 Pierrot 结局",
     "Pierrot 路线结局",
   ],
   alternates: {
     canonical: "https://freak-circus.com/zh/characters/pierrot-endings",
   },
   openGraph: {
-    title: "Pierrot 结局 — 已知信息 | 怪胎马戏团中文资料站",
+    title: "Pierrot 结局 — 已知信息 | 怪诞马戏团中文资料站",
     description:
-      "怪胎马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认——其余均为未命名的开放式结局。",
+      "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认——其余均为未命名的开放式结局。",
     type: "website",
     url: "https://freak-circus.com/zh/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pierrot 结局 — 已知信息 | 怪胎马戏团中文资料站",
+    title: "Pierrot 结局 — 已知信息 | 怪诞马戏团中文资料站",
     description:
-      "怪胎马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认。",
+      "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认。",
   },
 };
 
@@ -49,7 +49,7 @@ export default function ZhPierrotEndingsPage() {
             Pierrot 结局
           </h1>
           <p className="text-on-surface-variant text-lg mb-8">
-            怪胎马戏团（The Freak Circus）中目前已知的、与 Pierrot 相关的结局信息。
+            怪诞马戏团（The Freak Circus）中目前已知的、与 Pierrot 相关的结局信息。
           </p>
 
           <div className="bg-red-950/30 border-circus-red/40 border rounded-lg px-4 py-3 mb-6">

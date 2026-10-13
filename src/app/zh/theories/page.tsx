@@ -16,12 +16,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title:
-    "The Freak Circus（怪胎马戏团）理论推测中心 — 社区理论、时间线与隐藏剧情 | 中文",
+    "The Freak Circus（怪诞马戏团）理论推测中心 — 社区理论、时间线与隐藏剧情 | 中文",
   description:
-    "The Freak Circus（怪胎马戏团）社区理论汇总：Pierrot 循环理论、Doctor 觉醒理论、Columbina 传说、时间线异常与社区调查。全部为玩家推测，未经开发者确认，逐条附证据与可信度说明。",
+    "The Freak Circus（怪诞马戏团）社区理论汇总：Pierrot 循环理论、Doctor 觉醒理论、Columbina 传说、时间线异常与社区调查。全部为玩家推测，未经开发者确认，逐条附证据与可信度说明。",
   keywords: [
     "The Freak Circus 理论",
-    "怪胎马戏团 理论",
+    "怪诞马戏团 理论",
     "社区理论",
     "Columbina 传说",
     "Pierrot 理论",
@@ -236,10 +236,10 @@ export default function ZhTheoriesPage() {
             </span>
           </div>
           <h1 className="font-display text-4xl md:text-5xl text-on-surface mb-6 uppercase tracking-tight">
-            怪胎马戏团理论推测
+            怪诞马戏团理论推测
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-10 leading-relaxed">
-            The Freak Circus（怪胎马戏团）的社区理论 —— Neko Bueno 开发的
+            The Freak Circus（怪诞马戏团）的社区理论 —— Neko Bueno 开发的
             18+ 心理恐怖视觉小说。以下没有任何一条被开发者确认。Day 3
             已规划但尚未发布。
           </p>

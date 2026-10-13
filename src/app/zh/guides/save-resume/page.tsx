@@ -8,18 +8,18 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "存档与继续 — The Freak Circus（怪胎马戏团）存档文件、备份与迁移 | 中文",
+  title: "存档与继续 — The Freak Circus（怪诞马戏团）存档文件、备份与迁移 | 中文",
   description:
-    "怪胎马戏团 The Freak Circus 的存档机制：浏览器版存档与 Export Saves 备份、桌面端 Ren'Py 标准存档文件夹、Android 存档位置。每条结论都标注「已核实 / 社区报告 / 未知」。",
+    "怪诞马戏团 The Freak Circus 的存档机制：浏览器版存档与 Export Saves 备份、桌面端 Ren'Py 标准存档文件夹、Android 存档位置。每条结论都标注「已核实 / 社区报告 / 未知」。",
   keywords: [
     "The Freak Circus 存档",
     "The Freak Circus 存档位置",
     "The Freak Circus 备份",
     "The Freak Circus Export Saves",
-    "怪胎马戏团 存档",
+    "怪诞马戏团 存档",
   ],
   openGraph: {
-    title: "存档与继续 — The Freak Circus（怪胎马戏团）存档文件、备份与迁移",
+    title: "存档与继续 — The Freak Circus（怪诞马戏团）存档文件、备份与迁移",
     description:
       "浏览器存档、桌面存档文件夹与 Android 存档位置——每条结论都有证据等级标注，未知事项如实写明。",
     type: "website",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "存档与继续 — The Freak Circus（怪胎马戏团）存档文件、备份与迁移",
+    title: "存档与继续 — The Freak Circus（怪诞马戏团）存档文件、备份与迁移",
     description:
       "浏览器存档、桌面存档文件夹与 Android 存档位置——每条结论都有证据等级标注。",
   },
@@ -108,7 +108,7 @@ export default function ZhSaveResumeGuide() {
           玩家指南 / 存档与继续
         </div>
         <h1 className="font-heading text-4xl md:text-5xl text-paper font-bold leading-tight mb-6">
-          在怪胎马戏团里，如何保证我的进度不丢？
+          在怪诞马戏团里，如何保证我的进度不丢？
         </h1>
         <div className="glass-card p-6 mb-6">
           <div className="font-label text-[0.55rem] tracking-[0.25em] text-circus-red mb-2">速答</div>

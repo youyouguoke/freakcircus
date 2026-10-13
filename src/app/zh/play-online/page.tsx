@@ -18,19 +18,19 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "在线游玩 The Freak Circus（怪胎马戏团）— 官方 itch.io 渠道 | Freak Circus Hub",
+  title: "在线游玩 The Freak Circus（怪诞马戏团）— 官方 itch.io 渠道 | Freak Circus Hub",
   description:
-    "通过官方 itch.io 渠道在线游玩 The Freak Circus（怪胎马戏团）：当前版本、平台、内容状态、安全提示，以及防剧透的新手上路指南。免费，浏览器直玩。",
+    "通过官方 itch.io 渠道在线游玩 The Freak Circus（怪诞马戏团）：当前版本、平台、内容状态、安全提示，以及防剧透的新手上路指南。免费，浏览器直玩。",
   keywords: [
     "The Freak Circus 在线玩",
-    "怪胎马戏团 在线玩",
+    "怪诞马戏团 在线玩",
     "The Freak Circus 官方渠道",
     "itch.io",
     "恐怖视觉小说",
     "浏览器游戏",
   ],
   openGraph: {
-    title: "在线游玩 The Freak Circus（怪胎马戏团）— 官方 itch.io 渠道",
+    title: "在线游玩 The Freak Circus（怪诞马戏团）— 官方 itch.io 渠道",
     description:
       "The Freak Circus 当前版本、平台、内容状态、安全提示与新手上路指南。",
     type: "website",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "在线游玩 The Freak Circus（怪胎马戏团）— 官方 itch.io 渠道",
+    title: "在线游玩 The Freak Circus（怪诞马戏团）— 官方 itch.io 渠道",
     description: "The Freak Circus 当前版本、平台、内容状态与安全提示。",
   },
   alternates: {
@@ -94,7 +94,7 @@ export default function ZhPlayOnline() {
             关于这款游戏
           </h2>
           <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-            The Freak Circus（怪胎马戏团）是一款 18+ 心理恐怖视觉小说，藏起来的比展示出来的更多。目前已发布的内容覆盖 {RELEASED_DAYS.join(" 和 ")}；Day 3 已列入计划。游戏采用选项驱动的场景，社区报告称存在某些“感知到重复游玩”的行为——但具体技术机制尚未经独立核实。
+            The Freak Circus（怪诞马戏团）是一款 18+ 心理恐怖视觉小说，藏起来的比展示出来的更多。目前已发布的内容覆盖 {RELEASED_DAYS.join(" 和 ")}；Day 3 已列入计划。游戏采用选项驱动的场景，社区报告称存在某些“感知到重复游玩”的行为——但具体技术机制尚未经独立核实。
           </p>
           <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
             当前版本因心理恐怖与令人不安的叙事等成人主题评级 18+。路线结构仍在整理中；除非相关攻略页已确认，否则具体的路线完成度说法请视为社区报告。

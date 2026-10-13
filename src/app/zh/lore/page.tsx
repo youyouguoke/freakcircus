@@ -15,9 +15,9 @@ import {
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团剧情百科 — The Freak Circus 历史、符号、时间线与隐藏含义 | 中文",
+  title: "怪诞马戏团剧情百科 — The Freak Circus 历史、符号、时间线与隐藏含义 | 中文",
   description:
-    "怪胎马戏团（The Freak Circus）关于 Neko Bueno 作品 The Freak Circus 的故事，我们已经掌握了什么：经核实的剧情设定、角色关联、恐怖马戏团（Circus of Horrors）背景、Day 1 与 Day 2 的剧情元素，以及 Columbina 的传说。官方确认信息与社区推测严格分开。",
+    "怪诞马戏团（The Freak Circus）关于 Neko Bueno 作品 The Freak Circus 的故事，我们已经掌握了什么：经核实的剧情设定、角色关联、恐怖马戏团（Circus of Horrors）背景、Day 1 与 Day 2 的剧情元素，以及 Columbina 的传说。官方确认信息与社区推测严格分开。",
   keywords: [
     "The Freak Circus 剧情",
     "The Freak Circus 故事",

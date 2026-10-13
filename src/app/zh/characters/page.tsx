@@ -14,9 +14,9 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团（The Freak Circus）角色介绍 — Pierrot、Harlequin、The Doctor 等",
+  title: "怪诞马戏团（The Freak Circus）角色介绍 — Pierrot、Harlequin、The Doctor 等",
   description:
-    "怪胎马戏团（The Freak Circus）五位主要角色：Pierrot、Harlequin、The Doctor、Jester 和 Ticket Taker，以及 Columbina。官方确认信息与社区推测严格分开。",
+    "怪诞马戏团（The Freak Circus）五位主要角色：Pierrot、Harlequin、The Doctor、Jester 和 Ticket Taker，以及 Columbina。官方确认信息与社区推测严格分开。",
   keywords: [
     "The Freak Circus 角色",
     "Pierrot The Freak Circus",

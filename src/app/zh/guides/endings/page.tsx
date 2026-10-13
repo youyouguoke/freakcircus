@@ -13,12 +13,12 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团 The Freak Circus 结局与路线 — 已确认 vs 规划中 | 中文",
+  title: "怪诞马戏团 The Freak Circus 结局与路线 — 已确认 vs 规划中 | 中文",
   description:
-    "The Freak Circus（怪胎马戏团）全部结局及状态：1 个已确认结局（\"Missing\"，Day 1）+ 4 个开发者官方公布的规划中结局。每张卡片标注关联角色、触发证据与来源。",
+    "The Freak Circus（怪诞马戏团）全部结局及状态：1 个已确认结局（\"Missing\"，Day 1）+ 4 个开发者官方公布的规划中结局。每张卡片标注关联角色、触发证据与来源。",
   keywords: [
     "The Freak Circus 结局",
-    "怪胎马戏团 结局",
+    "怪诞马戏团 结局",
     "The Freak Circus 结局攻略",
     "The Freak Circus 路线",
     "The Freak Circus Missing 结局",
@@ -81,7 +81,7 @@ export default function ZhGuidesEndingsPage() {
           玩家攻略 / 结局与路线
         </div>
         <h1 className="font-heading text-4xl md:text-5xl text-paper font-bold leading-tight mb-6">
-          怪胎马戏团有哪些结局——哪些是真的？
+          怪诞马戏团有哪些结局——哪些是真的？
         </h1>
         <div className="glass-card p-6 max-w-3xl">
           <div className="font-label text-[0.55rem] tracking-[0.25em] text-circus-red mb-2">快速答案</div>

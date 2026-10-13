@@ -9,14 +9,14 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Pierrot 路线指南 — 社区攻略 | The Freak Circus（怪胎马戏团）中文",
+  title: "Pierrot 路线指南 — 社区攻略 | The Freak Circus（怪诞马戏团）中文",
   description:
-    "The Freak Circus（怪胎马戏团）Pierrot 路线的社区攻略。涵盖 Day 1 的初登场、Day 2 的剧情展开，以及社区对 Pierrot 故事线已发现的内容。",
+    "The Freak Circus（怪诞马戏团）Pierrot 路线的社区攻略。涵盖 Day 1 的初登场、Day 2 的剧情展开，以及社区对 Pierrot 故事线已发现的内容。",
   keywords: [
     "Pierrot 路线",
     "Pierrot 攻略",
     "The Freak Circus Pierrot",
-    "怪胎马戏团 Pierrot",
+    "怪诞马戏团 Pierrot",
   ],
   alternates: {
     canonical: "https://freak-circus.com/zh/characters/pierrot-route-guide",
@@ -36,7 +36,7 @@ export default function ZhPierrotRouteGuidePage() {
             Pierrot 路线指南
           </h1>
           <p className="text-on-surface-variant text-lg mb-8">
-            The Freak Circus（怪胎马戏团）Pierrot 路线的社区攻略。
+            The Freak Circus（怪诞马戏团）Pierrot 路线的社区攻略。
           </p>
 
           <UnverifiedBanner level="medium" />

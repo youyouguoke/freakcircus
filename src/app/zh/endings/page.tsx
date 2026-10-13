@@ -55,12 +55,12 @@ const endingsJsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团 The Freak Circus 结局指南 — 全部结局、路线与解锁条件 | 中文",
+  title: "怪诞马戏团 The Freak Circus 结局指南 — 全部结局、路线与解锁条件 | 中文",
   description:
-    "怪胎马戏团 The Freak Circus 结局指南：当前版本 1 个已确认结局“Missing”（坏结局），另有 4 个开发者计划结局尚未实装。含路线分析、社区发现与时间线。",
+    "怪诞马戏团 The Freak Circus 结局指南：当前版本 1 个已确认结局“Missing”（坏结局），另有 4 个开发者计划结局尚未实装。含路线分析、社区发现与时间线。",
   keywords: [
     "The Freak Circus 结局",
-    "怪胎马戏团结局",
+    "怪诞马戏团结局",
     "The Freak Circus endings",
     "Missing 结局",
     "The Freak Circus 攻略",
@@ -159,13 +159,13 @@ export default function ZhEndings() {
             {ENDINGS_CONFIRMED} 个已确认结局 + {ENDINGS_PLANNED} 个计划结局
           </p>
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">
-            怪胎马戏团结局指南
+            怪诞马戏团结局指南
           </h1>
           <p className="font-label text-faint-paper text-sm tracking-widest mb-6 uppercase">
             The Freak Circus Endings — What We Know So Far
           </p>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
-            Neko Bueno 制作的怪胎马戏团（The Freak Circus）当前有 {ENDINGS_CONFIRMED} 个已确认结局：
+            Neko Bueno 制作的怪诞马戏团（The Freak Circus）当前有 {ENDINGS_CONFIRMED} 个已确认结局：
             “Missing”（坏结局）。开发者计划了 {ENDINGS_PLANNED} 个额外结局
             （Pierrot&apos;s、Harlequin&apos;s、Protagonist&apos;s 和 &quot;All together&quot;），
             但这些都尚未实装。开发者表示：&quot;the script is still a work in progress, so no endings are fully planned yet.&quot;

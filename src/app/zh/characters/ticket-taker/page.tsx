@@ -13,13 +13,13 @@ const accent = "var(--ticket-taker)";
 const ZH_ENDINGS_STATUS_SENTENCE = `当前版本共有 ${ENDINGS_CONFIRMED} 个已确认结局（"Missing"）。开发者在 itch.io 上列出了 ${ENDINGS_PLANNED} 个计划中的结局，但尚未实装任何一项。`;
 
 export const metadata: Metadata = {
-  title: "Ticket Taker — 怪胎马戏团（The Freak Circus）角色指南与路线状态 | 中文",
+  title: "Ticket Taker — 怪诞马戏团（The Freak Circus）角色指南与路线状态 | 中文",
   description:
-    "Ticket Taker 是玩家首先在怪胎马戏团（The Freak Circus）入口处遇到的神秘守门人。查看已确认出场、Day 1–2 相关信息以及当前路线状态。",
+    "Ticket Taker 是玩家首先在怪诞马戏团（The Freak Circus）入口处遇到的神秘守门人。查看已确认出场、Day 1–2 相关信息以及当前路线状态。",
   keywords: [
     "The Freak Circus Ticket Taker",
     "Ticket Taker 指南",
-    "怪胎马戏团 角色",
+    "怪诞马戏团 角色",
     "检票员",
     "角色分析",
   ],

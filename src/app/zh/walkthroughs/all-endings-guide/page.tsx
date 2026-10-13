@@ -10,17 +10,17 @@ import { ENDINGS_CONFIRMED, ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "全结局指南 — The Freak Circus（怪胎马戏团）结局信息 (2026) | 中文",
-  description: `关于 The Freak Circus（怪胎马戏团）结局的已知信息。目前共 ${ENDINGS_TOTAL} 个结局：${ENDINGS_BAD} 个已确认坏结局（"Missing"），以及 ${ENDINGS_PLANNED} 个规划中结局。只有 "Missing" 一个结局被确认了名称。`,
+  title: "全结局指南 — The Freak Circus（怪诞马戏团）结局信息 (2026) | 中文",
+  description: `关于 The Freak Circus（怪诞马戏团）结局的已知信息。目前共 ${ENDINGS_TOTAL} 个结局：${ENDINGS_BAD} 个已确认坏结局（"Missing"），以及 ${ENDINGS_PLANNED} 个规划中结局。只有 "Missing" 一个结局被确认了名称。`,
   keywords: [
     "The Freak Circus 全结局",
     "The Freak Circus 结局指南",
     "The Freak Circus Missing 结局",
     "The Freak Circus 结局攻略",
-    "怪胎马戏团 结局",
+    "怪诞马戏团 结局",
   ],
   openGraph: {
-    title: "全结局指南 — The Freak Circus（怪胎马戏团）结局信息",
+    title: "全结局指南 — The Freak Circus（怪诞马戏团）结局信息",
     description: "关于 The Freak Circus 结局的已知信息。只有 'Missing' 被确认了名称。",
     type: "article",
     url: "https://freak-circus.com/zh/walkthroughs/all-endings-guide",
@@ -49,7 +49,7 @@ export default function ZhAllEndingsGuidePage() {
             全结局指南
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            关于 The Freak Circus（怪胎马戏团）每一个结局的已知信息。
+            关于 The Freak Circus（怪诞马戏团）每一个结局的已知信息。
             目前只有一个结局被确认了名称——其余均为未命名的开放式结局。
           </p>
         </div>

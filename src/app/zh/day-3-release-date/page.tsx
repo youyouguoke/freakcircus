@@ -10,21 +10,21 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团 Day 3 出了吗？还没 —— 发布状态与时间线 | 中文",
+  title: "怪诞马戏团 Day 3 出了吗？还没 —— 发布状态与时间线 | 中文",
   description:
-    "还没 —— The Freak Circus（怪胎马戏团）Day 3 尚未公开发布，官方也未公布任何发布日期。查看最新开发状态、官方更新与时间线。警惕第三方假下载与假版本号。",
+    "还没 —— The Freak Circus（怪诞马戏团）Day 3 尚未公开发布，官方也未公布任何发布日期。查看最新开发状态、官方更新与时间线。警惕第三方假下载与假版本号。",
   keywords: [
-    "怪胎马戏团 Day 3 发布日期",
+    "怪诞马戏团 Day 3 发布日期",
     "Freak Circus Day 3 release date",
     "Freak Circus v0.3",
     "Day 3 发布",
-    "怪胎马戏团 更新",
+    "怪诞马戏团 更新",
     "Day 3 确认",
-    "怪胎马戏团 开发进度",
+    "怪诞马戏团 开发进度",
     "Day 3 状态",
   ],
   openGraph: {
-    title: "怪胎马戏团 Day 3 出了吗？还没 —— 发布状态与时间线",
+    title: "怪诞马戏团 Day 3 出了吗？还没 —— 发布状态与时间线",
     description:
       "还没 —— The Freak Circus Day 3 尚未公开发布，官方也未公布任何发布日期。查看最新开发状态、官方更新与时间线。",
     type: "article",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "怪胎马戏团 Day 3 出了吗？还没 —— 发布状态与时间线",
+    title: "怪诞马戏团 Day 3 出了吗？还没 —— 发布状态与时间线",
     description:
       "还没 —— The Freak Circus Day 3 尚未公开发布，官方也未公布任何发布日期。查看最新开发状态、官方更新与时间线。",
   },
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
 
 const faqData = [
   {
-    q: "怪胎马戏团 Day 3 的发布日期是什么时候？",
+    q: "怪诞马戏团 Day 3 的发布日期是什么时候？",
     a: "官方尚未公布任何发布日期。开发者没有给出具体日期、beta 测试窗口或 Day 3 的可游玩版本。",
   },
   {
@@ -225,7 +225,7 @@ export default function ZhDay3ReleaseDatePage() {
             Day 3 发布日期
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            怪胎马戏团 Day 3 出了吗？本页汇总来自官方渠道、开发者路线图与已核实社区信号的全部信息 —— 当前版本 {CURRENT_VERSION}，Day 3 尚未发布。
+            怪诞马戏团 Day 3 出了吗？本页汇总来自官方渠道、开发者路线图与已核实社区信号的全部信息 —— 当前版本 {CURRENT_VERSION}，Day 3 尚未发布。
           </p>
 
           {/* Quick Answer Box */}

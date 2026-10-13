@@ -10,19 +10,19 @@ export const dynamic = "force-static";
 const accent = "var(--columbina)";
 
 export const metadata: Metadata = {
-  title: "Columbina — 已故背景角色（不可攻略）| 怪胎马戏团（The Freak Circus）中文",
+  title: "Columbina — 已故背景角色（不可攻略）| 怪诞马戏团（The Freak Circus）中文",
   description:
-    "Columbina 是怪胎马戏团（The Freak Circus）中的已故角色，被 Harlequin 杀害。她没有可攻略路线，也没有任何结局。本页介绍她在背景故事中的作用，并更正此前的错误信息。",
+    "Columbina 是怪诞马戏团（The Freak Circus）中的已故角色，被 Harlequin 杀害。她没有可攻略路线，也没有任何结局。本页介绍她在背景故事中的作用，并更正此前的错误信息。",
   keywords: [
     "The Freak Circus Columbina",
-    "怪胎马戏团 Columbina",
+    "怪诞马戏团 Columbina",
     "Columbina 已故",
     "Columbina 不可攻略",
     "Columbina 背景故事",
   ],
   alternates: { canonical: "https://freak-circus.com/zh/characters/columbina" },
   openGraph: {
-    title: "Columbina — 已故角色与背景故事分析 | 怪胎马戏团（The Freak Circus）中文",
+    title: "Columbina — 已故角色与背景故事分析 | 怪诞马戏团（The Freak Circus）中文",
     description:
       "Columbina 已故（被 Harlequin 杀害）。社区推测与背景故事分析。",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Columbina — 已故角色档案 | 怪胎马戏团（The Freak Circus）中文",
+    title: "Columbina — 已故角色档案 | 怪诞马戏团（The Freak Circus）中文",
     description:
       "Columbina 已故（被 Harlequin 杀害）。无可攻略路线、无结局，仅存在于背景故事中。",
   },
@@ -64,7 +64,7 @@ const faqData = [
   {
     question: "Columbina 是谁？",
     answer:
-      "Columbina 是怪胎马戏团（The Freak Circus）中的已故角色。她曾是 Pierrot 的搭档，被 Harlequin 杀害（下毒并吃掉）。她不是可玩角色——只出现在背景故事和回忆中。",
+      "Columbina 是怪诞马戏团（The Freak Circus）中的已故角色。她曾是 Pierrot 的搭档，被 Harlequin 杀害（下毒并吃掉）。她不是可玩角色——只出现在背景故事和回忆中。",
   },
   {
     question: "Columbina 是可攻略角色吗？",
@@ -173,7 +173,7 @@ export default function ZhColumbinaPage() {
                 </div>
                 <p className="text-faint-paper text-sm leading-relaxed">
                   <strong className="text-paper">Columbina</strong>
-                  是怪胎马戏团（The Freak Circus）中的已故角色。她曾是
+                  是怪诞马戏团（The Freak Circus）中的已故角色。她曾是
                   Pierrot 的搭档，被 Harlequin 杀害（下毒并吃掉）。她
                   <strong className="text-paper">没有</strong>
                   可攻略路线，<strong className="text-paper">不会</strong>

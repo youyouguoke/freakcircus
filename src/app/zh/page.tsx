@@ -23,19 +23,19 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "怪胎马戏团（The Freak Circus）中文指南 — 下载、角色与攻略",
+  title: "怪诞马戏团（The Freak Circus）中文指南 — 下载、角色与攻略",
   description:
-    "怪胎马戏团（The Freak Circus）中文指南：这是一款游戏而不是电影——游戏介绍、Windows / macOS / Linux / Android 官方下载、角色、结局与 Day 3 的真实开发状态。中文是游戏官方语言之一。粉丝制作，来源可溯。",
+    "怪诞马戏团（The Freak Circus）中文指南：这是一款游戏而不是电影——游戏介绍、Windows / macOS / Linux / Android 官方下载、角色、结局与 Day 3 的真实开发状态。中文是游戏官方语言之一。粉丝制作，来源可溯。",
   keywords: [
     "The Freak Circus 中文",
     "The Freak Circus 下载",
-    "怪胎马戏团 游戏",
+    "怪诞马戏团 游戏",
     "The Freak Circus Day 3",
     "The Freak Circus 攻略",
     "恐怖视觉小说",
   ],
   openGraph: {
-    title: "怪胎马戏团（The Freak Circus）中文指南 — 下载、角色与攻略",
+    title: "怪诞马戏团（The Freak Circus）中文指南 — 下载、角色与攻略",
     description:
       "The Freak Circus 中文指南：官方下载、角色、结局与 Day 3 状态。粉丝制作，来源可溯。",
     type: "website",
@@ -86,7 +86,7 @@ const latestUpdates = [
     date: "2026 年 9 月",
     tag: "周边",
     title: "官方周边 — Pierrot 毛绒玩偶与合作",
-    desc: "Garula 公布了官方怪胎马戏团周边，包括限时 Pierrot 毛绒玩偶。通过 itch.io 页面发售。",
+    desc: "Garula 公布了官方怪诞马戏团周边，包括限时 Pierrot 毛绒玩偶。通过 itch.io 页面发售。",
     href: "https://garula.itch.io/the-freak-circus/devlog/1585532/official-merch-plush-and-partnership",
     source: "itch.io devlog",
     external: true,
@@ -202,15 +202,15 @@ const characters = [
 
 const aboutCards = [
   {
-    title: "什么是怪胎马戏团？",
+    title: "什么是怪诞马戏团？",
     content:
-      "怪胎马戏团（The Freak Circus）是 Neko Bueno 开发的一款 18+ 心理恐怖视觉小说。一名咖啡馆店员被拖进一个巡回马戏团——恐怖马戏团（Circus of Horrors）——执念、对抗与生存在此碰撞。游戏没有传统的 jump scare——它用沉默、重复，以及「角色们知道得比他们应有的更多」这一逐渐觉醒的认识来堆积恐惧。",
+      "怪诞马戏团（The Freak Circus）是 Neko Bueno 开发的一款 18+ 心理恐怖视觉小说。一名咖啡馆店员被拖进一个巡回马戏团——恐怖马戏团（Circus of Horrors）——执念、对抗与生存在此碰撞。游戏没有传统的 jump scare——它用沉默、重复，以及「角色们知道得比他们应有的更多」这一逐渐觉醒的认识来堆积恐惧。",
     extra: "本粉丝档案收录所有经多方核实的信息，并把已确认事实与推测明确分开。",
   },
   {
     title: "这款游戏为什么有效",
     content:
-      "与多数恐怖视觉小说不同，怪胎马戏团用重复与沉默营造心理压力。社区玩家在争论游戏是否会跨周目追踪玩家行为——有人报告重复游玩后对话发生变化，但这仍未被证实。",
+      "与多数恐怖视觉小说不同，怪诞马戏团用重复与沉默营造心理压力。社区玩家在争论游戏是否会跨周目追踪玩家行为——有人报告重复游玩后对话发生变化，但这仍未被证实。",
     extra: "游戏是否真的「记得」你之前的选择，还是只是玩家的感知，是社区最活跃的争论之一。",
   },
   {
@@ -274,7 +274,7 @@ const faqs = [
     q: "The Freak Circus 是什么类型的游戏？",
     a: (
       <>
-        怪胎马戏团是 Neko Bueno 开发的一款独立心理恐怖视觉小说，包含 yandere 主题、黑暗元素与选项驱动的叙事。因成人主题被评为 18+。{" "}
+        怪诞马戏团是 Neko Bueno 开发的一款独立心理恐怖视觉小说，包含 yandere 主题、黑暗元素与选项驱动的叙事。因成人主题被评为 18+。{" "}
         <Link href="/zh/faq/" className="text-circus-red hover:underline">
           完整游戏概览 →
         </Link>
@@ -285,7 +285,7 @@ const faqs = [
     q: "The Freak Circus 免费吗？",
     a: (
       <>
-        是的，怪胎马戏团在 itch.io 上免费提供。可以直接在浏览器中运行，无需下载或安装。{" "}
+        是的，怪诞马戏团在 itch.io 上免费提供。可以直接在浏览器中运行，无需下载或安装。{" "}
         <Link href="/zh/play-online/" className="text-circus-red hover:underline">
           立即游玩 →
         </Link>
@@ -455,7 +455,7 @@ export default function ZhLanding() {
                 从这里开始，无剧透
               </h2>
               <p className="text-faint-paper text-sm mb-6 leading-relaxed">
-                第一次接触怪胎马戏团？这份快速入门指南讲清这款游戏是什么、先玩哪条路线、流程多长、该期待什么——不泄露剧情细节或结局条件。
+                第一次接触怪诞马戏团？这份快速入门指南讲清这款游戏是什么、先玩哪条路线、流程多长、该期待什么——不泄露剧情细节或结局条件。
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/zh/characters/pierrot/" className="btn-archive btn-archive--filled">
@@ -625,7 +625,7 @@ export default function ZhLanding() {
           </p>
           <h2 className="font-archive text-3xl md:text-4xl text-paper">角色阵容</h2>
           <p className="text-faint-paper text-sm mt-3 max-w-lg">
-            怪胎马戏团的 {CHARACTERS_COUNT} 名主要角色：{MAIN_CHARACTERS.join("、")}
+            怪诞马戏团的 {CHARACTERS_COUNT} 名主要角色：{MAIN_CHARACTERS.join("、")}
             。Columbina 是已故背景角色，不可游玩。
           </p>
         </div>

@@ -10,21 +10,21 @@ export const dynamic = "force-static";
 const accent = "var(--harlequin)";
 
 export const metadata: Metadata = {
-  title: "Harlequin — 怪胎马戏团（The Freak Circus）角色指南：“Missing”结局与路线",
+  title: "Harlequin — 怪诞马戏团（The Freak Circus）角色指南：“Missing”结局与路线",
   description:
-    "Harlequin 是怪胎马戏团（The Freak Circus）的两位主要角色之一，也是与已确认结局“Missing”相关的路线角色。查看已核实事实、Day 1–2 出场信息与路线情报。",
+    "Harlequin 是怪诞马戏团（The Freak Circus）的两位主要角色之一，也是与已确认结局“Missing”相关的路线角色。查看已核实事实、Day 1–2 出场信息与路线情报。",
   keywords: [
     "The Freak Circus Harlequin",
-    "怪胎马戏团 Harlequin",
+    "怪诞马戏团 Harlequin",
     "Harlequin 角色指南",
     "Harlequin 路线",
     "The Freak Circus 角色",
     "Missing 结局",
   ],
   openGraph: {
-    title: "Harlequin — 怪胎马戏团（The Freak Circus）角色指南：“Missing”结局与路线",
+    title: "Harlequin — 怪诞马戏团（The Freak Circus）角色指南：“Missing”结局与路线",
     description:
-      "Harlequin 是怪胎马戏团（The Freak Circus）的两位主要角色之一，也是与已确认结局“Missing”相关的路线角色。查看已核实事实、Day 1–2 出场信息与路线情报。",
+      "Harlequin 是怪诞马戏团（The Freak Circus）的两位主要角色之一，也是与已确认结局“Missing”相关的路线角色。查看已核实事实、Day 1–2 出场信息与路线情报。",
     type: "article",
     url: "https://freak-circus.com/zh/characters/harlequin",
   },
@@ -229,9 +229,9 @@ const decisionLinks = [
 
 const faqData = [
   {
-    question: "怪胎马戏团（The Freak Circus）里的 Harlequin 是谁？",
+    question: "怪诞马戏团（The Freak Circus）里的 Harlequin 是谁？",
     answer:
-      "Harlequin 是怪胎马戏团（The Freak Circus）的两位主要角色之一，在 Day 1 作为 Pierrot 的危险对手登场。他被描述为善于操控、执念深重，与玩家角色形成三角关系。",
+      "Harlequin 是怪诞马戏团（The Freak Circus）的两位主要角色之一，在 Day 1 作为 Pierrot 的危险对手登场。他被描述为善于操控、执念深重，与玩家角色形成三角关系。",
   },
   {
     question: "Harlequin 相关结局有哪些？",
@@ -241,7 +241,7 @@ const faqData = [
   {
     question: "Harlequin 可以攻略吗？",
     answer:
-      "Harlequin 是怪胎马戏团（The Freak Circus）的主要角色路线之一。游戏根据玩家选择产生分支，Harlequin 的路线是与 Pierrot 并列的主要故事线之一。",
+      "Harlequin 是怪诞马戏团（The Freak Circus）的主要角色路线之一。游戏根据玩家选择产生分支，Harlequin 的路线是与 Pierrot 并列的主要故事线之一。",
   },
   {
     question: "镜子场景（Mirror Scene）是什么？",
@@ -337,7 +337,7 @@ export default function ZhHarlequinPage() {
                 </p>
               </div>
               <p className="text-faint-paper text-sm leading-relaxed mb-4">
-                Harlequin 是怪胎马戏团（The Freak Circus）的两位主要角色之一，在 Day 1
+                Harlequin 是怪诞马戏团（The Freak Circus）的两位主要角色之一，在 Day 1
                 登场。她被描述为一个魅力十足的对手，把每次互动都变成危险的试探。Day 2
                 的 Columbina 传说揭示了她与 Pierrot 冲突的背景故事。
               </p>

@@ -8,11 +8,11 @@ import ContinueExploring from "@/components/ContinueExploring";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Day 1 攻略 | 怪胎马戏团 — Pierrot 街头相遇、咖啡馆与马戏团",
+  title: "Day 1 攻略 | 怪诞马戏团 — Pierrot 街头相遇、咖啡馆与马戏团",
   description:
-    "《怪胎马戏团》（The Freak Circus）Day 1 攻略：Pierrot 街头相遇、咖啡馆场景、马戏团入口与 Day 1 结局。基于官方来源与社区报告。",
+    "《怪诞马戏团》（The Freak Circus）Day 1 攻略：Pierrot 街头相遇、咖啡馆场景、马戏团入口与 Day 1 结局。基于官方来源与社区报告。",
   keywords: [
-    "怪胎马戏团 Day 1",
+    "怪诞马戏团 Day 1",
     "Day 1 攻略",
     "Pierrot 相遇",
     "咖啡馆场景",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     "第一天指南",
   ],
   openGraph: {
-    title: "Day 1 攻略 | 怪胎马戏团 — Pierrot 街头相遇、咖啡馆与马戏团",
+    title: "Day 1 攻略 | 怪诞马戏团 — Pierrot 街头相遇、咖啡馆与马戏团",
     description:
-      "《怪胎马戏团》（The Freak Circus）Day 1 攻略：Pierrot 街头相遇、咖啡馆场景、马戏团入口。",
+      "《怪诞马戏团》（The Freak Circus）Day 1 攻略：Pierrot 街头相遇、咖啡馆场景、马戏团入口。",
     type: "article",
     url: "https://freak-circus.com/zh/walkthroughs/day-1",
     siteName: "Freak Circus Hub",
@@ -55,7 +55,7 @@ export default function ZhDay1Page() {
             Day 1 攻略
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            《怪胎马戏团》（The Freak Circus）的第 1 天——玩家与 Pierrot 的初遇、咖啡馆场景，以及他执念的开始。基于官方 itch.io 描述与社区报告。
+            《怪诞马戏团》（The Freak Circus）的第 1 天——玩家与 Pierrot 的初遇、咖啡馆场景，以及他执念的开始。基于官方 itch.io 描述与社区报告。
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
