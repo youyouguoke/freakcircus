@@ -73,6 +73,14 @@ export default function RootLayout({
       <head>
         <SiteJsonLd />
         <HreflangLinks />
+        {/* Mediavine script wrapper — async, executes after HTML parse; verbatim from Mediavine dashboard */}
+        <script
+          type="text/javascript"
+          async
+          data-noptimize="1"
+          data-cfasync="false"
+          src="//scripts.scriptwrapper.com/tags/c7a4326c-0b25-4287-aad0-924f98f5c658.js"
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
