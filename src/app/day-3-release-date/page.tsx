@@ -49,7 +49,7 @@ const faqData = [
   },
   {
     q: "What is the latest development update?",
-    a: "As of late September 2026, the latest weekly update (September 25) says the developer is almost halfway through the content planned for the Day 3 beta test — a self-described estimate, not a schedule. The café scene's choices needed more polish, so programming moved ahead to the next scene, with new sketches and backgrounds planned (backgrounds may be handled by a collaborator while the developer focuses on sprites and coding). The developer also said they plan to release an official paid version on Google Play after another illegal upload, and will announce when it's live. In an August AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year — an aspiration, not a commitment. No official release date, beta access window, or public build has been announced.",
+    a: "As of mid-October 2026, the latest weekly update (October 9) says the week went to coding and the shop, with no new art shown yet — placeholders are in use while scenes are programmed roughly first and polished later. The developer also added a new very short scene that briefly mentions Columbina, and plans to design Columbina soon so flashback scenes have properly defined silhouettes without revealing too much detail yet. Through late September: the developer said they are almost halfway through the content planned for the Day 3 beta test — a self-described estimate, not a schedule — and, after another illegal upload, plans an official paid Google Play release to be announced when live. In an August AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year — an aspiration, not a commitment. No official release date, beta access window, or public build has been announced.",
   },
   {
     q: "Can I play Day 3 now?",
@@ -200,6 +200,12 @@ const timelineEvents = [
     source: "Official TFC Blog (\"Neko here\")",
     status: "Official canon-clarification statement — confirms active sole development, not a release signal",
   },
+  {
+    date: "2026-10-09",
+    signal: "Weekly update: developer spent the week on coding and the shop, so no new art to show (placeholders in use); explains the rough-first programming workflow (scenes programmed as sketches, art and polish come after scene decisions); decided to add a new very short scene that briefly mentions Columbina; will design Columbina soon so flashback scenes have properly defined silhouettes without revealing too much detail yet; also preparing something for the Brazilian fan community",
+    source: "Official TFC Blog (\"Weekly Quick Update - Day3\")",
+    status: "Confirmed programming/content progress — not a playable-build or release-date announcement",
+  },
 ];
 
 export default function Day3ReleaseDatePage() {
@@ -255,8 +261,8 @@ export default function Day3ReleaseDatePage() {
               <tbody>
                 {[
                   { field: "Released?", value: "Not officially released yet" },
-                  { field: "Latest progress source checked", value: "2026-10-07 — official TFC Blog posts of October 3 and 5, 2026 (skip-week progress note and developer clarification statement)" },
-                  { field: "Official source reading", value: "The October 3 note replaces the weekly update: coding is making good progress despite new art needed for new scenes, but no new build, beta, or date was announced. In an October 5 statement the developer confirms he is still the sole creator and developer, and clarifies that only official blogs and official social media count as canon confirmation. Through Sep 25: café-scene choices being polished while programming moved to the next scene; developer estimates being almost halfway through the content planned for beta testing (self-described estimate, not a schedule). In the Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
+                  { field: "Latest progress source checked", value: "2026-10-14 — official TFC Blog weekly Day 3 update of October 9, 2026 (coding/shop progress, new short Columbina-mention scene announced)" },
+                  { field: "Official source reading", value: "The October 9 weekly update: the week went to coding and the shop with no new art shown (placeholders in use); the developer describes programming scenes roughly first and polishing art/transitions after scene decisions; a new very short scene mentioning Columbina was added, and the developer plans to design Columbina soon so flashback scenes have defined silhouettes without revealing too much yet; something is being prepared for Brazilian fans. Through October 3-5: coding making good progress despite new art needed for new scenes; developer confirms he is still the sole creator and that only official blogs and official social media count as canon confirmation. Through Sep 25: café-scene choices being polished while programming moved to the next scene; developer estimates being almost halfway through the content planned for beta testing (self-described estimate, not a schedule). In the Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
                   { field: "Confirmed", value: "Development is active. A progress checklist or weekly update is not a playable-build, public-beta, or release-date announcement" },
                   { field: "Unconfirmed", value: "Exact release date, full route changes, ending impact, Chapter 3 wording, public build timing, APKs, mirrors, and reposted downloads" },
                 ].map((row) => (
