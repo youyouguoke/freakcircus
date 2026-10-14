@@ -54,6 +54,11 @@ export default function ColumbinaClient({ faqData }: { faqData: { question: stri
               <div className="font-label text-[0.55rem] mb-2" style={{ color: accent }}>⚠️ DECEASED CHARACTER — NOT PLAYABLE</div>
               <p className="text-faint-paper text-sm leading-relaxed"><strong className="text-paper">Columbina</strong> is a deceased character in The Freak Circus. She was Pierrot&apos;s former partner and was killed (poisoned and eaten) by Harlequin. She does NOT have a playable route, does NOT appear as an interactive character, and has NO associated endings. She exists only in backstory and the &quot;Columbina legend&quot; referenced in Day 2.</p>
             </div>
+            <div className="archive-card mb-6" style={{ borderLeft: "3px solid #4ade80" }}>
+              <div className="font-label text-[0.55rem] mb-2 text-green-400">✅ OFFICIAL — DEVELOPER UPDATE · AMA 2, PART 22 (AUG 15, 2026)</div>
+              <p className="text-faint-paper text-sm leading-relaxed">Developer Neko announced plans to design Columbina&apos;s <strong className="text-paper">canonical circus outfit</strong>, along with casual outfits for the other characters now that players know them better. <strong className="text-paper">No design has been released yet</strong> — anything claiming to show her final official look is fan art or speculation.</p>
+              <p className="text-muted-paper text-xs mt-3">Source: official blog — freakcircusofhorrors.tumblr.com (AMA 2 – Answers Part 22)</p>
+            </div>
             <p className="text-faint-paper text-sm leading-relaxed">Previously, this site incorrectly presented Columbina as a playable character with a &quot;three-loop route&quot; and endings. This has been corrected. Columbina is a lore-only character who provides backstory context for Pierrot and Harlequin&apos;s rivalry.</p>
           </div>
           <div className="md:col-span-2">

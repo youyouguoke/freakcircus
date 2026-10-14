@@ -9,6 +9,7 @@ import HistoricalDocuments from "@/components/lore/HistoricalDocuments";
 import LoreEvidenceBoard from "@/components/lore/LoreEvidenceBoard";
 import LoreQuestions from "@/components/lore/LoreQuestions";
 import LoreNavigationHub from "@/components/lore/LoreNavigationHub";
+import OfficialUpdateNote from "@/components/lore/OfficialUpdateNote";
 import ArchiveIndex from "@/components/home/ArchiveIndex";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -66,6 +67,7 @@ export default function LorePage() {
       <Navigation />
       <div className="pt-24">
         <LoreHero />
+        <OfficialUpdateNote />
         <CompleteTimeline />
         <SymbolEncyclopedia />
         <CharacterLoreConnections />
