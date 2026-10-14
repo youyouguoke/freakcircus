@@ -205,10 +205,7 @@ const archiveIndex = [
     title: "剧情",
     items: [
       { name: "镜厅", href: "/zh/lore/mirror-hall" },
-      { name: "创世神话", href: "/lore/founding-myth" },
-      { name: "面具仪式", href: "/lore/mask-ceremony" },
-      { name: "首场马戏团大火", href: "/lore/first-circus-fire" },
-      { name: "寂静离场", href: "/lore/silent-exit" },
+      { name: "剧情总览", href: "/zh/lore" },
     ],
   },
   {

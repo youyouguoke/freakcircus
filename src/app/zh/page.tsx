@@ -383,11 +383,8 @@ const archiveIndexSections = [
   {
     title: "Lore",
     items: [
-      { name: "创世神话 (EN)", href: "/lore/founding-myth" },
       { name: "镜之厅", href: "/zh/lore/mirror-hall/" },
-      { name: "面具仪式 (EN)", href: "/lore/mask-ceremony" },
-      { name: "第一场马戏团大火 (EN)", href: "/lore/first-circus-fire" },
-      { name: "沉默出口 (EN)", href: "/lore/silent-exit" },
+      { name: "剧情总览", href: "/zh/lore/" },
     ],
   },
   {

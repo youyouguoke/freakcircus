@@ -228,11 +228,8 @@ const archiveIndex = [
   {
     title: "Лор",
     items: [
-      { name: "Миф о создании", href: "/ru/lore/founding-myth" },
       { name: "Зеркальный зал", href: "/ru/lore/mirror-hall" },
-      { name: "Церемония масок", href: "/ru/lore/mask-ceremony" },
-      { name: "Первый пожар цирка", href: "/ru/lore/first-circus-fire" },
-      { name: "Тихий выход", href: "/ru/lore/silent-exit" },
+      { name: "Весь лор", href: "/ru/lore" },
     ],
   },
   {

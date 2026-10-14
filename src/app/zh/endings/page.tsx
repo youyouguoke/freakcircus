@@ -473,11 +473,8 @@ export default function ZhEndings() {
           <div>
             <h3 className="font-label text-[0.6rem] tracking-widest text-paper mb-4 pb-2 border-b border-dark-border">世界观</h3>
             <ul className="space-y-2">
-              <li><Link href="/lore/founding-myth" className="text-faint-paper text-sm hover:text-paper transition-colors">创世神话</Link></li>
               <li><Link href="/zh/lore/mirror-hall" className="text-faint-paper text-sm hover:text-paper transition-colors">镜厅</Link></li>
-              <li><Link href="/lore/mask-ceremony" className="text-faint-paper text-sm hover:text-paper transition-colors">面具仪式</Link></li>
-              <li><Link href="/lore/first-circus-fire" className="text-faint-paper text-sm hover:text-paper transition-colors">初代马戏团大火</Link></li>
-              <li><Link href="/lore/silent-exit" className="text-faint-paper text-sm hover:text-paper transition-colors">静默退场</Link></li>
+              <li><Link href="/zh/lore" className="text-faint-paper text-sm hover:text-paper transition-colors">剧情总览</Link></li>
             </ul>
           </div>
           <div>

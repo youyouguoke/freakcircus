@@ -477,11 +477,8 @@ export default function PtEndingsPage() {
           <div>
             <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">LORE</h3>
             <ul className="space-y-2">
-              <li><Link href="/lore/founding-myth" className="text-faint-paper text-sm hover:text-paper transition-colors">Mito da fundação (EN)</Link></li>
               <li><Link href="/pt/lore/mirror-hall" className="text-faint-paper text-sm hover:text-paper transition-colors">Salão de Espelhos</Link></li>
-              <li><Link href="/lore/mask-ceremony" className="text-faint-paper text-sm hover:text-paper transition-colors">Cerimônia da máscara (EN)</Link></li>
-              <li><Link href="/lore/first-circus-fire" className="text-faint-paper text-sm hover:text-paper transition-colors">Primeiro incêndio do circo (EN)</Link></li>
-              <li><Link href="/lore/silent-exit" className="text-faint-paper text-sm hover:text-paper transition-colors">Saída silenciosa (EN)</Link></li>
+              <li><Link href="/pt/lore" className="text-faint-paper text-sm hover:text-paper transition-colors">Visão geral do lore</Link></li>
             </ul>
           </div>
           <div>
