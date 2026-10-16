@@ -123,6 +123,20 @@ const I18N: Record<string, { title: string; items: { label: string; description:
       { label: "Status do Dia 3", description: "Status oficial, roteiro e cronograma do Dia 3" },
     ],
   },
+  de: {
+    title: "Weiter erkunden",
+    items: [
+      { label: "Charaktere", description: "Lernen Sie jeden Künstler des Zirkus kennen" },
+      { label: "Walkthroughs", description: "Tages-Guides für jede Route" },
+      { label: "Enden", description: "Alle Enden mit Freischaltbedingungen erklärt" },
+      { label: "Lore-Archiv", description: "Zeitlinie, Symbole und versteckte Bedeutungen" },
+      { label: "Theorien", description: "Community-Ermittlungen und Fan-Theorien" },
+      { label: "Herunterladen", description: "Die offizielle Demo von itch.io laden" },
+      { label: "Mitwirken", description: "Theorien, Korrekturen und Entdeckungen einreichen" },
+      { label: "Ressourcen", description: "Einbettbare Grafiken, Social-Media-Posts und Links" },
+      { label: "Status von Tag 3", description: "Offizieller Status, Fahrplan und Zeitplan für Tag 3" },
+    ],
+  },
 };
 
 interface ContinueExploringProps {
