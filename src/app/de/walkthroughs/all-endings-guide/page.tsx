@@ -246,7 +246,7 @@ export default function DeAllEndingsGuidePage() {
           { label: "Download", href: "/de/download", icon: "⬇️", description: "Hole dir die offizielle Demo auf itch.io" },
           { label: "Mitwirken", href: "/de/contribute", icon: "✏️", description: "Sende Theorien, Korrekturen und Entdeckungen" },
           { label: "Ressourcen", href: "/de/resources", icon: "🔗", description: "Einbettbare Grafiken, Social-Media-Posts und Link-Assets" },
-          { label: "Tag-3-Status", href: "/de/day-3-release-date", icon: "📅", description: "Offizieller Status, Skript und Zeitplan für Tag 3" },
+          { label: "Tag-3-Status", href: "/de/day-3", icon: "📅", description: "Offizieller Status, Skript und Zeitplan für Tag 3" },
         ]}
       />
 
