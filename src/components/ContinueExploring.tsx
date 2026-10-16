@@ -67,6 +67,20 @@ const defaultItems: ExploreItem[] = [
 
 /* 本地化字典：label/description 按语言翻译，href 走 localizedPath 映射 */
 const I18N: Record<string, { title: string; items: { label: string; description: string }[] }> = {
+  ja: {
+    title: "さらに探索",
+    items: [
+      { label: "キャラクター", description: "サーカスの芸人たちを知る" },
+      { label: "ガイド", description: "全ルートのデイ別攻略" },
+      { label: "エンディング", description: "全エンディングと条件の解説" },
+      { label: "ロアアーカイブ", description: "年表、シンボル、隠された意味" },
+      { label: "理論", description: "コミュニティの調査とファン理論" },
+      { label: "ダウンロード", description: "itch.io で公式デモを入手" },
+      { label: "コントリビュート", description: "理論・修正・発見を投稿" },
+      { label: "リソース", description: "埋め込み図表、投稿文、リンク素材" },
+      { label: "Day 3 の状況", description: "Day 3 の公式ステータスとロードマップ" },
+    ],
+  },
   zh: {
     title: "继续探索",
     items: [

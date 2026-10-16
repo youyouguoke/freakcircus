@@ -20,6 +20,7 @@ const LANGS = [
   { code: 'en', label: 'English', short: 'EN', href: '/' },
   { code: 'de', label: 'Deutsch', short: 'DE', href: '/de/' },
   { code: 'es', label: 'Español', short: 'ES', href: '/es/' },
+  { code: 'ja', label: '日本語', short: 'JA', href: '/ja/' },
   { code: 'ru', label: 'Русский', short: 'RU', href: '/ru/' },
   { code: 'pt', label: 'Português', short: 'PT', href: '/pt/' },
   { code: 'zh', label: '中文', short: 'ZH', href: '/zh/' },
@@ -29,6 +30,7 @@ function langFromPath(pathname: string | null): string {
   if (!pathname) return 'en';
   if (pathname.startsWith('/de')) return 'de';
   if (pathname.startsWith('/es')) return 'es';
+  if (pathname.startsWith('/ja')) return 'ja';
   if (pathname.startsWith('/ru')) return 'ru';
   if (pathname.startsWith('/pt')) return 'pt';
   if (pathname.startsWith('/zh')) return 'zh';

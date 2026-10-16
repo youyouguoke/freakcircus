@@ -7,7 +7,7 @@ import { resolveRoute, ROUTE_LOCALES } from "@/i18n/routes";
 // version actually exists — Google reciprocity stays valid). x-default always
 // points to EN. /zh tree is the full-site pilot (user directive 2026-09-30):
 // extend ROUTE_LOCALES as batches land.
-const LANGS = ["de", "es", "ru", "pt", "zh"] as const;
+const LANGS = ["de", "es", "ja", "ru", "pt", "zh"] as const;
 const BASE = "https://freak-circus.com";
 
 export default function HreflangLinks() {
