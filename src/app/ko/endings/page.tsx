@@ -31,7 +31,7 @@ const endingsFaqData = [
   },
   {
     question: "계획된 결말들이 데모에 있나요?",
-    answer: `${ENDINGS_PLANNED}개의 계획된 결말(Pierrot's, Harlequin's, Protagonist's, "All together")은 itch.io 공식 페이지의 "What is planned?" 섹션에 나염되어 있지만, 현재 버전 ${CURRENT_VERSION}에는 아직 구현되어 있지 않습니다.`,
+    answer: `${ENDINGS_PLANNED}개의 계획된 결말(Pierrot's, Harlequin's, Protagonist's, "All together")은 itch.io 공식 페이지의 "What is planned?" 섹션에 나엘되어 있지만, 현재 버전 ${CURRENT_VERSION}에는 아직 구현되어 있지 않습니다.`,
   },
   {
     question: "앞으로 결말이 더 추가되나요?",
@@ -100,7 +100,7 @@ const discoveries = [
   },
   {
     title: "Columbina는 사망",
-    desc: "커뮤니티 소스에 따류 Columbina는 플레이 가능한 루트가 아니라 사망한 캐릭터(Harlequin에 의해 살해)로 확인됩니다.",
+    desc: "커뮤니티 소스에 따라 Columbina는 플레이 가능한 루트가 아니라 사망한 캐릭터(Harlequin에 의해 살해)로 확인됩니다.",
     tags: ["◐ 근거 있음", "배경 설정"],
     source: "YouTube 플레이 영상",
   },
