@@ -95,6 +95,20 @@ const I18N: Record<string, { title: string; items: { label: string; description:
       { label: "Day 3 の状況", description: "Day 3 の公式ステータスとロードマップ" },
     ],
   },
+  fr: {
+    title: "Continuer l'exploration",
+    items: [
+      { label: "Personnages", description: "Rencontrez tous les artistes du cirque" },
+      { label: "Guides", description: "Solutions jour par jour pour chaque route" },
+      { label: "Fins", description: "Toutes les fins et leurs conditions débloquées" },
+      { label: "Archive lore", description: "Chronologie, symboles et sens cachés" },
+      { label: "Théories", description: "Enquêtes communautaires et théories de fans" },
+      { label: "Télécharger", description: "Obtenez la démo officielle sur itch.io" },
+      { label: "Contribuer", description: "Soumettez théories, corrections et découvertes" },
+      { label: "Ressources", description: "Graphiques intégrables, textes réseaux, liens" },
+      { label: "Statut du Day 3", description: "Statut officiel et feuille de route du Day 3" },
+    ],
+  },
   zh: {
     title: "继续探索",
     items: [
