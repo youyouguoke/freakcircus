@@ -65,6 +65,10 @@ const sections = [
         a: `◐ Aproximadamente ${PLAYTIME_VALUE} para el Día 1 + Día 2 juntos, según reportes de la comunidad. Es una estimación, no un dato oficial.`,
       },
       {
+        q: "¿Hay un Capítulo 2 (Día 2)?",
+        a: "Sí. La build pública actual incluye el Día 1 y el Día 2 completos; el Día 3 está en desarrollo. Si buscas avanzar en el Día 2, la guía paso a paso en español está en /es/walkthroughs/day-2/.",
+      },
+      {
         q: "¿Cómo funcionan las decisiones?",
         a: "◐ El juego presenta diálogos y decisiones de ruta. Los reportes de la comunidad sugieren que algunas decisiones afectan escenas y resultados de ruta, pero las mecánicas exactas y los desencadenantes ocultos no han sido verificados del todo con la build actual.",
       },
