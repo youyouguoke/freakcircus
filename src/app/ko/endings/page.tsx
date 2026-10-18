@@ -31,7 +31,7 @@ const endingsFaqData = [
   },
   {
     question: "계획된 결말들이 데모에 있나요?",
-    answer: `${ENDINGS_PLANNED}개의 계획된 결말(Pierrot's, Harlequin's, Protagonist's, "All together")은 itch.io 공식 페이지의 "What is planned?" 섹션에 나엘되어 있지만, 현재 버전 ${CURRENT_VERSION}에는 아직 구현되어 있지 않습니다.`,
+    answer: `${ENDINGS_PLANNED}개의 계획된 결말(Pierrot's, Harlequin's, Protagonist's, "All together")은 itch.io 공식 페이지의 "What is planned?" 섹션에 나열되어 있지만, 현재 버전 ${CURRENT_VERSION}에는 아직 구현되어 있지 않습니다.`,
   },
   {
     question: "앞으로 결말이 더 추가되나요?",
@@ -119,7 +119,7 @@ const routeConfirmed = [
   <>개발자가 공개한 <strong>계획된 결말 4개</strong>(아직 미구현)</>,
   <>주요 루트는 <strong>Pierrot와 Harlequin</strong></>,
   <><strong>Day 1</strong>은 주요 캐릭터 소개를 마무리합니다</>,
-  <>Day 2에는 텐트 루트와 Columbina의 이야기가 포함됩니다</>,
+  <><strong>Day 2</strong>에는 텐트 루트와 Columbina의 이야기가 포함됩니다</>,
 ];
 
 const routeUnverified = [

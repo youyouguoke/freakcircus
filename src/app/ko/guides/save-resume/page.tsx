@@ -11,19 +11,19 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "저장 및 이어하기 — The Freak Circus 세이브 파일, 백업 및 전송 | 한국어",
   description:
-    "The Freak Circus의 저장 방식: 브라우저 저장 및 Export Saves로 백업, 데스크톱의 Ren'Py 기본 폴����, Android 저장 위치. 모든 주장은 확인됨·커뮤니티 보고·미확인으로 명시.",
+    "The Freak Circus의 저장 방식: 브라우저 저장 및 Export Saves로 백업, 데스크톱의 Ren'Py 기본 폴더, Android 저장 위치. 모든 주장은 확인됨·커뮤니티 보고·미확인으로 명시.",
   keywords: [
     "The Freak Circus 저장",
     "The Freak Circus 세이브 파일 위치",
     "The Freak Circus 세이브 백업",
-    "The Freak Circus 세이브 날볂내기",
+    "The Freak Circus 세이브 내보내기",
     "The Freak Circus 이어하기",
   ],
   alternates: { canonical: "https://freak-circus.com/ko/guides/save-resume" },
   openGraph: {
     title: "저장 및 이어하기 — The Freak Circus 세이브 파일, 백업 및 전송",
     description:
-      "브라우저 세이브, 데스크톱 저장 폴����, Android 위치 — 모든 주장에 증거 라벨이 붙어 있고, 모르는 것은 솔직하게 밝힙니다.",
+      "브라우저 세이브, 데스크톱 저장 폴더, Android 위치 — 모든 주장에 증거 라벨이 붙어 있고, 모르는 것은 솔직하게 밝힙니다.",
     type: "website",
     url: "https://freak-circus.com/ko/guides/save-resume",
     siteName: "Freak Circus Hub",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "저장 및 이어하기 — The Freak Circus 세이브 파일, 백업 및 전송",
     description:
-      "브라우저 세이브, 데스크톱 저장 폴����, Android 위치 — 모든 주장에 증거 라벨이 붙어 있습니다.",
+      "브라우저 세이브, 데스크톱 저장 폴더, Android 위치 — 모든 주장에 증거 라벨이 붙어 있습니다.",
   },
 };
 
@@ -73,22 +73,22 @@ const confirmed = [
 ];
 
 const browser = [
-  "진행 상황은 브라우저 저장소에 보관됩니다 — 계정이나 클라우드 동기화는 없습니다. 사이트 데이터를 지우거나 브라우저를 바꾸면 세이브를 날볂내지 않는 한 모두 사라집니다.",
+  "진행 상황은 브라우저 저장소에 보관됩니다 — 계정이나 클라우드 동기화는 없습니다. 사이트 데이터를 지우거나 브라우저를 바꾸면 세이브를 내보내지 않는 한 모두 사라집니다.",
   "언제든 게임의 Save 메뉴를 사용해 저장 슬롯을 기록하세요.",
   "백업 방법: 브라우저 버전에서 왼쪽 상단의 사이드 메뉴를 열고 Export Saves를 선택하세요. .save 파일과 persistent 파일(본 텍스트 및 잠금 해제 상태)이 들어 있는 savegames.zip이 다운로드됩니다.",
   "복원하거나 브라우저를 옮기려면: savegames.zip으로 Import Saves를 사용하세요.",
 ];
 
 const desktop = [
-  "독립 실행형 버전은 운영체제의 Ren'Py 기본 폴����에 세이브를 저장합니다: Windows — %APPDATA%/RenPy/<게임 폴����>/; macOS — ~/Library/Application Support/RenPy/<게임 폴����>/; Linux — ~/.local/share/RenPy/<게임 폴����>/.",
-  "하위 폴����의 정확한 이름은 빌드마다 다릅니다 — RenPy/ 안에서 가장 최근에 수정된 폴����를 찾으세요.",
-  "백업은 전체 폴����(persistent 파일 포함)를 안전한 위치로 복사하세요. 복원은 폴����를 다시 복사해 넣은 뒤 게임의 Load 메뉴를 사용합니다.",
-  "브라우저에서 데스크톱으로 세이브를 옮기려면: 브라우저에서 savegames.zip을 날볂내고, .save와 persistent 파일을 데스크톱의 Ren'Py 세이브 폴����에 넣은 뒤 Load 메뉴에서 불러오세요.",
+  "독립 실행형 버전은 운영체제의 Ren'Py 기본 폴더에 세이브를 저장합니다: Windows — %APPDATA%/RenPy/<게임 폴더>/; macOS — ~/Library/Application Support/RenPy/<게임 폴더>/; Linux — ~/.local/share/RenPy/<게임 폴더>/.",
+  "하위 폴더의 정확한 이름은 빌드마다 다릅니다 — RenPy/ 안에서 가장 최근에 수정된 폴더를 찾으세요.",
+  "백업은 전체 폴더(persistent 파일 포함)를 안전한 위치로 복사하세요. 복원은 폴더를 다시 복사해 넣은 뒤 게임의 Load 메뉴를 사용합니다.",
+  "브라우저에서 데스크톱으로 세이브를 옮기려면: 브라우저에서 savegames.zip을 내보내고, .save와 persistent 파일을 데스크톱의 Ren'Py 세이브 폴더에 넣은 뒤 Load 메뉴에서 불러오세요.",
 ];
 
 const android = [
   "Android 세이브는 /Android/data/garula.thefreakcircus/files/saves/에 있는 것으로 보고됩니다(패키지 이름은 itch.io의 공식 APK와 일치).",
-  "참고: Android 11 이상에서는 범위 지정 저장소(scoped storage) 때문에 우회 방법 없이 이 경로에 접근하기 어렵습니다. Android에서 날볂내기/백업은 확인되지 않았습니다.",
+  "참고: Android 11 이상에서는 범위 지정 저장소(scoped storage) 때문에 우회 방법 없이 이 경로에 접근하기 어렵습니다. Android에서 내보내기/백업은 확인되지 않았습니다.",
 ];
 
 const unknowns = [
@@ -116,7 +116,7 @@ export default function KoSaveResumeGuide() {
           <p className="text-paper text-sm md:text-base leading-relaxed">
             브라우저 버전에서는 세이브가 브라우저 저장소에 저장됩니다 — 백업 사본을 다운로드하려면{" "}
             <strong>Export Saves</strong>(왼쪽 상단 사이드 메뉴)를 사용하세요. 데스크톱 버전에서는 세이브가
-            운영체제의 Ren&rsquo;Py 기본 폴����에 저장됩니다. Android 경로와 슬롯 수는 공식 문서가 아니라
+            운영체제의 Ren&rsquo;Py 기본 폴더에 저장됩니다. Android 경로와 슬롯 수는 공식 문서가 아니라
             커뮤니티 보고입니다.
           </p>
         </div>
@@ -221,7 +221,7 @@ export default function KoSaveResumeGuide() {
             </ul>
             <p className="text-faint-paper text-xs mt-5">
               이 빈칸을 추측으로 채우지 않습니다. 검증 가능한 증거가 있으면{" "}
-              <Link href="/contribute" className="text-circus-red hover:underline">병내주세요 (EN) →</Link>
+              <Link href="/contribute" className="text-circus-red hover:underline">보내주세요 (EN) →</Link>
             </p>
           </div>
         </section>
@@ -231,7 +231,7 @@ export default function KoSaveResumeGuide() {
           <h2 className="font-label text-[0.6rem] tracking-[0.25em] text-faint-paper mb-3">출처 및 검토</h2>
           <div className="text-faint-paper text-xs space-y-1 leading-relaxed">
             <p>• itch.io 공식 페이지 (빌드 및 플랫폼) — 확인됨</p>
-            <p>• thefreakcircus.my 세이브·백업 가이드 (커뮤니티, 2026-05) — 브라우저 날볂내기/가져오기 단계</p>
+            <p>• thefreakcircus.my 세이브·백업 가이드 (커뮤니티, 2026-05) — 브라우저 내보내기/가져오기 단계</p>
             <p>• freakcircusguide.click 세이브 위치 참조 (커뮤니티 관찰, 2026-06 확인) — Ren&rsquo;Py 기본 경로</p>
             <p>• freakcircus.online 다운로드 가이드 (커뮤니티) — Android 경로</p>
             <p>• 마지막 검토: 2026-09-21</p>

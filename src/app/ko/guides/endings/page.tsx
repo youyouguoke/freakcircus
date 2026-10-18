@@ -48,10 +48,10 @@ const statusStyle: Record<string, string> = {
 };
 
 const statusLabel: Record<string, string> = {
-  CONFIRMED: "✓ 확인됨",
-  PLANNED: "예정됨",
-  UNVERIFIED: "△ 미확인",
-  UNKNOWN: "알 수 없음",
+  CONFIRMED: "✓확인됨",
+  PLANNED: "△미확인",
+  UNVERIFIED: "△미확인",
+  UNKNOWN: "△미확인",
 };
 
 const characterLinks: Record<string, string> = {
@@ -60,10 +60,24 @@ const characterLinks: Record<string, string> = {
   mc: "/ko/characters",
 };
 
+const characterNames: Record<string, string> = {
+  pierrot: "피에로",
+  harlequin: "할리퀸",
+  mc: "주인공",
+};
+
 function characterHref(id: string): string | null {
   if (characterLinks[id]) return characterLinks[id];
   const ids = id.split("+").filter((c) => characterLinks[c]);
   return ids.length ? characterLinks[ids[0]] : null;
+}
+
+function characterName(id: string): string {
+  const names = id
+    .split("+")
+    .map((c) => characterNames[c] ?? c)
+    .filter(Boolean);
+  return names.length ? names.join(" + ") : id;
 }
 
 const endingsStatusSentence = `현재 빌드에는 확인된 엔딩이 ${ENDINGS_CONFIRMED}개 있습니다(«Missing»). 개발자는 itch.io에서 예정된 엔딩 ${ENDINGS_PLANNED}개를 공개했지만, 아직 구현되지 않았습니다.`;
@@ -108,10 +122,10 @@ export default function KoGuidesEndingsPage() {
                   <dd className="text-paper/85">
                     {e.characterId && characterHref(e.characterId) ? (
                       <Link href={characterHref(e.characterId)!} className="hover:text-circus-red transition-colors">
-                        {e.characterId}
+                        {characterName(e.characterId)}
                       </Link>
                     ) : (
-                      (e.characterId ?? "연관 없음")
+                      (e.characterId ? characterName(e.characterId) : "연관 없음")
                     )}
                   </dd>
                 </div>
@@ -119,7 +133,7 @@ export default function KoGuidesEndingsPage() {
                   <dt className="font-label text-[0.55rem] tracking-[0.2em] text-faint-paper mb-1">트리거</dt>
                   <dd className="text-paper/85 leading-relaxed">
                     {e.id === "missing"
-                      ? "커뮤니티 공략에 따륜 Day 1 초반 대결에서 «Do nothing»(아무것도 하지 않기)을 선택하면 발생합니다."
+                      ? "커뮤니티 공략에 따르면 Day 1 초반의 대결에서 «Do nothing»(아무것도 하지 않음)을 선택하면 발생합니다."
                       : "독립적인 검증이 없습니다."}
                   </dd>
                 </div>
@@ -128,7 +142,7 @@ export default function KoGuidesEndingsPage() {
                   <dd className="text-paper/85 leading-relaxed">
                     {e.id === "missing"
                       ? "공식 개발일지(Day 2 이전) + 독립적인 Day 1 공략 2개. 콘텐츠 일자: Day 1."
-                      : "개발자가 itch.io의 공식 «What is planned?» 섹션에 목록으로 게시. 현재 빌드에는 아직 구현되지 않음."}
+                      : "개발자가 itch.io의 공식 «What is planned?» 섹션에 목록으로 공개. 현재 빌드에는 아직 구현되지 않음."}
                   </dd>
                 </div>
               </dl>
@@ -187,11 +201,11 @@ export default function KoGuidesEndingsPage() {
       <section className="max-w-6xl mx-auto px-4 md:px-12 py-10">
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {KO_FOOTER_NOTE} 2026년 10월 12일에 검토됨.
+            {KO_FOOTER_NOTE} 2026년 10월 18일에 검토됨.
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
-            <Link href="/ko/guides" className="text-circus-red hover:opacity-80">
-              ← 가이드로 돌아가기 (KO)
+            <Link href="/ko/" className="text-circus-red hover:opacity-80">
+              ← 한국어 홈으로 돌아가기 /KO/
             </Link>
             <Link href="/guides/endings" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION →
