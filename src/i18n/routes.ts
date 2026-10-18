@@ -82,7 +82,7 @@ const LOCALIZED_TO_EN: Record<string, string> = Object.fromEntries(
  * the route is not in the matrix (no hreflang / no localization).
  */
 export function resolveRoute(pathname: string): string | null {
-  const m = pathname.match(/^\/(es|ru|pt|zh|de|ja)(\/.*)?$/);
+  const m = pathname.match(/^\/(es|ru|pt|zh|de|ja|ko)(\/.*)?$/);
   const stripped =
     m
       ? m[2] === "/" || !m[2]

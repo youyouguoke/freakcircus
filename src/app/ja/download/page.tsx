@@ -41,7 +41,6 @@ const platforms = [
   },
   {
     name: "Linux",
-    name: "Linux",
     note: "itch.io で Linux 版が提供されています。ダウンロード後に実行権限を確認してください。",
   },
   {

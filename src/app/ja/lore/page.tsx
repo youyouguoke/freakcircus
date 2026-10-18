@@ -25,7 +25,7 @@ const JA_CHARACTER_NAMES: Record<string, string> = {
   Columbina: "コルンビーナ",
 };
 
-function jaNames(names: string[]): string {
+function jaNames(names: readonly string[]): string {
   return names.map((n) => JA_CHARACTER_NAMES[n] ?? n).join("、");
 }
 

@@ -67,6 +67,20 @@ const defaultItems: ExploreItem[] = [
 
 /* 本地化字典：label/description 按语言翻译，href 走 localizedPath 映射 */
 const I18N: Record<string, { title: string; items: { label: string; description: string }[] }> = {
+  ko: {
+    title: "계속 탐험하기",
+    items: [
+      { label: "캐릭터", description: "서커스의 모든 공연자를 만나보세요" },
+      { label: "공략", description: "모든 루트의 일차별 공략" },
+      { label: "엔딩", description: "모든 엔딩과 해금 조건 해설" },
+      { label: "로어 아카이브", description: "연대기, 상징, 숨겨진 의미" },
+      { label: "이론", description: "커뮤니티의 조사와 팬 이론" },
+      { label: "다운로드", description: "itch.io에서 공식 데모 받기" },
+      { label: "기여하기", description: "이론·수정·발견 본문 기고" },
+      { label: "리소스", description: "임베드 차트, SNS 문구, 링크 소재" },
+      { label: "Day 3 현황", description: "Day 3의 공식 상태와 로드맵" },
+    ],
+  },
   ja: {
     title: "さらに探索",
     items: [
