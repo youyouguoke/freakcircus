@@ -56,6 +56,10 @@ const faqs = [
     a: `◐ Aproximadamente ${PLAYTIME_VALUE} para o Dia 1 + Dia 2 juntos, segundo relatos da comunidade. É uma estimativa, não um dado oficial.`,
   },
   {
+    q: "Existe um Capítulo 2 (Dia 2)?",
+    a: "Sim. A build pública atual inclui o Dia 1 e o Dia 2 completos; o Dia 3 está em desenvolvimento. Se quiser avançar no Dia 2, o walkthrough passo a passo em português está em /pt/walkthroughs/day-2/.",
+  },
+  {
     q: "Como funcionam as escolhas?",
     a: "◐ O jogo apresenta escolhas de diálogo e de rota. Relatos da comunidade indicam que algumas escolhas afetam cenas e desfechos de rota, mas as mecânicas exatas e os gatilhos ocultos não foram totalmente verificados na build atual.",
   },

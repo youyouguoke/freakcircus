@@ -54,6 +54,10 @@ const faqs = [
     a: `◐ Environ ${PLAYTIME_VALUE} pour le Day 1 + le Day 2 ensemble, selon les retours de la communauté. C'est une estimation, pas une donnée officielle.`,
   },
   {
+    q: "Y a-t-il un chapitre 2 (Jour 2) ?",
+    a: "Oui. La build publique actuelle inclut le Jour 1 et le Jour 2 en intégralité ; le Jour 3 est en développement. Pour avancer dans le Jour 2, le walkthrough pas à pas en français se trouve sur /fr/walkthroughs/day-2/.",
+  },
+  {
     q: "Comment fonctionnent les choix ?",
     a: "◐ Le jeu propose des choix de dialogue et de route. Les retours de la communauté indiquent que certains choix affectent des scènes et des issues de route, mais les mécaniques exactes et les déclencheurs cachés n'ont pas été entièrement vérifiés dans la build actuelle.",
   },

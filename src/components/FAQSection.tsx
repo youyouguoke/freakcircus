@@ -62,6 +62,14 @@ export default function FAQSection() {
       ),
     },
     {
+      question: "Is there a Chapter 2 (Day 2)?",
+      answer: (
+        <>
+          Yes. The current public build includes Day 1 and Day 2 in full; Day 3 is in development. If you want to get through Day 2, the step-by-step walkthrough is <Link href="/walkthroughs/day-2" className="text-circus-red hover:underline">here →</Link>
+        </>
+      ),
+    },
+    {
       question: "Who was Columbina?",
       answer: (
         <>

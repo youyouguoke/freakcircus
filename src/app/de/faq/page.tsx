@@ -56,6 +56,10 @@ const faqs = [
     a: `◐ Etwa ${PLAYTIME_VALUE} für Tag 1 + Tag 2 zusammen, nach Community-Berichten. Das ist eine Schätzung, keine offizielle Angabe.`,
   },
   {
+    q: "Gibt es ein Kapitel 2 (Tag 2)?",
+    a: "Ja. Der aktuelle öffentliche Build enthält Tag 1 und Tag 2 vollständig; Tag 3 ist in Entwicklung. Wenn du Tag 2 durchspielen willst, findest du die Schritt-für-Schritt-Lösung auf Deutsch unter /de/walkthroughs/day-2/.",
+  },
+  {
     q: "Wie funktionieren die Entscheidungen?",
     a: "◐ Das Spiel bietet Dialog- und Routen-Entscheidungen. Community-Berichte deuten darauf hin, dass einige Entscheidungen Szenen und Routen-Ausgänge beeinflussen, aber die genauen Mechaniken und versteckten Auslöser wurden in der aktuellen Build nicht vollständig verifiziert.",
   },
