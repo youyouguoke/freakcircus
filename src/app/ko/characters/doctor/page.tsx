@@ -52,7 +52,7 @@ const evidenceRows = [
     fact: "Day 1 «Missing» 배드 엔딩 장면에 등장",
     status: "뒷받침됨",
     detail:
-      "개발일지에서 «Missing 배드 엔딩에서 기억한다»는 플레이어 언급; Missing 엔딩은 두 개의 독립적인 Day 1 가이드에 따류이 Day 2 이전입니다. 2026-09-18 확인.",
+      "개발일지에서 «Missing 배드 엔딩에서 기억한다»는 플레이어 언급; Missing 엔딩은 두 개의 독립적인 Day 1 가이드에 따른 Day 2 이전입니다. 2026-09-18 확인.",
   },
   {
     fact: "닥터 전용 루트와 연결된 확인된 엔딩 없음",

@@ -390,7 +390,7 @@ export default function KoTheoriesPage() {
               { category: "로어", fact: "콜롬비나는 사망했습니다 — Harlequin에게 살해당함" },
               { category: "로어", fact: "콜롬비나 전설은 Pierrot와 Harlequin의 라이벌 관계를 설명합니다" },
               { category: "엔딩", fact: `확인된 엔딩 ${ENDINGS_CONFIRMED}개: «Missing»(배드 엔딩)` },
-              { category: "엔딩", fact: `itch.io에 나염된 계획된 엔딩 ${ENDINGS_PLANNED}개(Pierrot 엔딩, Harlequin 엔딩, 주인공 엔딩, 모두 함께) — 아직 구현되지 않음` },
+              { category: "엔딩", fact: `itch.io에 날열된 계획된 엔딩 ${ENDINGS_PLANNED}개(Pierrot 엔딩, Harlequin 엔딩, 주인공 엔딩, 모두 함께) — 아직 구현되지 않음` },
               { category: "구조", fact: `${RELEASED_DAYS_LABEL} 출시됨, 3일차 계획됨` },
               { category: "구조", fact: `게임은 버전 ${CURRENT_VERSION}, 활발한 개발 중` },
             ].map((item, i) => (
