@@ -275,7 +275,7 @@ export default function FrColumbina() {
       <section className="max-w-6xl mx-auto px-4 md:px-12 pb-12">
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {FR_FOOTER_NOTE} Révisé le 28 septembre 2026.
+            {FR_FOOTER_NOTE} Relu le 18 octobre 2026.
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/characters" className="text-circus-red hover:opacity-80">

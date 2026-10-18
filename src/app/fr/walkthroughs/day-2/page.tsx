@@ -314,7 +314,7 @@ export default function FrDay2Page() {
       <section className="max-w-4xl mx-auto px-4 md:px-16 pb-12">
         <div className="border border-outline/20 p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            {FR_FOOTER_NOTE} Révisé le 12 octobre 2026.
+            {FR_FOOTER_NOTE} Relu le 18 octobre 2026.
           </p>
           <div className="flex gap-5 font-[JetBrains_Mono] text-xs">
             <Link href="/fr/" className="text-primary hover:opacity-80">
