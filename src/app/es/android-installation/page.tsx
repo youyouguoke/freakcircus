@@ -123,6 +123,16 @@ export default function EsAndroidInstallationPage() {
         </div>
       </section>
 
+      {/* Feedback-driven note (fb_mvrmxj55): game has no official Spanish localization */}
+      <section className="bg-surface px-4 md:px-16 py-6">
+        <div className="max-w-4xl mx-auto border border-primary/40 p-4 flex gap-3 items-start">
+          <span className="text-primary font-[JetBrains_Mono] text-xs tracking-widest shrink-0 mt-0.5">△ NO OFICIAL</span>
+          <p className="text-on-surface-variant text-sm leading-relaxed">
+            El juego no tiene traducción oficial al español: los idiomas oficiales son inglés, portugués (BR) y chino. Existe una traducción fan hecha por la comunidad (△ no verificado) que suele distribuirse por canales comunitarios, no por itch.io.
+          </p>
+        </div>
+      </section>
+
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">

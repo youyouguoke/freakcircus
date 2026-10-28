@@ -114,6 +114,16 @@ export default function EsDownload() {
         </div>
       </section>
 
+      {/* Feedback-driven note (fb_mvrmxj55): game has no official Spanish localization */}
+      <section className="max-w-6xl mx-auto px-4 md:px-12 pb-4">
+        <div className="border border-dark-border p-4 flex gap-3 items-start">
+          <span className="text-circus-red font-label text-xs tracking-widest shrink-0 mt-0.5">△ NO OFICIAL</span>
+          <p className="text-faint-paper text-sm leading-relaxed">
+            El juego no tiene traducción oficial al español: los idiomas oficiales son inglés, portugués (BR) y chino. Existe una traducción fan hecha por la comunidad (△ no verificado) que suele distribuirse por canales comunitarios, no por itch.io.
+          </p>
+        </div>
+      </section>
+
       <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
         <p className="font-label text-circus-red mb-8">PLATAFORMAS</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
