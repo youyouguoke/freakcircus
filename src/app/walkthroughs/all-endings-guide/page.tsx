@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import ContinueExploring from "@/components/ContinueExploring";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
-import { ENDINGS_CONFIRMED, ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_STATUS_SENTENCE, ENDINGS_TOTAL } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "All Endings Guide — Freak Circus Ending Information (2026)",
@@ -45,8 +45,7 @@ export default function AllEndingsGuidePage() {
             All Endings Guide
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            What we know about every ending in The Freak Circus.
-            Only one ending has been confirmed by name — the rest are unnamed open endings.
+            {ENDINGS_STATUS_SENTENCE} No unlock steps exist for the planned endings.
           </p>
         </div>
       </section>
@@ -68,7 +67,7 @@ export default function AllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Confirmed Endings</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Endings in Current Build</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -76,7 +75,7 @@ export default function AllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Open Endings (Unnamed)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Planned Endings (Not Implemented)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -84,7 +83,7 @@ export default function AllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                Source: Official developer statements — "1 bad ending" (current) and 4 planned endings
+                Source: Official developer statements — {ENDINGS_BAD} bad ending (current) and {ENDINGS_PLANNED} planned endings
               </p>
             </div>
           </section>
@@ -95,18 +94,22 @@ export default function AllEndingsGuidePage() {
               ✓ Confirmed Ending
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-green-500">
-              <h3 className="font-display text-xl text-on-surface mb-2">"Missing" — Bad Ending</h3>
+              <h3 className="font-display text-xl text-on-surface mb-2">&quot;Missing&quot; — Bad Ending</h3>
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
 
-                  YouTube has multiple "Bad End" scene videos.
+                  YouTube has multiple &quot;Bad End&quot; scene videos.
+                </p>
+                <p>
+                  <strong>How to Reach It:</strong> Per the ending registry, &quot;Missing&quot; is a Day 1 bad
+                  ending triggered by choosing &quot;do nothing&quot; at the Day 1 opening confrontation.
                 </p>
                 <p>
                   <strong>Associated Route:</strong> Harlequin route — this is the ending most players encounter
                   on their first playthrough.
                 </p>
                 <p>
-                  <strong>What Happens:</strong> The details of this ending's narrative content have not been
+                  <strong>What Happens:</strong> The details of this ending&apos;s narrative content have not been
                   independently verified by our team. Community reports describe it as a dark conclusion
                   to the Harlequin storyline.
                 </p>
@@ -126,7 +129,7 @@ export default function AllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                The developer has listed <strong>4 planned endings</strong> on itch.io (Pierrot&apos;s, Harlequin&apos;s, Protagonist&apos;s,
+                The developer has listed <strong>{ENDINGS_PLANNED} planned endings</strong> on itch.io (Pierrot&apos;s, Harlequin&apos;s, Protagonist&apos;s,
                 and &quot;All together&quot;), but <strong>none are implemented in the current build</strong>. The developer states:
                 &quot;the script is still a work in progress, so no endings are fully planned yet.&quot;
                 Any specific ending names you see elsewhere are unverified and may be community speculation or fabrications.
@@ -169,21 +172,21 @@ export default function AllEndingsGuidePage() {
           {/* What We Don't Know */}
           <section>
             <h2 className="font-display text-2xl text-on-surface/60 uppercase tracking-widest mb-4">
-              What We Don't Know Yet
+              What We Don&apos;t Know Yet
             </h2>
             <div className="glass-card p-6">
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>The specific details of the 4 planned endings</span>
+                  <span>The specific details of the {ENDINGS_PLANNED} planned endings (none are implemented, so there are no unlock steps for them)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>The exact choice combinations required for each open ending</span>
+                  <span>The exact choice combinations required for each planned ending (once implemented)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Whether there is a "true" ending that requires 100% completion</span>
+                  <span>Whether there is a &quot;true&quot; ending that requires 100% completion</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
@@ -205,7 +208,7 @@ export default function AllEndingsGuidePage() {
             <div className="text-on-surface/40 text-xs space-y-1">
               <p>• itch.io (garula) — Official download and game info</p>
               <p>• YouTube — Community playthroughs and ending verification</p>
-              <p>• YouTube — Multiple "Bad End" and "Good End" scene videos confirm endings exist</p>
+              <p>• YouTube — Multiple &quot;Bad End&quot; and &quot;Good End&quot; scene videos confirm endings exist</p>
               <p>• Last verified: August 2026</p>
             </div>
           </section>

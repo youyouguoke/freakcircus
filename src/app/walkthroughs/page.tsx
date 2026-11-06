@@ -289,7 +289,7 @@ export default function WalkthroughsPage() {
               className="glass-card p-6 hover:border-primary transition-colors"
             >
               <h3 className="font-display text-lg text-on-surface mb-2">
-                "Missing" — Confirmed Bad Ending
+                &quot;Missing&quot; — Confirmed Bad Ending
               </h3>
               <p className="text-on-surface/60 text-sm mb-3">
                 The only ending confirmed by name. Associated with the Harlequin route.

@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
-import { PLAYTIME_LABEL } from "@/lib/site-facts";
+import { LAST_VERIFIED_LABEL, PLAYTIME_LABEL, currentBuildSummary } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Day 2 Walkthrough | Freak Circus — Doctor, Jester & New Characters",
@@ -53,7 +53,7 @@ export default function Day2Page() {
             Day 2 Walkthrough
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Day 2 introduces three new characters — Doctor, Jester, and an expanded role for Ticket Taker. Tent-based content, Mirror Hall scenes, and the Columbina backstory revelation.
+            Day 2 introduces three new characters — Doctor, Jester, and an expanded role for Ticket Taker. Community-reported content includes tent-based scenes, Mirror Hall appearances, and Columbina backstory elements.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -63,7 +63,7 @@ export default function Day2Page() {
               Day 2 adds Doctor, Jester, and expands Ticket Taker.
             </p>
             <p className="text-on-surface-variant text-sm">
-              Day 2 is the content update that introduced Doctor (circus physician), Jester (trickster/observer), and expanded Ticket Taker&apos;s role. Key content includes tent-based scenes, Mirror Hall appearances, and the Purple Tent puppet show that reveals Columbina&apos;s backstory.
+              Day 2 is the content update that introduced Doctor (circus physician), Jester (trickster/observer), and expanded Ticket Taker&apos;s role. Community reports describe tent-based scenes, Mirror Hall appearances, and a puppet show in the purple tent said to reveal Columbina backstory elements.
             </p>
           </div>
         </div>
@@ -73,10 +73,10 @@ export default function Day2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Sources:</strong> Consistent with /characters/doctor and /characters/jester pages · Multiple independent player reports · Cross-referenced with community playthroughs. Last verified: August 2026.
+            <strong>Sources:</strong> Official devlog &quot;Almost there!&quot; (Garula, Nov 2025) · Consistent with /characters/doctor and /characters/jester pages · Community playthrough reports. Last verified: {LAST_VERIFIED_LABEL}. Current build: {currentBuildSummary()}
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            The fact that Day 2 introduces Doctor, Jester, and Ticket Taker expansion is confirmed across multiple pages on this site and independent sources. Specific scene details come from community reports and have not been verified against game files line-by-line.
+            The introduction of Doctor, Jester, and Ticket Taker in the Day 2 update is confirmed by the official developer devlog and is consistent across multiple pages on this site. Specific scene details come from community reports and have not been verified against game files line-by-line.
           </p>
         </div>
       </section>
@@ -92,7 +92,7 @@ export default function Day2Page() {
               Day 2 Character Additions
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Multiple independent sources confirm that Day 2 introduced three characters:
+              The official developer devlog (Garula, Nov 2025 — &quot;Almost there!&quot;) confirms the Day 2 update properly introduces three characters, and this is consistent across this site&apos;s character pages:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -105,7 +105,7 @@ export default function Day2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> — expanded role from Day 1 gatekeeper</span>
+                <span><strong>Ticket Taker</strong> — properly introduced in Day 2 after appearing in the Day 1 &quot;Missing&quot; bad end</span>
               </li>
             </ul>
           </div>
@@ -117,6 +117,7 @@ export default function Day2Page() {
               This information is consistent across:
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• Official devlog &quot;Almost there!&quot; (Nov 2025) — &quot;this update will properly introduce you to Ticket Taker, Jester, and the Doctor&quot;</li>
               <li>• /characters/doctor — &quot;The Doctor is one of three characters added in the Day 2 update&quot;</li>
               <li>• /characters/jester — &quot;Day 2 Sightings &amp; Known Scenes&quot;</li>
               <li>• /ticket-taker — Ticket Taker appears in Day 2 content</li>
@@ -152,24 +153,24 @@ export default function Day2Page() {
             Jester — Day 2 Sightings
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Status: Multi-source — multiple independent player reports
+            Status: Community Reported — multiple independent player reports, not verified against the current build
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             {[
               {
                 title: "Mirror Hall Appearance",
-                status: "MULTI-SOURCE",
-                desc: "Jester's reflection appears in the Mirror Hall independently of Jester being physically present. The reflection moves on a slight delay from the player character.",
+                status: "COMMUNITY REPORTED",
+                desc: "Players report Jester's reflection appearing in the Mirror Hall even when he is not physically present. Reports describe the reflection moving independently of the player character, but the exact behavior is unverified.",
               },
               {
                 title: "UI Text Corruption",
-                status: "MULTI-SOURCE",
-                desc: "While Jester is on-screen, dialogue text occasionally displays scrambled characters or drops frames. This does not occur with other characters.",
+                status: "COMMUNITY REPORTED",
+                desc: "Players have reported dialogue text displaying scrambled characters or dropped frames while Jester is on-screen. Whether this is intentional design or a rendering issue is unverified.",
               },
               {
                 title: "Purple Tent — Puppet Show",
-                status: "MULTI-SOURCE",
-                desc: "A puppet show in the purple tent reveals backstory elements connected to Columbina. Jester appears to be the puppeteer. Can be missed if entering at a specific time.",
+                status: "COMMUNITY REPORTED",
+                desc: "Community reports describe a puppet show in the purple tent that reveals backstory elements connected to Columbina, with Jester appearing to be the puppeteer. Some players report it can be missed depending on when the tent is entered. Not verified against the current build.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -197,23 +198,23 @@ export default function Day2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            Columbina Backstory — Revealed in Day 2
+            Columbina Backstory — Referenced in Day 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Status: Multi-source — confirmed across multiple independent sources
+            Status: Community Reported — YouTube playthroughs and community reports; consistent with /characters/columbina
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              The Purple Tent puppet show in Day 2 reveals key backstory elements about Columbina:
+              Day 2 content is reported to reference Columbina&apos;s backstory. Community reports and YouTube playthroughs describe the following elements:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• Columbina was Pierrot&apos;s former partner</li>
-              <li>• Harlequin poisoned and killed Columbina</li>
-              <li>• Her last words were &quot;save me&quot;, which Harlequin misinterpreted</li>
-              <li>• The MC resembles Columbina, which is why Pierrot transfers his obsession</li>
+              <li>• Harlequin poisoned and ate Columbina</li>
+              <li>• Her last words were &quot;save me&quot;, which Harlequin misinterpreted as permission to consume her</li>
+              <li>• The MC resembles Columbina, which is why Pierrot transfers his obsession to the MC</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              Sources: Multiple independent player reports, community playthroughs, consistent with /characters/columbina page
+              Sources: YouTube playthroughs, community reports — consistent with the /characters/columbina page. Not verified against game files line-by-line.
             </p>
           </div>
         </div>
@@ -230,7 +231,7 @@ export default function Day2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Ticket Taker&apos;s role expands in Day 2 content. Specific mechanics and scenes are pending verification. Community members have speculated about mirror-related interactions, but the exact details are unverified.
+              The official devlog (Garula, Nov 2025) confirms the Day 2 update properly introduces Ticket Taker alongside Jester and the Doctor — a character players previously saw in the Day 1 &quot;Missing&quot; bad end. Specific Day 2 mechanics and scenes are pending verification. Community members have reported mirror-related interactions, but the exact details are unverified.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               For the full character analysis, see the <Link href="/characters/ticket-taker" className="text-primary hover:underline">Ticket Taker page</Link>.
@@ -249,7 +250,7 @@ export default function Day2Page() {
             {[
               {
                 q: "What happens in Day 2?",
-                a: "Day 2 introduces Doctor, Jester, and expands Ticket Taker's role. Known content includes Jester-related scenes (Mirror Hall reflection, UI text corruption, Purple Tent puppet show) and the Columbina backstory revelation. Specific scene-by-scene order is still being verified.",
+                a: "Day 2 introduces Doctor, Jester, and expands Ticket Taker's role. Community-reported content includes Jester-related scenes (Mirror Hall reflection, reported UI text corruption, a purple-tent puppet show) and Columbina backstory elements. Specific scene-by-scene order is still being verified.",
               },
               {
                 q: "How long does Day 2 take?",

@@ -2,6 +2,9 @@ import { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
+import { currentBuildSummary, ENDING_REGISTRY } from "@/lib/site-facts";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const metadata: Metadata = {
   title: "Day 1 Walkthrough | Freak Circus — Pierrot Encounter, Cafe & Circus",
@@ -58,10 +61,17 @@ export default function Day1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">QUICK ANSWER</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              Day 1 is about meeting Pierrot.
+              Day 1 is about meeting Pierrot — and it has one confirmed ending: &quot;Missing&quot;.
             </p>
-            <p className="text-on-surface-variant text-sm">
-              The core of Day 1 is the player&apos;s first encounter with Pierrot — witnessing him being harassed, choosing to help, and becoming the target of his obsession. Day 1 ends when the player is kidnapped by Pierrot or leaves the circus for the first time.
+            <p className="text-on-surface-variant text-sm mb-2">
+              The core of Day 1 is the player&apos;s first encounter with Pierrot on the way to work — the official itch.io description confirms this is where his obsession begins. Per the site&apos;s ending registry, the only confirmed Day 1 ending is the bad ending &quot;Missing&quot;, triggered by choosing &quot;do nothing&quot; at the opening confrontation.
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              {currentBuildSummary()} For Day 3 status, see the{" "}
+              <Link href="/day-3-release-date" className="text-primary hover:underline">
+                Day 3 release tracker
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -71,10 +81,10 @@ export default function Day1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Sources:</strong> garula.itch.io/the-freak-circus (official) · Multiple independent player reports · Cross-referenced with community playthroughs. Last verified: August 2026.
+            <strong>Sources:</strong> garula.itch.io/the-freak-circus (official itch.io page) · Official devlog &quot;Almost there!&quot; (Nov 2025) · Two independent community walkthroughs describing the &quot;Missing&quot; trigger · Multiple independent player reports. Last verified: November 2026, against the site fact registry (sources checked 2026-09-18).
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Day 1&apos;s overall flow is confirmed by the official itch.io description. Specific scene details and dialogue options come from multiple independent player reports and have not been verified against game files line-by-line.
+            Day 1&apos;s core flow (meeting Pierrot on the way to work, his obsession beginning, Harlequin as stage rival) is confirmed by the official itch.io description. The &quot;Missing&quot; ending and its &quot;do nothing&quot; trigger are confirmed by the official devlog plus two independent community walkthroughs. All other scene details and dialogue options come from community reports and have not been verified against game files.
           </p>
         </div>
       </section>
@@ -98,22 +108,25 @@ export default function Day1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              Official Comment — Day 1 Ending
+              Official Devlog — the &quot;Missing&quot; Ending
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
-            <p className="text-on-surface-variant text-xs">
-              Source: itch.io official comments
+            <p className="text-on-surface-variant text-xs mb-3">
+              Source: official devlog &quot;Almost there!&quot; (Garula, Nov 2025). This establishes that the &quot;Missing&quot; bad ending predates the Day 2 release — i.e. it is a Day 1 ending — and that Ticket Taker, Jester, and the Doctor appear in it.
+            </p>
+            <p className="text-on-surface-variant text-sm">
+              Trigger: two independent community walkthroughs describe the Day 1 opening confrontation, where choosing &quot;do nothing&quot; leads to the &quot;Missing&quot; ending (status per ending registry: {MISSING_ENDING?.status}).
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>Confirmed facts:</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Day 1 core = player meets Pierrot, his obsession begins</li>
-              <li>Harlequin enters as Pierrot&apos;s &quot;stage rival&quot;</li>
-              <li>Day 1 ends: kidnapped by Pierrot OR leave circus</li>
-              <li>Doctor does NOT appear in Day 1 (confirmed Day 2 addition)</li>
+              <li>Day 1 core = player meets Pierrot on the way to work, his obsession begins (official itch.io description)</li>
+              <li>Harlequin enters as Pierrot&apos;s &quot;stage rival&quot; (official itch.io description)</li>
+              <li>The only confirmed Day 1 ending is the bad ending &quot;Missing&quot;, triggered by &quot;do nothing&quot; at the opening confrontation (official devlog + two community walkthroughs)</li>
+              <li>Ticket Taker, Jester, and the Doctor appear in the &quot;Missing&quot; ending (official devlog); they are properly introduced as characters in the Day 2 update</li>
             </ul>
           </div>
         </div>
@@ -133,50 +146,50 @@ export default function Day1Page() {
               {
                 time: "Morning",
                 title: "Street — Pierrot Encounter",
-                desc: "Player is on their way to work. Witnesses Pierrot being harassed by passersby. Choice: help him or walk away.",
-                status: "Multi-source",
+                desc: "Player is on their way to work and crosses paths with Pierrot — confirmed by the official itch.io description. Community walkthroughs describe an opening confrontation with a choice: players who choose to \"do nothing\" here trigger the \"Missing\" bad ending.",
+                status: "Official + Community",
               },
               {
                 time: "↓",
                 title: "Café",
-                desc: "If player helped Pierrot, he follows to the café. Brief interaction — Pierrot indicates he cannot speak during performances. Thanks the player.",
-                status: "Multi-source",
+                desc: "If the player helped Pierrot, community reports describe him following them to the café for a brief interaction. Specific dialogue claims (e.g. that he cannot speak during performances) are unverified.",
+                status: "Community report",
               },
               {
                 time: "↓",
                 title: "Home",
-                desc: "Player closes the café and goes home. A figure (possibly Pierrot) is seen outside the window. A dream sequence follows — Pierrot expresses his obsession.",
+                desc: "Community reports describe the player closing the café and going home, a figure (possibly Pierrot) seen outside the window, and a dream sequence. Exact content is unverified.",
                 status: "Community report",
               },
               {
                 time: "↓",
                 title: "Circus Entrance",
-                desc: "Player arrives at the circus with a ticket. Ticket Taker is at the entrance, checking tickets and acting as gatekeeper.",
-                status: "Multi-source",
+                desc: "Player arrives at the circus with a ticket. Community reports place Ticket Taker at the entrance checking tickets; the official devlog confirms Ticket Taker appears in the \"Missing\" bad ending.",
+                status: "Community report",
               },
               {
                 time: "↓",
                 title: "Tents",
-                desc: "Player can explore different colored tents. Different tents contain different characters and story线索.",
+                desc: "Community reports describe the player exploring different tents, with different characters and story threads.",
                 status: "Community report",
               },
               {
                 time: "↓",
                 title: "Pierrot's Performance",
-                desc: "Player watches Pierrot perform in one of the tents.",
+                desc: "Community reports describe the player watching Pierrot perform in one of the tents.",
                 status: "Community report",
               },
               {
                 time: "↓",
                 title: "Branch Point",
-                desc: "Whether the player accepts food from the circus affects the outcome. One path leads to being drugged/kidnapped, connecting to Day 2.",
+                desc: "Community reports describe accepting food from the circus as a branch point; the exact mechanics and outcomes are unverified (see the Unverified section below).",
                 status: "Community report",
               },
               {
                 time: "Night",
                 title: "Day 1 Ends",
-                desc: "Player is kidnapped by Pierrot OR leaves the circus voluntarily. This connects to Day 2 content.",
-                status: "Official",
+                desc: "The one confirmed Day 1 ending is \"Missing\" (bad ending, triggered by \"do nothing\" at the opening confrontation). Community reports describe other exits from Day 1, but none besides \"Missing\" are officially confirmed.",
+                status: "Official (Missing) / Community (other exits)",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -223,10 +236,10 @@ export default function Day1Page() {
               },
               {
                 name: "Ticket Taker",
-                role: "Circus entrance gatekeeper",
-                desc: "Appears at the circus entrance to check tickets. Not in the café scene.",
+                role: "Appears in the \"Missing\" ending; reported at the circus entrance",
+                desc: "Community reports place him at the circus entrance checking tickets. The official devlog confirms he appears in the \"Missing\" bad ending and is properly introduced in the Day 2 update.",
                 href: "/characters/ticket-taker",
-                status: "Multi-source",
+                status: "Community report",
               },
             ].map((char) => (
               <Link
@@ -249,7 +262,7 @@ export default function Day1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>Note:</strong> The Doctor does NOT appear in Day 1. The Doctor is one of three characters added in the Day 2 update, appearing in tent-based content alongside Jester and Ticket Taker. This is confirmed on the <Link href="/characters/doctor" className="text-primary hover:underline">Doctor character page</Link>.
+              <strong>Note:</strong> Per the official devlog &quot;Almost there!&quot;, the Doctor — alongside Jester and Ticket Taker — appears in Day 1&apos;s &quot;Missing&quot; bad ending, which predates the Day 2 release. The Day 2 update properly introduces all three as characters. See the <Link href="/characters/doctor" className="text-primary hover:underline">Doctor character page</Link>.
             </p>
           </div>
         </div>
