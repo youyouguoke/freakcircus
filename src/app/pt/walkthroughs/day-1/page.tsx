@@ -3,10 +3,12 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import { CURRENT_VERSION, ENDING_REGISTRY, ITCH_IO_URL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const metadata: Metadata = {
   title: "Walkthrough do Dia 1 | Freak Circus — Encontro com Pierrot, café e circo",
@@ -63,10 +65,17 @@ export default function PtDay1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">RESPOSTA RÁPIDA</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              O Dia 1 é sobre conhecer Pierrot.
+              O Dia 1 é sobre conhecer Pierrot — e tem um final confirmado: &quot;Missing&quot;.
             </p>
-            <p className="text-on-surface-variant text-sm">
-              O núcleo do Dia 1 é o primeiro encontro do jogador com Pierrot — testemunhar o assédio que ele sofre, escolher ajudá-lo e se tornar o alvo de sua obsessão. O Dia 1 termina quando o jogador é sequestrado por Pierrot ou deixa o circo pela primeira vez.
+            <p className="text-on-surface-variant text-sm mb-2">
+              O núcleo do Dia 1 é o primeiro encontro do jogador com Pierrot a caminho do trabalho — a descrição oficial do itch.io confirma que é onde a obsessão dele começa. Segundo o registro de finais deste site, o único final confirmado do Dia 1 é o final ruim &quot;Missing&quot;, acionado ao escolher &quot;não fazer nada&quot; no confronto inicial.
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              Build atual: {CURRENT_VERSION} — Dia 1 e Dia 2 disponíveis. Dia 3 planejado. Para o status do Dia 3, veja o{" "}
+              <Link href="/pt/day-3" className="text-primary hover:underline">
+                acompanhamento do lançamento do Dia 3
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -76,10 +85,10 @@ export default function PtDay1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Fontes:</strong> {ITCH_IO_URL} (oficial) · Vários relatos independentes de jogadores · Verificação cruzada com playthroughs da comunidade. Última verificação: agosto de 2026.
+            <strong>Fontes:</strong> {ITCH_IO_URL} (página oficial do itch.io) · Devlog oficial &quot;Almost there!&quot; (Garula, nov/2025) · Dois walkthroughs independentes da comunidade que descrevem o gatilho de &quot;Missing&quot; · Múltiplos relatos independentes de jogadores. Última verificação: novembro de 2026, contra o registro de fatos do site (fontes conferidas em 2026-09-18).
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            O fluxo geral do Dia 1 é confirmado pela descrição oficial do itch.io. Os detalhes específicos das cenas e as opções de diálogo vêm de vários relatos independentes de jogadores e não foram verificados linha por linha contra os arquivos do jogo.
+            O fluxo principal do Dia 1 (conhecer Pierrot a caminho do trabalho, o início da obsessão dele, Harlequin como «rival de palco») é confirmado pela descrição oficial do itch.io. O final &quot;Missing&quot; e seu gatilho de &quot;não fazer nada&quot; são confirmados pelo devlog oficial e por dois walkthroughs independentes da comunidade. Todos os outros detalhes de cenas e opções de diálogo vêm de relatos da comunidade e não foram verificados contra os arquivos do jogo.
           </p>
         </div>
       </section>
@@ -106,25 +115,28 @@ export default function PtDay1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              Comentário oficial — final do Dia 1
+              Devlog oficial — o final &quot;Missing&quot;
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
             <p className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              Tradução: «O Dia 1 termina quando você é sequestrado por Pierrot ou deixa o circo pela primeira vez.»
+              Tradução: «Junto de Pierrot e Harlequin, esta atualização vai apresentar de verdade o Ticket Taker, o Jester e o Doctor — vocês provavelmente se lembram deles no final ruim &quot;Missing&quot;.»
             </p>
-            <p className="text-on-surface-variant text-xs">
-              Fonte: comentários oficiais no itch.io
+            <p className="text-on-surface-variant text-xs mb-3">
+              Fonte: devlog oficial &quot;Almost there!&quot; (Garula, nov/2025). Isso estabelece que o final ruim &quot;Missing&quot; é anterior ao lançamento do Dia 2 — ou seja, é um final do Dia 1 — e que Ticket Taker, Jester e Doctor aparecem nele.
+            </p>
+            <p className="text-on-surface-variant text-sm">
+              <strong>Gatilho:</strong> dois walkthroughs independentes da comunidade descrevem o confronto inicial do Dia 1, no qual escolher &quot;não fazer nada&quot; leva ao final &quot;Missing&quot; (status no registro de finais: {MISSING_ENDING?.status}).
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>Fatos confirmados:</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Núcleo do Dia 1 = o jogador conhece Pierrot e a obsessão dele começa</li>
-              <li>Harlequin entra como «rival de palco» de Pierrot</li>
-              <li>Fim do Dia 1: sequestrado por Pierrot OU deixar o circo</li>
-              <li>O Doctor NÃO aparece no Dia 1 (confirmado como adição do Dia 2)</li>
+              <li>Núcleo do Dia 1 = o jogador conhece Pierrot a caminho do trabalho e a obsessão dele começa (descrição oficial do itch.io)</li>
+              <li>Harlequin entra como «rival de palco» de Pierrot (descrição oficial do itch.io)</li>
+              <li>O único final confirmado do Dia 1 é o final ruim &quot;Missing&quot;, acionado por &quot;não fazer nada&quot; no confronto inicial (devlog oficial + dois walkthroughs da comunidade)</li>
+              <li>Ticket Taker, Jester e Doctor aparecem no final &quot;Missing&quot; (devlog oficial); os três são apresentados como personagens na atualização do Dia 2</li>
             </ul>
           </div>
         </div>
@@ -144,50 +156,50 @@ export default function PtDay1Page() {
               {
                 time: "Manhã",
                 title: "Rua — Encontro com Pierrot",
-                desc: "O jogador está a caminho do trabalho. Testemunha Pierrot sendo assediado por transeuntes. Escolha: ajudá-lo ou seguir em frente.",
-                status: "◐ COM BASE",
+                desc: "O jogador está a caminho do trabalho e cruza com Pierrot — confirmado pela descrição oficial do itch.io. Walkthroughs da comunidade descrevem um confronto inicial com uma escolha: quem escolhe \"não fazer nada\" aqui aciona o final ruim \"Missing\".",
+                status: "✓ OFICIAL + ◐ COMUNIDADE",
               },
               {
                 time: "↓",
                 title: "Café",
-                desc: "Se o jogador ajudou Pierrot, ele o segue até o café. Breve interação — Pierrot indica que não pode falar durante as apresentações. Agradece ao jogador.",
-                status: "◐ COM BASE",
+                desc: "Se o jogador ajudou Pierrot, relatos da comunidade o descrevem seguindo o jogador até o café em uma breve interação. Alegações de diálogo específicas (por exemplo, de que ele não pode falar durante as apresentações) estão não verificadas.",
+                status: "◐ COMUNIDADE",
               },
               {
                 time: "↓",
                 title: "Casa",
-                desc: "O jogador fecha o café e vai para casa. Uma figura (possivelmente Pierrot) é vista do lado de fora da janela. Uma sequência de sonho se segue — Pierrot expressa sua obsessão.",
+                desc: "Relatos da comunidade descrevem o jogador fechando o café e indo para casa, uma figura (possivelmente Pierrot) vista do lado de fora da janela e uma sequência de sonho. O conteúdo exato está não verificado.",
                 status: "◐ COMUNIDADE",
               },
               {
                 time: "↓",
                 title: "Entrada do circo",
-                desc: "O jogador chega ao circo com um ingresso. O Ticket Taker está na entrada, conferindo ingressos e atuando como guardião.",
-                status: "◐ COM BASE",
+                desc: "O jogador chega ao circo com um ingresso. Relatos da comunidade situam o Ticket Taker na entrada conferindo ingressos; o devlog oficial confirma que Ticket Taker aparece no final ruim \"Missing\".",
+                status: "◐ COMUNIDADE",
               },
               {
                 time: "↓",
                 title: "Tendas",
-                desc: "O jogador pode explorar tendas de cores diferentes. Cada tenda contém personagens e tramas diferentes.",
+                desc: "Relatos da comunidade descrevem o jogador explorando tendas de cores diferentes, com personagens e tramas diferentes.",
                 status: "◐ COMUNIDADE",
               },
               {
                 time: "↓",
                 title: "Apresentação de Pierrot",
-                desc: "O jogador assiste à apresentação de Pierrot em uma das tendas.",
+                desc: "Relatos da comunidade descrevem o jogador assistindo à apresentação de Pierrot em uma das tendas.",
                 status: "◐ COMUNIDADE",
               },
               {
                 time: "↓",
                 title: "Ponto de ramificação",
-                desc: "Aceitar comida do circo afeta o desfecho. Um caminho leva a ser dopado/sequestrado, conectando ao Dia 2.",
+                desc: "Relatos da comunidade descrevem aceitar comida do circo como ponto de ramificação; as mecânicas exatas e os desfechos estão não verificados (veja a seção Não verificado abaixo).",
                 status: "◐ COMUNIDADE",
               },
               {
                 time: "Noite",
                 title: "Fim do Dia 1",
-                desc: "O jogador é sequestrado por Pierrot OU deixa o circo voluntariamente. Isso conecta ao conteúdo do Dia 2.",
-                status: "✓ CONFIRMADO",
+                desc: "O único final confirmado do Dia 1 é \"Missing\" (final ruim, acionado por \"não fazer nada\" no confronto inicial). Relatos da comunidade descrevem outras saídas do Dia 1, mas nenhuma além de \"Missing\" é confirmada oficialmente.",
+                status: "✓ OFICIAL (Missing) / ◐ COMUNIDADE (outras saídas)",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -234,10 +246,10 @@ export default function PtDay1Page() {
               },
               {
                 name: "Ticket Taker",
-                role: "Guardião da entrada do circo",
-                desc: "Aparece na entrada do circo para conferir os ingressos. Não está na cena do café.",
+                role: "Aparece no final \"Missing\"; relatado na entrada do circo",
+                desc: "Relatos da comunidade o situam na entrada do circo conferindo ingressos. O devlog oficial confirma que ele aparece no final ruim \"Missing\" e é apresentado de verdade na atualização do Dia 2.",
                 href: "/pt/characters/ticket-taker",
-                status: "◐ COM BASE",
+                status: "◐ COMUNIDADE",
               },
             ].map((char) => (
               <Link
@@ -260,7 +272,7 @@ export default function PtDay1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>Nota:</strong> O Doctor NÃO aparece no Dia 1. O Doctor é um dos três personagens adicionados na atualização do Dia 2, aparecendo em conteúdo de tendas ao lado de Jester e Ticket Taker. Isso está confirmado na <Link href="/pt/characters/doctor" className="text-primary hover:underline">página do personagem Doctor</Link>.
+              <strong>Nota:</strong> Segundo o devlog oficial &quot;Almost there!&quot;, o Doctor — ao lado de Jester e Ticket Taker — aparece no final ruim &quot;Missing&quot; do Dia 1, que é anterior ao lançamento do Dia 2. A atualização do Dia 2 apresenta os três como personagens de verdade. Veja a <Link href="/pt/characters/doctor" className="text-primary hover:underline">página do personagem Doctor</Link>.
             </p>
           </div>
         </div>

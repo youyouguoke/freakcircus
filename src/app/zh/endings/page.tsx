@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "已确认的坏结局是什么？",
     answer:
-      '"Missing" 是当前版本中唯一确认存在的结局，属于坏结局（Bad Ending）。具体触发条件尚未经独立核实。',
+      '"Missing" 是当前版本中唯一确认存在的结局，属于坏结局（Bad Ending）。触发方式已确认：在 Day 1 开场对峙中选择「什么都不做」（do nothing）。',
   },
   {
     question: "计划中的结局在 demo 里能玩到吗？",
@@ -236,7 +236,7 @@ export default function ZhEndings() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">坏结局</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  与 Harlequin 路线相关。玩家角色失踪。具体触发条件尚未经独立核实（已知与 Day 1 开场对峙中的 “Do nothing” 选项相关）。
+                  与 Harlequin 路线相关。玩家角色失踪。触发方式已确认：在 Day 1 开场对峙中选择「什么都不做」（do nothing）（官方开发日志 &quot;Almost there!&quot; + 社区攻略佐证）。
                 </td>
                 <td className="p-3 text-faint-paper text-xs">YouTube</td>
               </tr>
@@ -264,7 +264,7 @@ export default function ZhEndings() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">坏结局</div>
             <p className="text-faint-paper text-sm mb-4">
-              玩家角色失踪，再未被找到。与 Harlequin 路线相关。具体触发条件尚未经独立核实。
+              玩家角色失踪，再未被找到。与 Harlequin 路线相关。触发方式已确认：在 Day 1 开场对峙中选择「什么都不做」（do nothing）。
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">来源</div>
@@ -305,7 +305,7 @@ export default function ZhEndings() {
             </div>
             <p className="text-faint-paper text-sm mb-3">
               当前版本中唯一确认存在的结局。社区报告将其描述为 Harlequin 故事线的黑暗收尾：玩家角色失踪。
-              具体剧情细节尚未经独立核实。
+              触发方式已确认：在 Day 1 开场对峙中选择「什么都不做」（do nothing）；除此之外的叙事细节仍属社区报告。
             </p>
             <p className="text-faint-paper text-xs italic">
               这是大多数玩家首次游玩 Harlequin 路线时会遇到的结局。

@@ -5,7 +5,7 @@ import ContinueExploring from "@/components/ContinueExploring";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
-import { ENDINGS_CONFIRMED, ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_STATUS_SENTENCE, ENDINGS_TOTAL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 
 export const dynamic = "force-static";
 
@@ -49,8 +49,7 @@ export default function ZhAllEndingsGuidePage() {
             全结局指南
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            关于 The Freak Circus（怪诞马戏团）每一个结局的已知信息。
-            目前只有一个结局被确认了名称——其余均为未命名的开放式结局。
+            {ENDINGS_STATUS_SENTENCE} 规划中结局没有任何解锁步骤。
           </p>
         </div>
       </section>
@@ -72,7 +71,7 @@ export default function ZhAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">已确认结局</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">当前版本中的结局</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +79,7 @@ export default function ZhAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">开放式结局（未命名）</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">规划中结局（未实装）</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +87,7 @@ export default function ZhAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                来源：开发者官方声明——当前有 "1 个坏结局"，另有 4 个规划中结局
+                来源：开发者官方声明——当前 {ENDINGS_BAD} 个坏结局，另有 {ENDINGS_PLANNED} 个规划中结局
               </p>
             </div>
           </section>
@@ -99,10 +98,14 @@ export default function ZhAllEndingsGuidePage() {
               ✓ 已确认的结局
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-green-500">
-              <h3 className="font-display text-xl text-on-surface mb-2">"Missing" — 坏结局</h3>
+              <h3 className="font-display text-xl text-on-surface mb-2">&quot;Missing&quot; — 坏结局</h3>
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
-                  YouTube 上有多个 "Bad End"（坏结局）场景视频。
+                  YouTube 上有多个 &quot;Bad End&quot;（坏结局）场景视频。
+                </p>
+                <p>
+                  <strong>达成方式：</strong>据结局登记表，&quot;Missing&quot; 是 Day 1 的坏结局，
+                  触发方式为在 Day 1 开场对峙中选择「什么都不做」（do nothing）。
                 </p>
                 <p>
                   <strong>相关路线：</strong>Harlequin 路线——这是大多数玩家首次游玩时会遇到的结局。
@@ -127,7 +130,7 @@ export default function ZhAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                开发者在 itch.io 上列出了 <strong>4 个规划中结局</strong>（Pierrot&apos;s、Harlequin&apos;s、Protagonist&apos;s
+                开发者在 itch.io 上列出了 <strong>{ENDINGS_PLANNED} 个规划中结局</strong>（Pierrot&apos;s、Harlequin&apos;s、Protagonist&apos;s
                 和 &quot;All together&quot;），但<strong>当前游戏版本中均未实装</strong>。开发者原话：
                 &quot;the script is still a work in progress, so no endings are fully planned yet.&quot;
                 （剧本仍在创作中，因此结局尚未完全规划好。）
@@ -177,15 +180,15 @@ export default function ZhAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>4 个规划中结局的具体细节</span>
+                  <span>{ENDINGS_PLANNED} 个规划中结局的具体细节（均未实装，因此不存在解锁步骤）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>达成每个开放式结局所需的确切选项组合</span>
+                  <span>达成每个规划中结局所需的确切选项组合（实装之后）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>是否存在需要 100% 完成度才能解锁的 "真" 结局</span>
+                  <span>是否存在需要 100% 完成度才能解锁的 &quot;真&quot; 结局</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
@@ -207,8 +210,8 @@ export default function ZhAllEndingsGuidePage() {
             <div className="text-on-surface/40 text-xs space-y-1">
               <p>• itch.io（garula）—— 官方下载与游戏信息</p>
               <p>• YouTube —— 社区通关视频与结局验证</p>
-              <p>• YouTube —— 多个 "Bad End" 与 "Good End" 场景视频证实了结局的存在</p>
-              <p>• 最近核实时间：2026 年 8 月</p>
+              <p>• YouTube —— 多个 &quot;Bad End&quot; 与 &quot;Good End&quot; 场景视频证实了结局的存在</p>
+              <p>• 最近核实时间：{LAST_VERIFIED_LABEL}</p>
             </div>
           </section>
         </div>

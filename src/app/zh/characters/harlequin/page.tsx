@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
+import { HARLEQUIN_HEIGHT, HARLEQUIN_EYES, HARLEQUIN_GENDER, HARLEQUIN_ARCHETYPE } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -39,10 +40,12 @@ const profile = {
 };
 
 const heroStats = [
-  { label: "身高", value: "187cm" },
-  { label: "眼睛", value: "毒绿色 Poisonous Green" },
+  { label: "身高", value: HARLEQUIN_HEIGHT },
+  { label: "眼睛", value: `毒绿色 ${HARLEQUIN_EYES}` },
   { label: "结局", value: profile.endings },
-  { label: "性别", value: "男 Male" },
+  { label: "性别", value: `男 ${HARLEQUIN_GENDER}` },
+  { label: "原型", value: `魅惑的对手 ${HARLEQUIN_ARCHETYPE}` },
+  { label: "生日", value: "未官方公开" },
 ];
 
 const verifiedFacts = [
@@ -297,7 +300,7 @@ export default function ZhHarlequinPage() {
                 </span>
               </div>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
               {heroStats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">

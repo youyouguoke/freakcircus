@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "Qual é o final ruim confirmado?",
     answer:
-      "«Missing» é o único final confirmado como existente na versão atual. É um final ruim (Bad Ending). As condições exatas de ativação não foram verificadas de forma independente.",
+      "«Missing» é o único final confirmado como existente na versão atual. É um final ruim (Bad Ending). Gatilho confirmado: escolher \"não fazer nada\" no confronto inicial do Dia 1.",
   },
   {
     question: "Os finais planejados existem na demo?",
@@ -238,9 +238,9 @@ export default function PtEndingsPage() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">Final ruim</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  Relacionado à rota de Harlequin. O personagem do jogador desaparece. As condições exatas não foram verificadas de forma independente (sabe-se que está vinculado à opção «Do nothing» (não fazer nada) no confronto inicial do Dia 1).
+                  Relacionado à rota de Harlequin. O personagem do jogador desaparece. Gatilho confirmado: a opção «Do nothing» (não fazer nada) no confronto inicial do Dia 1 (devlog oficial + dois walkthroughs independentes).
                 </td>
-                <td className="p-3 text-faint-paper text-xs">YouTube</td>
+                <td className="p-3 text-faint-paper text-xs">itch.io + devlog oficial + YouTube</td>
               </tr>
             </tbody>
           </table>
@@ -267,11 +267,11 @@ export default function PtEndingsPage() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">Final ruim</div>
             <p className="text-faint-paper text-sm mb-4">
-              O personagem do jogador desaparece e nunca mais é encontrado. Relacionado à rota de Harlequin. As condições exatas não foram verificadas de forma independente.
+              O personagem do jogador desaparece e nunca mais é encontrado. Relacionado à rota de Harlequin. É um final do Dia 1, com gatilho confirmado: «Do nothing» (não fazer nada) no confronto inicial (devlog oficial «Almost there!», nov/2025, + dois walkthroughs independentes).
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">Fonte</div>
-              <p className="text-faint-paper text-xs">Gameplays no YouTube (verificado em maio de 2026)</p>
+              <p className="text-faint-paper text-xs">itch.io + devlog oficial + gameplays no YouTube (conferido em 2026-09-18)</p>
             </div>
           </div>
         </div>
@@ -310,7 +310,7 @@ export default function PtEndingsPage() {
               Personagem relacionado: Harlequin
             </div>
             <p className="text-faint-paper text-sm mb-3">
-              É o único final confirmado como existente na versão atual. Os relatos da comunidade o descrevem como um desfecho sombrio da história de Harlequin: o personagem do jogador desaparece. Os detalhes concretos da trama ainda não foram verificados de forma independente.
+              É o único final confirmado como existente na versão atual. Os relatos da comunidade o descrevem como um desfecho sombrio da história de Harlequin: o personagem do jogador desaparece. É um final do Dia 1 — o gatilho está confirmado: «Do nothing» (não fazer nada) no confronto inicial do Dia 1 (devlog oficial + dois walkthroughs independentes).
             </p>
             <p className="text-faint-paper text-xs italic">
               É o final que a maioria dos jogadores encontra na primeira jogada pela rota de Harlequin.

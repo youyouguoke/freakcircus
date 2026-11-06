@@ -3,8 +3,15 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { FR_FOOTER_NOTE } from "@/i18n/fr";
-import { ITCH_IO_URL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
+import {
+  CURRENT_VERSION,
+  ENDING_REGISTRY,
+  ITCH_IO_URL,
+  RELEASED_DAYS_LABEL,
+} from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const dynamic = "force-static";
 
@@ -63,10 +70,21 @@ export default function FrDay1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">RÉPONSE RAPIDE</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              Le Jour 1 consiste à rencontrer Pierrot.
+              Le Jour 1 consiste à rencontrer Pierrot — et il compte une fin confirmée : « Missing ».
             </p>
-            <p className="text-on-surface-variant text-sm">
-              Le cœur du Jour 1 est la première rencontre du joueur avec Pierrot — témoigner du harcèlement qu&apos;il subit, choisir de l&apos;aider et devenir la cible de son obsession. Le Jour 1 se termine quand le joueur est enlevé par Pierrot ou quitte le cirque pour la première fois.
+            <p className="text-on-surface-variant text-sm mb-2">
+              Le cœur du Jour 1 est la première rencontre du joueur avec Pierrot en chemin vers le travail —
+              la description officielle d&apos;itch.io confirme que c&apos;est là que son obsession commence. Selon le
+              registre des fins du site, la seule fin confirmée du Jour 1 est la mauvaise fin « Missing »,
+              déclenchée en choisissant « ne rien faire » (do nothing) lors de la confrontation initiale.
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              Version actuelle : {CURRENT_VERSION} — {RELEASED_DAYS_LABEL} disponibles ; le Jour 3 est planifié.
+              Pour le statut du Jour 3, consultez le{" "}
+              <Link href="/fr/day-3" className="text-primary hover:underline">
+                suivi de sortie du Jour 3
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -76,10 +94,10 @@ export default function FrDay1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Sources :</strong> {ITCH_IO_URL} (officiel) · Divers rapports indépendants de joueurs · Vérification croisée avec des playthroughs de la communauté. Dernière vérification : {LAST_VERIFIED_LABEL}.
+            <strong>Sources :</strong> {ITCH_IO_URL} (page officielle itch.io) · Devlog officiel &quot;Almost there!&quot; (nov. 2025) · Deux walkthroughs communautaires indépendants décrivant le déclenchement de « Missing » · Divers rapports indépendants de joueurs. Dernière vérification : novembre 2026, contre le registre de faits du site (sources vérifiées le 2026-09-18).
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Le déroulement général du Jour 1 est confirmé par la description officielle d&apos;itch.io. Les détails spécifiques des scènes et les options de dialogue proviennent de plusieurs rapports indépendants de joueurs et n&apos;ont pas été vérifiés ligne par ligne dans les fichiers du jeu.
+            Le déroulement du cœur du Jour 1 (rencontrer Pierrot en chemin vers le travail, le début de son obsession, Arlequin comme « rival de scène ») est confirmé par la description officielle d&apos;itch.io. La fin « Missing » et son déclencheur « ne rien faire » sont confirmés par le devlog officiel et deux walkthroughs communautaires indépendants. Tous les autres détails de scènes et options de dialogue proviennent de rapports de la communauté et n&apos;ont pas été vérifiés dans les fichiers du jeu.
           </p>
         </div>
       </section>
@@ -106,25 +124,28 @@ export default function FrDay1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              Commentaire officiel — fin du Jour 1
+              Devlog officiel — la fin « Missing »
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
             <p className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              Traduction : « Le Jour 1 se termine quand vous êtes enlevé par Pierrot ou quittez le cirque pour la première fois. »
+              Traduction : « Aux côtés de Pierrot et d&apos;Arlequin, cette mise à jour vous présentera comme il se doit le Preneur de billets, le Bouffon et le Docteur — vous vous souvenez probablement d&apos;eux dans la mauvaise fin &apos;Missing&apos;. »
             </p>
-            <p className="text-on-surface-variant text-xs">
-              Source : commentaires officiels sur itch.io
+            <p className="text-on-surface-variant text-xs mb-3">
+              Source : devlog officiel &quot;Almost there!&quot; (Garula, nov. 2025). Cela établit que la mauvaise fin « Missing » est antérieure à la sortie du Jour 2 — c&apos;est donc une fin du Jour 1 — et que le Preneur de billets, le Bouffon et le Docteur y apparaissent.
+            </p>
+            <p className="text-on-surface-variant text-sm">
+              Déclenchement : deux walkthroughs communautaires indépendants décrivent la confrontation initiale du Jour 1, où choisir « ne rien faire » (do nothing) mène à la fin « Missing » (statut selon le registre des fins : {MISSING_ENDING?.status}).
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>Faits confirmés :</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Cœur du Jour 1 = le joueur rencontre Pierrot et son obsession commence</li>
-              <li>Arlequin entre en scène comme « rival de scène » de Pierrot</li>
-              <li>Fin du Jour 1 : enlevé par Pierrot OU quitter le cirque</li>
-              <li>Le Docteur N&apos;apparaît PAS au Jour 1 (confirmé comme ajout du Jour 2)</li>
+              <li>Cœur du Jour 1 = le joueur rencontre Pierrot en chemin vers le travail et son obsession commence (description officielle itch.io)</li>
+              <li>Arlequin entre en scène comme « rival de scène » de Pierrot (description officielle itch.io)</li>
+              <li>La seule fin confirmée du Jour 1 est la mauvaise fin « Missing », déclenchée en choisissant « ne rien faire » lors de la confrontation initiale (devlog officiel + deux walkthroughs communautaires)</li>
+              <li>Le Preneur de billets, le Bouffon et le Docteur apparaissent dans la fin « Missing » (devlog officiel) ; ils sont officiellement introduits comme personnages dans la mise à jour du Jour 2</li>
             </ul>
           </div>
         </div>
@@ -144,50 +165,50 @@ export default function FrDay1Page() {
               {
                 time: "Matin",
                 title: "Rue — Rencontre avec Pierrot",
-                desc: "Le joueur est en route vers le travail. Il témoigne du harcèlement subi par Pierrot de la part de passants. Choix : l&apos;aider ou continuer son chemin.",
-                status: "◐ ÉTAYÉ",
+                desc: "Le joueur est en route vers le travail et croise Pierrot — confirmé par la description officielle d'itch.io. Des walkthroughs communautaires décrivent une confrontation initiale avec un choix : les joueurs qui choisissent « ne rien faire » (do nothing) ici déclenchent la mauvaise fin « Missing ».",
+                status: "✓ Officiel + ◐ Communauté",
               },
               {
                 time: "↓",
                 title: "Café",
-                desc: "Si le joueur a aidé Pierrot, celui-ci le suit jusqu&apos;au café. Brève interaction — Pierrot indique qu&apos;il ne peut pas parler pendant les spectacles. Il remercie le joueur.",
-                status: "◐ ÉTAYÉ",
+                desc: "Si le joueur a aidé Pierrot, des rapports communautaires décrivent qu'il le suit jusqu'au café pour une brève interaction. Les affirmations dialoguées spécifiques (par exemple, qu'il ne peut pas parler pendant les spectacles) ne sont pas vérifiées.",
+                status: "◐ Rapport communautaire",
               },
               {
                 time: "↓",
                 title: "Maison",
-                desc: "Le joueur ferme le café et rentre à la maison. Une silhouette (possiblement Pierrot) est aperçue à l&apos;extérieur de la fenêtre. Une séquence de rêve s&apos;ensuit — Pierrot exprime son obsession.",
-                status: "◐ COMMUNAUTÉ",
+                desc: "Des rapports communautaires décrivent le joueur fermant le café et rentrant à la maison, une silhouette (possiblement Pierrot) aperçue à l'extérieur de la fenêtre, puis une séquence de rêve. Le contenu exact n'est pas vérifié.",
+                status: "◐ Rapport communautaire",
               },
               {
                 time: "↓",
                 title: "Entrée du cirque",
-                desc: "Le joueur arrive au cirque avec un billet. Le Preneur de billets est à l&apos;entrée, vérifiant les billets et servant de gardien.",
-                status: "◐ ÉTAYÉ",
+                desc: "Le joueur arrive au cirque avec un billet. Des rapports communautaires placent le Preneur de billets à l'entrée pour vérifier les billets ; le devlog officiel confirme que le Preneur de billets apparaît dans la mauvaise fin « Missing ».",
+                status: "◐ Rapport communautaire",
               },
               {
                 time: "↓",
                 title: "Tentes",
-                desc: "Le joueur peut explorer des tentes de différentes couleurs. Chaque tente contient des personnages et des intrigues différents.",
-                status: "◐ COMMUNAUTÉ",
+                desc: "Des rapports communautaires décrivent le joueur explorant différentes tentes, avec des personnages et des intrigues différents.",
+                status: "◐ Rapport communautaire",
               },
               {
                 time: "↓",
                 title: "Spectacle de Pierrot",
-                desc: "Le joueur assiste au spectacle de Pierrot dans l&apos;une des tentes.",
-                status: "◐ COMMUNAUTÉ",
+                desc: "Des rapports communautaires décrivent le joueur assistant au spectacle de Pierrot dans l'une des tentes.",
+                status: "◐ Rapport communautaire",
               },
               {
                 time: "↓",
                 title: "Point de branchement",
-                desc: "Accepter de la nourriture au cirque influe sur le dénouement. Un chemin mène à être drogué/enlevé, en lien avec le Jour 2.",
-                status: "◐ COMMUNAUTÉ",
+                desc: "Des rapports communautaires décrivent l'acceptation de nourriture au cirque comme point de branchement ; les mécaniques exactes et les issues possibles ne sont pas vérifiées (voir la section Non vérifié ci-dessous).",
+                status: "◐ Rapport communautaire",
               },
               {
                 time: "Nuit",
                 title: "Fin du Jour 1",
-                desc: "Le joueur est enlevé par Pierrot OU quitte le cirque volontairement. Cela fait le lien avec le contenu du Jour 2.",
-                status: "✓ CONFIRMÉ",
+                desc: "La seule fin confirmée du Jour 1 est « Missing » (mauvaise fin, déclenchée en choisissant « ne rien faire » lors de la confrontation initiale). Des rapports communautaires décrivent d'autres issues du Jour 1, mais aucune autre n'est officiellement confirmée.",
+                status: "✓ Officiel (Missing) / ◐ Communauté (autres issues)",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -234,10 +255,10 @@ export default function FrDay1Page() {
               },
               {
                 name: "Le Preneur de billets",
-                role: "Gardien de l&apos;entrée du cirque",
-                desc: "Apparaît à l&apos;entrée du cirque pour vérifier les billets. Il n&apos;est pas présent dans la scène au café.",
+                role: "Apparaît dans la fin « Missing » ; rapporté à l'entrée du cirque",
+                desc: "Des rapports communautaires le placent à l'entrée du cirque pour vérifier les billets. Le devlog officiel confirme qu'il apparaît dans la mauvaise fin « Missing » et qu'il est officiellement introduit dans la mise à jour du Jour 2.",
                 href: "/fr/characters/ticket-taker",
-                status: "◐ ÉTAYÉ",
+                status: "◐ Rapport communautaire",
               },
             ].map((char) => (
               <Link
@@ -260,7 +281,7 @@ export default function FrDay1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>Note :</strong> le Docteur N&apos;apparaît PAS au Jour 1. Le Docteur est l&apos;un des trois personnages ajoutés dans la mise à jour du Jour 2, apparaissant dans le contenu des tentes aux côtés du Bouffon et du Preneur de billets. Ceci est confirmé sur la <Link href="/fr/characters/doctor" className="text-primary hover:underline">page du personnage le Docteur</Link>.
+              <strong>Note :</strong> selon le devlog officiel &quot;Almost there!&quot;, le Docteur — aux côtés du Bouffon et du Preneur de billets — apparaît dans la mauvaise fin « Missing » du Jour 1, antérieure à la sortie du Jour 2. La mise à jour du Jour 2 introduit officiellement ces trois personnages. Voir la <Link href="/fr/characters/doctor" className="text-primary hover:underline">page du personnage le Docteur</Link>.
             </p>
           </div>
         </div>

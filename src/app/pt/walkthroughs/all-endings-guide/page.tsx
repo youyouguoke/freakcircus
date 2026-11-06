@@ -49,8 +49,9 @@ export default function PtAllEndingsGuidePage() {
             Guia de todos os finais
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            O que sabemos sobre cada final de The Freak Circus.
-            Apenas um final foi confirmado por nome — o resto são finais abertos sem nome.
+            A build atual tem {ENDINGS_TOTAL} final confirmado (&quot;Missing&quot;). A desenvolvedora listou{" "}
+            {ENDINGS_PLANNED} finais planejados no itch.io, mas nenhum está implementado ainda. Não existem
+            passos de desbloqueio para os finais planejados.
           </p>
         </div>
       </section>
@@ -72,7 +73,7 @@ export default function PtAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finais confirmados</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finais na build atual</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +81,7 @@ export default function PtAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finais abertos (sem nome)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finais planejados (não implementados)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +89,7 @@ export default function PtAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                Fonte: declarações oficiais da desenvolvedora — «1 final ruim» (atual) e 4 finais planejados
+                Fonte: declarações oficiais da desenvolvedora — {ENDINGS_BAD} final ruim (atual) e {ENDINGS_PLANNED} finais planejados
               </p>
             </div>
           </section>
@@ -102,7 +103,12 @@ export default function PtAllEndingsGuidePage() {
               <h3 className="font-display text-xl text-on-surface mb-2">&quot;Missing&quot; — Final ruim</h3>
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
-                  O YouTube tem vários vídeos da cena do «final ruim».
+                  O YouTube tem vários vídeos da cena do &quot;final ruim&quot;.
+                </p>
+                <p>
+                  <strong>Como alcançá-lo:</strong> segundo o registro de finais, &quot;Missing&quot; é um
+                  final ruim do Dia 1, acionado ao escolher &quot;não fazer nada&quot; no confronto inicial
+                  do Dia 1.
                 </p>
                 <p>
                   <strong>Rota associada:</strong> rota de Harlequin — é o final que a maioria dos
@@ -129,7 +135,7 @@ export default function PtAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                A desenvolvedora listou <strong>4 finais planejados</strong> no itch.io (o de Pierrot, o de
+                A desenvolvedora listou <strong>{ENDINGS_PLANNED} finais planejados</strong> no itch.io (o de Pierrot, o de
                 Harlequin, o do Protagonista e &quot;All together&quot;), mas <strong>nenhum está implementado
                 no build atual</strong>. A desenvolvedora afirma: &quot;the script is still a work in
                 progress, so no endings are fully planned yet&quot; (o roteiro ainda está em andamento,
@@ -181,11 +187,11 @@ export default function PtAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Os detalhes específicos dos 4 finais planejados</span>
+                  <span>Os detalhes específicos dos {ENDINGS_PLANNED} finais planejados (nenhum está implementado, então não existem passos de desbloqueio para eles)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>As combinações exatas de escolhas necessárias para cada final aberto</span>
+                  <span>As combinações exatas de escolhas necessárias para cada final planejado (quando implementados)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>

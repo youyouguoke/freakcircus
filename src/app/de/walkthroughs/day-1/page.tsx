@@ -3,8 +3,10 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { DE_FOOTER_NOTE } from "@/i18n/de";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import { CURRENT_VERSION, ENDING_REGISTRY, ITCH_IO_URL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const dynamic = "force-static";
 
@@ -63,10 +65,17 @@ export default function DeDay1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">SCHNELLE ANTWORT</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              Tag 1 dreht sich um die Begegnung mit Pierrot.
+              Tag 1 dreht sich um die Begegnung mit Pierrot — und hat ein bestätigtes Ende: «Missing».
             </p>
-            <p className="text-on-surface-variant text-sm">
-              Der Kern von Tag 1 ist die erste Begegnung des Spielers mit Pierrot — er wird Zeuge, wie Pierrot von Passanten belästigt wird, entscheidet sich, ihm zu helfen, und wird zum Ziel seiner Obsession. Tag 1 endet, wenn der Spieler von Pierrot entführt wird oder den Zirkus zum ersten Mal verlässt.
+            <p className="text-on-surface-variant text-sm mb-2">
+              Der Kern von Tag 1 ist die erste Begegnung des Spielers mit Pierrot auf dem Weg zur Arbeit — die offizielle itch.io-Beschreibung bestätigt, dass hier seine Obsession beginnt. Laut dem Enden-Register dieser Website ist das einzige bestätigte Ende von Tag 1 das schlechte Ende «Missing», ausgelöst durch die Option «Do nothing» (nichts tun) in der Eröffnungs-Konfrontation.
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              Aktueller Build: {CURRENT_VERSION} — Tag 1 und Tag 2 verfügbar. Tag 3 ist geplant. Den Status von Tag 3 findest du im{" "}
+              <Link href="/de/day-3" className="text-primary hover:underline">
+                Tag-3-Veröffentlichungs-Tracker
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -76,10 +85,10 @@ export default function DeDay1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Quellen:</strong> {ITCH_IO_URL} (offiziell) · Mehrere unabhängige Spielerberichte · Gegenseitig abgeglichen mit Community-Playthroughs. Zuletzt verifiziert: August 2026.
+            <strong>Quellen:</strong> {ITCH_IO_URL} (offizielle itch.io-Seite) · Offizieller Devlog «Almost there!» (Nov. 2025) · Zwei unabhängige Community-Walkthroughs, die den Auslöser von «Missing» beschreiben · Mehrere unabhängige Spielerberichte. Zuletzt verifiziert: {LAST_VERIFIED_LABEL}.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Der Gesamtablauf von Tag 1 wird durch die offizielle itch.io-Beschreibung bestätigt. Spezifische Szenendetails und Dialogoptionen stammen aus mehreren unabhängigen Spielerberichten und wurden nicht Zeile für Zeile mit den Spieldateien abgeglichen.
+            Der Kernablauf von Tag 1 (Begegnung mit Pierrot auf dem Weg zur Arbeit, Beginn seiner Obsession, Harlequin als Bühnenrivalin) wird durch die offizielle itch.io-Beschreibung bestätigt. Das Ende «Missing» und sein Auslöser «Do nothing» werden durch den offiziellen Devlog plus zwei unabhängige Community-Walkthroughs bestätigt. Alle anderen Szenendetails und Dialogoptionen stammen aus Community-Berichten und wurden nicht mit den Spieldateien abgeglichen.
           </p>
         </div>
       </section>
@@ -106,25 +115,28 @@ export default function DeDay1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              Offizieller Kommentar — Ende von Tag 1
+              Offizieller Devlog — das Ende «Missing»
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
             <p className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              Übersetzung: „Tag 1 endet, wenn du von Pierrot entführt wirst oder den Zirkus zum ersten Mal verlässt.“
+              Übersetzung: „Neben Pierrot und Harlequin wird dich dieses Update formal mit Ticket Taker, Jester und Doctor bekannt machen — du erinnerst dich wahrscheinlich noch an sie aus dem schlechten Ende ‚Missing‘.“
             </p>
-            <p className="text-on-surface-variant text-xs">
-              Quelle: offizielle Kommentare auf itch.io
+            <p className="text-on-surface-variant text-xs mb-3">
+              Quelle: offizieller Devlog «Almost there!» (Garula, Nov. 2025). Daraus folgt: Das schlechte Ende «Missing» existierte bereits vor dem Tag-2-Update — es ist also ein Ende von Tag 1 — und Ticket Taker, Jester und Doctor erscheinen darin.
+            </p>
+            <p className="text-on-surface-variant text-sm">
+              Auslöser: Zwei unabhängige Community-Walkthroughs beschreiben die Eröffnungs-Konfrontation von Tag 1 — wer hier «Do nothing» (nichts tun) wählt, erreicht das Ende «Missing» (Status laut Enden-Register: {MISSING_ENDING?.status}).
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>Bestätigte Fakten:</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Kern von Tag 1 = der Spieler lernt Pierrot kennen, seine Obsession beginnt</li>
-              <li>Harlequin tritt als „Bühnenrivalin“ von Pierrot auf</li>
-              <li>Ende von Tag 1: von Pierrot entführt ODER den Zirkus verlassen</li>
-              <li>Der Doctor erscheint NICHT an Tag 1 (bestätigte Ergänzung aus Tag 2)</li>
+              <li>Kern von Tag 1 = der Spieler lernt Pierrot auf dem Weg zur Arbeit kennen, seine Obsession beginnt (offizielle itch.io-Beschreibung)</li>
+              <li>Harlequin tritt als „Bühnenrivalin“ von Pierrot auf (offizielle itch.io-Beschreibung)</li>
+              <li>Das einzige bestätigte Ende von Tag 1 ist das schlechte Ende «Missing», ausgelöst durch «Do nothing» in der Eröffnungs-Konfrontation (offizieller Devlog + zwei Community-Walkthroughs)</li>
+              <li>Ticket Taker, Jester und Doctor erscheinen in der Endszene «Missing» (offizieller Devlog); als Charaktere werden sie erst im Tag-2-Update formal vorgestellt</li>
             </ul>
           </div>
         </div>
@@ -144,50 +156,50 @@ export default function DeDay1Page() {
               {
                 time: "Morgen",
                 title: "Straße — Begegnung mit Pierrot",
-                desc: "Der Spieler ist auf dem Weg zur Arbeit. Er wird Zeuge, wie Pierrot von Passanten belästigt wird. Wahl: ihm helfen oder weitergehen.",
-                status: "◐ MEHRERE QUELLEN",
+                desc: "Der Spieler ist auf dem Weg zur Arbeit und kreuzt Pierrots Weg — bestätigt durch die offizielle itch.io-Beschreibung. Community-Walkthroughs beschreiben eine Eröffnungs-Konfrontation mit einer Wahl: Wer hier «Do nothing» (nichts tun) wählt, löst das schlechte Ende «Missing» aus.",
+                status: "✓ OFFIZIELL + ◐ COMMUNITY",
               },
               {
                 time: "↓",
                 title: "Café",
-                desc: "Wenn der Spieler Pierrot geholfen hat, folgt dieser ihm bis ins Café. Kurze Interaktion — Pierrot deutet an, dass er während der Vorstellungen nicht sprechen kann. Er dankt dem Spieler.",
-                status: "◐ MEHRERE QUELLEN",
+                desc: "Wenn der Spieler Pierrot geholfen hat, beschreiben Community-Berichte, dass er dem Spieler bis ins Café folgt für eine kurze Interaktion. Spezifische Dialogbehauptungen (z. B. dass er während der Vorstellungen nicht sprechen kann) sind unbestätigt.",
+                status: "◐ COMMUNITY-BERICHT",
               },
               {
                 time: "↓",
                 title: "Zuhause",
-                desc: "Der Spieler schließt das Café und geht nach Hause. Eine Gestalt (möglicherweise Pierrot) wird vor dem Fenster gesehen. Es folgt eine Traumsequenz — Pierrot drückt seine Obsession aus.",
+                desc: "Community-Berichte beschreiben, dass der Spieler das Café schließt und nach Hause geht, eine Gestalt (möglicherweise Pierrot) vor dem Fenster zu sehen ist und eine Traumsequenz folgt. Der genaue Inhalt ist unbestätigt.",
                 status: "◐ COMMUNITY",
               },
               {
                 time: "↓",
                 title: "Zirkuseingang",
-                desc: "Der Spieler kommt mit einer Eintrittskarte am Zirkus an. Der Ticket Taker steht am Eingang, kontrolliert Karten und fungiert als Torwächter.",
-                status: "◐ MEHRERE QUELLEN",
+                desc: "Der Spieler kommt mit einer Eintrittskarte am Zirkus an. Community-Berichte platzieren den Ticket Taker am Eingang, wo er Karten kontrolliert; der offizielle Devlog bestätigt, dass er in der Endszene «Missing» erscheint.",
+                status: "◐ COMMUNITY-BERICHT",
               },
               {
                 time: "↓",
                 title: "Zelte",
-                desc: "Der Spieler kann Zelte in verschiedenen Farben erkunden. Verschiedene Zelte enthalten verschiedene Charaktere und Handlungsstränge.",
+                desc: "Community-Berichte beschreiben, dass der Spieler Zelte in verschiedenen Farben erkunden kann, mit verschiedenen Charakteren und Handlungssträngen.",
                 status: "◐ COMMUNITY",
               },
               {
                 time: "↓",
                 title: "Pierrots Vorstellung",
-                desc: "Der Spieler sieht Pierrots Vorstellung in einem der Zelte.",
+                desc: "Community-Berichte beschreiben, dass der Spieler Pierrots Vorstellung in einem der Zelte sieht.",
                 status: "◐ COMMUNITY",
               },
               {
                 time: "↓",
                 title: "Verzweigungspunkt",
-                desc: "Ob der Spieler Essen vom Zirkus annimmt, beeinflusst den Ausgang. Ein Pfad führt zu einer Betäubung/Entführung und knüpft an Tag 2 an.",
+                desc: "Community-Berichte beschreiben das Annehmen von Essen vom Zirkus als Verzweigungspunkt; die genauen Mechaniken und Ausgänge sind unbestätigt (siehe Abschnitt «Nicht verifiziert» unten).",
                 status: "◐ COMMUNITY",
               },
               {
                 time: "Nacht",
                 title: "Ende von Tag 1",
-                desc: "Der Spieler wird von Pierrot entführt ODER verlässt den Zirkus freiwillig. Dies knüpft an den Inhalt von Tag 2 an.",
-                status: "✓ OFFIZIELL",
+                desc: "Das einzige bestätigte Ende von Tag 1 ist «Missing» (schlechtes Ende, ausgelöst durch «Do nothing» in der Eröffnungs-Konfrontation). Community-Berichte beschreiben weitere Ausgänge aus Tag 1, aber keiner außer «Missing» ist offiziell bestätigt.",
+                status: "✓ OFFIZIELL (Missing) / ◐ COMMUNITY (andere Ausgänge)",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -234,10 +246,10 @@ export default function DeDay1Page() {
               },
               {
                 name: "Ticket Taker",
-                role: "Torwächter am Zirkuseingang",
-                desc: "Erscheint am Zirkuseingang, um Karten zu kontrollieren. Nicht in der Café-Szene.",
+                role: "Erscheint in der Endszene «Missing»; laut Berichten am Zirkuseingang",
+                desc: "Community-Berichte platzieren ihn am Zirkuseingang, wo er Karten kontrolliert. Der offizielle Devlog bestätigt, dass er in der Endszene «Missing» erscheint und im Tag-2-Update formal vorgestellt wird.",
                 href: "/de/characters/ticket-taker",
-                status: "◐ MEHRERE QUELLEN",
+                status: "◐ COMMUNITY-BERICHT",
               },
             ].map((char) => (
               <Link
@@ -260,7 +272,7 @@ export default function DeDay1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>Hinweis:</strong> Der Doctor erscheint NICHT an Tag 1. Der Doctor ist einer der drei Charaktere, die mit dem Tag-2-Update hinzugefügt wurden, und erscheint in Zelt-Inhalten neben Jester und Ticket Taker. Dies ist auf der <Link href="/de/characters/doctor" className="text-primary hover:underline">Doctor-Charakterseite</Link> bestätigt.
+              <strong>Hinweis:</strong> Laut dem offiziellen Devlog «Almost there!» erscheint der Doctor — neben Jester und Ticket Taker — bereits in der Endszene «Missing» von Tag 1, die vor dem Tag-2-Update existierte. Im Tag-2-Update werden alle drei formal als Charaktere vorgestellt. Siehe die <Link href="/de/characters/doctor" className="text-primary hover:underline">Doctor-Charakterseite</Link>.
             </p>
           </div>
         </div>

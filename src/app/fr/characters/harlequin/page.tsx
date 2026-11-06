@@ -7,6 +7,7 @@ import {
   HARLEQUIN_HEIGHT,
   HARLEQUIN_EYES,
   HARLEQUIN_GENDER,
+  HARLEQUIN_ARCHETYPE,
   HARLEQUIN_DESCRIPTION,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
@@ -43,6 +44,8 @@ const stats = [
   { label: "YEUX", value: HARLEQUIN_EYES },
   { label: "FINAUX", value: profile.endings },
   { label: "GENRE", value: HARLEQUIN_GENDER },
+  { label: "ARCHÉTYPE", value: HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "Rival séducteur" : HARLEQUIN_ARCHETYPE },
+  { label: "ANNIVERSAIRE", value: "Non officiellement communiqué" },
 ];
 
 const endings = [
@@ -250,7 +253,7 @@ export default function FrHarlequinPage() {
                 ROUTE : {profile.route}
               </span>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
               {stats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>
@@ -281,20 +284,20 @@ export default function FrHarlequinPage() {
                 </div>
                 <p className="text-faint-paper text-sm leading-relaxed">
                   <strong className="text-paper">Arlequin</strong> mesure {HARLEQUIN_HEIGHT} et a
-                  les yeux vert empoisonné. C'est le rival séducteur de Pierrot et le personnage
+                  les yeux vert empoisonné. C&apos;est le rival séducteur de Pierrot et le personnage
                   associé à la mauvaise finale confirmée «Missing». Arlequin a tué Columbina
-                  (empoisonnée et dévorée), ce qui est l'événement central qui alimente la
+                  (empoisonnée et dévorée), ce qui est l&apos;événement central qui alimente la
                   rivalité entre Pierrot et Arlequin.
                 </p>
               </div>
               <p className="text-faint-paper text-sm leading-relaxed mb-4">
-                Arlequin est l'un des deux personnages principaux de The Freak Circus, introduit au
-                Jour 1. {HARLEQUIN_DESCRIPTION} La légende de Columbina au Jour 2 révèle l'histoire
+                Arlequin est l&apos;un des deux personnages principaux de The Freak Circus, introduit au
+                Jour 1. {HARLEQUIN_DESCRIPTION} La légende de Columbina au Jour 2 révèle l&apos;histoire
                 derrière son conflit avec Pierrot.
               </p>
               <p className="text-faint-paper text-sm leading-relaxed">
-                La finale confirmée «Missing» est associée à la route d'Arlequin. La développeuse
-                a également listé une finale planifiée pour Arlequin sur itch.io, mais elle n'est
+                La finale confirmée «Missing» est associée à la route d&apos;Arlequin. La développeuse
+                a également listé une finale planifiée pour Arlequin sur itch.io, mais elle n&apos;est
                 pas encore implémentée.
               </p>
             </div>
@@ -356,7 +359,7 @@ export default function FrHarlequinPage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500 mb-6">
               <p className="text-on-surface/60 text-sm">
-                Les détails suivants sont rapportés par des membres de la communauté, mais N'ONT
+                Les détails suivants sont rapportés par des membres de la communauté, mais N&apos;ONT
                 PAS été vérifiés de manière indépendante.
               </p>
             </div>
@@ -424,7 +427,7 @@ export default function FrHarlequinPage() {
               CATALOGUE DES FINAUX
             </div>
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
-              Finales de la route d'Arlequin
+              Finales de la route d&apos;Arlequin
             </h2>
             <div className="grid md:grid-cols-2 gap-4">
               {endings.map((e, i) => (
@@ -559,7 +562,7 @@ export default function FrHarlequinPage() {
           <div className="max-w-6xl mx-auto">
             <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
               <span className="inline-block w-6 h-px" style={{ background: accent }} />
-              QUE PUIS-JE FAIRE À PARTIR D'ICI ?
+              QUE PUIS-JE FAIRE À PARTIR D&apos;ICI ?
             </div>
             <h2 className="font-heading text-2xl md:text-3xl font-bold text-paper mb-6">
               Poursuivez votre investigation

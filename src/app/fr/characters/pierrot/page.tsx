@@ -62,6 +62,7 @@ const heroStats = [
   { label: "YEUX", value: PIERROT_EYES === "Golden" ? "Dorés" : PIERROT_EYES },
   { label: "FINS", value: "0 confirmées (1 planifiée)" },
   { label: "ARCHÉTYPE", value: PIERROT_ARCHETYPE === "Silent Yandere" ? "Yandere silencieux" : PIERROT_ARCHETYPE },
+  { label: "ANNIVERSAIRE", value: "Non officiellement communiqué" },
 ];
 
 const personalityTraits = [
@@ -246,7 +247,7 @@ export default function FrPierrotPage() {
               </span>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
             {heroStats.map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>
@@ -275,16 +276,16 @@ export default function FrPierrotPage() {
                 </div>
                 <p className="text-faint-paper text-sm leading-relaxed">
                   <strong className="text-paper">Pierrot</strong> est un artiste de {PIERROT_HEIGHT} de
-                  hauteur avec des yeux dorés, décrit comme un yandere silencieux. Il s'obsède pour le MC
-                  après que le joueur l'a défendu d'un attaquant. Son ancienne partenaire, Colombine, a été
+                  hauteur avec des yeux dorés, décrit comme un yandere silencieux. Il s&apos;obsède pour le MC
+                  après que le joueur l&apos;a défendu d&apos;un attaquant. Son ancienne partenaire, Colombine, a été
                   assassinée (empoisonnée et dévorée) par Arlequin. La développeuse a planifié une fin
-                  dédiée pour Pierrot, mais elle n'est pas encore implémentée.
+                  dédiée pour Pierrot, mais elle n&apos;est pas encore implémentée.
                 </p>
               </div>
               <p className="text-faint-paper text-sm leading-relaxed mb-4">
-                Pierrot est l'un des deux personnages principaux de The Freak Circus, introduit au Jour 1.
+                Pierrot est l&apos;un des deux personnages principaux de The Freak Circus, introduit au Jour 1.
                 Il est décrit comme silencieux, observateur et profondément possessif. La légende de Colombine
-                au Jour 2 révèle l'histoire derrière la rivalité avec Arlequin.
+                au Jour 2 révèle l&apos;histoire derrière la rivalité avec Arlequin.
               </p>
               <p className="text-faint-paper text-sm leading-relaxed">
                 Certains membres de la communauté rapportent que le dialogue de Pierrot peut changer entre
@@ -322,8 +323,8 @@ export default function FrPierrotPage() {
                 ✓ VÉRIFIÉ
               </div>
               <ul className="space-y-2 text-faint-paper text-sm">
-                <li>• Pierrot est l'une des deux routes principales (avec Arlequin)</li>
-                <li>• Introduit au Jour 1 ; l'histoire s'approfondit dans les routes de la tente du Jour 2</li>
+                <li>• Pierrot est l&apos;une des deux routes principales (avec Arlequin)</li>
+                <li>• Introduit au Jour 1 ; l&apos;histoire s&apos;approfondit dans les routes de la tente du Jour 2</li>
                 <li>• La légende de Colombine au Jour 2 explique sa rivalité avec Arlequin</li>
                 <li>• Des joueurs de la communauté rapportent environ {PLAYTIME_LABEL} pour les deux jours combinés</li>
               </ul>
@@ -334,8 +335,8 @@ export default function FrPierrotPage() {
               </div>
               <ul className="space-y-2 text-faint-paper text-sm">
                 <li>• On ne sait pas si Pierrot a plusieurs chemins de fin dans le build actuel</li>
-                <li>• Les déclencheurs de dialogue concrets et les numéros de scène n'ont pas été confirmés de manière indépendante</li>
-                <li>• S'il existe un « dialogue avec mémoire de replay » est objet de débat dans la communauté</li>
+                <li>• Les déclencheurs de dialogue concrets et les numéros de scène n&apos;ont pas été confirmés de manière indépendante</li>
+                <li>• S&apos;il existe un « dialogue avec mémoire de replay » est objet de débat dans la communauté</li>
               </ul>
             </div>
           </div>
@@ -360,10 +361,10 @@ export default function FrPierrotPage() {
             <h3 className="font-archive text-lg text-paper mb-2">La fin de Pierrot</h3>
             <p className="text-faint-paper text-sm leading-relaxed">
               La développeuse a listé une fin planifiée pour Pierrot sur la page officielle itch.io
-              dans « What is planned? ». Cette fin <strong>n'est pas encore implémentée</strong> dans le
+              dans « What is planned? ». Cette fin <strong>n&apos;est pas encore implémentée</strong> dans le
               build actuel ({CURRENT_VERSION}). La développeuse déclare aussi : « the script is still a work
               in progress, so no endings are fully planned yet » (le scénario est encore en cours
-              d'élaboration, donc aucune fin n'est encore complètement planifiée).
+              d&apos;élaboration, donc aucune fin n&apos;est encore complètement planifiée).
             </p>
             <p className="text-dim-paper text-xs mt-3">Source : itch.io ({ITCH_IO_URL})</p>
           </div>
@@ -372,8 +373,8 @@ export default function FrPierrotPage() {
             <div className="font-label text-[0.55rem] mb-2 text-status-unverified">NOTE</div>
             <p className="text-faint-paper text-sm leading-relaxed">
               La seule fin confirmée qui existe dans le build actuel est « Missing » (fin mauvaise),
-              associée à la route d'<strong>Arlequin</strong>, pas à celle de Pierrot. Que la route de Pierrot
-              ait une fin dans le build actuel n'a pas été vérifié.
+              associée à la route d&apos;<strong>Arlequin</strong>, pas à celle de Pierrot. Que la route de Pierrot
+              ait une fin dans le build actuel n&apos;a pas été vérifié.
             </p>
           </div>
         </div>
@@ -523,7 +524,7 @@ export default function FrPierrotPage() {
         <div className="max-w-6xl mx-auto">
           <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
             <span className="inline-block w-6 h-px" style={{ background: accent }} />
-            QUE PUIS-JE FAIRE À PARTIR D'ICI ?
+            QUE PUIS-JE FAIRE À PARTIR D&apos;ICI ?
           </div>
           <h2 className="font-heading text-2xl md:text-3xl font-bold text-paper mb-6">
             Poursuivez votre investigation
@@ -590,7 +591,7 @@ export default function FrPierrotPage() {
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/" className="text-circus-red hover:opacity-80">
-              ← RETOUR À L'ACCUEIL EN FRANÇAIS /FR/
+              ← RETOUR À L&apos;ACCUEIL EN FRANÇAIS /FR/
             </Link>
             <Link href="/characters/pierrot" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION →

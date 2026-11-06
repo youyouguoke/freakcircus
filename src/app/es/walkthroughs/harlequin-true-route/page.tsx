@@ -5,6 +5,16 @@ import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
 import ContinueExploring from "@/components/ContinueExploring";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  HARLEQUIN_ARCHETYPE,
+  HARLEQUIN_DESCRIPTION,
+  LAST_VERIFIED_LABEL,
+  PLANNED_ENDINGS_LIST,
+  currentBuildSummary,
+} from "@/lib/site-facts";
 
 export const dynamic = "force-static";
 
@@ -49,9 +59,18 @@ export default function EsHarlequinRoutePage() {
           <h1 className="font-display text-4xl md:text-6xl text-primary mb-4 uppercase">
             Ruta de Harlequin
           </h1>
-          <p className="text-on-surface-variant text-lg mb-8">
-            El seductor rival — una de las dos rutas principales de personaje en The Freak Circus.
-            Aquí se encuentra el final malo confirmado «Missing».
+          <p className="text-on-surface-variant text-lg mb-4">
+            El {HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "rival seductor" : HARLEQUIN_ARCHETYPE} — el rival de
+            escenario de Pierrot, introducido en el Día 1. Hogar del final malo confirmado &quot;Missing&quot;.
+          </p>
+          <p className="text-on-surface-variant text-sm mb-8 border-l-2 border-l-primary pl-4">
+            {currentBuildSummary()} El build actual tiene {ENDINGS_CONFIRMED} final confirmado
+            (&quot;Missing&quot;). La desarrolladora ha listado {ENDINGS_PLANNED} finales planeados en itch.io,
+            pero ninguno está implementado todavía. No existe una &quot;ruta verdadera&quot; ni un final
+            verdadero en {CURRENT_VERSION}: el final propio de Harlequin está listado por la desarrolladora
+            como PLANEADO (uno de los {ENDINGS_PLANNED} finales planeados:{" "}
+            {PLANNED_ENDINGS_LIST.join(", ")}), y ninguno está implementado en el build actual. El único
+            final que existe es &quot;Missing&quot;, un final malo del Día 1.
           </p>
 
           <UnverifiedBanner level="medium" />
@@ -60,10 +79,11 @@ export default function EsHarlequinRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Resumen</h2>
               <p className="text-on-surface-variant text-sm">
-                Harlequin se introduce en el Día 1 como el seductor rival de Pierrot. Entra en la
-                historia como una fuerza competidora, creando un triángulo de deseo, manipulación y
-                tensión psicológica. Su ruta es una de las dos principales (la otra es la de
-                Pierrot). El final malo confirmado «Missing» está asociado a la ruta de Harlequin.
+                Harlequin se introduce en el Día 1 como el rival de Pierrot. {HARLEQUIN_DESCRIPTION}
+                {" "}La leyenda de Columbina del Día 2 arroja luz sobre el trasfondo de su conflicto con
+                Pierrot. Nota: &quot;Missing&quot; es un final del Día 1 — está asociado a la ruta de
+                Harlequin en el registro de finales, pero se activa en la confrontación inicial del Día 1,
+                antes de cualquier división de rutas.
               </p>
             </section>
 
@@ -72,44 +92,54 @@ export default function EsHarlequinRoutePage() {
               <ul className="space-y-3 text-on-surface-variant text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Harlequin es uno de los dos personajes principales introducidos en el Día 1</span>
+                  <span>Harlequin es uno de los dos personajes principales, introducido en el Día 1 ({HARLEQUIN_ARCHETYPE})</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Es descrito como seductor, manipulador y obsesivo</span>
+                  <span>{HARLEQUIN_DESCRIPTION}</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Se confirma que el final malo «Missing» está asociado a su ruta</span>
+                  <span>&quot;Missing&quot; es el {ENDINGS_CONFIRMED} final confirmado — un final malo del Día 1 asociado a la ruta de Harlequin en el registro de finales</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>YouTube tiene vídeos de la escena «Bad End» que confirman que el final existe</span>
+                  <span>&quot;Missing&quot; se activa eligiendo &quot;Do nothing&quot; (no hacer nada) en la confrontación inicial del Día 1 (devlog oficial + dos walkthroughs independientes)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Su rivalidad con Pierrot es un elemento central de la trama, impulsada por la leyenda de Columbina</span>
+                  <span>La página oficial de itch.io lista {ENDINGS_PLANNED} finales planeados — incluido el final de Harlequin —; ninguno está implementado en {CURRENT_VERSION}</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-500 mt-1">✓</span>
+                  <span>La leyenda de Columbina del Día 2 revela el trasfondo de su conflicto con Pierrot</span>
                 </li>
               </ul>
             </section>
 
             <section>
-              <h2 className="font-display text-2xl font-bold text-foreground mb-4">«Missing» — el final malo confirmado</h2>
+              <h2 className="font-display text-2xl font-bold text-foreground mb-4">&quot;Missing&quot; — el final malo confirmado</h2>
               <div className="glass-card p-6 border-l-4 border-l-green-500">
-                <h3 className="font-display text-lg text-on-surface mb-2">Final: «Missing»</h3>
+                <h3 className="font-display text-lg text-on-surface mb-2">Final: &quot;Missing&quot;</h3>
                 <div className="space-y-3 text-on-surface/60 text-sm">
                   <p>
-                    <strong>Estado:</strong> <span className="text-green-500">CONFIRMADO</span> — el único final
-                    confirmado por nombre en cualquier fuente oficial o wiki.
+                    <strong>Estado:</strong> <span className="text-green-500">CONFIRMADO</span> — el único
+                    final implementado en el build actual ({ENDINGS_CONFIRMED} de{" "}
+                    {ENDINGS_CONFIRMED + ENDINGS_PLANNED} planeados en total).
                   </p>
                   <p>
-                    <strong>Cómo obtenerlo:</strong> los reportes de la comunidad sugieren que es el final
-                    estándar que la mayoría de jugadores encuentra en su primera partida de la ruta de
-                    Harlequin. Los requisitos concretos de elección no han sido verificados de forma
-                    independiente.
+                    <strong>Tipo:</strong> final malo, Día 1.
                   </p>
                   <p>
-                    <strong>Fuente:</strong> partidas en YouTube confirman «Missing» como el único final con nombre.
+                    <strong>Cómo obtenerlo:</strong> elige &quot;Do nothing&quot; (no hacer nada) en la
+                    confrontación inicial del Día 1. El final se resuelve en el circo; El Doctor, Jester y
+                    Ticket Taker aparecen en él — confirmado por el devlog pre-Día 2 &quot;Almost
+                    there!&quot; de la desarrolladora, corroborado por dos walkthroughs de fans
+                    independientes.
+                  </p>
+                  <p>
+                    <strong>Fuentes:</strong> página oficial de itch.io (&quot;1 bad ending&quot;) ·
+                    devlog &quot;Almost there!&quot; (noviembre de 2025) · walkthroughs independientes del Día 1.
                   </p>
                 </div>
               </div>
@@ -119,14 +149,15 @@ export default function EsHarlequinRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Reportes de la comunidad (sin verificar)</h2>
               <div className="glass-card p-6 border-l-4 border-l-yellow-500">
                 <p className="text-on-surface/60 text-sm mb-4">
-                  Los siguientes detalles los reportan miembros de la comunidad, pero no han sido
-                  verificados de forma independiente:
+                  Los siguientes detalles los reportan miembros de la comunidad (◐ REPORTADO POR LA
+                  COMUNIDAD), pero no han sido verificados contra fuentes oficiales ni contra el build
+                  actual. Trátalos como pistas, no como hechos:
                 </p>
                 <ul className="space-y-2 text-on-surface/50 text-sm">
-                  <li>• Los jugadores reportan opciones de diálogo agresivas (aggressive) y cómicas (comedic) en las escenas de Harlequin</li>
-                  <li>• Según reportes, el Día 2 incluye escenas ambientadas en la tienda que involucran a Harlequin</li>
-                  <li>• Algunos jugadores describen un sistema de elecciones «comedia vs agresión»</li>
-                  <li>• Se desconoce el número exacto de finales vinculados a Harlequin más allá de «Missing»</li>
+                  <li>◐ Los jugadores reportan opciones de diálogo agresivas (aggressive) y cómicas (comedic) en las escenas de Harlequin</li>
+                  <li>◐ Algunos jugadores describen un sistema de elecciones «comedia vs agresión» — ninguna fuente oficial confirma esta mecánica</li>
+                  <li>◐ Las escenas de Harlequin en tiendas del Día 2 se describen en partidas comunitarias</li>
+                  <li>◐ Se desconoce si el final PLANEADO de Harlequin tiene datos de activador en el build actual</li>
                 </ul>
               </div>
             </section>
@@ -135,10 +166,10 @@ export default function EsHarlequinRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Consejos</h2>
               <div className="glass-card p-6">
                 <ul className="space-y-3 text-on-surface/60 text-sm">
-                  <li>• Guarda antes de las decisiones de diálogo importantes — las opciones agresivas (aggressive) y cómicas (comedic) pueden llevar a resultados diferentes</li>
-                  <li>• El final «Missing» parece ser el predeterminado — prueba otras elecciones para encontrar alternativas</li>
-                  <li>• Completa primero el Día 1 para desbloquear el contenido de la tienda del Día 2</li>
-                  <li>• Entender la leyenda de Columbina del Día 2 añade contexto a las motivaciones de Harlequin</li>
+                  <li>• Guarda antes de la confrontación inicial del Día 1 — elegir &quot;Do nothing&quot; ahí conduce al final malo &quot;Missing&quot;</li>
+                  <li>• El Día 1 y el Día 2 están publicados; el Día 3 (y todos los finales planeados, incluido el de Harlequin) aún no — ninguna guía puede desbloquearlos en {CURRENT_VERSION}</li>
+                  <li>• Para evitar &quot;Missing&quot; en una primera partida, participa en la confrontación en lugar de no hacer nada</li>
+                  <li>• Reportado por la comunidad: guarda antes de las elecciones de diálogo importantes con Harlequin, por si las variantes de escena importan más adelante — sin verificar</li>
                 </ul>
               </div>
             </section>
@@ -146,8 +177,10 @@ export default function EsHarlequinRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Fuentes</h2>
               <div className="text-on-surface/40 text-xs space-y-1">
-                <p>• Partidas en YouTube — confirmación de la escena «Bad End»</p>
-                <p>• Última verificación: agosto de 2026</p>
+                <p>• Página oficial de itch.io (Garula) — &quot;1 bad ending&quot;, 4 finales planeados</p>
+                <p>• Devlog &quot;Almost there!&quot; (noviembre de 2025) — &quot;Missing&quot; es anterior al Día 2; El Doctor/Jester/Ticket Taker aparecen en él</p>
+                <p>• Dos walkthroughs de fans independientes — corroboración del activador &quot;do nothing&quot;</p>
+                <p>• Última verificación: {LAST_VERIFIED_LABEL}</p>
               </div>
             </section>
           </div>
@@ -163,7 +196,7 @@ export default function EsHarlequinRoutePage() {
 
           <div className="border border-dark-border p-5 mt-12 flex flex-col md:flex-row md:items-center gap-4 justify-between">
             <p className="text-faint-paper text-xs leading-relaxed">
-              {ES_FOOTER_NOTE} Revisado el 9 de octubre de 2026.
+              {ES_FOOTER_NOTE} Última verificación: {LAST_VERIFIED_LABEL}.
             </p>
             <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
               <Link href="/es/" className="text-circus-red hover:opacity-80">

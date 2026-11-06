@@ -6,7 +6,9 @@ import {
   HARLEQUIN_HEIGHT,
   HARLEQUIN_EYES,
   HARLEQUIN_GENDER,
+  HARLEQUIN_ARCHETYPE,
   HARLEQUIN_DESCRIPTION,
+  BIRTHDAY_STATUS_LABEL,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -42,6 +44,8 @@ const stats = [
   { label: "AUGEN", value: HARLEQUIN_EYES },
   { label: "ENDEN", value: profile.endings },
   { label: "GESCHLECHT", value: HARLEQUIN_GENDER },
+  { label: "ARCHETYP", value: HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "Verführerischer Rivale" : HARLEQUIN_ARCHETYPE },
+  { label: "GEBURTSTAG", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "Nicht offiziell bekanntgegeben" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const endings = [
@@ -249,7 +253,7 @@ export default function DeHarlequinPage() {
                 ROUTE: {profile.route}
               </span>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
               {stats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

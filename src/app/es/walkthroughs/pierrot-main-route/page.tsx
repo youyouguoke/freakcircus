@@ -5,13 +5,27 @@ import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
 import ContinueExploring from "@/components/ContinueExploring";
+import {
+  CHARACTERS_COUNT,
+  CURRENT_VERSION,
+  ENDING_REGISTRY,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  LAST_VERIFIED_LABEL,
+  MAIN_CHARACTERS,
+  PIERROT_ARCHETYPE,
+  PIERROT_DESCRIPTION,
+  PLANNED_ENDINGS_LIST,
+} from "@/lib/site-facts";
 
 export const dynamic = "force-static";
 
+const pierrotEnding = ENDING_REGISTRY.find((e) => e.id === "pierrot-ending");
+const missingEnding = ENDING_REGISTRY.find((e) => e.id === "missing");
+
 export const metadata: Metadata = {
   title: "Guía de la ruta de Pierrot — Walkthrough comunitario | Freak Circus Hub",
-  description:
-    "Guía comunitaria de la ruta de Pierrot en The Freak Circus. Cubre la presentación del Día 1, el desarrollo del Día 2 y lo que la comunidad ha descubierto sobre la historia de Pierrot.",
+  description: `Guía comunitaria de la ruta de Pierrot en The Freak Circus (${CURRENT_VERSION}). El final propio de Pierrot está listado por la desarrolladora como planeado pero AÚN NO implementado — el build actual solo tiene ${ENDINGS_CONFIRMED} final confirmado ("Missing").`,
   keywords: [
     "guía ruta Pierrot",
     "walkthrough Pierrot",
@@ -23,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Guía de la ruta de Pierrot — Walkthrough comunitario | Freak Circus Hub",
     description:
-      "Guía comunitaria de la ruta de Pierrot en The Freak Circus. Cubre la presentación del Día 1, el desarrollo del Día 2 y lo que la comunidad ha descubierto sobre la historia de Pierrot.",
+      `Guía comunitaria de la ruta de Pierrot en The Freak Circus. El final de Pierrot está planeado pero aún no implementado en ${CURRENT_VERSION}; solo "Missing" está confirmado.`,
     type: "website",
     url: "https://freak-circus.com/es/walkthroughs/pierrot-main-route",
     siteName: "Freak Circus Hub",
@@ -32,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Guía de la ruta de Pierrot — Walkthrough comunitario | Freak Circus Hub",
     description:
-      "Guía comunitaria de la ruta de Pierrot en The Freak Circus. Cubre la presentación del Día 1, el desarrollo del Día 2 y los descubrimientos de la comunidad.",
+      "Guía comunitaria de la ruta de Pierrot. El final de Pierrot está planeado, aún no implementado — solo \"Missing\" está confirmado.",
   },
 };
 
@@ -48,9 +62,27 @@ export default function EsPierrotMainRoutePage() {
           <h1 className="font-display text-4xl md:text-6xl text-primary mb-4 uppercase">
             Ruta de Pierrot
           </h1>
-          <p className="text-on-surface-variant text-lg mb-8">
-            El payaso melancólico — una de las dos rutas principales de personajes en The Freak Circus.
+          <p className="text-on-surface-variant text-lg mb-4">
+            El payaso melancólico — uno de los {CHARACTERS_COUNT} personajes principales de The Freak Circus.
           </p>
+
+          {/* Estado del build actual — según ENDING_REGISTRY */}
+          <div className="glass-card p-4 border-l-4 border-l-primary mb-6">
+            <p className="text-on-surface-variant text-sm">
+              <strong className="text-primary">Build actual ({CURRENT_VERSION}):</strong> solo existe{" "}
+              {ENDINGS_CONFIRMED} final en el juego — &quot;{missingEnding?.name}&quot; (Día 1,
+              final malo). El final propio de Pierrot está listado por la desarrolladora como{" "}
+              <strong>planeado pero aún no implementado</strong>. Consulta la{" "}
+              <Link href="/es/endings" className="text-primary hover:underline">
+                página de finales
+              </Link>{" "}
+              o{" "}
+              <Link href="/es/day-3" className="text-primary hover:underline">
+                qué viene después
+              </Link>{" "}
+              para más detalles.
+            </p>
+          </div>
 
           <UnverifiedBanner level="medium" />
 
@@ -58,11 +90,14 @@ export default function EsPierrotMainRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Resumen</h2>
               <p className="text-on-surface-variant text-sm">
-                Pierrot es presentado en el Día 1 como una figura silenciosa y melancólica. Su ruta
-                es una de las dos líneas argumentales principales del juego (la otra es la de
-                Harlequin). El Día 2 profundiza en su personaje a través de las rutas de las
-                tiendas de campaña y la leyenda de Columbina, que revela la historia detrás de la
-                rivalidad entre Pierrot y Harlequin.
+                Pierrot es uno de los {CHARACTERS_COUNT} personajes principales de The Freak Circus (
+                {MAIN_CHARACTERS.join(", ")}). Su arquetipo es &quot;{PIERROT_ARCHETYPE}&quot; —{" "}
+                {PIERROT_DESCRIPTION} La desarrolladora ha listado &quot;{pierrotEnding?.name}&quot; entre{" "}
+                {ENDINGS_PLANNED} finales planeados en la página oficial de itch.io, por eso las guías de la
+                comunidad tratan a Pierrot como una de las dos rutas principales de personaje (la otra es la de
+                Harlequin). Ten en cuenta que la estructura de rutas basada en días con ramas de personaje es
+                oficial, pero la disposición exacta de las ramas no ha sido detallada formalmente por la
+                desarrolladora.
               </p>
             </section>
 
@@ -71,25 +106,57 @@ export default function EsPierrotMainRoutePage() {
               <ul className="space-y-3 text-on-surface-variant text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Pierrot es uno de los dos personajes principales presentados en el Día 1</span>
+                  <span>
+                    Pierrot es uno de los {CHARACTERS_COUNT} personajes principales del juego (fuente:
+                    sitio oficial/itch.io)
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Es descrito como un personaje &quot;yandere&quot; — obsesivo y posesivo</span>
+                  <span>
+                    Su arquetipo oficial es &quot;{PIERROT_ARCHETYPE}&quot; — &quot;quiet, watchful, and
+                    deeply possessive&quot; (callado, observador y profundamente posesivo) (fuente: thefreakcircus.my)
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>El Día 2 revela la leyenda de Columbina, que explica la rivalidad entre Pierrot y Harlequin</span>
+                  <span>
+                    La desarrolladora ha listado &quot;{pierrotEnding?.name}&quot; como PLANEADO en la página
+                    oficial de itch.io — NO está implementado en el build actual
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Varios finales están asociados a su ruta (los nombres específicos no están confirmados)</span>
+                  <span>
+                    El único final confirmado como existente en {CURRENT_VERSION} es &quot;{missingEnding?.name}
+                    &quot; ({missingEnding?.day === "Day 1" ? "Día 1" : missingEnding?.day}, final malo) — y el registro de finales lo asocia con
+                    Harlequin, no con Pierrot
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Aparece junto a Harlequin en la historia del Día 1</span>
+                  <span>
+                    Aparece junto a Harlequin en la historia del Día 1 (fuente: devlog oficial &quot;Almost
+                    there!&quot;, noviembre de 2025)
+                  </span>
                 </li>
               </ul>
+            </section>
+
+            <section>
+              <h2 className="font-display text-2xl font-bold text-foreground mb-4">Finales planeados (aún no implementados)</h2>
+              <div className="glass-card p-6 border-l-4 border-l-yellow-500">
+                <p className="text-on-surface/60 text-sm mb-4">
+                  La página oficial de itch.io lista {ENDINGS_PLANNED} finales planeados bajo &quot;What is
+                  planned?&quot;. Ninguno está en el build actual ({CURRENT_VERSION}) — la desarrolladora
+                  señala que el guion aún está en desarrollo.
+                </p>
+                <ul className="space-y-2 text-on-surface/50 text-sm">
+                  {PLANNED_ENDINGS_LIST.map((name) => (
+                    <li key={name}>• {name} — PLANEADO</li>
+                  ))}
+                </ul>
+              </div>
             </section>
 
             <section>
@@ -101,7 +168,7 @@ export default function EsPierrotMainRoutePage() {
                   los nombres de las escenas y las mecánicas pueden no ser exactos.
                 </p>
                 <ul className="space-y-2 text-on-surface/50 text-sm">
-                  <li>• Miembros de la comunidad describen opciones de diálogo que afectan los resultados de la relación</li>
+                  <li>• Miembros de la comunidad describen escenas del Día 2 con una leyenda de Columbina que aporta trasfondo a la dinámica entre Pierrot y Harlequin — no confirmado oficialmente</li>
                   <li>• Algunos jugadores reportan opciones tipo &quot;comfort&quot; (consolar) vs &quot;confess&quot; (confesar) en el Día 1</li>
                   <li>• Según los reportes, el Día 2 incluye escenas en tiendas de campaña protagonizadas por Pierrot</li>
                   <li>• El número exacto de puntos de decisión y rutas ramificadas se desconoce</li>
@@ -113,10 +180,10 @@ export default function EsPierrotMainRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Consejos</h2>
               <div className="glass-card p-6">
                 <ul className="space-y-3 text-on-surface/60 text-sm">
-                  <li>• Guarda antes de las elecciones de diálogo importantes — algunas pueden bloquearte en otras rutas</li>
-                  <li>• Completa primero el Día 1 para desbloquear el contenido de las tiendas del Día 2</li>
-                  <li>• Presta atención a la leyenda de Columbina en el Día 2 — aporta contexto para entender el comportamiento de Pierrot</li>
-                  <li>• Pueden ser necesarias varias partidas para ver todo el contenido relacionado con Pierrot</li>
+                  <li>• Conserva tus partidas guardadas — la desarrolladora ha listado el final de Pierrot como planeado, así que futuras versiones pueden ramificarse de otra forma</li>
+                  <li>• El build actual solo contiene el contenido del Día 1 y el Día 2; todo lo demás está planeado, no es jugable</li>
+                  <li>• Si quieres el único final confirmado (&quot;Missing&quot;, Día 1), consulta la página de finales para conocer su activador reportado por la comunidad</li>
+                  <li>• Trata con cautela los walkthroughs detallados elección por elección — las mecánicas de ruta más allá de la estructura por días son reportes de la comunidad</li>
                 </ul>
               </div>
             </section>
@@ -124,8 +191,10 @@ export default function EsPierrotMainRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Fuentes</h2>
               <div className="text-on-surface/40 text-xs space-y-1">
-                <p>• Gameplays de YouTube (Tiffany L., MrClockWorks) — confirmación del contenido del Día 1 y 2</p>
-                <p>• Última verificación: agosto de 2026</p>
+                <p>• Página oficial de itch.io (Garula) — estado del build {CURRENT_VERSION}, 1 final confirmado, {ENDINGS_PLANNED} finales planeados</p>
+                <p>• Devlog oficial &quot;Almost there!&quot; (noviembre de 2025) — presencia de Pierrot y Harlequin en la historia del Día 1</p>
+                <p>• Reportes de jugadores de la comunidad — detalles de ruta sin verificar (opciones de diálogo, escenas de tiendas)</p>
+                <p>• Última verificación: {LAST_VERIFIED_LABEL}</p>
               </div>
             </section>
           </div>
@@ -141,7 +210,7 @@ export default function EsPierrotMainRoutePage() {
 
           <div className="border border-dark-border p-5 mt-12 flex flex-col md:flex-row md:items-center gap-4 justify-between">
             <p className="text-faint-paper text-xs leading-relaxed">
-              {ES_FOOTER_NOTE} Revisado el 9 de octubre de 2026.
+              {ES_FOOTER_NOTE} Última verificación: {LAST_VERIFIED_LABEL}.
             </p>
             <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
               <Link href="/es/" className="text-circus-red hover:opacity-80">

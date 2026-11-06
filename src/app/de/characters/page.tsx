@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { DE_FOOTER_NOTE } from "@/i18n/de";
+import DeCharacterFactsTable from "@/components/characters/DeCharacterFactsTable";
 import {
   CHARACTERS_COUNT,
   ENDINGS_CONFIRMED,
@@ -26,6 +27,9 @@ export const metadata: Metadata = {
     "Der Doktor The Freak Circus",
     "Jester The Freak Circus",
     "Ticket Taker",
+    "freak circus charakter größen",
+    "freak circus charaktere geburtstage",
+    "freak circus charaktere namen",
   ],
   alternates: { canonical: "https://freak-circus.com/de/characters" },
 };
@@ -313,6 +317,9 @@ export default function DeCharacters() {
             </Link>
           </div>
         </div>
+
+        {/* ═══ CHARAKTER-FAKTEN-TABELLE (Fakten-Register V4) ═══ */}
+        <DeCharacterFactsTable />
 
         {/* ═══ BEZIEHUNGEN ZWISCHEN DEN CHARAKTEREN ═══ */}
         <section className="py-12 border-t border-dark-border">

@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
-import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_BAD, ENDINGS_CONFIRMED, ENDINGS_PLANNED, ENDINGS_TOTAL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -49,8 +49,9 @@ export default function EsAllEndingsGuidePage() {
             Guía de todos los finales
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            Lo que sabemos sobre cada final de The Freak Circus.
-            Solo un final ha sido confirmado por nombre — el resto son finales abiertos sin nombre.
+            El build actual tiene {ENDINGS_CONFIRMED} final confirmado (&quot;Missing&quot;). La desarrolladora
+            ha listado {ENDINGS_PLANNED} finales planeados en itch.io, pero ninguno está implementado todavía.
+            No existen pasos de desbloqueo para los finales planeados.
           </p>
         </div>
       </section>
@@ -72,7 +73,7 @@ export default function EsAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finales confirmados</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finales en el build actual</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +81,7 @@ export default function EsAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finales abiertos (sin nombre)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Finales planeados (sin implementar)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +89,7 @@ export default function EsAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                Fuente: declaraciones oficiales de la desarrolladora — «1 final malo» (actual) y 4 finales planeados
+                Fuente: declaraciones oficiales de la desarrolladora — {ENDINGS_BAD} final malo (actual) y {ENDINGS_PLANNED} finales planeados
               </p>
             </div>
           </section>
@@ -103,6 +104,11 @@ export default function EsAllEndingsGuidePage() {
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
                   YouTube tiene varios vídeos de la escena del «final malo».
+                </p>
+                <p>
+                  <strong>Cómo desbloquearlo:</strong> según el registro de finales, &quot;Missing&quot; es un
+                  final malo del Día 1 activado al elegir &quot;do nothing&quot; (no hacer nada) en la
+                  confrontación inicial del Día 1.
                 </p>
                 <p>
                   <strong>Ruta asociada:</strong> ruta de Harlequin — es el final que la mayoría de
@@ -129,7 +135,7 @@ export default function EsAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                La desarrolladora ha listado <strong>4 finales planeados</strong> en itch.io (el de Pierrot, el de
+                La desarrolladora ha listado <strong>{ENDINGS_PLANNED} finales planeados</strong> en itch.io (el de Pierrot, el de
                 Harlequin, el del Protagonista y &quot;All together&quot;), pero <strong>ninguno está implementado
                 en el build actual</strong>. La desarrolladora afirma: &quot;the script is still a work in
                 progress, so no endings are fully planned yet&quot; (el guion sigue en desarrollo, así que
@@ -181,11 +187,11 @@ export default function EsAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Los detalles concretos de los 4 finales planeados</span>
+                  <span>Los detalles concretos de los {ENDINGS_PLANNED} finales planeados (ninguno está implementado, así que no hay pasos de desbloqueo para ellos)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Las combinaciones exactas de elecciones necesarias para cada final abierto</span>
+                  <span>Las combinaciones exactas de elecciones necesarias para cada final planeado (cuando se implementen)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
@@ -212,7 +218,7 @@ export default function EsAllEndingsGuidePage() {
               <p>• itch.io (garula) — Descarga e información oficiales del juego</p>
               <p>• YouTube — Partidas de la comunidad y verificación de finales</p>
               <p>• YouTube — Varios vídeos de escenas de «final malo» y «final bueno» confirman que los finales existen</p>
-              <p>• Última verificación: agosto de 2026</p>
+              <p>• Última verificación: {LAST_VERIFIED_LABEL}</p>
             </div>
           </section>
         </div>
@@ -222,7 +228,7 @@ export default function EsAllEndingsGuidePage() {
       <section className="max-w-6xl mx-auto px-4 md:px-12 pb-12">
         <div className="border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {ES_FOOTER_NOTE} Revisado el 9 de octubre de 2026.
+            {ES_FOOTER_NOTE} Última verificación: {LAST_VERIFIED_LABEL}.
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/es/" className="text-circus-red hover:opacity-80">

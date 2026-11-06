@@ -3,7 +3,13 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { FR_FOOTER_NOTE } from "@/i18n/fr";
-import { DAY2_RELEASE_DATE, PLAYTIME_LABEL } from "@/lib/site-facts";
+import {
+  CURRENT_VERSION,
+  DAY2_RELEASE_DATE,
+  LAST_VERIFIED_LABEL,
+  PLAYTIME_LABEL,
+  RELEASED_DAYS_LABEL,
+} from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +63,7 @@ export default function FrDay2Page() {
             Guide du Jour 2
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Le Jour 2 introduit trois nouveaux personnages — le Docteur, le Bouffon et un rôle élargi pour le Preneur de billets. Contenu des stands, scènes du Mirror Hall et la révélation du passé de Colombine.
+            Le Jour 2 introduit trois nouveaux personnages — le Docteur, le Bouffon et un rôle élargi pour le Preneur de billets. Le contenu rapporté par la communauté inclut des scènes dans les stands, des apparitions dans le Mirror Hall et des éléments du passé de Colombine.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +73,7 @@ export default function FrDay2Page() {
               Le Jour 2 ajoute le Docteur et le Bouffon, et élargit le Preneur de billets.
             </p>
             <p className="text-on-surface-variant text-sm">
-              Le Jour 2 est la mise à jour de contenu qui a introduit le Docteur (médecin du cirque), le Bouffon (tricheur/observateur) et élargi le rôle du Preneur de billets. Le contenu principal comprend des scènes dans les stands, des apparitions dans le Mirror Hall et le spectacle de marionnettes de la tente violette qui révèle le passé de Colombine.
+              Le Jour 2 est la mise à jour de contenu qui a introduit le Docteur (médecin du cirque), le Bouffon (tricheur/observateur) et élargi le rôle du Preneur de billets. Des rapports communautaires décrivent des scènes dans les stands, des apparitions dans le Mirror Hall et un spectacle de marionnettes dans la tente violette censé révéler des éléments du passé de Colombine.
             </p>
           </div>
         </div>
@@ -77,10 +83,10 @@ export default function FrDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Sources :</strong> Cohérent avec les pages /fr/characters/doctor et /fr/characters/jester · Multiples rapports indépendants de joueurs · Recoupé avec des playthroughs de la communauté. Le Jour 2 est sorti le {DAY2_RELEASE_DATE}. Dernière vérification : août 2026.
+            <strong>Sources :</strong> Devlog officiel &quot;Almost there!&quot; (Garula, nov. 2025) · Cohérent avec les pages /fr/characters/doctor et /fr/characters/jester · Rapports de playthroughs de la communauté. Le Jour 2 est sorti le {DAY2_RELEASE_DATE}. Dernière vérification : {LAST_VERIFIED_LABEL}. Build actuel : {CURRENT_VERSION} — {RELEASED_DAYS_LABEL} disponibles ; le Jour 3 est planifié.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Le fait que le Jour 2 introduise le Docteur, le Bouffon et l'élargissement du Preneur de billets est confirmé sur plusieurs pages de ce site et dans des sources indépendantes. Les détails spécifiques des scènes proviennent de rapports de la communauté et n'ont pas été vérifiés ligne par ligne dans les fichiers du jeu.
+            L&apos;introduction du Docteur, du Bouffon et du Preneur de billets dans la mise à jour du Jour 2 est confirmée par le devlog officiel du développeur et cohérente sur plusieurs pages de ce site. Les détails spécifiques des scènes proviennent de rapports de la communauté et n&apos;ont pas été vérifiés ligne par ligne dans les fichiers du jeu.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
             Légende des preuves : ✓ CONFIRMÉ · ◐ SOUTENU · ◐ COMMUNAUTÉ · △ NON VÉRIFIÉ · 🧠 THÉORIE
@@ -99,7 +105,7 @@ export default function FrDay2Page() {
               Personnages ajoutés au Jour 2
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Multiples sources indépendantes confirment que le Jour 2 a introduit trois personnages :
+              Le devlog officiel du développeur (Garula, nov. 2025 — &quot;Almost there!&quot;) confirme que la mise à jour du Jour 2 introduit officiellement trois personnages, ce qui est cohérent avec les pages de personnages de ce site :
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -112,7 +118,7 @@ export default function FrDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>le Preneur de billets</strong> — rôle élargi par rapport au gardien du Jour 1</span>
+                <span><strong>le Preneur de billets</strong> — officiellement introduit au Jour 2 après être apparu dans la mauvaise fin « Missing » du Jour 1</span>
               </li>
             </ul>
           </div>
@@ -124,7 +130,8 @@ export default function FrDay2Page() {
               Ces informations sont cohérentes sur :
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
-              <li>• /fr/characters/doctor — « le Docteur est l'un des trois personnages ajoutés dans la mise à jour du Jour 2 »</li>
+              <li>• Devlog officiel &quot;Almost there!&quot; (nov. 2025) — « this update will properly introduce you to Ticket Taker, Jester, and the Doctor »</li>
+              <li>• /fr/characters/doctor — « le Docteur est l&apos;un des trois personnages ajoutés dans la mise à jour du Jour 2 »</li>
               <li>• /fr/characters/jester — « Observations du Jour 2 &amp; scènes connues »</li>
               <li>• /fr/characters/ticket-taker — le Preneur de billets apparaît dans le contenu du Jour 2</li>
             </ul>
@@ -143,10 +150,10 @@ export default function FrDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              le Docteur apparaît dans des scènes d'horreur dans les stands dans le contenu du Jour 2. Si le Docteur a une route jouable dédiée avec des fins spécifiques n'est pas vérifié. Des membres de la communauté spéculent sur des mécaniques cachées, mais il n'existe aucune vérification indépendante.
+              le Docteur apparaît dans des scènes d&apos;horreur dans les stands dans le contenu du Jour 2. Si le Docteur a une route jouable dédiée avec des fins spécifiques n&apos;est pas vérifié. Des membres de la communauté spéculent sur des mécaniques cachées, mais il n&apos;existe aucune vérification indépendante.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
-              Pour l'analyse complète du personnage, voir la <Link href="/fr/characters/doctor" className="text-primary hover:underline">page du Docteur</Link>.
+              Pour l&apos;analyse complète du personnage, voir la <Link href="/fr/characters/doctor" className="text-primary hover:underline">page du Docteur</Link>.
             </p>
           </div>
         </div>
@@ -159,7 +166,7 @@ export default function FrDay2Page() {
             le Bouffon — Observations du Jour 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Statut : ◐ COMMUNAUTÉ — multiples rapports indépendants de joueurs
+            Statut : ◐ COMMUNAUTÉ — multiples rapports indépendants de joueurs, non vérifiés dans la version actuelle
           </p>
           <div className="bg-surface-container border border-primary/20 p-6 mb-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
@@ -171,17 +178,17 @@ export default function FrDay2Page() {
               {
                 title: "Apparition dans le Mirror Hall",
                 status: "◐ COMMUNAUTÉ",
-                desc: "Le reflet du Bouffon apparaît dans le Mirror Hall indépendamment de la présence physique du Bouffon. Le reflet bouge avec un léger retard par rapport au personnage du joueur.",
+                desc: "Des joueurs rapportent que le reflet du Bouffon apparaît dans le Mirror Hall même lorsqu'il n'est pas physiquement présent. Les rapports décrivent un reflet qui bouge indépendamment du personnage du joueur, mais le comportement exact n'est pas vérifié.",
               },
               {
                 title: "Corruption du texte de l'interface",
                 status: "◐ COMMUNAUTÉ",
-                desc: "Pendant que le Bouffon est à l'écran, le texte des dialogues affiche occasionnellement des caractères brouillés ou perd des images. Cela ne se produit pas avec les autres personnages.",
+                desc: "Des joueurs ont rapporté des dialogues affichant des caractères brouillés ou des images perdues pendant que le Bouffon est à l'écran. Il n'est pas vérifié s'il s'agit d'un design intentionnel ou d'un problème de rendu.",
               },
               {
                 title: "Tente violette — Spectacle de marionnettes",
                 status: "◐ COMMUNAUTÉ",
-                desc: "Un spectacle de marionnettes dans la tente violette révèle des éléments du passé liés à Colombine. Le Bouffon semble être le marionnettiste. Il peut être manqué si l'entrée se fait à un horaire spécifique.",
+                desc: "Des rapports communautaires décrivent un spectacle de marionnettes dans la tente violette qui révèle des éléments du passé liés à Colombine, le Bouffon semblant être le marionnettiste. Certains joueurs rapportent qu'il peut être manqué selon l'heure d'entrée dans la tente. Non vérifié dans la version actuelle.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -199,7 +206,7 @@ export default function FrDay2Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              ⚠️ Le contenu ci-dessus provient de multiples rapports indépendants de joueurs et n'a pas été vérifié dans la version actuelle du jeu. Pour l'analyse complète du personnage, voir la <Link href="/fr/characters/jester" className="text-primary hover:underline">page du Bouffon</Link>.
+              ⚠️ Le contenu ci-dessus provient de multiples rapports indépendants de joueurs et n&apos;a pas été vérifié dans la version actuelle du jeu. Pour l&apos;analyse complète du personnage, voir la <Link href="/fr/characters/jester" className="text-primary hover:underline">page du Bouffon</Link>.
             </p>
           </div>
         </div>
@@ -209,23 +216,23 @@ export default function FrDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            Le passé de Colombine — Révélé au Jour 2
+            Le passé de Colombine — Évoqué au Jour 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Statut : ◐ SOUTENU — confirmé par de multiples sources indépendantes
+            Statut : ◐ COMMUNAUTÉ — playthroughs YouTube et rapports de la communauté ; cohérent avec /fr/characters/columbina
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Le spectacle de marionnettes de la tente violette au Jour 2 révèle des éléments clés du passé de Colombine :
+              Le contenu du Jour 2 évoquerait le passé de Colombine. Des rapports communautaires et des playthroughs YouTube décrivent les éléments suivants :
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
-              <li>• Colombine était l'ancienne partenaire de Pierrot</li>
-              <li>• Arlequin a empoisonné et tué Colombine</li>
-              <li>• Ses derniers mots étaient &quot;save me&quot;, qu'Arlequin a mal interprétés</li>
-              <li>• Le MC ressemble à Colombine, c'est pourquoi Pierrot transfère son obsession</li>
+              <li>• Colombine était l&apos;ancienne partenaire de Pierrot</li>
+              <li>• Arlequin a empoisonné et dévoré Colombine</li>
+              <li>• Ses derniers mots étaient &quot;save me&quot;, qu&apos;Arlequin a mal interprétés comme une permission de la dévorer</li>
+              <li>• Le MC ressemble à Colombine, c&apos;est pourquoi Pierrot transfère son obsession vers le MC</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              Sources : Multiples rapports indépendants de joueurs, playthroughs de la communauté, cohérent avec la page /fr/characters/columbina
+              Sources : playthroughs YouTube, rapports communautaires — cohérent avec la page /fr/characters/columbina. Non vérifié ligne par ligne dans les fichiers du jeu.
             </p>
           </div>
         </div>
@@ -242,10 +249,10 @@ export default function FrDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Le rôle du Preneur de billets s'élargit dans le contenu du Jour 2. Les mécaniques et scènes spécifiques sont en attente de vérification. Des membres de la communauté spéculent sur des interactions liées aux miroirs, mais les détails exacts ne sont pas vérifiés.
+              Le devlog officiel (Garula, nov. 2025) confirme que la mise à jour du Jour 2 introduit officiellement le Preneur de billets aux côtés du Bouffon et du Docteur — un personnage que les joueurs avaient auparavant vu dans la mauvaise fin « Missing » du Jour 1. Les mécaniques et scènes spécifiques du Jour 2 sont en attente de vérification. Des membres de la communauté rapportent des interactions liées aux miroirs, mais les détails exacts ne sont pas vérifiés.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
-              Pour l'analyse complète du personnage, voir la <Link href="/fr/characters/ticket-taker" className="text-primary hover:underline">page du Preneur de billets</Link>.
+              Pour l&apos;analyse complète du personnage, voir la <Link href="/fr/characters/ticket-taker" className="text-primary hover:underline">page du Preneur de billets</Link>.
             </p>
           </div>
         </div>
@@ -261,7 +268,7 @@ export default function FrDay2Page() {
             {[
               {
                 q: "Que se passe-t-il au Jour 2 ?",
-                a: "Le Jour 2 introduit le Docteur, le Bouffon et élargit le rôle du Preneur de billets. Le contenu connu comprend des scènes liées au Bouffon (reflet dans le Mirror Hall, corruption du texte de l'interface, spectacle de marionnettes de la tente violette) et la révélation du passé de Colombine. L'ordre scène par scène est encore en cours de vérification.",
+                a: "Le Jour 2 introduit le Docteur, le Bouffon et élargit le rôle du Preneur de billets. Le contenu rapporté par la communauté comprend des scènes liées au Bouffon (reflet dans le Mirror Hall, corruption rapportée du texte de l'interface, spectacle de marionnettes dans la tente violette) et des éléments du passé de Colombine. L'ordre scène par scène est encore en cours de vérification.",
               },
               {
                 q: "Combien de temps dure le Jour 2 ?",

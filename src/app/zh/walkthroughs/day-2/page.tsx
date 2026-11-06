@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
-import { PLAYTIME_LABEL } from "@/lib/site-facts";
+import { LAST_VERIFIED_LABEL, PLAYTIME_LABEL, currentBuildSummary } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function ZhDay2Page() {
             Day 2 攻略
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Day 2 引入了三位新角色——Doctor、Jester，以及戏份大幅扩展的 Ticket Taker。包含帐篷剧情、镜厅（Mirror Hall）场景，以及 Columbina 身世的揭露。本页为怪诞马戏团（The Freak Circus）Day 2 的中文攻略。
+            Day 2 引入了三位新角色——Doctor、Jester，以及戏份大幅扩展的 Ticket Taker。社区报告的内容包括帐篷场景、镜厅（Mirror Hall）出场与 Columbina 身世元素。本页为怪诞马戏团（The Freak Circus）Day 2 的中文攻略。
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function ZhDay2Page() {
               Day 2 新增了 Doctor、Jester，并扩展了 Ticket Taker 的剧情。
             </p>
             <p className="text-on-surface-variant text-sm">
-              Day 2 是内容更新，正式引入 Doctor（马戏团医生）、Jester（恶作剧者/观察者），并扩展了 Ticket Taker 的角色。关键内容包括帐篷场景、镜厅（Mirror Hall）出场，以及紫帐篷（Purple Tent）中揭露 Columbina 身世的木偶戏。
+              Day 2 是内容更新，正式引入 Doctor（马戏团医生）、Jester（恶作剧者/观察者），并扩展了 Ticket Taker 的角色。社区报告描述的内容包括帐篷场景、镜厅（Mirror Hall）出场，以及紫帐篷（Purple Tent）中据说揭露 Columbina 身世的木偶戏。
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function ZhDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>来源：</strong>与 /characters/doctor 和 /characters/jester 页面一致 · 多份独立玩家报告 · 已与社区实况流程交叉核对。最后核对于 2026 年 8 月。
+            <strong>来源：</strong>官方开发日志 &quot;Almost there!&quot;（Garula，2025 年 11 月）· 与 /characters/doctor 和 /characters/jester 页面一致 · 社区实况流程报告。最后核实于 {LAST_VERIFIED_LABEL}。当前版本：{currentBuildSummary()}
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            「Day 2 引入 Doctor、Jester 并扩展 Ticket Taker」这一事实已在本站多个页面与独立来源中得到确认。具体场景细节来自社区报告，尚未逐行对照游戏文件核实。
+            Day 2 更新引入 Doctor、Jester 并扩展 Ticket Taker，这一事实由官方开发日志确认，并与本站多个页面一致。具体场景细节来自社区报告，尚未逐行对照游戏文件核实。
           </p>
         </div>
       </section>
@@ -96,7 +96,7 @@ export default function ZhDay2Page() {
               Day 2 新增角色
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              多个独立来源确认 Day 2 引入了三位角色：
+              官方开发日志（Garula，2025 年 11 月——&quot;Almost there!&quot;）确认，Day 2 更新正式介绍了三位角色，这与本站的角色页面一致：
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -109,7 +109,7 @@ export default function ZhDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> —— 从 Day 1 的守门人扩展为更重要的角色</span>
+                <span><strong>Ticket Taker</strong> —— 在 Day 1 &quot;Missing&quot; 坏结局中出场后，于 Day 2 被正式介绍</span>
               </li>
             </ul>
           </div>
@@ -121,6 +121,7 @@ export default function ZhDay2Page() {
               以下页面中的信息相互一致：
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• 官方开发日志 &quot;Almost there!&quot;（2025 年 11 月）——&quot;本次更新将正式向你介绍 Ticket Taker、Jester 和 the Doctor&quot;</li>
               <li>• /characters/doctor —— &quot;The Doctor 是 Day 2 更新新增的三位角色之一&quot;</li>
               <li>• /characters/jester —— &quot;Day 2 目击与已知场景&quot;</li>
               <li>• /ticket-taker —— Ticket Taker 出现在 Day 2 内容中</li>
@@ -156,24 +157,24 @@ export default function ZhDay2Page() {
             Jester —— Day 2 目击记录
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            状态：多来源 —— 多份独立玩家报告
+            状态：社区报告 —— 多份独立玩家报告，未经当前版本核对
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             {[
               {
                 title: "镜厅（Mirror Hall）出场",
-                status: "多来源",
-                desc: "即使 Jester 本人并未在场，镜厅中也会出现 Jester 的倒影。倒影的移动比玩家角色略有延迟。",
+                status: "社区报告",
+                desc: "玩家报告即使 Jester 本人并未在场，镜厅中也会出现 Jester 的倒影；报告描述倒影会独立于玩家角色移动，但具体行为未经核实。",
               },
               {
                 title: "UI 文本乱码",
-                status: "多来源",
-                desc: "Jester 在画面中时，对话文本偶尔出现乱码字符或掉帧。其他角色在场时不会发生这种情况。",
+                status: "社区报告",
+                desc: "玩家报告 Jester 在画面中时，对话文本偶尔出现乱码字符或掉帧。这究竟是刻意设计还是渲染问题，尚未核实。",
               },
               {
                 title: "紫帐篷 —— 木偶戏",
-                status: "多来源",
-                desc: "紫帐篷（Purple Tent）中的一场木偶戏揭露了与 Columbina 相关的身世元素。Jester 似乎就是操纵木偶的人。如果在特定时间进入，可能会错过这场戏。",
+                status: "社区报告",
+                desc: "社区报告描述紫帐篷（Purple Tent）中有一场揭露 Columbina 身世元素的木偶戏，Jester 似乎是操纵木偶的人。部分玩家报告进入帐篷的时机不对会错过这场戏。未经当前版本核对。",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -191,7 +192,7 @@ export default function ZhDay2Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              ⚠️ 以上内容来自多份独立玩家报告，尚未对照当前游戏版本核实。完整的角色分析，请见 <Link href="/zh/characters/jester" className="text-primary hover:underline">Jester 角色页</Link>。
+              ⚠️ 以上内容来自社区玩家报告，尚未对照当前游戏版本核实。完整的角色分析，请见 <Link href="/zh/characters/jester" className="text-primary hover:underline">Jester 角色页</Link>。
             </p>
           </div>
         </div>
@@ -201,23 +202,23 @@ export default function ZhDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            Columbina 身世 —— Day 2 揭露
+            Columbina 身世 —— Day 2 中的相关线索
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            状态：多来源 —— 已获多个独立来源确认
+            状态：社区报告 —— YouTube 实况流程与社区报告；与 /characters/columbina 页面一致
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Day 2 的紫帐篷木偶戏揭露了关于 Columbina 的关键身世元素：
+              据报告，Day 2 内容涉及 Columbina 的身世。社区报告与 YouTube 实况描述了以下元素：
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• Columbina 是 Pierrot 昔日的搭档</li>
-              <li>• Harlequin 毒杀了 Columbina</li>
-              <li>• 她的遗言是 &quot;save me&quot;（救救我），Harlequin 误解了这句话</li>
+              <li>• Harlequin 毒杀了 Columbina 并吃掉了她</li>
+              <li>• 她的遗言是 &quot;save me&quot;（救救我），Harlequin 误解了这句话，将其当作同意吞噬她</li>
               <li>• MC 与 Columbina 相貌相似，这正是 Pierrot 将执念转移到 MC 身上的原因</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              来源：多份独立玩家报告、社区实况流程，与 /characters/columbina 页面一致
+              来源：YouTube 实况流程、社区报告——与 /characters/columbina 页面一致。未经游戏文件逐行核对。
             </p>
           </div>
         </div>
@@ -234,7 +235,7 @@ export default function ZhDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Ticket Taker 的角色在 Day 2 内容中得到扩展。具体机制与场景尚待核实。社区成员对与镜子相关的互动有所推测，但确切细节未获证实。
+              官方开发日志（Garula，2025 年 11 月）确认，Day 2 更新正式介绍了 Ticket Taker——玩家此前在 Day 1 &quot;Missing&quot; 坏结局中已经见过他。Day 2 的具体机制与场景尚待核实。社区成员报告过与镜子相关的互动，但确切细节未获证实。
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               完整的角色分析，请见 <Link href="/zh/characters/ticket-taker" className="text-primary hover:underline">Ticket Taker 角色页</Link>。
@@ -253,7 +254,7 @@ export default function ZhDay2Page() {
             {[
               {
                 q: "Day 2 会发生什么？",
-                a: "Day 2 引入 Doctor、Jester，并扩展了 Ticket Taker 的角色。已知内容包括 Jester 相关场景（镜厅倒影、UI 文本乱码、紫帐篷木偶戏）以及 Columbina 身世的揭露。逐场景的完整顺序仍在核实中。",
+                a: "Day 2 引入 Doctor、Jester，并扩展了 Ticket Taker 的角色。社区报告的内容包括 Jester 相关场景（镜厅倒影、报告中的 UI 文本乱码、紫帐篷木偶戏）以及 Columbina 身世元素。逐场景的完整顺序仍在核实中。",
               },
               {
                 q: "Day 2 需要玩多久？",

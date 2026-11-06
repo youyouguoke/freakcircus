@@ -62,6 +62,7 @@ const heroStats = [
   { label: "OLHOS", value: PIERROT_EYES === "Golden" ? "Dourados" : PIERROT_EYES },
   { label: "FINAIS", value: "0 confirmados (1 planejado)" },
   { label: "ARQUÉTIPO", value: PIERROT_ARCHETYPE === "Silent Yandere" ? "Yandere silencioso" : PIERROT_ARCHETYPE },
+  { label: "ANIVERSÁRIO", value: "Não divulgado oficialmente" },
 ];
 
 const personalityTraits = [
@@ -246,7 +247,7 @@ export default function PtPierrotPage() {
               </span>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
             {heroStats.map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

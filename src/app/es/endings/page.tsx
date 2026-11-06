@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "¿Cuál es el final malo confirmado?",
     answer:
-      "«Missing» es el único final confirmado como existente en la versión actual. Es un final malo (Bad Ending). Las condiciones exactas de activación no han sido verificadas de forma independiente.",
+      "«Missing» es el único final confirmado como existente en la versión actual. Es un final malo (Bad Ending). Activador confirmado: elegir «do nothing» (no hacer nada) en la confrontación inicial del Día 1 (devlog oficial «Almost there!» + walkthroughs comunitarios).",
   },
   {
     question: "¿Los finales planeados existen en la demo?",
@@ -238,9 +238,9 @@ export default function EsEndings() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">Final malo</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  Relacionado con la ruta de Harlequin. El personaje jugador desaparece. Las condiciones exactas no han sido verificadas de forma independiente (se sabe que está vinculado a la opción «Do nothing» (no hacer nada) en la confrontación inicial del Día 1).
+                  Relacionado con la ruta de Harlequin. El personaje jugador desaparece. Activador confirmado: elegir «do nothing» (no hacer nada) en la confrontación inicial del Día 1 (devlog oficial + walkthroughs comunitarios).
                 </td>
-                <td className="p-3 text-faint-paper text-xs">YouTube</td>
+                <td className="p-3 text-faint-paper text-xs">itch.io · devlog &quot;Almost there!&quot;</td>
               </tr>
             </tbody>
           </table>
@@ -267,11 +267,11 @@ export default function EsEndings() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">Final malo</div>
             <p className="text-faint-paper text-sm mb-4">
-              El personaje jugador desaparece y nunca más se le encuentra. Relacionado con la ruta de Harlequin. Las condiciones exactas no han sido verificadas de forma independiente.
+              El personaje jugador desaparece y nunca más se le encuentra. Relacionado con la ruta de Harlequin. Activador confirmado: elegir &quot;do nothing&quot; (no hacer nada) en la confrontación inicial del Día 1.
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">Fuente</div>
-              <p className="text-faint-paper text-xs">Gameplays de YouTube (verificado en mayo de 2026)</p>
+              <p className="text-faint-paper text-xs">itch.io · devlog &quot;Almost there!&quot; (noviembre de 2025) · gameplays de YouTube</p>
             </div>
           </div>
         </div>
@@ -307,7 +307,7 @@ export default function EsEndings() {
               Personaje relacionado: Harlequin
             </div>
             <p className="text-faint-paper text-sm mb-3">
-              Es el único final confirmado como existente en la versión actual. Los reportes de la comunidad lo describen como un cierre oscuro de la historia de Harlequin: el personaje jugador desaparece. Los detalles concretos de la trama aún no han sido verificados de forma independiente.
+              Es el único final confirmado como existente en la versión actual. Los reportes de la comunidad lo describen como un cierre oscuro de la historia de Harlequin: el personaje jugador desaparece. Activador confirmado: elegir &quot;do nothing&quot; (no hacer nada) en la confrontación inicial del Día 1. Los detalles narrativos más allá de eso siguen siendo reportes de la comunidad.
             </p>
             <p className="text-faint-paper text-xs italic">
               Es el final que la mayoría de jugadores encuentra en su primera partida por la ruta de Harlequin.

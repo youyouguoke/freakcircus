@@ -5,13 +5,36 @@ import Footer from "@/components/Footer";
 import { ZH_FOOTER_NOTE, ZH_LEGEND } from "@/i18n/zh";
 import {
   CHARACTERS_COUNT,
+  CHARACTER_PROFILES,
   DAY2_RELEASE_DATE,
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
+  type CharacterProfile,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
+
+const BIRTHDAY_LABEL_ZH = "未官方公开";
+
+function FactCell({ value }: { value?: string }) {
+  if (value) {
+    return (
+      <span className="text-paper">
+        {value} <span className="text-green-500" title="经官方或多来源核实">✓</span>
+      </span>
+    );
+  }
+  return <span className="text-faint-paper/60">未官方公开</span>;
+}
+
+const FACT_COLUMNS: { key: keyof CharacterProfile | "birthday"; label: string }[] = [
+  { key: "height", label: "身高" },
+  { key: "eyes", label: "眼睛" },
+  { key: "gender", label: "性别" },
+  { key: "archetype", label: "原型" },
+  { key: "birthday", label: "生日" },
+];
 
 export const metadata: Metadata = {
   title: "怪诞马戏团（The Freak Circus）角色介绍 — Pierrot、Harlequin、The Doctor 等",
@@ -24,6 +47,8 @@ export const metadata: Metadata = {
     "The Doctor The Freak Circus",
     "Jester The Freak Circus",
     "Ticket Taker",
+    "怪诞马戏团 角色身高",
+    "怪诞马戏团 角色生日",
   ],
   alternates: { canonical: "https://freak-circus.com/zh/characters" },
 };
@@ -415,6 +440,54 @@ export default function ZhCharacters() {
               <span>{l.label}</span>
             </span>
           ))}
+        </div>
+
+        {/* ── 角色事实对照表（数据来自 site-facts CHARACTER_PROFILES）── */}
+        <div className="mt-16">
+          <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-4">
+            {"// 角色事实 —— 已确认 vs 未官方公开"}
+          </div>
+          <h2 className="font-archive text-2xl md:text-3xl mb-3">身高、眼睛与生日——到底哪些是已确认的</h2>
+          <p className="text-faint-paper text-sm mb-6 max-w-3xl">
+            粉丝维基上流传着为角色编造生日、年龄与体型的说法。本表只收录可溯源至官方或多来源的信息——其余一律标注为
+            <em>未官方公开</em>，不用猜测填充。事实数据来自全站统一的事实登记表。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border bg-void-black/70">
+                  <th className="p-3 text-left font-label text-[0.55rem] tracking-widest text-faint-paper uppercase">角色</th>
+                  {FACT_COLUMNS.map((c) => (
+                    <th key={c.label} className="p-3 text-left font-label text-[0.55rem] tracking-widest text-faint-paper uppercase">{c.label}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border/60">
+                    <td className="p-3">
+                      <Link href={`/zh/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {ch.name}
+                      </Link>
+                      <span className="block text-faint-paper/60 text-xs">{ch.role}</span>
+                    </td>
+                    {FACT_COLUMNS.map((c) => (
+                      <td key={c.label} className="p-3 text-xs">
+                        {c.key === "birthday" ? (
+                          <span className="text-faint-paper/60">{BIRTHDAY_LABEL_ZH}</span>
+                        ) : (
+                          <FactCell value={ch[c.key] as string | undefined} />
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper/60 text-xs mt-4">
+            开发者从未官方公开过任何角色的生日。如果你找到了官方来源，请通过投稿页面提交。
+          </p>
         </div>
 
         {/* ── 角色关系（对照 EN CharacterRelationships）── */}

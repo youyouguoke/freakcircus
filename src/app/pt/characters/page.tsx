@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
 import {
   CHARACTERS_COUNT,
+  CHARACTER_PROFILES,
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   MAIN_CHARACTERS,
@@ -24,6 +25,9 @@ export const metadata: Metadata = {
     "The Doctor The Freak Circus",
     "Jester The Freak Circus",
     "Ticket Taker",
+    "alturas dos personagens Freak Circus",
+    "aniversários personagens Freak Circus",
+    "nomes personagens Freak Circus",
   ],
   alternates: { canonical: "https://freak-circus.com/pt/characters" },
 };
@@ -222,6 +226,25 @@ const faqs = [
   },
 ];
 
+const PT_FACTS_NOT_DISCLOSED = "Não divulgado oficialmente";
+
+const ptRoles: Record<string, string> = {
+  pierrot: "O Palhaço",
+  harlequin: "O Rival",
+  jester: "O Trapaceiro",
+  doctor: "O Médico do Circo",
+  "ticket-taker": "O Bilheteiro",
+  columbina: "Artista Falecida",
+};
+
+const ptFactColumns = [
+  { key: "height", label: "Altura" },
+  { key: "eyes", label: "Olhos" },
+  { key: "gender", label: "Gênero" },
+  { key: "archetype", label: "Arquétipo" },
+  { key: "birthday", label: "Aniversário" },
+] as const;
+
 const recommendations = [
   {
     from: "Pierrot",
@@ -310,6 +333,70 @@ export default function PtCharacters() {
             </Link>
           </div>
         </div>
+
+        {/* ═══ TABELA DE FATOS DOS PERSONAGENS (registro de fatos) ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            FATOS CONFIRMADOS VS NÃO DIVULGADOS
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">ALTURAS, OLHOS &amp; ANIVERSÁRIOS — O QUE ESTÁ REALMENTE CONFIRMADO</h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-3xl leading-relaxed">
+            Wikis de fãs circulam aniversários, idades e medidas inventados para esses personagens. Esta
+            tabela lista apenas o que tem base oficial ou em múltiplas fontes — todo o resto está marcado
+            como <em>não divulgado oficialmente</em>, em vez de ser preenchido com palpites. Os fatos vêm do{" "}
+            <Link href="/contribute" className="text-circus-red hover:opacity-80">
+              registro de fatos
+            </Link>{" "}
+            usado em todo o site.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border">
+                  <th className="p-3 text-left font-label text-xs text-faint-paper uppercase">Personagem</th>
+                  {ptFactColumns.map((c) => (
+                    <th key={c.key} className="p-3 text-left font-label text-xs text-faint-paper uppercase">{c.label}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border">
+                    <td className="p-3">
+                      <Link href={`/pt/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {ch.name}
+                      </Link>
+                      <span className="block text-faint-paper text-xs">{ptRoles[ch.id] ?? ch.role}</span>
+                    </td>
+                    {ptFactColumns.map((c) => (
+                      <td key={c.key} className="p-3 text-xs">
+                        {c.key === "birthday" ? (
+                          <span className="text-faint-paper">{PT_FACTS_NOT_DISCLOSED}</span>
+                        ) : ch[c.key] ? (
+                          <span className="text-paper">
+                            {ch[c.key] as string}{" "}
+                            <span className="text-green-500" title="Confirmado por fonte oficial ou verificação multi-fonte">✓</span>
+                          </span>
+                        ) : (
+                          <span className="text-faint-paper">{PT_FACTS_NOT_DISCLOSED}</span>
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper text-xs mt-4">
+            Nenhum aniversário de personagem foi divulgado oficialmente pela desenvolvedora. Se você encontrar
+            uma fonte oficial, envie pela{" "}
+            <Link href="/pt/contribute" className="text-circus-red hover:opacity-80">
+              página de contribuição
+            </Link>
+            .
+          </p>
+        </section>
 
         {/* ═══ RELAÇÕES ENTRE PERSONAGENS ═══ */}
         <section className="py-12 border-t border-dark-border">

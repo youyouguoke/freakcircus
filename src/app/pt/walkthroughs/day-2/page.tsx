@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { PT_FOOTER_NOTE } from "@/i18n/pt";
-import { DAY2_RELEASE_DATE, PLAYTIME_LABEL } from "@/lib/site-facts";
+import { DAY2_RELEASE_DATE, LAST_VERIFIED_LABEL, PLAYTIME_LABEL, CURRENT_VERSION } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function PtDay2Page() {
             Guia do Dia 2
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            O Dia 2 introduz três novos personagens — Doctor, Jester e um papel ampliado para Ticket Taker. Conteúdo nas tendas, cenas do Mirror Hall e a revelação do passado de Columbina.
+            O Dia 2 introduz três novos personagens — Doctor, Jester e um papel ampliado para Ticket Taker. Conteúdo relatado pela comunidade inclui cenas nas tendas, aparições no Mirror Hall e elementos do passado de Columbina.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function PtDay2Page() {
               O Dia 2 adiciona Doctor e Jester, e expande Ticket Taker.
             </p>
             <p className="text-on-surface-variant text-sm">
-              O Dia 2 é a atualização de conteúdo que introduziu Doctor (médico do circo), Jester (trapaceiro/observador) e expandiu o papel de Ticket Taker. O conteúdo principal inclui cenas nas tendas, aparições no Mirror Hall e o espetáculo de marionetes da tenda roxa que revela o passado de Columbina.
+              O Dia 2 é a atualização de conteúdo que introduziu Doctor (médico do circo), Jester (trapaceiro/observador) e expandiu o papel de Ticket Taker. Relatos da comunidade descrevem cenas nas tendas, aparições no Mirror Hall e um espetáculo de marionetes na tenda roxa que supostamente revela elementos do passado de Columbina.
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function PtDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Fontes:</strong> Consistente com as páginas /pt/characters/doctor e /pt/characters/jester · Múltiplos relatos independentes de jogadores · Cotejado com playthroughs da comunidade. O Dia 2 foi lançado em {DAY2_RELEASE_DATE}. Última verificação: agosto de 2026.
+            <strong>Fontes:</strong> Devlog oficial &quot;Almost there!&quot; (Garula, nov/2025) · Consistente com as páginas /pt/characters/doctor e /pt/characters/jester · Relatos de playthroughs da comunidade. O Dia 2 foi lançado em {DAY2_RELEASE_DATE}. Última verificação: {LAST_VERIFIED_LABEL}. Build atual: {CURRENT_VERSION} — Dia 1 e Dia 2 disponíveis. Dia 3 planejado.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            O fato de o Dia 2 introduzir Doctor, Jester e a expansão de Ticket Taker está confirmado em várias páginas deste site e em fontes independentes. Os detalhes específicos das cenas vêm de relatos da comunidade e não foram verificados linha por linha contra os arquivos do jogo.
+            A introdução de Doctor, Jester e a expansão de Ticket Taker na atualização do Dia 2 é confirmada pelo devlog oficial da desenvolvedora e é consistente entre várias páginas deste site. Os detalhes específicos das cenas vêm de relatos da comunidade e não foram verificados linha por linha contra os arquivos do jogo.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
             Legenda de evidência: ✓ CONFIRMADO · ◐ COM BASE · ◐ COMUNIDADE · △ NÃO VERIFICADO · 🧠 TEORIA
@@ -99,7 +99,7 @@ export default function PtDay2Page() {
               Personagens adicionados no Dia 2
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Múltiplas fontes independentes confirmam que o Dia 2 introduziu três personagens:
+              O devlog oficial da desenvolvedora (Garula, nov/2025 — &quot;Almost there!&quot;) confirma que a atualização do Dia 2 apresenta de verdade três personagens, e isso é consistente entre as páginas de personagens deste site:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -112,7 +112,7 @@ export default function PtDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> — papel ampliado em relação ao guardião do Dia 1</span>
+                <span><strong>Ticket Taker</strong> — apresentado de verdade no Dia 2, depois de aparecer no final ruim &quot;Missing&quot; do Dia 1</span>
               </li>
             </ul>
           </div>
@@ -124,6 +124,7 @@ export default function PtDay2Page() {
               Esta informação é consistente em:
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• Devlog oficial &quot;Almost there!&quot; (nov/2025) — &quot;this update will properly introduce you to Ticket Taker, Jester, and the Doctor&quot; (esta atualização vai apresentar de verdade o Ticket Taker, o Jester e o Doctor)</li>
               <li>• /pt/characters/doctor — «Doctor é um dos três personagens adicionados na atualização do Dia 2»</li>
               <li>• /pt/characters/jester — «Avistamentos do Dia 2 &amp; Cenas Conhecidas»</li>
               <li>• /pt/characters/ticket-taker — Ticket Taker aparece no conteúdo do Dia 2</li>
@@ -159,7 +160,7 @@ export default function PtDay2Page() {
             Jester — Avistamentos do Dia 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Status: ◐ COMUNIDADE — múltiplos relatos independentes de jogadores
+            Status: ◐ RELATADO PELA COMUNIDADE — múltiplos relatos independentes de jogadores, não verificados na build atual
           </p>
           <div className="bg-surface-container border border-primary/20 p-6 mb-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
@@ -171,17 +172,17 @@ export default function PtDay2Page() {
               {
                 title: "Aparição no Mirror Hall",
                 status: "◐ COMUNIDADE",
-                desc: "O reflexo de Jester aparece no Mirror Hall de forma independente de Jester estar fisicamente presente. O reflexo se move com um leve atraso em relação ao personagem do jogador.",
+                desc: "Jogadores relatam o reflexo de Jester aparecendo no Mirror Hall mesmo quando ele não está fisicamente presente. Os relatos descrevem o reflexo se movendo de forma independente do personagem do jogador, mas o comportamento exato está não verificado.",
               },
               {
                 title: "Corrupção do texto da interface",
                 status: "◐ COMUNIDADE",
-                desc: "Enquanto Jester está na tela, o texto dos diálogos ocasionalmente exibe caracteres embaralhados ou perde quadros. Isso não ocorre com outros personagens.",
+                desc: "Jogadores relataram o texto dos diálogos exibindo caracteres embaralhados ou quadros perdidos enquanto Jester está na tela. Se isso é design intencional ou um problema de renderização está não verificado.",
               },
               {
                 title: "Tenda roxa — Espetáculo de marionetes",
                 status: "◐ COMUNIDADE",
-                desc: "Um espetáculo de marionetes na tenda roxa revela elementos do passado conectados a Columbina. Jester parece ser o marionetista. Pode ser perdido se a entrada acontecer em um horário específico.",
+                desc: "Relatos da comunidade descrevem um espetáculo de marionetes na tenda roxa que revela elementos do passado conectados a Columbina, com Jester aparentemente como o marionetista. Alguns jogadores relatam que ele pode ser perdido dependendo do horário em que a tenda é visitada. Não verificado na build atual.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -209,23 +210,23 @@ export default function PtDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            O passado de Columbina — Revelado no Dia 2
+            O passado de Columbina — Mencionado no Dia 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Status: ◐ COM BASE — confirmado em múltiplas fontes independentes
+            Status: ◐ RELATADO PELA COMUNIDADE — playthroughs de YouTube e relatos da comunidade; consistente com /pt/characters/columbina
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              O espetáculo de marionetes da tenda roxa no Dia 2 revela elementos-chave do passado de Columbina:
+              Relata-se que o conteúdo do Dia 2 faz referência ao passado de Columbina. Relatos da comunidade e playthroughs de YouTube descrevem os seguintes elementos:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• Columbina era a antiga parceira de Pierrot</li>
-              <li>• Harlequin envenenou e matou Columbina</li>
-              <li>• Suas últimas palavras foram &quot;save me&quot;, que Harlequin interpretou mal</li>
-              <li>• O MC se parece com Columbina, e é por isso que Pierrot transfere sua obsessão</li>
+              <li>• Harlequin envenenou e devorou Columbina</li>
+              <li>• Suas últimas palavras foram &quot;save me&quot;, que Harlequin interpretou mal como permissão para devorá-la</li>
+              <li>• O MC se parece com Columbina, e é por isso que Pierrot transfere sua obsessão para o MC</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              Fontes: Múltiplos relatos independentes de jogadores, playthroughs da comunidade, consistente com a página /pt/characters/columbina
+              Fontes: playthroughs de YouTube, relatos da comunidade — consistente com a página /pt/characters/columbina. Não verificado linha por linha contra os arquivos do jogo.
             </p>
           </div>
         </div>
@@ -242,7 +243,7 @@ export default function PtDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              O papel de Ticket Taker se expande no conteúdo do Dia 2. Mecânicas e cenas específicas estão pendentes de verificação. Membros da comunidade especulam sobre interações relacionadas a espelhos, mas os detalhes exatos estão não verificados.
+              O devlog oficial (Garula, nov/2025) confirma que a atualização do Dia 2 apresenta de verdade o Ticket Taker ao lado de Jester e do Doctor — um personagem que os jogadores já tinham visto no final ruim &quot;Missing&quot; do Dia 1. As mecânicas e cenas específicas do Dia 2 estão pendentes de verificação. Membros da comunidade relataram interações relacionadas a espelhos, mas os detalhes exatos estão não verificados.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               Para a análise completa do personagem, veja a <Link href="/pt/characters/ticket-taker" className="text-primary hover:underline">página de Ticket Taker</Link>.
@@ -261,7 +262,7 @@ export default function PtDay2Page() {
             {[
               {
                 q: "O que acontece no Dia 2?",
-                a: "O Dia 2 introduz Doctor, Jester e expande o papel de Ticket Taker. O conteúdo conhecido inclui cenas relacionadas a Jester (reflexo no Mirror Hall, corrupção do texto da interface, espetáculo de marionetes da tenda roxa) e a revelação do passado de Columbina. A ordem cena por cena ainda está sendo verificada.",
+                a: "O Dia 2 introduz Doctor, Jester e expande o papel de Ticket Taker. O conteúdo relatado pela comunidade inclui cenas relacionadas a Jester (reflexo no Mirror Hall, corrupção relatada do texto da interface, espetáculo de marionetes na tenda roxa) e elementos do passado de Columbina. A ordem cena por cena ainda está sendo verificada.",
               },
               {
                 q: "Quanto tempo leva o Dia 2?",

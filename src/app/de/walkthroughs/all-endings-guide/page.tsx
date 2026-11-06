@@ -49,8 +49,9 @@ export default function DeAllEndingsGuidePage() {
             Guide zu allen Enden
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            Was wir über jedes Ende von The Freak Circus wissen.
-            Nur ein Ende wurde namentlich bestätigt — der Rest sind namenlose offene Enden.
+            Der aktuelle Build hat {ENDINGS_TOTAL} bestätigtes Ende («Missing»). Die Entwicklerin hat{" "}
+            {ENDINGS_PLANNED} geplante Enden auf itch.io gelistet, aber keines ist bisher implementiert.{" "}
+            Es gibt keine Freischaltschritte für die geplanten Enden.
           </p>
         </div>
       </section>
@@ -72,7 +73,7 @@ export default function DeAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Bestätigte Enden</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Enden im aktuellen Build</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +81,7 @@ export default function DeAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Offene Enden (ohne Namen)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Geplante Enden (nicht implementiert)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +89,7 @@ export default function DeAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                Quelle: offizielle Aussagen der Entwicklerin — „1 schlechtes Ende“ (aktuell) und 4 geplante Enden
+                Quelle: offizielle Aussagen der Entwicklerin — {ENDINGS_BAD} schlechtes Ende (aktuell) und {ENDINGS_PLANNED} geplante Enden
               </p>
             </div>
           </section>
@@ -103,6 +104,11 @@ export default function DeAllEndingsGuidePage() {
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
                   Auf YouTube gibt es mehrere Videos der Szene des „schlechten Endes“.
+                </p>
+                <p>
+                  <strong>Wie man es erreicht:</strong> Laut dem Enden-Register ist «Missing» ein
+                  schlechtes Ende von Tag 1, ausgelöst durch die Option «Do nothing» (nichts tun) in der
+                  Eröffnungs-Konfrontation von Tag 1.
                 </p>
                 <p>
                   <strong>Zugehörige Route:</strong> Harlequin-Route — das Ende, das die meisten
@@ -129,7 +135,7 @@ export default function DeAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                Die Entwicklerin hat auf itch.io <strong>4 geplante Enden</strong> aufgelistet (das von
+                Die Entwicklerin hat auf itch.io <strong>{ENDINGS_PLANNED} geplante Enden</strong> aufgelistet (das von
                 Pierrot, das von Harlequin, das des Protagonisten und &quot;All together&quot;), aber
                 <strong>keines davon ist im aktuellen Build implementiert</strong>. Die Entwicklerin sagt:
                 &quot;the script is still a work in progress, so no endings are fully planned yet&quot;
@@ -181,11 +187,11 @@ export default function DeAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Die konkreten Details der 4 geplanten Enden</span>
+                  <span>Die konkreten Details der {ENDINGS_PLANNED} geplanten Enden (keines ist implementiert, daher gibt es keine Freischaltschritte)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Die genauen Entscheidungskombinationen, die für jedes offene Ende nötig sind</span>
+                  <span>Die genauen Entscheidungskombinationen, die für jedes geplante Ende nötig sind (sobald implementiert)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>

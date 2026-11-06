@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ZH_FOOTER_NOTE } from "@/i18n/zh";
-import { PLAYTIME_LABEL, CURRENT_VERSION } from "@/lib/site-facts";
+import { PLAYTIME_LABEL, CURRENT_VERSION, PIERROT_HEIGHT, PIERROT_EYES, PIERROT_ARCHETYPE } from '@/lib/site-facts';
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -49,10 +49,11 @@ const charNavItems = [
 ];
 
 const quickStats = [
-  { label: "身高", value: "198cm" },
-  { label: "眼睛", value: "金色" },
+  { label: "身高", value: PIERROT_HEIGHT },
+  { label: "眼睛", value: `金色 ${PIERROT_EYES}` },
   { label: "结局", value: "0 已确认（1 规划中）" },
-  { label: "原型", value: "沉默的病娇" },
+  { label: "原型", value: `沉默的病娇 ${PIERROT_ARCHETYPE}` },
+  { label: "生日", value: "未官方公开" },
 ];
 
 const routeVerified = [
@@ -261,7 +262,7 @@ export default function ZhPierrotPage() {
                 </span>
               </div>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl opacity-100 translate-y-0 transition-all duration-1000 delay-300">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl opacity-100 translate-y-0 transition-all duration-1000 delay-300">
               {quickStats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">
@@ -459,7 +460,7 @@ export default function ZhPierrotPage() {
                 备注
               </div>
               <p className="text-faint-paper text-sm leading-relaxed">
-                当前版本中唯一已确认存在的结局是 \"Missing\"
+                当前版本中唯一已确认存在的结局是 \&quot;Missing\&quot;
                 （坏结局），它属于 <strong>Harlequin</strong>{" "}
                 路线，而非 Pierrot 路线。Pierrot
                 的路线在当前版本中是否有任何结局：未证实。

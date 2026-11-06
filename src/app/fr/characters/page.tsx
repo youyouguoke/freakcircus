@@ -8,6 +8,7 @@ import {
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   MAIN_CHARACTERS,
+  CHARACTER_PROFILES,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -24,6 +25,9 @@ export const metadata: Metadata = {
     "le Docteur The Freak Circus",
     "le Bouffon The Freak Circus",
     "Preneur de billets",
+    "tailles personnages Freak Circus",
+    "anniversaires personnages Freak Circus",
+    "noms personnages Freak Circus",
   ],
   alternates: { canonical: "https://freak-circus.com/fr/characters" },
 };
@@ -37,6 +41,47 @@ const FR_CHARACTER_NAMES: Record<string, string> = {
   "Ticket Taker": "le Preneur de billets",
 };
 const FR_MAIN_CHARACTERS = MAIN_CHARACTERS.map((n) => FR_CHARACTER_NAMES[n]);
+
+// Localized fact-table labels — values come from the site-facts registry;
+// anything without an official basis renders as "Non officiellement communiqué".
+const FR_NOT_DISCLOSED = "Non officiellement communiqué";
+
+const FR_FACT_ROLES: Record<string, string> = {
+  "The Clown": "Le Clown",
+  "The Rival": "Le Rival",
+  "The Trickster": "le Bouffon",
+  "The Circus Physician": "le Docteur",
+  "The Gatekeeper": "le Preneur de billets",
+  "Deceased Performer": "Artiste décédée",
+};
+
+const FR_FACT_VALUES: Record<string, string> = {
+  Golden: "Dorés",
+  "Poisonous Green": "Vert venimeux",
+  Male: "Homme",
+  "Silent Yandere": "Yandere silencieux",
+  "Seductive Rival": "Rival séducteur",
+};
+
+function FactCell({ value }: { value?: string }) {
+  if (value) {
+    return (
+      <span className="text-paper">
+        {FR_FACT_VALUES[value] ?? value}{" "}
+        <span className="text-green-500" title="Confirmé par une source officielle ou multi-sources">✓</span>
+      </span>
+    );
+  }
+  return <span className="text-faint-paper/60">{FR_NOT_DISCLOSED}</span>;
+}
+
+const FACT_COLUMNS: { key: "height" | "eyes" | "gender" | "archetype" | "birthday"; label: string }[] = [
+  { key: "height", label: "Taille" },
+  { key: "eyes", label: "Yeux" },
+  { key: "gender", label: "Genre" },
+  { key: "archetype", label: "Archétype" },
+  { key: "birthday", label: "Anniversaire" },
+];
 
 const characters = [
   {
@@ -272,10 +317,10 @@ export default function FrCharacters() {
           </p>
           <h1 className="font-archive text-4xl md:text-6xl leading-[0.9] mb-4">PERSONNAGES</h1>
           <p className="text-faint-paper text-lg max-w-2xl leading-relaxed">
-            Le jeu compte cinq personnages principaux. Chacun dispose déjà d'un guide complet en français (avec
+            Le jeu compte cinq personnages principaux. Chacun dispose déjà d&apos;un guide complet en français (avec
             matrice de preuves) —{" "}
             <Link href="/characters/" className="text-circus-red hover:opacity-80">
-              ou consultez l'archive complète en anglais
+              ou consultez l&apos;archive complète en anglais
             </Link>.
           </p>
         </div>
@@ -310,7 +355,7 @@ export default function FrCharacters() {
             </div>
             <p className="text-faint-paper text-sm leading-relaxed flex-1">
               Personnage clé du passé du cirque. Confirmé : assassinée par Arlequin avant les événements du jeu.
-              Ce n'est pas un personnage principal jouable — elle fait partie de l'histoire.
+              Ce n&apos;est pas un personnage principal jouable — elle fait partie de l&apos;histoire.
             </p>
             <p className="text-faint-paper text-xs mt-4">✓ Confirmé</p>
             <Link
@@ -322,11 +367,63 @@ export default function FrCharacters() {
           </div>
         </div>
 
+        {/* ═══ FAITS VÉRIFIÉS VS NON COMMUNIQUÉS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            FAITS DES PERSONNAGES — VÉRIFIÉS VS NON COMMUNIQUÉS
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">Tailles, yeux &amp; anniversaires — ce qui est réellement confirmé</h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-3xl">
+            Les wikis de fans font circuler des anniversaires, âges et mensurations inventés pour ces personnages.
+            Ce tableau ne liste que ce qui repose sur une source officielle ou multi-sources — tout le reste est
+            indiqué comme <em>non officiellement communiqué</em>, jamais rempli avec des suppositions. Les faits
+            proviennent du <Link href="/fr/contribute" className="text-circus-red hover:opacity-80">registre de faits</Link> du site.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border">
+                  <th className="p-3 text-left font-label text-xs text-faint-paper uppercase">Personnage</th>
+                  {FACT_COLUMNS.map((c) => (
+                    <th key={c.label} className="p-3 text-left font-label text-xs text-faint-paper uppercase">{c.label}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border/50">
+                    <td className="p-3">
+                      <Link href={`/fr/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {FR_CHARACTER_NAMES[ch.name] ?? ch.name}
+                      </Link>
+                      <span className="block text-faint-paper/60 text-xs">{FR_FACT_ROLES[ch.role] ?? ch.role}</span>
+                    </td>
+                    {FACT_COLUMNS.map((c) => (
+                      <td key={c.label} className="p-3 text-xs">
+                        {c.key === "birthday" ? (
+                          <span className="text-faint-paper/60">{FR_NOT_DISCLOSED}</span>
+                        ) : (
+                          <FactCell value={ch[c.key] as string | undefined} />
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper/60 text-xs mt-4">
+            Aucun anniversaire de personnage n&apos;a été officiellement communiqué par la développeuse. Si vous trouvez
+            une source officielle, soumettez-la via la <Link href="/fr/contribute" className="text-circus-red hover:opacity-80">page de contribution</Link>.
+          </p>
+        </section>
+
         {/* ═══ RELATIONS ENTRE LES PERSONNAGES ═══ */}
         <section className="py-12 border-t border-dark-border">
           <p className="font-label text-circus-red mb-4 flex items-center gap-3">
             <span className="inline-block w-8 h-px bg-circus-red" />
-            D'APRÈS DES SOURCES VÉRIFIÉES
+            D&apos;APRÈS DES SOURCES VÉRIFIÉES
           </p>
           <h2 className="font-archive text-2xl md:text-3xl mb-8">RELATIONS ENTRE LES PERSONNAGES</h2>
           <div className="grid md:grid-cols-2 gap-4">
@@ -433,9 +530,9 @@ export default function FrCharacters() {
         <section className="py-12 border-t border-dark-border">
           <p className="font-label text-circus-red mb-4 flex items-center gap-3">
             <span className="inline-block w-8 h-px bg-circus-red" />
-            DES LIENS QUE VOUS N'AVEZ PEUT-ÊTRE PAS VUS
+            DES LIENS QUE VOUS N&apos;AVEZ PEUT-ÊTRE PAS VUS
           </p>
-          <h2 className="font-archive text-2xl md:text-3xl mb-8">EXPLORER D'AUTRES PERSONNAGES</h2>
+          <h2 className="font-archive text-2xl md:text-3xl mb-8">EXPLORER D&apos;AUTRES PERSONNAGES</h2>
           <div className="grid md:grid-cols-2 gap-4">
             {recommendations.map((rec) => (
               <div key={rec.from} className="border border-dark-border p-6">
@@ -521,7 +618,7 @@ export default function FrCharacters() {
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/" className="text-circus-red hover:opacity-80">
-              ← RETOUR À L'ACCUEIL FR
+              ← RETOUR À L&apos;ACCUEIL FR
             </Link>
             <Link href="/characters/" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION →

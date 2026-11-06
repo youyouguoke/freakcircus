@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
-import { PLAYTIME_LABEL } from "@/lib/site-facts";
+import { currentBuildSummary, LAST_VERIFIED_LABEL, PLAYTIME_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function EsDay2Page() {
             Guía del Día 2
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            El Día 2 introduce tres personajes nuevos — Doctor, Jester y un papel ampliado para Ticket Taker. Contenido basado en tiendas, escenas del Mirror Hall y la revelación del pasado de Columbina.
+            El Día 2 introduce tres personajes nuevos — Doctor, Jester y un papel ampliado para Ticket Taker. El contenido reportado por la comunidad incluye escenas basadas en tiendas, apariciones en el Mirror Hall y elementos del pasado de Columbina.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function EsDay2Page() {
               El Día 2 añade a Doctor y Jester, y expande a Ticket Taker.
             </p>
             <p className="text-on-surface-variant text-sm">
-              El Día 2 es la actualización de contenido que introdujo a Doctor (médico del circo), a Jester (trickster/observador) y expandió el papel de Ticket Taker. El contenido clave incluye escenas en las tiendas, apariciones en el Mirror Hall y el espectáculo de marionetas de la tienda púrpura que revela el pasado de Columbina.
+              El Día 2 es la actualización de contenido que introdujo a Doctor (médico del circo), a Jester (trickster/observador) y expandió el papel de Ticket Taker. Los reportes de la comunidad describen escenas basadas en tiendas, apariciones en el Mirror Hall y un espectáculo de marionetas en la tienda púrpura que, según se dice, revela elementos del pasado de Columbina.
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function EsDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Fuentes:</strong> Coincide con las páginas /characters/doctor y /characters/jester · Múltiples reportes independientes de jugadores · Cotejado con partidas de la comunidad. Última verificación: agosto de 2026.
+            <strong>Fuentes:</strong> Devlog oficial &quot;Almost there!&quot; (Garula, noviembre de 2025) · Coincide con las páginas /es/characters/doctor y /es/characters/jester · Reportes de partidas de la comunidad. Última verificación: {LAST_VERIFIED_LABEL}. Build actual: {currentBuildSummary()}
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            El hecho de que el Día 2 introduzca a Doctor, a Jester y la expansión de Ticket Taker está confirmado en varias páginas de este sitio y en fuentes independientes. Los detalles concretos de las escenas provienen de reportes de la comunidad y no se han verificado línea por línea contra los archivos del juego.
+            La introducción de Doctor, Jester y la expansión de Ticket Taker en la actualización del Día 2 está confirmada por el devlog oficial de la desarrolladora y es consistente en varias páginas de este sitio. Los detalles concretos de las escenas provienen de reportes de la comunidad y no se han verificado línea por línea contra los archivos del juego.
           </p>
         </div>
       </section>
@@ -96,7 +96,7 @@ export default function EsDay2Page() {
               Personajes añadidos en el Día 2
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Múltiples fuentes independientes confirman que el Día 2 introdujo tres personajes:
+              El devlog oficial de la desarrolladora (Garula, noviembre de 2025 — &quot;Almost there!&quot;) confirma que la actualización del Día 2 presenta formalmente a tres personajes, y es consistente con las páginas de personajes de este sitio:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -109,7 +109,7 @@ export default function EsDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> — papel ampliado respecto a su rol de guardián en el Día 1</span>
+                <span><strong>Ticket Taker</strong> — presentado formalmente en el Día 2 tras aparecer en el final malo &quot;Missing&quot; del Día 1</span>
               </li>
             </ul>
           </div>
@@ -121,6 +121,7 @@ export default function EsDay2Page() {
               Esta información es consistente en:
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• Devlog oficial &quot;Almost there!&quot; (noviembre de 2025) — «esta actualización os presentará formalmente a Ticket Taker, Jester y El Doctor»</li>
               <li>• /es/characters/doctor — «Doctor es uno de los tres personajes añadidos en la actualización del Día 2»</li>
               <li>• /es/characters/jester — «Avistamientos del Día 2 y escenas conocidas»</li>
               <li>• /es/characters/ticket-taker — Ticket Taker aparece en el contenido del Día 2</li>
@@ -156,24 +157,24 @@ export default function EsDay2Page() {
             Jester — Avistamientos del Día 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Estado: Multifuente — múltiples reportes independientes de jugadores
+            Estado: Reportado por la comunidad — múltiples reportes independientes de jugadores, no verificado contra el build actual
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             {[
               {
                 title: "Aparición en el Mirror Hall",
-                status: "MULTIFUENTE",
-                desc: "El reflejo de Jester aparece en el Mirror Hall de forma independiente a que Jester esté físicamente presente. El reflejo se mueve con un ligero retraso respecto al personaje del jugador.",
+                status: "REPORTADO POR LA COMUNIDAD",
+                desc: "Los jugadores reportan que el reflejo de Jester aparece en el Mirror Hall incluso cuando no está físicamente presente. Los reportes describen que el reflejo se mueve de forma independiente al personaje del jugador, pero el comportamiento exacto está sin verificar.",
               },
               {
                 title: "Corrupción del texto de la interfaz",
-                status: "MULTIFUENTE",
-                desc: "Mientras Jester está en pantalla, el texto de los diálogos ocasionalmente muestra caracteres ilegibles o pierde fotogramas. Esto no ocurre con otros personajes.",
+                status: "REPORTADO POR LA COMUNIDAD",
+                desc: "Los jugadores han reportado que el texto de los diálogos muestra caracteres ilegibles o pierde fotogramas mientras Jester está en pantalla. Si es un diseño intencional o un problema de renderizado está sin verificar.",
               },
               {
                 title: "Tienda púrpura — Espectáculo de marionetas",
-                status: "MULTIFUENTE",
-                desc: "Un espectáculo de marionetas en la tienda púrpura revela elementos del pasado conectados con Columbina. Jester parece ser el titiritero. Puede perderse si se entra en un momento concreto.",
+                status: "REPORTADO POR LA COMUNIDAD",
+                desc: "Los reportes de la comunidad describen un espectáculo de marionetas en la tienda púrpura que revela elementos del pasado conectados con Columbina, con Jester como aparente titiritero. Algunos jugadores reportan que puede perderse según el momento en que se entra en la tienda. Sin verificar contra el build actual.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -201,23 +202,23 @@ export default function EsDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            El pasado de Columbina — Revelado en el Día 2
+            El pasado de Columbina — Referenciado en el Día 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Estado: Multifuente — confirmado en múltiples fuentes independientes
+            Estado: Reportado por la comunidad — gameplays de YouTube y reportes comunitarios; consistente con /es/characters/columbina
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              El espectáculo de marionetas de la tienda púrpura en el Día 2 revela elementos clave del pasado de Columbina:
+              Se dice que el contenido del Día 2 hace referencia al pasado de Columbina. Los reportes de la comunidad y los gameplays de YouTube describen los siguientes elementos:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• Columbina era la antigua pareja de Pierrot</li>
-              <li>• Harlequin envenenó y mató a Columbina</li>
-              <li>• Sus últimas palabras fueron «save me», que Harlequin malinterpretó</li>
-              <li>• El MC se parece a Columbina, por eso Pierrot transfiere su obsesión</li>
+              <li>• Harlequin envenenó y devoró a Columbina</li>
+              <li>• Sus últimas palabras fueron «save me», que Harlequin malinterpretó como permiso para consumirla</li>
+              <li>• El MC se parece a Columbina, por eso Pierrot transfiere su obsesión al MC</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              Fuentes: Múltiples reportes independientes de jugadores, partidas de la comunidad, consistente con la página /es/characters/columbina
+              Fuentes: gameplays de YouTube, reportes de la comunidad — consistente con la página /es/characters/columbina. Sin verificar línea por línea contra los archivos del juego.
             </p>
           </div>
         </div>
@@ -234,7 +235,7 @@ export default function EsDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              El papel de Ticket Taker se expande en el contenido del Día 2. Las mecánicas y escenas concretas están pendientes de verificación. Miembros de la comunidad han especulado sobre interacciones relacionadas con espejos, pero los detalles exactos están sin verificar.
+              El devlog oficial (Garula, noviembre de 2025) confirma que la actualización del Día 2 presenta formalmente a Ticket Taker junto a Jester y El Doctor — un personaje que los jugadores ya habían visto en el final malo &quot;Missing&quot; del Día 1. Las mecánicas y escenas concretas del Día 2 están pendientes de verificación. Miembros de la comunidad han reportado interacciones relacionadas con espejos, pero los detalles exactos están sin verificar.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               Para el análisis completo del personaje, consulta la <Link href="/es/characters/ticket-taker" className="text-primary hover:underline">página de Ticket Taker</Link>.
@@ -253,7 +254,7 @@ export default function EsDay2Page() {
             {[
               {
                 q: "¿Qué pasa en el Día 2?",
-                a: "El Día 2 introduce a Doctor, a Jester y expande el papel de Ticket Taker. El contenido conocido incluye escenas relacionadas con Jester (reflejo en el Mirror Hall, corrupción del texto de la interfaz, espectáculo de marionetas de la tienda púrpura) y la revelación del pasado de Columbina. El orden escena por escena sigue verificándose.",
+                a: "El Día 2 introduce a Doctor, a Jester y expande el papel de Ticket Taker. El contenido reportado por la comunidad incluye escenas relacionadas con Jester (reflejo en el Mirror Hall, corrupción reportada del texto de la interfaz, un espectáculo de marionetas en la tienda púrpura) y elementos del pasado de Columbina. El orden escena por escena sigue verificándose.",
               },
               {
                 q: "¿Cuánto dura el Día 2?",
@@ -306,7 +307,7 @@ export default function EsDay2Page() {
       <section className="max-w-4xl mx-auto px-4 md:px-16 pb-12">
         <div className="border border-outline/20 p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            {ES_FOOTER_NOTE} Revisado el 9 de octubre de 2026.
+            {ES_FOOTER_NOTE} Última verificación: {LAST_VERIFIED_LABEL}.
           </p>
           <div className="flex gap-5 font-[JetBrains_Mono] text-xs">
             <Link href="/es/" className="text-primary hover:opacity-80">

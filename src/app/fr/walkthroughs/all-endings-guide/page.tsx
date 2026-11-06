@@ -5,7 +5,7 @@ import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import ContinueExploring from "@/components/ContinueExploring";
 import { FR_FOOTER_NOTE } from "@/i18n/fr";
-import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_BAD, ENDINGS_CONFIRMED, ENDINGS_PLANNED, ENDINGS_TOTAL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 
 export const dynamic = "force-static";
 
@@ -49,8 +49,10 @@ export default function FrAllEndingsGuidePage() {
             Guide de toutes les fins
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            Ce que nous savons de chaque fin de The Freak Circus.
-            Seule une fin a été confirmée par son nom — les autres sont des fins ouvertes sans nom.
+            Ce que nous savons de chaque fin de The Freak Circus. Le build actuel compte{" "}
+            {ENDINGS_CONFIRMED} fin confirmée (« Missing ») ; la développeuse a listé {ENDINGS_PLANNED} fins
+            prévues sur itch.io, mais aucune n&apos;est encore implémentée. Aucune étape de déblocage n&apos;existe
+            pour les fins prévues.
           </p>
         </div>
       </section>
@@ -72,7 +74,7 @@ export default function FrAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Fins confirmées</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Fins dans le build actuel</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +82,7 @@ export default function FrAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Fins ouvertes (sans nom)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Fins prévues (non implémentées)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +90,7 @@ export default function FrAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                Source : déclarations officielles de la développeuse — « 1 fin mauvaise » (actuelle) et 4 fins prévues
+                Source : déclarations officielles de la développeuse — {ENDINGS_BAD} fin mauvaise (actuelle) et {ENDINGS_PLANNED} fins prévues
               </p>
             </div>
           </section>
@@ -99,19 +101,24 @@ export default function FrAllEndingsGuidePage() {
               ✓ Fin confirmée
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-green-500">
-              <h3 className="font-display text-xl text-on-surface mb-2">&quot;Missing&quot; — Fin mauvaise</h3>
+              <h3 className="font-display text-xl text-on-surface mb-2">« Missing » — Fin mauvaise</h3>
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
                   YouTube héberge plusieurs vidéos de la scène de la « fin mauvaise ».
                 </p>
                 <p>
-                  <strong>Route associée :</strong> route d'Harlequin — c'est la fin que la plupart des
+                  <strong>Comment l&apos;atteindre :</strong> selon le registre des fins, « Missing » est une
+                  mauvaise fin du Jour 1, déclenchée en choisissant « ne rien faire » (do nothing) lors de la
+                  confrontation initiale du Jour 1.
+                </p>
+                <p>
+                  <strong>Route associée :</strong> route d&apos;Harlequin — c&apos;est la fin que la plupart des
                   joueurs rencontrent en première partie.
                 </p>
                 <p>
-                  <strong>Ce qui se passe :</strong> les détails narratifs de cette fin n'ont pas été
+                  <strong>Ce qui se passe :</strong> les détails narratifs de cette fin n&apos;ont pas été
                   vérifiés de manière indépendante par notre équipe. Des témoignages de la communauté la décrivent
-                  comme une conclusion sombre pour l'histoire d'Harlequin.
+                  comme une conclusion sombre pour l&apos;histoire d&apos;Harlequin.
                 </p>
               </div>
               <div className="mt-4 flex gap-3">
@@ -129,12 +136,12 @@ export default function FrAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                La développeuse a listé <strong>4 fins prévues</strong> sur itch.io (celle de Pierrot, celle
-                d'Harlequin, celle du Protagoniste et &quot;All together&quot;), mais <strong>aucune n'est implémentée
+                La développeuse a listé <strong>{ENDINGS_PLANNED} fins prévues</strong> sur itch.io (celle de Pierrot, celle
+                d&apos;Harlequin, celle du Protagoniste et &quot;All together&quot;), mais <strong>aucune n&apos;est implémentée
                 dans le build actuel</strong>. La développeuse déclare : &quot;the script is still a work in
                 progress, so no endings are fully planned yet&quot; (le scénario est encore en cours,
-                donc aucune fin n'est encore totalement planifiée).
-                Tout nom de fin spécifique que vous verrez ailleurs n'est pas vérifié et peut
+                donc aucune fin n&apos;est encore totalement planifiée).
+                Tout nom de fin spécifique que vous verrez ailleurs n&apos;est pas vérifié et peut
                 être de la spéculation ou une invention de la communauté.
               </p>
               <div className="space-y-4">
@@ -181,15 +188,15 @@ export default function FrAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Les détails spécifiques des 4 fins prévues</span>
+                  <span>Les détails spécifiques des {ENDINGS_PLANNED} fins prévues (aucune n&apos;est implémentée, donc il n&apos;existe pas d&apos;étapes de déblocage pour elles)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Les combinaisons exactes de choix nécessaires pour chaque fin ouverte</span>
+                  <span>Les combinaisons exactes de choix nécessaires pour chaque fin prévue (une fois implémentées)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>S'il existe une fin « vraie » qui exige de compléter 100 %</span>
+                  <span>S&apos;il existe une fin « vraie » qui exige de compléter 100 %</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
@@ -212,7 +219,7 @@ export default function FrAllEndingsGuidePage() {
               <p>• itch.io (garula) — Téléchargement et infos officielles du jeu</p>
               <p>• YouTube — Playthroughs de la communauté et vérification des fins</p>
               <p>• YouTube — Plusieurs vidéos de scènes de « fin mauvaise » et « fin bonne » confirment que les fins existent</p>
-              <p>• Dernière vérification : août 2026</p>
+              <p>• Dernière vérification : {LAST_VERIFIED_LABEL}</p>
             </div>
           </section>
         </div>
@@ -226,7 +233,7 @@ export default function FrAllEndingsGuidePage() {
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/" className="text-circus-red hover:opacity-80">
-              ← RETOUR À L'ACCUEIL EN FRANÇAIS /FR/
+              ← RETOUR À L&apos;ACCUEIL EN FRANÇAIS /FR/
             </Link>
             <Link href="/walkthroughs/all-endings-guide" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION →

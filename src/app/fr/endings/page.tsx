@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "Quelle est la fin mauvaise confirmée ?",
     answer:
-      "«Missing» est la seule fin confirmée comme existante dans la version actuelle. C'est une fin mauvaise (Bad Ending). Les conditions exactes de déclenchement n'ont pas été vérifiées de manière indépendante.",
+      "«Missing» est la seule fin confirmée comme existante dans la version actuelle. C'est une fin mauvaise (Bad Ending). Déclenchement confirmé : choisir « Do nothing » (ne rien faire) lors de la confrontation initiale du Jour 1.",
   },
   {
     question: "Les fins planifiées existent-elles dans la démo ?",
@@ -119,12 +119,12 @@ const routeConfirmed = [
   <>Les <strong>4 fins planifiées</strong> listées par la développeuse (pas encore implémentées)</>,
   <>Les routes principales sont celles de <strong>Pierrot et Harlequin</strong></>,
   <>Le <strong>Jour 1</strong> présente les personnages principaux</>,
-  <>Le <strong>Jour 2</strong> inclut les routes du chapiteau et l'histoire de Columbina</>,
+  <>Le <strong>Jour 2</strong> inclut les routes du chapiteau et l&apos;histoire de Columbina</>,
 ];
 
 const routeUnverified = [
   <>Quelle fin concrète correspond à chaque route</>,
-  <>S'il existe une «vraie fin» exigeant 100 % de complétion</>,
+  <>S&apos;il existe une «vraie fin» exigeant 100 % de complétion</>,
   <>La combinaison exacte de choix pour chaque fin</>,
   <>Si le Docteur et Jester ont des fins propres</>,
   <>Ce que le Jour 3 ajoutera à la structure des fins</>,
@@ -169,9 +169,9 @@ export default function FrEndingsPage() {
             The Freak Circus, de Neko Bueno, compte actuellement {ENDINGS_CONFIRMED} fin confirmée :
             «Missing» (fin mauvaise). La développeuse a planifié {ENDINGS_PLANNED} fins supplémentaires
             (Pierrot&apos;s, Harlequin&apos;s, Protagonist&apos;s et &quot;All together&quot;),
-            mais aucune n'est encore implémentée. La développeuse déclare :
+            mais aucune n&apos;est encore implémentée. La développeuse déclare :
             &quot;the script is still a work in progress, so no endings are fully planned yet.&quot;
-            (le scénario est toujours en cours de développement, aucune fin n'est encore entièrement planifiée).
+            (le scénario est toujours en cours de développement, aucune fin n&apos;est encore entièrement planifiée).
           </p>
         </div>
       </section>
@@ -219,7 +219,7 @@ export default function FrEndingsPage() {
       <section id="confirmed" className="max-w-6xl mx-auto px-4 md:px-12 py-12">
         <h2 className="font-archive text-2xl md:text-3xl mb-4">Fins confirmées</h2>
         <p className="text-faint-paper text-sm mb-8">
-          Pour l'instant, seule {ENDINGS_CONFIRMED} fin a été vérifiée par plusieurs sources indépendantes.
+          Pour l&apos;instant, seule {ENDINGS_CONFIRMED} fin a été vérifiée par plusieurs sources indépendantes.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
@@ -238,7 +238,9 @@ export default function FrEndingsPage() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">Fin mauvaise</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  Liée à la route de Harlequin. Le personnage du joueur disparaît. Les conditions exactes n'ont pas été vérifiées de manière indépendante (on sait qu'elle est liée à l'option «Do nothing» (ne rien faire) lors de la confrontation initiale du Jour 1).
+                  Liée à la route de Harlequin. Le personnage du joueur disparaît. Déclenchement confirmé :
+                  choisir « Do nothing » (ne rien faire) lors de la confrontation initiale du Jour 1
+                  (devlog officiel &quot;Almost there!&quot;, nov. 2025, + deux walkthroughs communautaires indépendants).
                 </td>
                 <td className="p-3 text-faint-paper text-xs">YouTube</td>
               </tr>
@@ -248,7 +250,7 @@ export default function FrEndingsPage() {
         <div className="mt-6 border border-dark-border p-4">
           <p className="text-faint-paper text-xs leading-relaxed">
             <strong className="text-paper">Note :</strong> la développeuse liste 4 fins planifiées sur itch.io
-            (Pierrot&apos;s, Harlequin&apos;s, Protagonist&apos;s, All together), mais aucune n'est implémentée dans
+            (Pierrot&apos;s, Harlequin&apos;s, Protagonist&apos;s, All together), mais aucune n&apos;est implémentée dans
             la version actuelle. La développeuse déclare
             &quot;the script is still a work in progress, so no endings are fully planned yet.&quot;
             Tout nom de fin autre que «Missing» apparaissant sur internet est une spéculation non vérifiée.
@@ -267,7 +269,9 @@ export default function FrEndingsPage() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">Fin mauvaise</div>
             <p className="text-faint-paper text-sm mb-4">
-              Le personnage du joueur disparaît et n'est plus jamais retrouvé. Lié à la route de Harlequin. Les conditions exactes n'ont pas été vérifiées de manière indépendante.
+              Le personnage du joueur disparaît et n&apos;est plus jamais retrouvé. Liée à la route de Harlequin.
+              Déclenchement confirmé : choisir « Do nothing » (ne rien faire) lors de la confrontation initiale
+              du Jour 1 (devlog officiel + deux walkthroughs communautaires indépendants).
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">Source</div>
@@ -282,7 +286,7 @@ export default function FrEndingsPage() {
             La développeuse liste 4 fins planifiées sur itch.io : <strong>Pierrot&apos;s ending</strong>, <strong>Harlequin&apos;s ending</strong>,
             <strong> Protagonist&apos;s ending</strong> et <strong>&quot;All together&quot;</strong> (le protagoniste avec Pierrot et Harlequin en même temps).
             Mais la développeuse avertit aussi : &quot;the script is still a work in progress, so no endings are fully planned yet.&quot;
-            <strong>Aucune de ces fins n'existe dans la version actuelle {CURRENT_VERSION}.</strong>
+            <strong>Aucune de ces fins n&apos;existe dans la version actuelle {CURRENT_VERSION}.</strong>
           </p>
           <p className="text-faint-paper text-xs mt-3">
             Statut par personnage : Pierrot — 0 confirmée (1 planifiée) ; Harlequin — 1 confirmée («Missing») + 1 planifiée ; Protagonist — 0 confirmée (1 planifiée) ; «All together» — planifiée.
@@ -310,10 +314,10 @@ export default function FrEndingsPage() {
               Personnage associé : Harlequin
             </div>
             <p className="text-faint-paper text-sm mb-3">
-              C'est la seule fin confirmée comme existante dans la version actuelle. Les récits de la communauté la décrivent comme une issue sombre de l'histoire de Harlequin : le personnage du joueur disparaît. Les détails concrets de l'intrigue n'ont pas encore été vérifiés de manière indépendante.
+              C&apos;est la seule fin confirmée comme existante dans la version actuelle. Les récits de la communauté la décrivent comme une issue sombre de l&apos;histoire de Harlequin : le personnage du joueur disparaît. Les détails concrets de l&apos;intrigue n&apos;ont pas encore été vérifiés de manière indépendante.
             </p>
             <p className="text-faint-paper text-xs italic">
-              C'est la fin que la plupart des joueurs rencontrent lors du premier run sur la route de Harlequin.
+              C&apos;est la fin que la plupart des joueurs rencontrent lors du premier run sur la route de Harlequin.
             </p>
           </div>
         </div>
@@ -342,7 +346,7 @@ export default function FrEndingsPage() {
       <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
         <h2 className="font-archive text-2xl md:text-3xl mb-4">Ce que nous savons des routes de fins</h2>
         <p className="text-faint-paper text-sm mb-8">
-          La correspondance exacte entre routes et fins n'est pas encore entièrement vérifiée. Voici ce que les sources communautaires confirment :
+          La correspondance exacte entre routes et fins n&apos;est pas encore entièrement vérifiée. Voici ce que les sources communautaires confirment :
         </p>
 
         <div className="grid md:grid-cols-2 gap-6">
@@ -372,12 +376,12 @@ export default function FrEndingsPage() {
         </div>
 
         <div className="mt-8 border border-dark-border border-l-circus-red p-6">
-          <h3 className="font-archive text-lg text-paper mb-2">Pourquoi nous n'avons pas de carte des routes</h3>
+          <h3 className="font-archive text-lg text-paper mb-2">Pourquoi nous n&apos;avons pas de carte des routes</h3>
           <p className="text-faint-paper text-sm leading-relaxed">
-            Contrairement à beaucoup de visual novels, l'arbre complet des routes de The Freak Circus n'a jamais été
+            Contrairement à beaucoup de visual novels, l&apos;arbre complet des routes de The Freak Circus n&apos;a jamais été
             documenté publiquement. Le jeu est en développement actif (version actuelle {CURRENT_VERSION}) et le
-            Jour 3 n'a pas encore été publié. Des membres de la communauté ont partagé des découvertes partielles, mais
-            aucun tableau complet «route → fin» n'a été vérifié de manière indépendante.
+            Jour 3 n&apos;a pas encore été publié. Des membres de la communauté ont partagé des découvertes partielles, mais
+            aucun tableau complet «route → fin» n&apos;a été vérifié de manière indépendante.
           </p>
         </div>
       </section>
@@ -454,7 +458,7 @@ export default function FrEndingsPage() {
             <span className="inline-block w-6 h-px bg-circus-red" />
             INDEX COMPLET
           </div>
-          <h2 className="font-archive text-2xl md:text-3xl text-paper">Index de l'archive</h2>
+          <h2 className="font-archive text-2xl md:text-3xl text-paper">Index de l&apos;archive</h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div>
@@ -471,14 +475,14 @@ export default function FrEndingsPage() {
             <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">FINS</h3>
             <ul className="space-y-2">
               <li><Link href="/fr/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">«Missing» (confirmée)</Link></li>
-              <li><Link href="/fr/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">Vue d'ensemble de toutes les fins</Link></li>
+              <li><Link href="/fr/endings" className="text-faint-paper text-sm hover:text-paper transition-colors">Vue d&apos;ensemble de toutes les fins</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="font-archive text-sm text-paper mb-4 pb-2 border-b border-dark-border">LORE</h3>
             <ul className="space-y-2">
               <li><Link href="/fr/lore/mirror-hall" className="text-faint-paper text-sm hover:text-paper transition-colors">Hall des Miroirs</Link></li>
-              <li><Link href="/fr/lore" className="text-faint-paper text-sm hover:text-paper transition-colors">Vue d'ensemble du lore</Link></li>
+              <li><Link href="/fr/lore" className="text-faint-paper text-sm hover:text-paper transition-colors">Vue d&apos;ensemble du lore</Link></li>
             </ul>
           </div>
           <div>
@@ -493,7 +497,7 @@ export default function FrEndingsPage() {
 
       {/* Continue exploring */}
       <section className="max-w-6xl mx-auto px-4 md:px-12 py-12">
-        <h2 className="font-archive text-2xl md:text-3xl mb-6">Continuer l'exploration</h2>
+        <h2 className="font-archive text-2xl md:text-3xl mb-6">Continuer l&apos;exploration</h2>
         <div className="grid md:grid-cols-3 gap-4">
           {exploreItems.map((item) => (
             <Link key={item.href} href={item.href} className="border border-dark-border p-6 hover:border-circus-red/60 transition-colors group">
@@ -517,7 +521,7 @@ export default function FrEndingsPage() {
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/" className="text-circus-red hover:opacity-80">
-              ← RETOUR À L'ACCUEIL EN FRANÇAIS /FR/
+              ← RETOUR À L&apos;ACCUEIL EN FRANÇAIS /FR/
             </Link>
             <Link href="/endings" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION →

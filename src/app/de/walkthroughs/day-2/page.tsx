@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { DE_FOOTER_NOTE } from "@/i18n/de";
-import { DAY2_RELEASE_DATE, PLAYTIME_LABEL } from "@/lib/site-facts";
+import { CURRENT_VERSION, DAY2_RELEASE_DATE, LAST_VERIFIED_LABEL, PLAYTIME_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function DeDay2Page() {
             Tag-2-Guide
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Tag 2 führt drei neue Charaktere ein — Doctor, Jester und eine erweiterte Rolle für den Ticket Taker. Inhalt in den Zelten, Szenen in der Mirror Hall und die Enthüllung von Columbinas Vergangenheit.
+            Tag 2 führt drei neue Charaktere ein — Doctor, Jester und eine erweiterte Rolle für den Ticket Taker. Community-basierte Inhalte umfassen Szenen in den Zelten, Auftritte in der Mirror Hall und Elemente von Columbinas Vergangenheit.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function DeDay2Page() {
               Tag 2 fügt Doctor und Jester hinzu und erweitert den Ticket Taker.
             </p>
             <p className="text-on-surface-variant text-sm">
-              Tag 2 ist das Content-Update, das Doctor (Zirkusarzt), Jester (Trickbetrüger/Beobachter) einführte und die Rolle des Ticket Takers erweiterte. Der Hauptinhalt umfasst Szenen in den Zelten, Auftritte in der Mirror Hall und die Puppenshow im lila Zelt, die Columbinas Vergangenheit enthüllt.
+              Tag 2 ist das Content-Update, das Doctor (Zirkusarzt) und Jester (Trickbetrüger/Beobachter) einführte und die Rolle des Ticket Takers erweiterte. Community-Berichte beschreiben Szenen in den Zelten, Auftritte in der Mirror Hall und eine Puppenshow im lila Zelt, die Elemente von Columbinas Vergangenheit enthüllen soll.
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function DeDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Quellen:</strong> Konsistent mit den Seiten /de/characters/doctor und /de/characters/jester · Mehrere unabhängige Spielerberichte · Abgleich mit Community-Playthroughs. Tag 2 wurde am {DAY2_RELEASE_DATE} veröffentlicht. Zuletzt geprüft: August 2026.
+            <strong>Quellen:</strong> Offizieller Devlog «Almost there!» (Garula, Nov. 2025) · Konsistent mit den Seiten /de/characters/doctor und /de/characters/jester · Berichte aus Community-Playthroughs. Zuletzt geprüft: {LAST_VERIFIED_LABEL}. Aktueller Build: {CURRENT_VERSION} — Tag 1 und Tag 2 verfügbar. Tag 3 ist geplant.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Dass Tag 2 Doctor, Jester und die Erweiterung des Ticket Takers einführt, ist auf mehreren Seiten dieser Website und in unabhängigen Quellen bestätigt. Die spezifischen Szenendetails stammen aus Community-Berichten und wurden nicht Zeile für Zeile mit den Spieldateien abgeglichen.
+            Dass Tag 2 Doctor, Jester und die Erweiterung des Ticket Takers einführt, wird durch den offiziellen Entwickler-Devlog bestätigt und ist auf mehreren Seiten dieser Website konsistent. Spezifische Szenendetails stammen aus Community-Berichten und wurden nicht Zeile für Zeile mit den Spieldateien abgeglichen.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
             Evidenz-Legende: ✓ BESTÄTIGT · ◐ BASIEREND · ◐ COMMUNITY · △ NICHT VERIFIZIERT · 🧠 THEORIE
@@ -99,7 +99,7 @@ export default function DeDay2Page() {
               In Tag 2 hinzugefügte Charaktere
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Mehrere unabhängige Quellen bestätigen, dass Tag 2 drei Charaktere einführte:
+              Der offizielle Entwickler-Devlog (Garula, Nov. 2025 — «Almost there!») bestätigt, dass das Tag-2-Update drei Charaktere formal einführt; das ist konsistent mit den Charakterseiten dieser Website:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -112,7 +112,7 @@ export default function DeDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> — erweiterte Rolle gegenüber dem Wächter aus Tag 1</span>
+                <span><strong>Ticket Taker</strong> — im Tag-2-Update formal vorgestellt, nachdem er bereits in der Endszene «Missing» von Tag 1 erschien</span>
               </li>
             </ul>
           </div>
@@ -124,6 +124,7 @@ export default function DeDay2Page() {
               Diese Information ist konsistent auf:
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• Offizieller Devlog «Almost there!» (Nov. 2025) — „this update will properly introduce you to Ticket Taker, Jester, and the Doctor“</li>
               <li>• /de/characters/doctor — «Doctor ist einer der drei Charaktere, die im Tag-2-Update hinzugefügt wurden»</li>
               <li>• /de/characters/jester — «Tag-2-Sichtungen &amp; bekannte Szenen»</li>
               <li>• /de/characters/ticket-taker — Ticket Taker erscheint im Content von Tag 2</li>
@@ -159,7 +160,7 @@ export default function DeDay2Page() {
             Jester — Tag-2-Sichtungen
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Status: ◐ COMMUNITY — mehrere unabhängige Spielerberichte
+            Status: ◐ COMMUNITY-BERICHT — mehrere unabhängige Spielerberichte, nicht gegen den aktuellen Build verifiziert
           </p>
           <div className="bg-surface-container border border-primary/20 p-6 mb-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
@@ -170,18 +171,18 @@ export default function DeDay2Page() {
             {[
               {
                 title: "Auftritt in der Mirror Hall",
-                status: "◐ COMMUNITY",
-                desc: "Jesters Spiegelbild erscheint in der Mirror Hall, unabhängig davon, ob Jester physisch anwesend ist. Das Spiegelbild bewegt sich mit einer leichten Verzögerung gegenüber dem Spielercharakter.",
+                status: "◐ COMMUNITY-BERICHT",
+                desc: "Spieler berichten, dass Jesters Spiegelbild in der Mirror Hall erscheint, auch wenn er nicht physisch anwesend ist. Berichte beschreiben, dass sich das Spiegelbild unabhängig vom Spielercharakter bewegt — das exakte Verhalten ist jedoch unbestätigt.",
               },
               {
                 title: "Korruption des Interface-Textes",
-                status: "◐ COMMUNITY",
-                desc: "Während Jester auf dem Bildschirm ist, zeigt der Dialogtext gelegentlich vertauschte Zeichen oder verliert Frames. Dies tritt bei keinem anderen Charakter auf.",
+                status: "◐ COMMUNITY-BERICHT",
+                desc: "Spieler haben berichtet, dass der Dialogtext während Jesters Auftritten gelegentlich vertauschte Zeichen oder ausgelassene Frames zeigt. Ob das beabsichtigtes Design oder ein Darstellungsfehler ist, ist unbestätigt.",
               },
               {
                 title: "Lila Zelt — Puppenshow",
-                status: "◐ COMMUNITY",
-                desc: "Eine Puppenshow im lila Zelt enthüllt Elemente der Vergangenheit, die mit Columbina verbunden sind. Jester scheint der Puppenspieler zu sein. Kann verpasst werden, wenn der Eintritt zu einer bestimmten Uhrzeit erfolgt.",
+                status: "◐ COMMUNITY-BERICHT",
+                desc: "Community-Berichte beschreiben eine Puppenshow im lila Zelt, die Elemente der Vergangenheit enthüllt, die mit Columbina verbunden sind, wobei Jester als Puppenspieler erscheint. Einige Spieler berichten, dass man sie je nach Eintrittszeit verpassen kann. Nicht gegen den aktuellen Build verifiziert.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -209,23 +210,23 @@ export default function DeDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            Columbinas Vergangenheit — Enthüllt in Tag 2
+            Columbinas Vergangenheit — In Tag 2 referenziert
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Status: ◐ BASIEREND — in mehreren unabhängigen Quellen bestätigt
+            Status: ◐ COMMUNITY-BERICHT — YouTube-Playthroughs und Community-Berichte; konsistent mit /de/characters/columbina
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Die Puppenshow im lila Zelt in Tag 2 enthüllt zentrale Elemente von Columbinas Vergangenheit:
+              Der Content von Tag 2 referenziert Berichten zufolge Columbinas Vergangenheit. Community-Berichte und YouTube-Playthroughs beschreiben die folgenden Elemente:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• Columbina war Pierrots frühere Partnerin</li>
-              <li>• Harlequin vergiftete und tötete Columbina</li>
-              <li>• Ihre letzten Worte waren &quot;save me&quot;, die Harlequin falsch interpretierte</li>
-              <li>• Der MC sieht Columbina ähnlich, und deshalb überträgt Pierrot seine Besessenheit</li>
+              <li>• Harlequin vergiftete und verschlang Columbina</li>
+              <li>• Ihre letzten Worte waren &quot;save me&quot;, die Harlequin als Erlaubnis zum Verzehr falsch interpretierte</li>
+              <li>• Der MC sieht Columbina ähnlich, und deshalb überträgt Pierrot seine Besessenheit auf den MC</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              Quellen: Mehrere unabhängige Spielerberichte, Community-Playthroughs, konsistent mit der Seite /de/characters/columbina
+              Quellen: YouTube-Playthroughs, Community-Berichte — konsistent mit der Seite /de/characters/columbina. Nicht Zeile für Zeile mit den Spieldateien abgeglichen.
             </p>
           </div>
         </div>
@@ -242,7 +243,7 @@ export default function DeDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Die Rolle des Ticket Takers wird im Content von Tag 2 erweitert. Spezifische Mechaniken und Szenen sind noch unbestätigt. Community-Mitglieder spekulieren über spiegelbezogene Interaktionen, aber die genauen Details sind nicht verifiziert.
+              Der offizielle Devlog (Garula, Nov. 2025) bestätigt, dass das Tag-2-Update den Ticket Taker neben Jester und Doctor formal einführt — eine Figur, die Spieler bereits aus der Endszene «Missing» von Tag 1 kannten. Spezifische Mechaniken und Szenen des Ticket Takers in Tag 2 sind noch unbestätigt. Community-Mitglieder berichten von spiegelbezogenen Interaktionen, aber die genauen Details sind unverifiziert.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               Für die vollständige Charakteranalyse siehe die <Link href="/de/characters/ticket-taker" className="text-primary hover:underline">Ticket-Taker-Seite</Link>.
@@ -261,7 +262,7 @@ export default function DeDay2Page() {
             {[
               {
                 q: "Was passiert in Tag 2?",
-                a: "Tag 2 führt Doctor und Jester ein und erweitert die Rolle des Ticket Takers. Bekannter Inhalt umfasst Szenen rund um Jester (Spiegelbild in der Mirror Hall, Korruption des Interface-Textes, Puppenshow im lila Zelt) und die Enthüllung von Columbinas Vergangenheit. Die genaue Szenenreihenfolge wird noch verifiziert.",
+                a: "Tag 2 führt Doctor und Jester ein und erweitert die Rolle des Ticket Takers. Community-basierte Inhalte umfassen Jester-Szenen (Spiegelbild in der Mirror Hall, berichtete Korruption des Interface-Textes, eine Puppenshow im lila Zelt) und Elemente von Columbinas Vergangenheit. Die genaue Szenenreihenfolge wird noch verifiziert.",
               },
               {
                 q: "Wie lange dauert Tag 2?",

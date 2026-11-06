@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "Was ist das bestätigte schlechte Ende?",
     answer:
-      "«Missing» ist das einzige Ende, das für die aktuelle Version als existent bestätigt wurde. Es ist ein schlechtes Ende (Bad Ending). Die genauen Auslösebedingungen wurden nicht unabhängig verifiziert.",
+      "«Missing» ist das einzige Ende, das für die aktuelle Version als existent bestätigt wurde. Es ist ein schlechtes Ende (Bad Ending). Auslöser bestätigt: die Option «Do nothing» (nichts tun) in der Eröffnungs-Konfrontation von Tag 1.",
   },
   {
     question: "Gibt es die geplanten Ende in der Demo?",
@@ -237,7 +237,7 @@ export default function DeEndingsPage() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">Schlechtes Ende</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  Verbunden mit Harlequins Route. Der Spielercharakter verschwindet. Die genauen Bedingungen wurden nicht unabhängig verifiziert (bekannt ist, dass es mit der Option «Do nothing» (nichts tun) in der frühen Konfrontation von Tag 1 verknüpft ist).
+                  Verbunden mit Harlequins Route. Der Spielercharakter verschwindet. Auslöser bestätigt: «Do nothing» (nichts tun) in der Eröffnungs-Konfrontation von Tag 1 (offizieller Devlog «Almost there!» plus zwei unabhängige Community-Walkthroughs).
                 </td>
                 <td className="p-3 text-faint-paper text-xs">YouTube</td>
               </tr>
@@ -266,7 +266,7 @@ export default function DeEndingsPage() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">Schlechtes Ende</div>
             <p className="text-faint-paper text-sm mb-4">
-              Der Spielercharakter verschwindet und wird nie wieder gefunden. Verbunden mit Harlequins Route. Die genauen Bedingungen wurden nicht unabhängig verifiziert.
+              Der Spielercharakter verschwindet und wird nie wieder gefunden. Verbunden mit Harlequins Route. Auslöser bestätigt: «Do nothing» (nichts tun) in der Eröffnungs-Konfrontation von Tag 1.
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">Quelle</div>
@@ -309,7 +309,7 @@ export default function DeEndingsPage() {
               Verbundene Figur: Harlequin
             </div>
             <p className="text-faint-paper text-sm mb-3">
-              Es ist das einzige Ende, das für die aktuelle Version als existent bestätigt wurde. Community-Berichte beschreiben es als düsteren Abschluss von Harlequins Geschichte: Der Spielercharakter verschwindet. Die konkreten Handlungsdetails wurden noch nicht unabhängig verifiziert.
+              Es ist das einzige Ende, das für die aktuelle Version als existent bestätigt wurde. Der Auslöser ist bestätigt: «Do nothing» (nichts tun) in der Eröffnungs-Konfrontation von Tag 1. Community-Berichte beschreiben es als düsteren Abschluss von Harlequins Geschichte — die Handlungsdetails darüber hinaus sind Community-Berichten zu verdanken und nicht Zeile für Zeile verifiziert.
             </p>
             <p className="text-faint-paper text-xs italic">
               Es ist das Ende, das die meisten Spieler beim ersten Durchlauf auf Harlequins Route finden.

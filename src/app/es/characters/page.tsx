@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { ES_FOOTER_NOTE } from "@/i18n/es";
-import { CHARACTERS_COUNT, ENDINGS_PLANNED } from "@/lib/site-facts";
+import { CHARACTERS_COUNT, CHARACTER_PROFILES, ENDINGS_PLANNED } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -19,9 +19,44 @@ export const metadata: Metadata = {
     "The Doctor The Freak Circus",
     "Jester The Freak Circus",
     "Ticket Taker",
+    "estaturas personajes The Freak Circus",
+    "cumpleaños personajes The Freak Circus",
+    "nombres personajes The Freak Circus",
   ],
   alternates: { canonical: "https://freak-circus.com/es/characters" },
 };
+
+// Los valores del registro de hechos son literales en inglés; se traducen
+// solo para presentación. Los campos sin fuente oficial se marcan honestamente.
+const ES_VALUE_MAP: Record<string, string> = {
+  Golden: "Dorados",
+  "Poisonous Green": "Verde venenoso",
+  Male: "Hombre",
+  "Silent Yandere": "Yandere silencioso",
+  "Seductive Rival": "Rival seductor",
+  "The Clown": "El payaso",
+  "The Rival": "El rival",
+  "The Trickster": "El bufón",
+  "The Circus Physician": "El médico del circo",
+  "The Gatekeeper": "El guardián",
+  "Deceased Performer": "Artista fallecida",
+};
+const esValue = (v?: string) => (v ? (ES_VALUE_MAP[v] ?? v) : undefined);
+
+const ES_NOT_DISCLOSED = "No revelado oficialmente";
+
+function FactCell({ value }: { value?: string }) {
+  const v = esValue(value);
+  if (v) {
+    return (
+      <span className="text-paper">
+        {v}{" "}
+        <span className="text-green-500" title="Confirmado por fuente oficial o de múltiples fuentes">✓</span>
+      </span>
+    );
+  }
+  return <span className="text-faint-paper">{ES_NOT_DISCLOSED}</span>;
+}
 
 const characters = [
   {
@@ -122,6 +157,60 @@ export default function EsCharacters() {
             </Link>
           </div>
         </div>
+
+        {/* ═══ TABLA DE DATOS CONFIRMADOS ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            SOLO DATOS CON FUENTE — SIN INVENCIONES
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">
+            ESTATURAS, OJOS Y CUMPLEAÑOS — QUÉ ESTÁ REALMENTE CONFIRMADO
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-3xl leading-relaxed">
+            Las wikis de fans circulan cumpleaños, edades y medidas inventadas para estos personajes. Esta tabla
+            lista solo lo que se remonta a una base oficial o de múltiples fuentes — todo lo demás se marca como{" "}
+            <em>no revelado oficialmente</em>, no se rellena con suposiciones. Los datos provienen del registro de
+            hechos del sitio, el mismo que usa la versión en inglés.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border">
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">PERSONAJE</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">ALTURA</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">OJOS</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">GÉNERO</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">ARQUETIPO</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">CUMPLEAÑOS</th>
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border">
+                    <td className="p-3">
+                      <Link href={`/es/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {ch.name}
+                      </Link>
+                      <span className="block text-faint-paper text-xs">{esValue(ch.role) ?? ch.role}</span>
+                    </td>
+                    <td className="p-3 text-xs"><FactCell value={ch.height} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.eyes} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.gender} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.archetype} /></td>
+                    <td className="p-3 text-xs">
+                      <span className="text-faint-paper">{ES_NOT_DISCLOSED}</span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper text-xs mt-4 leading-relaxed">
+            Ningún cumpleaños de ningún personaje ha sido revelado oficialmente por la desarrolladora. Si encuentras
+            una fuente oficial, envíala desde la <Link href="/es/contribute" className="text-circus-red hover:opacity-80">página de contribución</Link>.
+          </p>
+        </section>
 
         {/* ═══ RELACIONES ENTRE PERSONAJES ═══ */}
         <section className="py-12 border-t border-dark-border">
