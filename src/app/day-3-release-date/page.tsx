@@ -6,9 +6,9 @@ import Day3Subscribe from "@/components/Day3Subscribe";
 import { CURRENT_VERSION, ENDINGS_PLANNED, RELEASED_DAYS_LABEL } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
-  title: "Is The Freak Circus Day 3 Out? No — Release Status & Timeline",
+  title: "Freak Circus Day 3 Release Tracker — No Date Announced (Verified)",
   description:
-    "No — The Freak Circus Day 3 has not been publicly released and no official release date has been announced. See the latest development status, official updates, and timeline.",
+    "Verified tracker for The Freak Circus Day 3: no official release date announced, no public build. Last verified against official sources — confirmed updates, rumor debunks, and where to check official news.",
   keywords: [
     "Freak Circus Day 3 release date",
     "Freak Circus v0.3",
@@ -20,23 +20,43 @@ export const metadata: Metadata = {
     "Freak Circus roadmap",
   ],
   openGraph: {
-    title: "Is The Freak Circus Day 3 Out? No — Release Status & Timeline",
+    title: "Freak Circus Day 3 Release Tracker — No Date Announced (Verified)",
     description:
-      "No — The Freak Circus Day 3 has not been publicly released and no official release date has been announced. See the latest development status, official updates, and timeline.",
+      "Verified tracker for The Freak Circus Day 3: no official release date announced, no public build. Confirmed updates, rumor debunks, and official sources.",
     type: "article",
     url: "https://freak-circus.com/day-3-release-date",
     siteName: "Freak Circus Hub",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Is The Freak Circus Day 3 Out? No — Release Status & Timeline",
+    title: "Freak Circus Day 3 Release Tracker — No Date Announced (Verified)",
     description:
-      "No — The Freak Circus Day 3 has not been publicly released and no official release date has been announced. See the latest development status, official updates, and timeline.",
+      "Verified tracker for The Freak Circus Day 3: no official release date announced, no public build. Confirmed updates, rumor debunks, and official sources.",
   },
   alternates: {
     canonical: "https://freak-circus.com/day-3-release-date",
   },
 };
+
+const LAST_VERIFIED = "2026-11-04";
+
+/* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
+const badge = {
+  confirmed: "bg-primary/15 text-primary border-primary/40",
+  unknown: "bg-surface-container text-on-surface-variant border-outline/30",
+  unverified: "bg-blood/10 text-blood border-blood/40",
+  theory: "bg-tertiary/10 text-tertiary border-tertiary/40",
+} as const;
+
+type BadgeKind = keyof typeof badge;
+
+function StatusBadge({ kind, children }: { kind: BadgeKind; children: React.ReactNode }) {
+  return (
+    <span className={`font-[JetBrains_Mono] text-[11px] px-2 py-0.5 border whitespace-nowrap ${badge[kind]}`}>
+      {children}
+    </span>
+  );
+}
 
 const faqData = [
   {
@@ -48,8 +68,8 @@ const faqData = [
     a: "Day 3 is in active development — confirmed by the developer's public roadmap and weekly blog updates. However, \"in development\" is not the same as \"released\" or \"date announced.\"",
   },
   {
-    q: "What is the latest development update?",
-    a: "As of November 4, 2026, the latest weekly update (October 30) says the week went to fixing different parts of the beta so everything works properly and is presented clearly; some placeholders will be kept for later, but with the beta foundation in place the developer expects remaining work to go much faster; some character dialogue is still not completely finalized and may change. The developer's October 29 post confirms the first beta tests are already underway (a closed beta) and that they will soon move on to the rest of the game. The October 23 update said the player name-input bug was worked around by skipping that part for now, and most of what will be included in the beta is already finished and working. The October 16 update said one part of the Day 3 beta is finished and the beta covers around 30-40% of what the update will include. No official release date, beta access window, or public build has been announced.",
+    q: "Is Day 3 in beta?",
+    a: "A closed beta is in progress: the developer confirmed on October 29, 2026 that first beta tests are underway, and the October 30 weekly update describes fixing beta parts. There is no public beta signup, window, or build.",
   },
   {
     q: "Can I play Day 3 now?",
@@ -65,11 +85,103 @@ const faqData = [
   },
   {
     q: "Are YouTube Day 3 videos real?",
-    a: "No. As of August 2026, no public Day 3 build exists. YouTube videos claiming to show Day 3 content, leaks, or unlocked scenes use fabricated, modded, or speculative content.",
+    a: "No. As of the last verification, no public Day 3 build exists. YouTube videos claiming to show Day 3 content, leaks, or unlocked scenes use fabricated, modded, or speculative content.",
   },
   {
     q: "What should I do while waiting for Day 3?",
-    a: `Play the current ${CURRENT_VERSION} build. The current build has 1 confirmed ending (Missing). The developer has planned 4 additional endings, but none are implemented yet. Read the lore archive and save before every major choice.`,
+    a: `Play the current ${CURRENT_VERSION} build. The current build has 1 confirmed ending (Missing). The developer has planned ${ENDINGS_PLANNED} additional endings, but none are implemented yet. Read the lore archive and save before every major choice.`,
+  },
+];
+
+/* 发布状态表：条目/状态/依据 */
+const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: string }[] = [
+  { item: "Day 3 release date", kind: "unknown", status: "Not announced", note: "No date given by the developer at any point" },
+  { item: "Playable public build", kind: "unknown", status: "None", note: `itch.io still serves ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
+  { item: "Official release announcement", kind: "unknown", status: "Not made", note: "No release post on official channels" },
+  { item: "Development progress", kind: "confirmed", status: "Active — closed beta in progress", note: "Developer post 2026-10-29 + weekly update 2026-10-30" },
+  { item: "Public beta", kind: "unknown", status: "Not available", note: "Closed beta only; no signup or window announced" },
+  { item: "\"Chapter 3\" availability", kind: "unknown", status: "Not confirmed", note: "\"Chapter 3\" is the community name for the same Day 3 update" },
+];
+
+const officiallyConfirmed = [
+  "The update is in active development by the sole creator (canon-clarification post, 2026-10-05).",
+  "The update script is finished; programming and art are the remaining work (roadmap + weekly updates since mid-2026).",
+  "A closed beta is underway: first beta tests started before 2026-10-29; the week of 2026-10-30 went to fixing beta parts for correctness and presentation (official posts, 2026-10-29 / 2026-10-30).",
+  "The Day 3 beta covers roughly 30–40% of what the update will include — the developer's own scope estimate, not a schedule (weekly update, 2026-10-16).",
+  "The developer wants to release the update sometime this year but explicitly cannot promise a date (official AMA, 2026-08-28).",
+  `The current public build is ${CURRENT_VERSION} with one confirmed ending (Missing); ${ENDINGS_PLANNED} further endings are planned but not implemented (official FAQ planning + in-game verification).`,
+  "Only official blogs and official social media count as canon confirmation; moderators' personal blogs do not (developer statement, 2026-10-05).",
+];
+
+/* 辟谣观察：针对说法给证据，不点名任何网站 */
+const misinformationWatch = [
+  {
+    claim: "\"Day 3 full download\" or Day 3 APK files",
+    evidence: `No public Day 3 build exists; the only legitimate distribution is the official itch.io listing, which still serves ${CURRENT_VERSION} (checked ${LAST_VERIFIED}). Unauthorized copies are commonly bundled with adware.`,
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "FALSE / UNSAFE",
+  },
+  {
+    claim: "Day 3 leaked gameplay or unlocked-scene videos",
+    evidence: "With no public or leaked build available, footage presented as Day 3 cannot come from the real game. Fabricated, modded, or speculative content is common in this niche.",
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "NOT REAL GAMEPLAY",
+  },
+  {
+    claim: "Specific Day 3 release dates shared on social media",
+    evidence: "The developer stated there is no set time and cannot promise a date (official AMA, 2026-08-28). Any specific date not posted through official channels did not come from the developer.",
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "NOT OFFICIAL",
+  },
+  {
+    claim: "Detailed Day 3 mechanics, stats, and ending guides",
+    evidence: "The closed beta covers only ~30–40% of the update (developer estimate, 2026-10-16) and dialogue is still being finalized (2026-10-30). Complete-mechanics guides ahead of release are speculation, not verification.",
+    verdict: "theory" as BadgeKind,
+    verdictLabel: "SPECULATION",
+  },
+  {
+    claim: "\"Day 3 is cancelled / abandoned\"",
+    evidence: "Contradicted by weekly development updates through 2026-10-30 and the in-progress closed beta (official posts).",
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "CONTRADICTED",
+  },
+];
+
+const officialSources = [
+  {
+    name: "Official itch.io listing",
+    url: "https://garula.itch.io/the-freak-circus",
+    note: "Current public build, files, and the only legitimate download.",
+  },
+  {
+    name: "Official itch.io devlog",
+    url: "https://garula.itch.io/the-freak-circus/devlog",
+    note: "Release posts and version announcements, straight from the developer.",
+  },
+  {
+    name: "Official TFC Blog",
+    url: null,
+    note: "Weekly Day 3 development updates and developer statements. Linked from official channels — we do not guess URLs.",
+  },
+  {
+    name: "Developer social accounts",
+    url: null,
+    note: "Creator Tumblr roadmap and official X accounts. Per the developer (2026-10-05), these are the canon-confirmation channels.",
+  },
+];
+
+const changeLog = [
+  {
+    date: "2026-11-05",
+    change: "Page restructured into a Release Tracker: verification status header, release status table, reverse-chronological verified updates, misinformation watch, and this change log.",
+    source: "Editorial (this site)",
+    reason: "Make verification status and update history explicit; no new official facts since the last source check.",
+  },
+  {
+    date: "2026-11-04",
+    change: "Sources checked; status unchanged: no release date, no public build. Added 2026-10-29 closed-beta statement and 2026-10-30 weekly update.",
+    source: "Official TFC Blog (2026-10-29 post, 2026-10-30 weekly update)",
+    reason: "Scheduled weekly verification against official channels.",
   },
 ];
 
@@ -237,7 +349,7 @@ export default function Day3ReleaseDatePage() {
     <main className="min-h-screen bg-surface">
       <Navigation />
 
-      {/* Hero + Quick Answer */}
+      {/* Hero + Verification Status */}
       <section className="bg-surface min-h-[50vh] flex flex-col justify-center pt-8 pb-16 px-4 md:px-16 relative overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-surface" />
@@ -246,24 +358,31 @@ export default function Day3ReleaseDatePage() {
           <div className="flex flex-wrap gap-3 mb-6">
             <span className="font-[JetBrains_Mono] text-xs px-3 py-1 border border-outline/30 text-on-surface-variant">STATUS CHECK</span>
             <span className="font-[JetBrains_Mono] text-xs px-3 py-1 border border-outline/30 text-on-surface-variant">FAN-MAINTAINED</span>
+            <span className="font-[JetBrains_Mono] text-xs px-3 py-1 border border-primary/50 text-primary">VERIFICATION-FIRST</span>
           </div>
           <h1 className="font-[Creepster] text-4xl md:text-6xl text-primary mb-6">
-            Day 3 Release Date
+            Day 3 Release Tracker
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Is Freak Circus Day 3 out yet? Everything we know from official sources, developer roadmaps, and verified community signals.
+            Is Freak Circus Day 3 out? Is there a release date? What&apos;s the latest verified news? Three answers, one page — confirmed facts separated from community speculation.
           </p>
 
-          {/* Quick Answer Box */}
+          {/* Verification Status Card */}
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
-            <div className="flex items-center gap-3 mb-4">
-              <span className="font-[JetBrains_Mono] text-xs text-primary">QUICK ANSWER</span>
+            <div className="flex items-center justify-between gap-3 mb-4 flex-wrap">
+              <span className="font-[JetBrains_Mono] text-xs text-primary">VERIFICATION STATUS</span>
+              <span className="font-[JetBrains_Mono] text-xs text-on-surface-variant">
+                Last verified: {LAST_VERIFIED}
+              </span>
             </div>
-            <p className="text-foreground text-lg font-bold mb-2">
-              No. Day 3 is not publicly confirmed as playable yet.
+            <p className="text-foreground text-2xl font-bold mb-2">
+              Not officially announced.
             </p>
-            <p className="text-on-surface-variant text-sm">
-              No official release date has been announced. The developer has not provided a specific date, beta access window, or playable build. The current public version remains {CURRENT_VERSION}.
+            <p className="text-on-surface-variant text-sm mb-4">
+              No release date, no public beta, no playable Day 3 build. The current public version remains {CURRENT_VERSION} ({RELEASED_DAYS_LABEL}). A closed beta is in progress.
+            </p>
+            <p className="text-on-surface-variant text-xs border-t border-outline/20 pt-3">
+              We track official announcements and separate confirmed information from community speculation. The date above changes only when we complete a real check of official sources — never to simulate freshness.
             </p>
           </div>
         </div>
@@ -276,23 +395,30 @@ export default function Day3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Current Status Table */}
+      {/* Release Status */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-8">Current Status</h2>
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Release Status</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            Every row answers one specific question. Anything not backed by an official source is marked <StatusBadge kind="unknown">NOT ANNOUNCED</StatusBadge> or <StatusBadge kind="theory">SPECULATION</StatusBadge> — we don&apos;t fill gaps with guesses.
+          </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-outline/20">
+              <thead>
+                <tr className="border-b border-outline/20 bg-surface-container/70">
+                  <th className="p-4 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase tracking-wider">Item</th>
+                  <th className="p-4 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase tracking-wider">Status</th>
+                  <th className="p-4 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase tracking-wider">Basis</th>
+                </tr>
+              </thead>
               <tbody>
-                {[
-                  { field: "Released?", value: "Not officially released yet" },
-                  { field: "Latest progress source checked", value: "2026-11-04 — official TFC Blog weekly Day 3 update of October 30, 2026 (beta parts fixed for correctness and presentation; some placeholders and unfinalized dialogue remain; developer says remaining work should now be much faster)" },
-                  { field: "Official source reading", value: "The October 30 weekly update: the week went to fixing different parts of the beta so everything works properly and is presented clearly; some placeholders will be kept for later work, but with the beta foundation in place the developer expects the remaining work to go much faster; some character dialogue is still not completely finalized and may change. The October 29 developer post: first beta tests are already underway, and the developer says they will soon be able to move on to the rest of the game — a closed beta, not a public one. The October 23 weekly update: the player name-input bug is still unfixed but was worked around by skipping that part for now; most of what will be included in the beta is already finished and working, with only a few more adjustments before variables for previous choices from Days 2 and 3 are added later; developer stresses that preparing everything for beta testing is one of the most time-consuming parts, since choices must work even before everything is ready; small background interactions were added for atmosphere. The October 16 weekly update: shorter than usual — the developer took a few days off for their health after a stressful stretch; one part of the Day 3 beta is finished, and only another choice path plus enabling the player name-input option remain before that part is ready for testing; the beta covers around 30-40% of what the update will include, and developer again stresses tester feedback is key; counterfeits of the Pierrot plush flagged, with Gimme Swag the only official store. Through October 9: the week went to coding and the shop with no new art shown (placeholders in use); a new very short scene mentioning Columbina was added, and the developer plans to design Columbina soon so flashback scenes have defined silhouettes without revealing too much yet. Through October 3-5: coding making good progress despite new art needed for new scenes; developer confirms he is still the sole creator and that only official blogs and official social media count as canon confirmation. Through Sep 25: café-scene choices being polished while programming moved to the next scene; developer estimates being almost halfway through the content planned for beta testing (self-described estimate, not a schedule). In the Aug 28 AMA the developer said beta testing is taking considerable time and they hope to release the update sometime this year, with no promises. No release date, public beta, or playable build has been announced" },
-                  { field: "Confirmed", value: "Development is active. A progress checklist or weekly update is not a playable-build, public-beta, or release-date announcement" },
-                  { field: "Unconfirmed", value: "Exact release date, full route changes, ending impact, Chapter 3 wording, public build timing, APKs, mirrors, and reposted downloads" },
-                ].map((row) => (
-                  <tr key={row.field} className="border-b border-outline/10">
-                    <td className="p-4 text-foreground font-bold bg-surface-container/50 whitespace-nowrap">{row.field}</td>
-                    <td className="p-4 text-on-surface-variant">{row.value}</td>
+                {releaseStatusRows.map((row) => (
+                  <tr key={row.item} className="border-b border-outline/10">
+                    <td className="p-4 text-foreground font-bold">{row.item}</td>
+                    <td className="p-4">
+                      <StatusBadge kind={row.kind}>{row.status}</StatusBadge>
+                    </td>
+                    <td className="p-4 text-on-surface-variant text-xs">{row.note}</td>
                   </tr>
                 ))}
               </tbody>
@@ -328,15 +454,33 @@ export default function Day3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Timeline */}
+      {/* What Is Officially Confirmed */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Timeline of Public Day 3 Signals</h2>
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">What Is Officially Confirmed?</h2>
           <p className="text-on-surface-variant text-sm mb-8">
-            This timeline tracks creator-linked and community-observed signals about Day 3 progress. Each entry is a public signal, not a release confirmation.
+            Only statements traceable to an official source. Each item names its basis.
+          </p>
+          <ul className="space-y-3">
+            {officiallyConfirmed.map((fact, i) => (
+              <li key={i} className="flex items-start gap-3 bg-surface-container border border-outline/20 p-4">
+                <span className="text-primary mt-0.5">✓</span>
+                <span className="text-on-surface text-sm leading-relaxed">{fact}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Latest Verified Updates（倒序） */}
+      <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Latest Verified Updates</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            Reverse chronological — newest first. Each entry records the date, the signal, its source, and how much weight it deserves.
           </p>
           <div className="relative pl-8 border-l border-outline/20 space-y-8">
-            {timelineEvents.map((event, i) => (
+            {[...timelineEvents].reverse().map((event, i) => (
               <div key={i} className="relative">
                 <div className="absolute -left-[37px] top-1 w-3 h-3 bg-primary rounded-full" />
                 <span className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-widest block mb-1">
@@ -353,31 +497,84 @@ export default function Day3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Rumor Warning */}
+      {/* Misinformation Watch */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-8">Rumor &amp; Unverified Content Warning</h2>
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Misinformation Watch</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            Common claims in circulation, checked against verifiable evidence. We address claims, not other websites.
+          </p>
+          <div className="space-y-4">
+            {misinformationWatch.map((item, i) => (
+              <div key={i} className="bg-surface-container border border-outline/20 p-6">
+                <div className="flex items-start justify-between gap-3 flex-wrap mb-3">
+                  <h3 className="font-[Epilogue] text-foreground font-bold text-sm">{item.claim}</h3>
+                  <StatusBadge kind={item.verdict}>{item.verdictLabel}</StatusBadge>
+                </div>
+                <p className="text-on-surface-variant text-sm leading-relaxed">
+                  <span className="font-[JetBrains_Mono] text-xs text-primary block mb-1">EVIDENCE</span>
+                  {item.evidence}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Where to Check Official News */}
+      <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Where to Check Official News</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            These are the only channels whose statements we treat as confirmed. If a claim can&apos;t be traced here, it stays unverified.
+          </p>
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-surface-container border border-outline/20 p-6">
-              <h3 className="font-[JetBrains_Mono] text-xs text-blood uppercase tracking-wider mb-3">⚠️ NOT VERIFIED</h3>
-              <ul className="space-y-2 text-on-surface-variant text-sm">
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> YouTube &quot;Day 3 leak&quot; or &quot;unlocked scene&quot; videos</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> APK downloads claiming to be Day 3</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> Play Store or third-party reposts of the game</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> &quot;Confirmed release date&quot; claims without official source</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> Screenshots or CG previews not from official channels</li>
-              </ul>
-            </div>
-            <div className="bg-surface-container border border-outline/20 p-6">
-              <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">✓ VERIFIED SOURCES</h3>
-              <ul className="space-y-2 text-on-surface-variant text-sm">
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> Official itch.io listing and devlog</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> Official TFC Blog weekly updates</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> Creator Tumblr roadmap checklist</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> Patreon early-access updates (creator-linked)</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> This page (Freak Circus Hub) — sourced from the above</li>
-              </ul>
-            </div>
+            {officialSources.map((s) => (
+              <div key={s.name} className="bg-surface-container border border-outline/20 p-6">
+                <h3 className="font-[Epilogue] text-foreground font-bold mb-2">
+                  {s.url ? (
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                      {s.name} ↗
+                    </a>
+                  ) : (
+                    s.name
+                  )}
+                </h3>
+                <p className="text-on-surface-variant text-sm">{s.note}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Change Log */}
+      <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Change Log</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            What changed on this page, when, and why. The &quot;last verified&quot; date at the top only moves when a real source check is recorded here.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-outline/20">
+              <thead>
+                <tr className="border-b border-outline/20 bg-surface-container/70">
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">Date</th>
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">Change</th>
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">Source</th>
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">Reason</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[...changeLog].reverse().map((row, i) => (
+                  <tr key={i} className="border-b border-outline/10 align-top">
+                    <td className="p-3 font-[JetBrains_Mono] text-xs text-primary whitespace-nowrap">{row.date}</td>
+                    <td className="p-3 text-on-surface text-xs">{row.change}</td>
+                    <td className="p-3 text-on-surface-variant text-xs">{row.source}</td>
+                    <td className="p-3 text-on-surface-variant text-xs">{row.reason}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
@@ -433,7 +630,7 @@ export default function Day3ReleaseDatePage() {
           }),
         }}
       />
-      
+
     </main>
   );
 }
