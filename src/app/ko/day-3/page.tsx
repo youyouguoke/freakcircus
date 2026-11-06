@@ -164,8 +164,8 @@ const officialSources = [
   },
   {
     name: "공식 TFC Blog",
-    url: null,
-    note: "3일차 주간 개발 업데이트와 개발자 성명. 공식 채널에서 링크로 들어갑니다 — URL은 추측하지 않습니다.",
+    url: "https://freakcircusofhorrors.tumblr.com",
+    note: "3일차 주간 개발 업데이트와 개발자 성명. 크리에이터의 공식 Tumblr(@freakcircusofhorrors)에 게시됩니다.",
   },
   {
     name: "개발자 소셜 계정",

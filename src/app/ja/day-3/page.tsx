@@ -164,8 +164,8 @@ const officialSources = [
   },
   {
     name: "公式 TFC ブログ",
-    url: null,
-    note: "Day 3 の週次開発アップデートと開発者声明。公式チャネルからのリンク経由 — URL は推測しない。",
+    url: "https://freakcircusofhorrors.tumblr.com",
+    note: "Day 3 の週次開発アップデートと開発者声明。クリエイターの公式 Tumblr（@freakcircusofhorrors）で公開。",
   },
   {
     name: "開発者の SNS アカウント",

@@ -164,8 +164,8 @@ const officialSources = [
   },
   {
     name: "官方 TFC Blog",
-    url: null,
-    note: "Day 3 每周开发更新与开发者声明。从官方渠道链接进入 —— 我们不猜测 URL。",
+    url: "https://freakcircusofhorrors.tumblr.com",
+    note: "Day 3 每周开发更新与开发者声明，发布于创作者官方 Tumblr（@freakcircusofhorrors）。",
   },
   {
     name: "开发者社交账号",

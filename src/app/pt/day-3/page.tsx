@@ -163,8 +163,8 @@ const officialSources = [
   },
   {
     name: "Blog oficial da TFC",
-    url: null,
-    note: "Atualizações semanais de desenvolvimento do Dia 3 e declarações da desenvolvedora. Link indicado nos canais oficiais — não inventamos URLs.",
+    url: "https://freakcircusofhorrors.tumblr.com",
+    note: "Atualizações semanais de desenvolvimento do Dia 3 e declarações da desenvolvedora, publicadas no Tumblr oficial da criadora (@freakcircusofhorrors).",
   },
   {
     name: "Redes sociais da desenvolvedora",
