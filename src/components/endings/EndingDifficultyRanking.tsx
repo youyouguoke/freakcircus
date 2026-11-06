@@ -1,7 +1,7 @@
 "use client";
 
 const rankings = [
-  { rank: 1, name: "Missing", character: "Harlequin", difficulty: "Unknown", desc: "The only confirmed ending. Specific trigger conditions have not been independently verified." },
+  { rank: 1, name: "Missing", character: "Harlequin", difficulty: "Unknown", desc: "The only confirmed ending. Trigger confirmed: 'do nothing' at the Day 1 opening confrontation." },
 ];
 
 export default function EndingDifficultyRanking() {

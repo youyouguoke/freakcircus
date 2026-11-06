@@ -135,7 +135,7 @@ const guides = [
   { name: `Los ${ENDINGS_TOTAL} finales de un vistazo`, href: "/es/endings" },
   { name: "Walkthrough del Día 1", href: "/es/walkthroughs/pierrot-main-route" },
   { name: "Walkthrough del Día 2", href: "/es/walkthroughs/day-2" },
-  { name: "Guía de guardado y datos (EN)", href: "/walkthroughs/save-guide" },
+  { name: "Guía de guardado y datos (EN)", href: "/guides/save-resume" },
 ];
 
 const exploreItems = [
@@ -195,7 +195,7 @@ export default function EsEndings() {
             <div className="font-archive text-lg text-paper group-hover:text-circus-red transition-colors">Guía para desbloquear todos los finales</div>
             <p className="text-faint-paper text-sm mt-1">Walkthrough detallado de cada final, paso a paso (en inglés)</p>
           </Link>
-          <Link href="/walkthroughs/save-guide" className="flex-1 min-w-[260px] border border-dark-border p-5 hover:border-circus-red/60 transition-colors group">
+          <Link href="/guides/save-resume" className="flex-1 min-w-[260px] border border-dark-border p-5 hover:border-circus-red/60 transition-colors group">
             <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">ESENCIAL · EN</div>
             <div className="font-archive text-lg text-paper group-hover:text-circus-red transition-colors">Guía de guardado y datos</div>
             <p className="text-faint-paper text-sm mt-1">Puntos de guardado clave, contadores ocultos y estrategia multirrun (en inglés)</p>

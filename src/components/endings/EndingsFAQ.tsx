@@ -5,7 +5,7 @@ const faqs = [
   },
   {
     q: "What is the confirmed ending?",
-    a: "\"Missing\" is the only independently confirmed ending. It is a Bad Ending associated with Harlequin's route. Community reports describe it as an ending where the player character goes missing. Specific trigger conditions have not been independently verified.",
+    a: "\"Missing\" is the only independently confirmed ending. It is a Bad Ending associated with Harlequin's route. Community reports describe it as an ending where the player character goes missing. Trigger confirmed: choosing 'do nothing' at the Day 1 opening confrontation.",
   },
   {
     q: "Are there secret or hidden endings?",

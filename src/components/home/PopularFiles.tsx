@@ -43,7 +43,7 @@ const files = [
     fullDesc: "The Doctor serves as the circus physician, but his medical knowledge extends into territory that players find increasingly unsettling. This theory analysis examines the clinical observations that break the fourth wall, the mirror connection that appears in Scene 9 only after failing his route once, and the five hidden medical files that reveal the circus's true purpose. Key evidence: The Doctor's precognitive references to endings before they occur, his awareness of save file states, the hex patterns found in crash logs after his route, and the unused voice lines suggesting he was originally designed as the primary antagonist.",
     href: "/theories",
     related: [
-      { name: "Save Guide", href: "/walkthroughs/save-guide" },
+      { name: "Save Guide", href: "/guides/save-resume" },
       { name: "Mirror Hall Lore", href: "/lore/mirror-hall" },
     ],
   },

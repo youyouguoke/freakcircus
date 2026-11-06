@@ -136,7 +136,7 @@ const guides = [
   { name: `Все ${ENDINGS_TOTAL} концовки сразу`, href: "/ru/endings" },
   { name: "Прохождение Дня 1", href: "/ru/walkthroughs/pierrot-main-route" },
   { name: "Прохождение Дня 2", href: "/ru/walkthroughs/day-2" },
-  { name: "Гайд по сохранениям и данным", href: "/walkthroughs/save-guide" },
+  { name: "Гайд по сохранениям и данным", href: "/guides/save-resume" },
 ];
 
 const exploreItems = [
@@ -196,7 +196,7 @@ export default function RuEndings() {
             <div className="font-archive text-lg text-paper group-hover:text-circus-red transition-colors">Гайд по открытию всех концовок</div>
             <p className="text-faint-paper text-sm mt-1">Подробное прохождение каждой концовки, шаг за шагом</p>
           </Link>
-          <Link href="/walkthroughs/save-guide" className="flex-1 min-w-[260px] border border-dark-border p-5 hover:border-circus-red/60 transition-colors group">
+          <Link href="/guides/save-resume" className="flex-1 min-w-[260px] border border-dark-border p-5 hover:border-circus-red/60 transition-colors group">
             <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">ВАЖНО · EN</div>
             <div className="font-archive text-lg text-paper group-hover:text-circus-red transition-colors">Гайд по сохранениям и данным (EN)</div>
             <p className="text-faint-paper text-sm mt-1">Ключевые точки сохранения, скрытые счётчики и мультиран-стратегия (на английском)</p>

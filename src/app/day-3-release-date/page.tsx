@@ -445,7 +445,7 @@ export default function Day3ReleaseDatePage() {
               <h3 className="font-[Epilogue] text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-2">Unlock All Endings</h3>
               <p className="text-on-surface-variant text-sm">1 confirmed ending (Missing). The developer has planned {ENDINGS_PLANNED} additional endings, but none are implemented yet. Save before every major choice to prepare for future updates.</p>
             </Link>
-            <Link href="/walkthroughs/save-guide" className="bg-surface-container border border-outline/20 p-6 hover:border-primary transition-colors group">
+            <Link href="/guides/save-resume" className="bg-surface-container border border-outline/20 p-6 hover:border-primary transition-colors group">
               <div className="font-[JetBrains_Mono] text-xs text-primary mb-2">PREPARE</div>
               <h3 className="font-[Epilogue] text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-2">Set Up Save Files</h3>
               <p className="text-on-surface-variant text-sm">Create separate saves for each route. Community members have speculated about a hidden counter that tracks player history, but this is unverified.</p>

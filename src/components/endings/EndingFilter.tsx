@@ -14,7 +14,7 @@ export default function EndingFilter() {
     <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
       <div className="max-w-6xl mx-auto">
         <div className="font-[JetBrains_Mono] text-xs text-on-surface-variant mb-8">
-          // Filter Archive
+          {"// Filter Archive"}
         </div>
         <div className="flex flex-wrap gap-3">
           {filters.map((filter) => (

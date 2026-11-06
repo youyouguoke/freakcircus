@@ -30,7 +30,7 @@ export default function PlayerReactions() {
         <div className="grid md:grid-cols-2 gap-6">
           {reactions.map((r, i) => (
             <div key={i} className="bg-surface-container border border-outline/20 p-6">
-              <div className="text-4xl text-primary mb-4">"</div>
+              <div className="text-4xl text-primary mb-4">&quot;</div>
               <blockquote className="text-on-surface-variant italic mb-4">
                 {r.quote}
               </blockquote>

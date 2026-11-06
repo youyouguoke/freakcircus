@@ -70,9 +70,9 @@ const embeddableCharts = [
   {
     title: "세이브 포인트 가이드",
     description: "숨겨진 카운터 설명이 포함된 모든 루트의 필수 세이브 위치.",
-    url: "https://freak-circus.com/walkthroughs/save-guide",
+    url: "https://freak-circus.com/guides/save-resume",
     pageHref: "/ko/guides/save-resume",
-    embedCode: `<a href=\"https://freak-circus.com/walkthroughs/save-guide\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
+    embedCode: `<a href=\"https://freak-circus.com/guides/save-resume\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
     tags: ["세이브", "가이드", "필수"],
   },
 ];

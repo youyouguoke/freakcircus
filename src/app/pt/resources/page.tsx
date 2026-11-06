@@ -70,9 +70,9 @@ const embeddableCharts = [
   {
     title: "Guia de pontos de salvamento",
     description: "Localizações de salvamento essenciais para todas as rotas com explicações de contadores ocultos.",
-    url: "https://freak-circus.com/walkthroughs/save-guide",
+    url: "https://freak-circus.com/guides/save-resume",
     pageHref: "/pt/guides/save-resume",
-    embedCode: `<a href=\"https://freak-circus.com/walkthroughs/save-guide\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
+    embedCode: `<a href=\"https://freak-circus.com/guides/save-resume\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
     tags: ["salvamento", "guia", "essencial"],
   },
 ];

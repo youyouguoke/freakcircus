@@ -18,7 +18,7 @@ export default function EndingOverview() {
 
           <div>
             <h3 className="font-bold text-foreground mb-2">What endings exist in the current build?</h3>
-            <p>The current build ({CURRENT_VERSION}) has 1 confirmed ending: &quot;Missing&quot; (Bad Ending), associated with Harlequin&apos;s route. The specific trigger conditions have not been independently verified.</p>
+            <p>The current build ({CURRENT_VERSION}) has 1 confirmed ending: &quot;Missing&quot; (Bad Ending), associated with Harlequin&apos;s route. Trigger confirmed: choosing &quot;do nothing&quot; at the Day 1 opening confrontation.</p>
           </div>
 
           <div>

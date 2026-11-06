@@ -70,9 +70,9 @@ const embeddableCharts = [
   {
     title: "Guide des points de sauvegarde",
     description: "Emplacements de sauvegarde essentiels pour toutes les routes avec explications des compteurs cachés.",
-    url: "https://freak-circus.com/walkthroughs/save-guide",
+    url: "https://freak-circus.com/guides/save-resume",
     pageHref: "/fr/guides/save-resume",
-    embedCode: `<a href=\"https://freak-circus.com/walkthroughs/save-guide\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
+    embedCode: `<a href=\"https://freak-circus.com/guides/save-resume\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
     tags: ["sauvegarde", "guide", "essentiel"],
   },
 ];

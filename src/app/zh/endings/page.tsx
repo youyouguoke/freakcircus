@@ -133,7 +133,7 @@ const guides = [
   { name: `全部 ${ENDINGS_TOTAL} 个结局一览`, href: "/endings" },
   { name: "Day 1 流程攻略", href: "/walkthroughs/pierrot-main-route" },
   { name: "Day 2 流程攻略", href: "/walkthroughs" },
-  { name: "存档点与数据指南", href: "/walkthroughs/save-guide" },
+  { name: "存档点与数据指南", href: "/guides/save-resume" },
 ];
 
 const exploreItems = [
@@ -193,7 +193,7 @@ export default function ZhEndings() {
             <div className="font-archive text-lg text-paper group-hover:text-circus-red transition-colors">全结局解锁指南</div>
             <p className="text-faint-paper text-sm mt-1">每个结局的详细流程攻略 —— 逐步讲解（英文）</p>
           </Link>
-          <Link href="/walkthroughs/save-guide" className="flex-1 min-w-[260px] border border-dark-border p-5 hover:border-circus-red/60 transition-colors group">
+          <Link href="/guides/save-resume" className="flex-1 min-w-[260px] border border-dark-border p-5 hover:border-circus-red/60 transition-colors group">
             <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">必读 · EN</div>
             <div className="font-archive text-lg text-paper group-hover:text-circus-red transition-colors">存档点与数据指南</div>
             <p className="text-faint-paper text-sm mt-1">关键存档位置、隐藏计数器与多周目策略（英文）</p>

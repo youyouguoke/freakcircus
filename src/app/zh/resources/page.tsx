@@ -68,9 +68,9 @@ const embeddableCharts = [
   {
     title: "存档点指南",
     description: "所有路线的关键存档位置，附隐藏计数器机制说明。",
-    url: "https://freak-circus.com/walkthroughs/save-guide",
+    url: "https://freak-circus.com/guides/save-resume",
     zhUrl: "/zh/guides/save-resume",
-    embedCode: `<a href=\"https://freak-circus.com/walkthroughs/save-guide\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
+    embedCode: `<a href=\"https://freak-circus.com/guides/save-resume\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
     tags: ["存档", "指南", "必备"],
   },
 ];
@@ -114,7 +114,7 @@ const quickLinks = [
   { label: "流程攻略", href: "/zh/walkthroughs", enHref: "/walkthroughs", description: "所有路线的逐日攻略" },
   { label: "剧情百科", href: "/zh/lore", enHref: "/lore", description: "时间线、符号与隐藏含义" },
   { label: "社区推测", href: "/zh/theories", enHref: "/theories", description: "粉丝调查与分析" },
-  { label: "存档指南", href: "/zh/guides/save-resume", enHref: "/walkthroughs/save-guide", description: "关键存档位置与隐藏计数器" },
+  { label: "存档指南", href: "/zh/guides/save-resume", enHref: "/guides/save-resume", description: "关键存档位置与隐藏计数器" },
 ];
 
 export default function ZhResourcesPage() {

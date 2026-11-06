@@ -53,8 +53,8 @@ const embeddableCharts = [
   {
     title: "Save Points Guide",
     description: "Essential save locations for all routes with hidden counter explanations.",
-    url: "https://freak-circus.com/walkthroughs/save-guide",
-    embedCode: `<a href="https://freak-circus.com/walkthroughs/save-guide" title="Freak Circus Save Guide">Save Points Guide</a> — <a href="https://freak-circus.com">Freak Circus Hub</a>`,
+    url: "https://freak-circus.com/guides/save-resume",
+    embedCode: `<a href="https://freak-circus.com/guides/save-resume" title="Freak Circus Save Guide">Save Points Guide</a> — <a href="https://freak-circus.com">Freak Circus Hub</a>`,
     tags: ["save", "guide", "essential"],
   },
 ];
@@ -98,7 +98,7 @@ const quickLinks = [
   { label: "Walkthroughs", href: "/walkthroughs", description: "Day-by-day guides for all routes" },
   { label: "Lore Archive", href: "/lore", description: "Timeline, symbols, and hidden meanings" },
   { label: "Community Theories", href: "/theories", description: "Fan investigations and analysis" },
-  { label: "Save Guide", href: "/walkthroughs/save-guide", description: "Key save locations and hidden counters" },
+  { label: "Save Guide", href: "/guides/save-resume", description: "Key save locations and hidden counters" },
 ];
 
 export default function ResourcesPage() {

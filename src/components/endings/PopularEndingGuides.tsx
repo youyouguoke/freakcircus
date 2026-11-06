@@ -6,7 +6,7 @@ const guides = [
   { name: `All ${ENDINGS_TOTAL} Endings Overview`, href: "/endings" },
   { name: "Day 1 Walkthrough", href: "/walkthroughs/pierrot-main-route" },
   { name: "Day 2 Walkthrough", href: "/walkthroughs" },
-  { name: "Save Points & Data Guide", href: "/walkthroughs/save-guide" },
+  { name: "Save Points & Data Guide", href: "/guides/save-resume" },
 ];
 
 export default function PopularEndingGuides() {

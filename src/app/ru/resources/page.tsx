@@ -70,9 +70,9 @@ const embeddableCharts = [
   {
     title: "Гайд по точкам сохранения",
     description: "Ключевые точки сохранения для всех рутов с объяснением скрытых счётчиков.",
-    url: "https://freak-circus.com/walkthroughs/save-guide",
+    url: "https://freak-circus.com/guides/save-resume",
     pageHref: "/ru/guides/save-resume",
-    embedCode: `<a href=\"https://freak-circus.com/walkthroughs/save-guide\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
+    embedCode: `<a href=\"https://freak-circus.com/guides/save-resume\" title=\"Freak Circus Save Guide\">Save Points Guide</a> — <a href=\"https://freak-circus.com\">Freak Circus Hub</a>`,
     tags: ["сохранение", "гайд", "основное"],
   },
 ];

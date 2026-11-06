@@ -5,7 +5,7 @@ export default function FeaturedEnding() {
     <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
       <div className="max-w-6xl mx-auto">
         <div className="font-[JetBrains_Mono] text-xs text-on-surface-variant mb-4">
-          // Featured Investigation — Weekly Rotation
+          {"// Featured Investigation — Weekly Rotation"}
         </div>
 
         <div className="bg-surface-container border border-blood/30 p-8">

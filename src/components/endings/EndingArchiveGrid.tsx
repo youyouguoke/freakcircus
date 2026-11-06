@@ -8,7 +8,7 @@ const endings = [
     type: "BAD ENDING",
     difficulty: "Unknown",
     status: "confirmed",
-    desc: "The player character goes missing and is never found. Associated with Harlequin's route. Specific trigger conditions have not been independently verified.",
+    desc: "The player character goes missing and is never found. Associated with Harlequin's route. Trigger confirmed: choosing 'do nothing' at the Day 1 opening confrontation (official devlog 'Almost there!' + community walkthroughs).",
     href: "#",
     source: "YouTube playthroughs (verified May 2026)",
   },
@@ -19,7 +19,7 @@ export default function EndingArchiveGrid() {
     <section id="archive" className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
       <div className="max-w-6xl mx-auto">
         <div className="font-[JetBrains_Mono] text-xs text-on-surface-variant mb-8">
-          // Ending Archive — 1 Confirmed Ending Found
+          {"// Ending Archive — 1 Confirmed Ending Found"}
         </div>
 
         {/* Confirmed ending */}

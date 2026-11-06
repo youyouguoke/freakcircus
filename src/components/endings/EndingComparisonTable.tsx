@@ -25,7 +25,7 @@ export default function EndingComparisonTable() {
                   <span className="font-[JetBrains_Mono] text-xs px-2 py-1 border border-blood text-blood">Bad Ending</span>
                 </td>
                 <td className="p-3 text-on-surface-variant text-xs">
-                  Associated with Harlequin's route. Player character goes missing. Specific trigger conditions unverified.
+                  Associated with Harlequin&apos;s route. Player character goes missing. Trigger confirmed: &quot;do nothing&quot; at the Day 1 opening confrontation.
                 </td>
                 <td className="p-3 text-on-surface-variant text-xs">
                   YouTube

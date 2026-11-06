@@ -6,7 +6,7 @@ const analyses = [
     character: "Harlequin",
     status: "CONFIRMED",
     statusColor: "text-green-500",
-    meaning: "The only ending confirmed to exist in the current build. Community reports describe it as a dark conclusion to the Harlequin storyline where the player character goes missing. The specific narrative details have not been independently verified.",
+    meaning: "The only ending confirmed to exist in the current build. Community reports describe it as a dark conclusion to the Harlequin storyline where the player character goes missing. Trigger confirmed: 'do nothing' at the Day 1 opening confrontation. Narrative details beyond that remain community-reported.",
     note: "This is the ending most players encounter on their first playthrough of Harlequin's route.",
   },
 ];
