@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { SiteJsonLd } from "@/components/JsonLd";
 import HreflangLinks from "@/components/HreflangLinks";
 import AdsterraLoader from "@/components/AdsterraLoader";
+import JourneyLoader from "@/components/JourneyLoader";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -74,14 +74,8 @@ export default function RootLayout({
       <head>
         <SiteJsonLd />
         <HreflangLinks />
-        {/* Mediavine script wrapper — async, executes after HTML parse; verbatim from Mediavine dashboard */}
-        <script
-          type="text/javascript"
-          async
-          data-noptimize="1"
-          data-cfasync="false"
-          src="//scripts.scriptwrapper.com/tags/c7a4326c-0b25-4287-aad0-924f98f5c658.js"
-        />
+        {/* Mediavine Journey — page-isolated: skipped on download-intent pages (Adsterra-only there) */}
+        <JourneyLoader />
         {/* Adsterra — download-intent pages only (popunder on download family, social bar on play-online) */}
         <AdsterraLoader />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
