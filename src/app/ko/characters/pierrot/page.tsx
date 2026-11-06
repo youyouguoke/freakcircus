@@ -12,6 +12,7 @@ import {
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   ITCH_IO_URL,
+  BIRTHDAY_STATUS_LABEL,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -62,6 +63,7 @@ const heroStats = [
   { label: "눈", value: PIERROT_EYES === "Golden" ? "금색" : PIERROT_EYES },
   { label: "엔딩", value: "확인됨 0개 (예정 1개)" },
   { label: "아키타입", value: PIERROT_ARCHETYPE === "Silent Yandere" ? "무성 얀데레" : PIERROT_ARCHETYPE },
+  { label: "생일", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "공식 미공개" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const personalityTraits = [
@@ -246,7 +248,7 @@ export default function KoPierrotPage() {
               </span>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
             {heroStats.map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>
@@ -359,10 +361,10 @@ export default function KoPierrotPage() {
             </div>
             <h3 className="font-archive text-lg text-paper mb-2">피에로의 엔딩</h3>
             <p className="text-faint-paper text-sm leading-relaxed">
-              개발자는 itch.io 공식 페이지의 \"What is planned?\"에 피에로의 예정 엔딩을
+              개발자는 itch.io 공식 페이지의 \&quot;What is planned?\&quot;에 피에로의 예정 엔딩을
               올렸습니다. 이 엔딩은 현재 빌드({CURRENT_VERSION})에 <strong>아직 구현되지
-              않았습니다</strong>. 개발자는 또한 다음과 같이 말합니다: \"the script is still a work
-              in progress, so no endings are fully planned yet\" (스크립트는 아직 작업
+              않았습니다</strong>. 개발자는 또한 다음과 같이 말합니다: \&quot;the script is still a work
+              in progress, so no endings are fully planned yet\&quot; (스크립트는 아직 작업
               중이므로 어떤 엔딩도 아직 완전히 정해지지 않았습니다).
             </p>
             <p className="text-dim-paper text-xs mt-3">출처: itch.io ({ITCH_IO_URL})</p>

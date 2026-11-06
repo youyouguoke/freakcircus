@@ -7,7 +7,9 @@ import {
   HARLEQUIN_HEIGHT,
   HARLEQUIN_EYES,
   HARLEQUIN_GENDER,
+  HARLEQUIN_ARCHETYPE,
   HARLEQUIN_DESCRIPTION,
+  BIRTHDAY_STATUS_LABEL,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -43,6 +45,8 @@ const stats = [
   { label: "ГЛАЗА", value: HARLEQUIN_EYES },
   { label: "КОНЦОВКИ", value: profile.endings },
   { label: "ПОЛ", value: HARLEQUIN_GENDER },
+  { label: "АРХЕТИП", value: HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "Соблазняющий соперник" : HARLEQUIN_ARCHETYPE },
+  { label: "ДЕНЬ РОЖДЕНИЯ", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "официально не раскрыт" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const endings = [
@@ -250,7 +254,7 @@ export default function RuHarlequinPage() {
                 РУТА: {profile.route}
               </span>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
               {stats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

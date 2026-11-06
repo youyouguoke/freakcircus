@@ -7,6 +7,7 @@ import {
   PIERROT_HEIGHT,
   PIERROT_EYES,
   PIERROT_ARCHETYPE,
+  BIRTHDAY_STATUS_LABEL,
   PLAYTIME_LABEL,
   CURRENT_VERSION,
   ENDINGS_CONFIRMED,
@@ -62,6 +63,7 @@ const heroStats = [
   { label: "瞳", value: PIERROT_EYES === "Golden" ? "ゴールデン" : PIERROT_EYES },
   { label: "エンディング", value: "確認済み0（計画中1）" },
   { label: "アーキタイプ", value: PIERROT_ARCHETYPE === "Silent Yandere" ? "静かなヤンデレ" : PIERROT_ARCHETYPE },
+  { label: "誕生日", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "公式に公開されていません" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const personalityTraits = [
@@ -246,7 +248,7 @@ export default function JaPierrotPage() {
               </span>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
             {heroStats.map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

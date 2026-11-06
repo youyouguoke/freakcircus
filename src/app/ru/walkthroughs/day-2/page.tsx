@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
-import { PLAYTIME_LABEL, DAY2_RELEASE_DATE } from "@/lib/site-facts";
+import { PLAYTIME_LABEL, CURRENT_VERSION, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function RuDay2Page() {
             Прохождение Дня 2
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            День 2 знакомит с тремя новыми персонажами — Doctor, Jester и расширенной ролью Ticket Taker. Контент в шатрах, сцены Mirror Hall и откровение предыстории Columbina.
+            День 2 знакомит с тремя новыми персонажами — Doctor, Jester и расширенной ролью Ticket Taker. Контент на основе сообщений сообщества включает сцены в шатрах, появления в Mirror Hall и элементы предыстории Columbina.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function RuDay2Page() {
               День 2 добавляет Doctor и Jester и расширяет роль Ticket Taker.
             </p>
             <p className="text-on-surface-variant text-sm">
-              День 2 — это контентное обновление, представившее Doctor (врач цирка), Jester (трикстер/наблюдатель) и расширившее роль Ticket Taker. Ключевой контент: сцены в шатрах, появления в Mirror Hall и кукольное шоу фиолетового шатра, раскрывающее предысторию Columbina.
+              День 2 — это контентное обновление, представившее Doctor (врач цирка) и Jester (трикстер/наблюдатель) и расширившее роль Ticket Taker. Сообщения сообщества описывают сцены в шатрах, появления в Mirror Hall и кукольное шоу фиолетового шатра, которое, как сообщается, раскрывает элементы предыстории Columbina.
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function RuDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Источники:</strong> Согласуется со страницами /ru/characters/doctor и /ru/characters/jester · Несколько независимых сообщений игроков · Сверено с прохождениями сообщества. День 2 вышел {DAY2_RELEASE_DATE}. Последняя проверка: август 2026.
+            <strong>Источники:</strong> Официальный девлог «Almost there!» (Garula, ноябрь 2025) · Согласуется со страницами /ru/characters/doctor и /ru/characters/jester · Сообщения из прохождений сообщества. Последняя проверка: {LAST_VERIFIED_LABEL}. Текущая версия: {CURRENT_VERSION} — доступны День 1 и День 2. День 3 запланирован.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Тот факт, что День 2 представляет Doctor, Jester и расширение Ticket Taker, подтверждён на нескольких страницах этого сайта и независимыми источниками. Конкретные детали сцен взяты из сообщений сообщества и не проверены построчно по файлам игры.
+            Тот факт, что День 2 представляет Doctor, Jester и расширение Ticket Taker, подтверждён официальным девлогом разработчицы и согласуется на нескольких страницах этого сайта. Конкретные детали сцен взяты из сообщений сообщества и не проверены построчно по файлам игры.
           </p>
         </div>
       </section>
@@ -96,7 +96,7 @@ export default function RuDay2Page() {
               Персонажи, добавленные во Дне 2
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Несколько независимых источников подтверждают, что День 2 представил трёх персонажей:
+              Официальный девлог разработчицы (Garula, ноябрь 2025 — «Almost there!») подтверждает, что обновление Дня 2 официально представляет трёх персонажей; это согласуется со страницами персонажей этого сайта:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -109,7 +109,7 @@ export default function RuDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> — расширенная роль по сравнению со стражем ворот Дня 1</span>
+                <span><strong>Ticket Taker</strong> — официально представлен в обновлении Дня 2, после того как уже появлялся в финальной сцене «Missing» Дня 1</span>
               </li>
             </ul>
           </div>
@@ -121,6 +121,7 @@ export default function RuDay2Page() {
               Эта информация согласуется в:
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• Официальный девлог «Almost there!» (ноябрь 2025) — «this update will properly introduce you to Ticket Taker, Jester, and the Doctor»</li>
               <li>• /ru/characters/doctor — «Doctor — один из трёх персонажей, добавленных в обновлении Дня 2»</li>
               <li>• /ru/characters/jester — «Наблюдения и известные сцены Дня 2»</li>
               <li>• /ru/characters/ticket-taker — Ticket Taker появляется в контенте Дня 2</li>
@@ -156,24 +157,24 @@ export default function RuDay2Page() {
             Jester — наблюдения во Дне 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Статус: ◐ СООБЩЕСТВО — несколько независимых сообщений игроков
+            Статус: ◐ СООБЩЕНИЕ СООБЩЕСТВА — несколько независимых сообщений игроков, не проверено по текущей сборке
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             {[
               {
                 title: "Появление в Mirror Hall",
-                status: "◐ СООБЩЕСТВО",
-                desc: "Отражение Jester появляется в Mirror Hall независимо от физического присутствия Jester. Отражение движется с небольшой задержкой относительно персонажа игрока.",
+                status: "◐ СООБЩЕНИЕ СООБЩЕСТВА",
+                desc: "Игроки сообщают, что отражение Jester появляется в Mirror Hall, даже когда он физически отсутствует. Сообщения описывают, что отражение движется независимо от персонажа игрока — точное поведение не подтверждено.",
               },
               {
                 title: "Искажение текста интерфейса",
-                status: "◐ СООБЩЕСТВО",
-                desc: "Пока Jester на экране, текст диалогов иногда отображается с перемешанными символами или теряет кадры. С другими персонажами этого не происходит.",
+                status: "◐ СООБЩЕНИЕ СООБЩЕСТВА",
+                desc: "Игроки сообщали, что текст диалогов во время появлений Jester иногда отображается с перемешанными символами или с пропуском кадров. Не подтверждено, является ли это задуманным дизайном или ошибкой отображения.",
               },
               {
                 title: "Фиолетовый шатёр — кукольное шоу",
-                status: "◐ СООБЩЕСТВО",
-                desc: "Кукольное шоу в фиолетовом шатре раскрывает элементы предыстории, связанные с Columbina. Кажется, что кукловодом является Jester. Сцену можно пропустить, войдя в определённый момент.",
+                status: "◐ СООБЩЕНИЕ СООБЩЕСТВА",
+                desc: "Сообщения сообщества описывают кукольное шоу в фиолетовом шатре, раскрывающее элементы предыстории, связанные с Columbina, где Jester выступает в роли кукловода. Некоторые игроки сообщают, что шоу можно пропустить в зависимости от времени входа. Не проверено по текущей сборке.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -201,23 +202,23 @@ export default function RuDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            Предыстория Columbina — раскрыта во Дне 2
+            Предыстория Columbina — упоминается во Дне 2
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            Статус: ◐ СООБЩЕСТВО — подтверждено несколькими независимыми источниками
+            Статус: ◐ СООБЩЕНИЕ СООБЩЕСТВА — прохождения на YouTube и сообщения сообщества; согласуется со страницей /ru/characters/columbina
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Кукольное шоу фиолетового шатра во Дне 2 раскрывает ключевые элементы предыстории Columbina:
+              Контент Дня 2, по сообщениям, ссылается на предысторию Columbina. Сообщения сообщества и прохождения на YouTube описывают следующие элементы:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• Columbina была бывшей партнёршей Pierrot</li>
-              <li>• Harlequin отравил и убил Columbina</li>
-              <li>• Её последними словами были «save me», которые Harlequin неправильно понял</li>
-              <li>• MC похож на Columbina, поэтому Pierrot переносит на неё свою одержимость</li>
+              <li>• Harlequin отравил и сожрал Columbina</li>
+              <li>• Её последними словами были &quot;save me&quot;, которые Harlequin неправильно понял как разрешение съесть её</li>
+              <li>• MC похож на Columbina, поэтому Pierrot переносит свою одержимость на MC</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              Источники: несколько независимых сообщений игроков, прохождения сообщества, согласуется со страницей /ru/characters/columbina
+              Источники: прохождения на YouTube, сообщения сообщества — согласуется со страницей /ru/characters/columbina. Не сверено построчно с файлами игры.
             </p>
           </div>
         </div>
@@ -234,7 +235,7 @@ export default function RuDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Роль Ticket Taker расширяется в контенте Дня 2. Конкретные механики и сцены ожидают проверки. Члены сообщества предполагают взаимодействия, связанные с зеркалами, но точные детали не проверены.
+              Официальный девлог (Garula, ноябрь 2025) подтверждает, что обновление Дня 2 официально представляет Ticket Taker наряду с Jester и Doctor — персонажа, которого игроки уже видели в финальной сцене «Missing» Дня 1. Конкретные механики и сцены Ticket Taker во Дне 2 пока не подтверждены. Члены сообщества сообщают о взаимодействиях, связанных с зеркалами, но точные детали не проверены.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               Полный анализ персонажа — на <Link href="/ru/characters/ticket-taker" className="text-primary hover:underline">странице Ticket Taker</Link>.
@@ -253,7 +254,7 @@ export default function RuDay2Page() {
             {[
               {
                 q: "Что происходит во Дне 2?",
-                a: "День 2 представляет Doctor и Jester и расширяет роль Ticket Taker. Известный контент включает сцены, связанные с Jester (отражение в Mirror Hall, искажение текста интерфейса, кукольное шоу фиолетового шатра), и откровение предыстории Columbina. Порядок сцен за сценой всё ещё проверяется.",
+                a: "День 2 представляет Doctor и Jester и расширяет роль Ticket Taker. Контент на основе сообщений сообщества включает сцены с Jester (отражение в Mirror Hall, сообщаемое искажение текста интерфейса, кукольное шоу фиолетового шатра) и элементы предыстории Columbina. Порядок сцен за сценой всё ещё проверяется.",
               },
               {
                 q: "Сколько длится День 2?",

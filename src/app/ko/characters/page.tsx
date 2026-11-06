@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { KO_FOOTER_NOTE } from "@/i18n/ko";
 import {
   CHARACTERS_COUNT,
+  CHARACTER_PROFILES,
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   MAIN_CHARACTERS,
@@ -24,9 +25,44 @@ export const metadata: Metadata = {
     "닥터 The Freak Circus",
     "제스터 The Freak Circus",
     "티켓 테이커",
+    "프릭 서커스 캐릭터 키",
+    "프릭 서커스 캐릭터 생일",
+    "프릭 서커스 캐릭터 이름",
   ],
   alternates: { canonical: "https://freak-circus.com/ko/characters" },
 };
+
+// 팩트 레지스트리의 값은 영어 리터럴이며, 표시용으로만 한국어로 변환합니다.
+// 공식 출처가 없는 필드는 정직하게 표시합니다.
+const KO_VALUE_MAP: Record<string, string> = {
+  Golden: "황금색",
+  "Poisonous Green": "맹독 녹색",
+  Male: "남성",
+  "Silent Yandere": "무성 얀데레",
+  "Seductive Rival": "매혹적인 라이벌",
+  "The Clown": "광대",
+  "The Rival": "라이벌",
+  "The Trickster": "어릿광대",
+  "The Circus Physician": "서커스 의사",
+  "The Gatekeeper": "관문 지키미",
+  "Deceased Performer": "고인의 공연자",
+};
+const koValue = (v?: string) => (v ? (KO_VALUE_MAP[v] ?? v) : undefined);
+
+const KO_NOT_DISCLOSED = "공식 미공개";
+
+function FactCell({ value }: { value?: string }) {
+  const v = koValue(value);
+  if (v) {
+    return (
+      <span className="text-paper">
+        {v}{" "}
+        <span className="text-green-500" title="공식 또는 다수의 출처로 확인됨">✓</span>
+      </span>
+    );
+  }
+  return <span className="text-faint-paper">{KO_NOT_DISCLOSED}</span>;
+}
 
 const characters = [
   {
@@ -310,6 +346,62 @@ export default function KoCharacters() {
             </Link>
           </div>
         </div>
+
+        {/* ═══ 확인된 사실 비교표 ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            출처가 있는 데이터만 — 있는 그대로
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">
+            키, 눈, 생일 — 실제로 확인된 것
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-3xl leading-relaxed">
+            팬 위키에는 이 캐릭터들의 생일, 나이, 신체 수치 등이 만들어져 돌아다니고 있습니다. 이
+            표는 공식 출처나 다수의 출처로 거슬러 올라갈 수 있는 것만을 나열하며, 나머지는 추측으로
+            채우지 않고 <em>공식 미공개</em>로 표시합니다. 데이터는 영어판과 동일한 사이트 전체의{" "}
+            <Link href="/ko/contribute" className="text-circus-red hover:opacity-80">팩트 레지스트리</Link>에서
+            가져옵니다.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border">
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">캐릭터</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">키</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">눈</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">성별</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">아키타입</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">생일</th>
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border">
+                    <td className="p-3">
+                      <Link href={`/ko/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {ch.name}
+                      </Link>
+                      <span className="block text-faint-paper text-xs">{koValue(ch.role) ?? ch.role}</span>
+                    </td>
+                    <td className="p-3 text-xs"><FactCell value={ch.height} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.eyes} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.gender} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.archetype} /></td>
+                    <td className="p-3 text-xs">
+                      <span className="text-faint-paper">{KO_NOT_DISCLOSED}</span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper text-xs mt-4 leading-relaxed">
+            개발자가 공식적으로 공개한 캐릭터 생일은 없습니다. 공식 출처를 찾으면{" "}
+            <Link href="/ko/contribute" className="text-circus-red hover:opacity-80">기여 페이지</Link>에서
+            제출해 주세요.
+          </p>
+        </section>
 
         {/* ═══ 캐릭터 간 관계 ═══ */}
         <section className="py-12 border-t border-dark-border">

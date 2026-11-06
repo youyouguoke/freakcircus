@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { JA_FOOTER_NOTE } from "@/i18n/ja";
-import { DAY2_RELEASE_DATE, PLAYTIME_LABEL } from "@/lib/site-facts";
+import { CURRENT_VERSION, DAY2_RELEASE_DATE, LAST_VERIFIED_LABEL, PLAYTIME_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function JaDay2Page() {
             Day 2ガイド
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Day 2ではDoctor、Jesterという2人の新キャラクターと、Ticket Takerの役割拡大が導入されます。テント内コンテンツ、Mirror Hallのシーン、そしてColumbinaの過去の揭示。
+            Day 2 では 3 人の新キャラクター — Doctor、Jester、そして Ticket Taker の役割拡大 — が導入されます。コミュニティ報告のコンテンツには、テント内のシーン、Mirror Hall での登場、そして Columbina の過去に関する要素が含まれます。
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function JaDay2Page() {
               Day 2ではDoctorとJesterが追加され、Ticket Takerの役割が拡大されます。
             </p>
             <p className="text-on-surface-variant text-sm">
-              Day 2は、Doctor（サーカスの医師）、Jester（トリックスター／監視者）を導入し、Ticket Takerの役割を拡大したコンテンツアップデートです。主なコンテンツはテント内のシーン、Mirror Hallでの登場、そしてColumbinaの過去を明かす紫のテントのマリオネットショーです。
+              Day 2 は、Doctor（サーカスの医師）と Jester（トリックスター／監視者）を導入し、Ticket Taker の役割を拡大したコンテンツアップデートです。コミュニティ報告は、テント内のシーン、Mirror Hall での登場、Columbina の過去の要素を明かす紫のテントのマリオネットショーについて記述しています。
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function JaDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>出典:</strong> /ja/characters/doctorおよび/ja/characters/jesterのページと一致 · 複数の独立したプレイヤー報告 · コミュニティのプレイ動画と照合。Day 2は{DAY2_RELEASE_DATE}にリリース。最終確認：2026年8月。
+            <strong>出典:</strong> 公式 devlog「Almost there!」（Garula、2025年11月）· /ja/characters/doctor および /ja/characters/jester のページと一致 · コミュニティのプレイ報告。Day 2は{DAY2_RELEASE_DATE}にリリース。最終確認：{LAST_VERIFIED_LABEL}。現在のビルド: {CURRENT_VERSION} — Day 1 と Day 2 が利用可能。Day 3 は計画中。
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Day 2がDoctor、Jester、Ticket Takerの役割拡大を導入したことは、このサイトの複数のページおよび独立した情報源で確認されています。シーンの具体的な詳細はコミュニティの報告に基づき、ゲームファイルと1行ずつ照合済みではありません。
+            Day 2 が Doctor、Jester、Ticket Taker の拡大を導入したことは、公式の開発者 devlog により確認されており、このサイトの複数のページでも一貫しています。シーンの具体的な詳細はコミュニティ報告に基づき、ゲームファイルと1行ずつ照合済みではありません。
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
             証拠の凡例: ✓ 確認済み · ◐ ベースあり · ◐ コミュニティ · △ 未確認 · 🧠 理論
@@ -99,7 +99,7 @@ export default function JaDay2Page() {
               Day 2で追加されたキャラクター
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              複数の独立した情報源が、Day 2で3人のキャラクターが導入されたことを確認しています：
+              公式の開発者 devlog（Garula、2025年11月 —「Almost there!」）が、Day 2 アップデートで 3 人のキャラクターが正式に導入されることを確認しており、このサイトのキャラクターページとも一致しています：
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -112,7 +112,7 @@ export default function JaDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>Ticket Taker</strong> — Day 1の門番から役割が拡大</span>
+                <span><strong>Ticket Taker</strong> — Day 1 の「Missing」バッドエンドに登場した後、Day 2 アップデートで正式に導入</span>
               </li>
             </ul>
           </div>
@@ -124,6 +124,7 @@ export default function JaDay2Page() {
               この情報は以下のページで一貫しています：
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• 公式 devlog「Almost there!」（2025年11月）— 「this update will properly introduce you to Ticket Taker, Jester, and the Doctor」</li>
               <li>• /ja/characters/doctor — 「DoctorはDay 2アップデートで追加された3人のキャラクターの1人」</li>
               <li>• /ja/characters/jester — 「Day 2の目撃情報＆既知のシーン」</li>
               <li>• /ja/characters/ticket-taker — Ticket TakerがDay 2のコンテンツに登場</li>
@@ -159,7 +160,7 @@ export default function JaDay2Page() {
             Jester — Day 2の目撃情報
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            ステータス： ◐ コミュニティ — 複数の独立したプレイヤー報告
+            ステータス： ◐ コミュニティ報告 — 複数の独立したプレイヤー報告。現行ビルドでは未検証
           </p>
           <div className="bg-surface-container border border-primary/20 p-6 mb-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
@@ -170,18 +171,18 @@ export default function JaDay2Page() {
             {[
               {
                 title: "Mirror Hallでの登場",
-                status: "◐ コミュニティ",
-                desc: "Jesterの鏡像が、Jesterが物理的に存在するかに関わらず、Mirror Hallに独立して出現します。鏡像はプレイヤーキャラクターに対してわずかに遅れて動きます。",
+                status: "◐ コミュニティ報告",
+                desc: "プレイヤーは、Jester が物理的に不在の場合でも Jester の鏡像が Mirror Hall に出現すると報告している。鏡像がプレイヤーキャラクターから独立して動くと報告されているが、正確な挙動は未検証。",
               },
               {
                 title: "UIテキストの破損",
-                status: "◐ コミュニティ",
-                desc: "Jesterが画面にいる間、ダイアログテキストが時折文字化けしたり、フレームが落ちたりします。他のキャラクターでは発生しません。",
+                status: "◐ コミュニティ報告",
+                desc: "プレイヤーは、Jester が画面にいる間にダイアログテキストが時折文字化けしたり、フレームが落ちたりすると報告している。意図的な演出かレンダリングの問題かは未検証。",
               },
               {
                 title: "紫のテント — マリオネットショー",
-                status: "◐ コミュニティ",
-                desc: "紫のテントのマリオネットショーは、Columbinaに関わる過去の要素を明らかにします。Jesterが操り人形師と思われます。特定の時間帯に入場しないと見逃す可能性があります。",
+                status: "◐ コミュニティ報告",
+                desc: "コミュニティ報告は、Columbina に関わる過去の要素を明かす紫のテントのマリオネットショーについて記述しており、Jester が操り人形師と思われるとされる。一部のプレイヤーは、入場する時間によって見逃す可能性があると報告している。現行ビルドでは未検証。",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -209,23 +210,23 @@ export default function JaDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            Columbinaの過去 — Day 2で明らかに
+            Columbinaの過去 — Day 2で言及
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            ステータス： ◐ ベースあり — 複数の独立した情報源で確認
+            ステータス： ◐ コミュニティ報告 — YouTube のプレイ動画とコミュニティ報告。/ja/characters/columbina と一致
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Day 2の紫のテントのマリオネットショーは、Columbinaの過去の重要な要素を明らかにします：
+              報告によると、Day 2 のコンテンツは Columbina の過去に言及している。コミュニティ報告と YouTube のプレイ動画は、次の要素を記述している：
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• ColumbinaはかつてPierrotのパートナーだった</li>
-              <li>• HarlequinがColumbinaを毒殺した</li>
-              <li>• 彼女の最後の言葉は&quot;save me&quot;であり、Harlequinはそれを誤解した</li>
-              <li>• MCはColumbinaに似ており、それがPierrotの執着が移る理由</li>
+              <li>• HarlequinがColumbinaを毒殺して食べた</li>
+              <li>• 彼女の最後の言葉は&quot;save me&quot;であり、Harlequinはそれを食べる許可として誤解した</li>
+              <li>• MCはColumbinaに似ており、それがPierrotの執着がMCに移る理由</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              出典: 複数の独立したプレイヤー報告、コミュニティのプレイ動画、/ja/characters/columbinaのページと一致
+              出典: YouTube のプレイ動画、コミュニティ報告 — /ja/characters/columbina のページと一致。ゲームファイルと1行ずつ照合済みではありません。
             </p>
           </div>
         </div>
@@ -242,7 +243,7 @@ export default function JaDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Ticket Takerの役割はDay 2のコンテンツで拡大します。具体的なメカニクスやシーンは検証待ちです。コミュニティメンバーは鏡に関連するインタラクションについて憶測していますが、正確な詳細は未確認です。
+              公式 devlog（Garula、2025年11月）は、Day 2 アップデートが Jester と Doctor と共に Ticket Taker を正式に導入することを確認している —— プレイヤーが以前に Day 1 の「Missing」バッドエンドで目にしたキャラクターだ。Day 2 での Ticket Taker の具体的なメカニクスやシーンは検証待ちです。コミュニティメンバーは鏡に関連するインタラクションについて報告しているが、正確な詳細は未確認です。
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               キャラクターの完全な分析は<Link href="/ja/characters/ticket-taker" className="text-primary hover:underline">Ticket Takerのページ</Link>をご覧ください。
@@ -261,7 +262,7 @@ export default function JaDay2Page() {
             {[
               {
                 q: "Day 2で何が起こるの？",
-                a: "Day 2ではDoctor、Jesterが導入され、Ticket Takerの役割が拡大されます。既知のコンテンツには、Jester関連のシーン（Mirror Hallの鏡像、UIテキストの破損、紫のテントのマリオネットショー）とColumbinaの過去の揭示が含まれます。シーンごとの順番は現在も検証中です。",
+                a: "Day 2ではDoctor、Jesterが導入され、Ticket Takerの役割が拡大されます。コミュニティ報告のコンテンツには、Jester関連のシーン（Mirror Hallの鏡像、報告されているUIテキストの破損、紫のテントのマリオネットショー）とColumbinaの過去の要素が含まれます。シーンごとの順番は現在も検証中です。",
               },
               {
                 q: "Day 2のプレイ時間はどのくらい？",

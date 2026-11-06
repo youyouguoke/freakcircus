@@ -12,6 +12,7 @@ import {
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   ITCH_IO_URL,
+  BIRTHDAY_STATUS_LABEL,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -62,6 +63,7 @@ const heroStats = [
   { label: "ГЛАЗА", value: PIERROT_EYES === "Golden" ? "Золотые" : PIERROT_EYES },
   { label: "КОНЦОВКИ", value: "0 подтверждено (1 запланировано)" },
   { label: "АРХЕТИП", value: PIERROT_ARCHETYPE === "Silent Yandere" ? "Тихий яндере" : PIERROT_ARCHETYPE },
+  { label: "ДЕНЬ РОЖДЕНИЯ", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "официально не раскрыт" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const personalityTraits = [
@@ -246,7 +248,7 @@ export default function RuPierrotPage() {
               </span>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
             {heroStats.map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

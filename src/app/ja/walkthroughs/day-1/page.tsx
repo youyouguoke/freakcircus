@@ -3,8 +3,10 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { JA_FOOTER_NOTE } from "@/i18n/ja";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import { CURRENT_VERSION, ENDING_REGISTRY, ITCH_IO_URL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const dynamic = "force-static";
 
@@ -63,10 +65,17 @@ export default function JaDay1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">クイックアンサー</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              Day 1 はピエロとの出会いが核心。
+              Day 1 はピエロとの出会いが核心 —— そして 1 つの確認済みエンディング「Missing」があります。
             </p>
-            <p className="text-on-surface-variant text-sm">
-              Day 1 の中心は、プレイヤーがピエロと初めて出会う場面——彼が嫌がらせを受けるのを目撃し、助けるかどうかを選び、彼の執着の標的になること。Day 1 は、プレイヤーがピエロに誘拐されるか、初めてサーカスを後にするかで終了する。
+            <p className="text-on-surface-variant text-sm mb-2">
+              Day 1 の中心は、通勤途中でのプレイヤーとピエロの初対面 —— 公式の itch.io 説明文は、ここから彼の執着が始まることを確認しています。サイトのエンディング・レジストリによれば、Day 1 で唯一確認済みのエンディングはバッドエンド「Missing」で、冒頭の対峙で「do nothing」（何もしない）を選ぶと発動します。
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              現在のビルド: {CURRENT_VERSION} — Day 1 と Day 2 が利用可能。Day 3 は計画中。Day 3 の状況は{" "}
+              <Link href="/ja/day-3" className="text-primary hover:underline">
+                Day 3 リリーストラッカー
+              </Link>
+              をご覧ください。
             </p>
           </div>
         </div>
@@ -76,10 +85,10 @@ export default function JaDay1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>ソース：</strong> {ITCH_IO_URL}（公式）· 複数の独立したプレイヤー報告 · コミュニティのプレイ動画との相互検証。最終検証：2026年8月。
+            <strong>ソース：</strong> {ITCH_IO_URL}（公式 itch.io ページ）· 公式 devlog「Almost there!」（2025年11月）· 「Missing」の発動条件を記述する 2 本の独立したコミュニティ攻略 · 複数の独立したプレイヤー報告。最終検証: {LAST_VERIFIED_LABEL}。
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Day 1 の全体的な流れは公式の itch.io 説明文で確認済み。シーンの具体的な詳細や選択肢の文言は、複数の独立したプレイヤー報告に基づいており、ゲームファイルとの一行ごとの照合は行われていない。
+            Day 1 の核心の流れ（通勤途中でピエロと出会うこと、彼の執着の始まり、ハーレクインがステージ上のライバルとして登場すること）は公式の itch.io 説明文で確認済み。「Missing」エンディングとその「do nothing」発動条件は、公式 devlog と 2 本の独立したコミュニティ攻略で確認済み。それ以外のシーンの詳細や選択肢の文言はコミュニティ報告に基づき、ゲームファイルとの照合は行われていません。
           </p>
         </div>
       </section>
@@ -106,25 +115,28 @@ export default function JaDay1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              公式コメント — Day 1 の終了条件
+              公式 devlog — 「Missing」エンディング
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
             <p className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              日本語訳：「Day 1 は、ピエロに誘拐されるか、初めてサーカスを後にするかで終了する。」
+              日本語訳：「ピエロとハーレクインに加えて、このアップデートではチケット・テイカー、ジェスター、ドクターを正式に紹介する——おそらく彼らのことは『Missing』のバッドエンドで覚えているだろう。」
             </p>
-            <p className="text-on-surface-variant text-xs">
-              ソース: itch.io の公式コメント
+            <p className="text-on-surface-variant text-xs mb-3">
+              ソース: 公式 devlog「Almost there!」（Garula、2025年11月）。これにより「Missing」バッドエンドは Day 2 リリース以前から存在していた —— つまり Day 1 のエンディング —— こと、そしてチケット・テイカー、ジェスター、ドクターがこのエンディングに登場することが確認できる。
+            </p>
+            <p className="text-on-surface-variant text-sm">
+              発動条件: 2 本の独立したコミュニティ攻略は、Day 1 冒頭の対峙で「do nothing」（何もしない）を選ぶと「Missing」エンディングに至ると記述している（エンディング・レジストリ上のステータス: {MISSING_ENDING?.status}）。
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>確認済みの事実：</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Day 1 の核心 ＝ プレイヤーがピエロと出会い、彼の執着が始まること</li>
-              <li>ハーレクインがピエロの「ステージ上のライバル」として登場</li>
-              <li>Day 1 の終了：ピエロに誘拐される、またはサーカスを後にする</li>
-              <li>ドクターは Day 1 には登場しない（Day 2 の追加キャラクターと確認済み）</li>
+              <li>Day 1 の核心 ＝ プレイヤーが通勤途中でピエロと出会い、彼の執着が始まること（公式 itch.io 説明文）</li>
+              <li>ハーレクインがピエロの「ステージ上のライバル」として登場（公式 itch.io 説明文）</li>
+              <li>Day 1 で唯一確認済みのエンディングはバッドエンド「Missing」で、冒頭の対峙で「do nothing」を選ぶと発動（公式 devlog + 2 本のコミュニティ攻略）</li>
+              <li>チケット・テイカー、ジェスター、ドクターは「Missing」エンディングに登場する（公式 devlog）。3 人は Day 2 アップデートでキャラクターとして正式に導入される</li>
             </ul>
           </div>
         </div>
@@ -144,50 +156,50 @@ export default function JaDay1Page() {
               {
                 time: "朝",
                 title: "街 — ピエロとの出会い",
-                desc: "プレイヤーは通勤途中。ピエロが通行人から嫌がらせを受けているのを目撃する。選択肢：助けるか、見て見ぬふりをするか。",
-                status: "◐ 複数ソース",
+                desc: "プレイヤーは通勤途中にピエロと交わる —— 公式の itch.io 説明文で確認済み。コミュニティ攻略は、選択肢のある冒頭の対峙を記述している：ここで「do nothing」（何もしない）を選んだプレイヤーは「Missing」バッドエンドに至る。",
+                status: "✓ 公式 + ◐ コミュニティ",
               },
               {
                 time: "↓",
                 title: "カフェ",
-                desc: "プレイヤーがピエロを助けた場合、彼はカフェまでついてくる。短いやり取り——ピエロは出演中は話せないと示唆する。プレイヤーに感謝する。",
-                status: "◐ 複数ソース",
+                desc: "プレイヤーがピエロを助けた場合、コミュニティ報告は彼がカフェまでついてきて短いやり取りをすることを記述している。具体的な台詞の主張（例：出演中は話せないという示唆）は未検証。",
+                status: "◐ コミュニティ報告",
               },
               {
                 time: "↓",
                 title: "自宅",
-                desc: "プレイヤーはカフェを閉めて家に帰る。窓の外に人影（おそらくピエロ）が見える。続いて夢のシーケンス——ピエロが自分の執着を語る。",
+                desc: "コミュニティ報告は、プレイヤーがカフェを閉めて家に帰り、窓の外に人影（おそらくピエロ）が見え、夢のシーケンスが続くことを記述している。正確な内容は未検証。",
                 status: "◐ コミュニティ報告",
               },
               {
                 time: "↓",
                 title: "サーカスの入口",
-                desc: "プレイヤーはチケットを持ってサーカスに到着。チケット・テイカーが入口でチケットを確認し、門番として振る舞っている。",
-                status: "◐ 複数ソース",
+                desc: "プレイヤーはチケットを持ってサーカスに到着。コミュニティ報告はチケット・テイカーが入口でチケットを確認していると記述しており、公式 devlog はチケット・テイカーが「Missing」バッドエンドに登場することを確認している。",
+                status: "◐ コミュニティ報告",
               },
               {
                 time: "↓",
                 title: "テント",
-                desc: "プレイヤーは色の異なるテントを探索できる。それぞれのテントには異なるキャラクターと物語の筋が含まれている。",
+                desc: "コミュニティ報告は、プレイヤーが色の異なるテントを探索でき、それぞれに異なるキャラクターと物語の筋が含まれることを記述している。",
                 status: "◐ コミュニティ報告",
               },
               {
                 time: "↓",
                 title: "ピエロの出演",
-                desc: "プレイヤーはテントの一つでピエロの演技を観る。",
+                desc: "コミュニティ報告は、プレイヤーがテントの一つでピエロの演技を観ることを記述している。",
                 status: "◐ コミュニティ報告",
               },
               {
                 time: "↓",
                 title: "分岐点",
-                desc: "サーカスの食べ物を受け取るかどうかが結末に影響する。一方のルートは薬を盛られて誘拐され、Day 2 に繋がる。",
+                desc: "コミュニティ報告は、サーカスの食べ物を受け取ることを分岐点として記述している。正確なメカニクスと結末は未検証（下記「未確認」セクションを参照）。",
                 status: "◐ コミュニティ報告",
               },
               {
                 time: "夜",
                 title: "Day 1 の終了",
-                desc: "プレイヤーはピエロに誘拐されるか、自主的にサーカスを後にするかのどちらか。Day 2 のコンテンツに繋がる。",
-                status: "✓ 確認済み",
+                desc: "Day 1 で唯一確認済みのエンディングは「Missing」（バッドエンド、冒頭の対峙で「do nothing」を選択して発動）。コミュニティ報告は Day 1 に他の結末も記述しているが、「Missing」以外はどれも公式に確認されていない。",
+                status: "✓ 公式（Missing）/ ◐ コミュニティ（その他の結末）",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -234,10 +246,10 @@ export default function JaDay1Page() {
               },
               {
                 name: "チケット・テイカー",
-                role: "サーカス入り口の門番",
-                desc: "サーカスの入口でチケットを確認するために登場。カフェのシーンにはいない。",
+                role: "「Missing」エンディングに登場。報告ではサーカス入り口に配置",
+                desc: "コミュニティ報告は彼を入口でチケットを確認していると記述している。公式 devlog は「Missing」エンディングに登場し、Day 2 アップデートで正式に導入されることを確認している。",
                 href: "/ja/characters/ticket-taker",
-                status: "◐ 複数ソース",
+                status: "◐ コミュニティ報告",
               },
             ].map((char) => (
               <Link
@@ -260,7 +272,7 @@ export default function JaDay1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>注：</strong> ドクターは Day 1 には登場しない。ドクターは Day 2 アップデートで追加された3人のキャラクターの一人で、ジェスターとチケット・テイカーと並んでテントのコンテンツに登場する。これは<Link href="/ja/characters/doctor" className="text-primary hover:underline">ドクターのキャラクターページ</Link>で確認済み。
+              <strong>注：</strong> 公式 devlog「Almost there!」によると、ドクターはジェスターとチケット・テイカーと共に、Day 2 リリース以前から存在した Day 1 のエンディング「Missing」にすでに登場している。Day 2 アップデートでは 3 人全員がキャラクターとして正式に導入される。<Link href="/ja/characters/doctor" className="text-primary hover:underline">ドクターのキャラクターページ</Link>も参照。
             </p>
           </div>
         </div>

@@ -49,8 +49,9 @@ export default function RuAllEndingsGuidePage() {
             Гайд по всем концовкам
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            Что мы знаем о каждой концовке в The Freak Circus.
-            Только одна концовка подтверждена по названию — остальные безымянные открытые концовки.
+            В текущей версии {ENDINGS_TOTAL} подтверждённая концовка («Missing»). Разработчица перечислила{" "}
+            {ENDINGS_PLANNED} запланированные концовки на itch.io, но ни одна пока не реализована.{" "}
+            У запланированных концовок нет шагов получения.
           </p>
         </div>
       </section>
@@ -72,7 +73,7 @@ export default function RuAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Подтверждённые концовки</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Концовки в текущей версии</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +81,7 @@ export default function RuAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Открытые концовки (без названия)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">Запланированные концовки (не реализованы)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +89,7 @@ export default function RuAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                Источник: официальные заявления разработчицы — «1 плохая концовка» (текущая) и 4 планируемые концовки
+                Источник: официальные заявления разработчицы — {ENDINGS_BAD} плохая концовка (текущая) и {ENDINGS_PLANNED} запланированные концовки
               </p>
             </div>
           </section>
@@ -103,6 +104,11 @@ export default function RuAllEndingsGuidePage() {
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
                   На YouTube есть несколько видео со сценой «плохой концовки».
+                </p>
+                <p>
+                  <strong>Как получить:</strong> согласно реестру концовок, «Missing» — плохая
+                  концовка Дня 1, активируемая выбором «Do nothing» (ничего не делать) в начальной
+                  сцене Дня 1.
                 </p>
                 <p>
                   <strong>Связанный маршрут:</strong> маршрут Harlequin — это концовка, которую большинство
@@ -129,7 +135,7 @@ export default function RuAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                Разработчица указала <strong>4 планируемые концовки</strong> на itch.io (концовка Pierrot,
+                Разработчица указала <strong>{ENDINGS_PLANNED} запланированные концовки</strong> на itch.io (концовка Pierrot,
                 концовка Harlequin, концовка Протагониста и &quot;All together&quot;), но <strong>ни одна из них
                 не реализована в текущей версии</strong>. Разработчица заявляет: &quot;the script is still a work in
                 progress, so no endings are fully planned yet&quot; (сценарий всё ещё в работе, поэтому ни одна
@@ -181,11 +187,11 @@ export default function RuAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Конкретные детали 4 планируемых концовок</span>
+                  <span>Конкретные детали {ENDINGS_PLANNED} запланированных концовок (ни одна не реализована, поэтому шагов получения нет)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>Точные комбинации выборов, необходимые для каждой открытой концовки</span>
+                  <span>Точные комбинации выборов, необходимые для каждой запланированной концовки (когда будут реализованы)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>

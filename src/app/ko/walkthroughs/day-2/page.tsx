@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { KO_FOOTER_NOTE } from "@/i18n/ko";
-import { DAY2_RELEASE_DATE, PLAYTIME_LABEL } from "@/lib/site-facts";
+import { DAY2_RELEASE_DATE, LAST_VERIFIED_LABEL, PLAYTIME_LABEL, currentBuildSummary } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -57,7 +57,7 @@ export default function KoDay2Page() {
             Day 2 공략
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            Day 2는 세 명의 새 캐릭터 — 닥터, 제스터, 그리고 역할이 확장된 티켓 테이커를 선보입니다. 텐트 콘텐츠, 미러 홀 장면, 그리고 콜럼비나의 과거가 밝혀집니다.
+            Day 2는 세 명의 새 캐릭터 — 닥터, 제스터, 그리고 역할이 확장된 티켓 테이커를 선보입니다. 커뮤니티 보고 콘텐츠로는 텐트 기반 씬, 미러 홀 등장, 그리고 콜롬비나의 과거 요소가 있습니다.
           </p>
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
@@ -67,7 +67,7 @@ export default function KoDay2Page() {
               Day 2는 닥터와 제스터를 추가하고 티켓 테이커를 확장합니다.
             </p>
             <p className="text-on-surface-variant text-sm">
-              Day 2는 닥터(서커스 의사), 제스터(사기꾼/관찰자)를 도입하고 티켓 테이커의 역할을 확장한 콘텐츠 업데이트입니다. 주요 콘텐츠로는 텐트 장면, 미러 홀 등장, 그리고 콜럼비나의 과거를 드러내는 보라색 텐트의 꼭두각시 쇼가 있습니다.
+              Day 2는 닥터(서커스 의사), 제스터(사기꾼/관찰자)를 도입하고 티켓 테이커의 역할을 확장한 콘텐츠 업데이트입니다. 커뮤니티 보고는 텐트 기반 씬, 미러 홀 등장, 그리고 콜롬비나의 과거를 드러낸다는 보라색 텐트의 꼭두각시 쇼를 묘사합니다.
             </p>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function KoDay2Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>출처:</strong> /ko/characters/doctor 및 /ko/characters/jester 페이지와 일치 · 플레이어들의 여러 독립적인 보고 · 커뮤니티 플레이 스루와 대조. Day 2는 {DAY2_RELEASE_DATE}에 출시되었습니다. 마지막 검증: 2026년 8월.
+            <strong>출처:</strong> 공식 데브로그 &quot;Almost there!&quot; (Garula, 2025년 11월) · /ko/characters/doctor 및 /ko/characters/jester 페이지와 일치 · 커뮤니티 플레이 스루 보고. 마지막 검증: {LAST_VERIFIED_LABEL}. 현재 빌드: {currentBuildSummary()}
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Day 2가 닥터, 제스터, 티켓 테이커 확장을 도입했다는 사실은 이 사이트의 여러 페이지와 독립적인 출처에서 확인됩니다. 장면의 구체적인 세부사항은 커뮤니티 보고에서 나온 것이며 게임 파일과 한 줄 한 줄 대조하여 검증되지는 않았습니다.
+            Day 2 업데이트가 닥터, 제스터를 도입하고 티켓 테이커를 확장했다는 사실은 공식 개발자 데브로그로 확인되며, 이 사이트의 여러 페이지와도 일치합니다. 각 장면의 구체적 세부사항은 커뮤니티 보고에서 나온 것이며 게임 파일과 한 줄씩 대조 검증되지는 않았습니다.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
             증거 범례: ✓ 확인됨 · ◐ 근거 기반 · ◐ 커뮤니티 · △ 검증되지 않음 · 🧠 이론
@@ -99,7 +99,7 @@ export default function KoDay2Page() {
               Day 2에 추가된 캐릭터
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              여러 독립적인 출처가 Day 2가 세 명의 캐릭터를 도입했음을 확인합니다:
+              공식 개발자 데브로그(Garula, 2025년 11월 — &quot;Almost there!&quot;)는 2일차 업데이트가 세 캐릭터를 정식으로 소개함을 확인하며, 이 사이트의 캐릭터 페이지들과도 일치합니다:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li className="flex items-start gap-2">
@@ -112,7 +112,7 @@ export default function KoDay2Page() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-primary mt-1">✓</span>
-                <span><strong>티켓 테이커</strong> — Day 1의 관문 지키기 역할에서 확장</span>
+                <span><strong>티켓 테이커</strong> — 1일차 &quot;Missing&quot; 배드 엔딩에 등장한 뒤 2일차에서 정식 소개</span>
               </li>
             </ul>
           </div>
@@ -124,6 +124,7 @@ export default function KoDay2Page() {
               이 정보는 다음에서 일치합니다:
             </p>
             <ul className="space-y-1 text-on-surface-variant text-sm mt-2">
+              <li>• 공식 데브로그 &quot;Almost there!&quot; (2025년 11월) — &quot;this update will properly introduce you to Ticket Taker, Jester, and the Doctor&quot;</li>
               <li>• /ko/characters/doctor — «닥터는 Day 2 업데이트에서 추가된 세 명의 캐릭터 중 하나입니다»</li>
               <li>• /ko/characters/jester — «Day 2 목격 사례 & 알려진 장면»</li>
               <li>• /ko/characters/ticket-taker — 티켓 테이커가 Day 2 콘텐츠에 등장</li>
@@ -159,7 +160,7 @@ export default function KoDay2Page() {
             제스터 — Day 2 목격 사례
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            상태: ◐ 커뮤니티 — 플레이어들의 여러 독립적인 보고
+            상태: ◐ 커뮤니티 보고 — 다수의 독립적인 플레이어 보고, 현재 빌드에서 미검증
           </p>
           <div className="bg-surface-container border border-primary/20 p-6 mb-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
@@ -170,18 +171,18 @@ export default function KoDay2Page() {
             {[
               {
                 title: "미러 홀 등장",
-                status: "◐ 커뮤니티",
-                desc: "제스터의 모습이 미러 홀에 제스터가 물리적으로 존재하지 않는 상황에서도 거울에 비칩니다. 그 반영은 플레이어 캐릭터보다 약간 늦게 움직입니다.",
+                status: "커뮤니티 보고",
+                desc: "플레이어들은 제스터가 물리적으로 존재하지 않는 상황에서도 미러 홀의 거울에 비친다고 보고합니다. 보고는 반영이 플레이어 캐릭터와 독립적으로 움직인다고 묘사하지만, 정확한 동작은 미검증입니다.",
               },
               {
                 title: "UI 텍스트 오염",
-                status: "◐ 커뮤니티",
-                desc: "제스터가 화면에 있는 동안 대화 텍스트에 가끔 뒤섞인 문자가 표시되거나 프레임이 누락됩니다. 다른 캐릭터에게는 발생하지 않습니다.",
+                status: "커뮤니티 보고",
+                desc: "플레이어들은 제스터가 화면에 있는 동안 대화 텍스트에 뒤섞인 문자가 표시되거나 프레임이 누락된다고 보고합니다. 의도적인 디자인인지 렌더링 문제인지는 미검증입니다.",
               },
               {
                 title: "보라색 텐트 — 꼭두각시 쇼",
-                status: "◐ 커뮤니티",
-                desc: "보라색 텐트의 꼭두각시 쇼에서 콜럼비나와 연결된 과거 요소가 드러납니다. 제스터가 꼭두각시를 조종하는 것으로 보입니다. 특정 시간에 입장하지 않으면 놓칠 수 있습니다.",
+                status: "커뮤니티 보고",
+                desc: "커뮤니티 보고는 보라색 텐트에서 콜럼비나와 연결된 과거 요소가 드러나는 꼭두각시 쇼를 묘사하며, 제스터가 꼭두각시를 조종하는 것으로 보입니다. 일부 플레이어는 텐트 진입 시점에 따라 놓칠 수 있다고 보고합니다. 현재 빌드에서 미검증.",
               },
             ].map((scene) => (
               <div key={scene.title} className="archive-card">
@@ -209,23 +210,23 @@ export default function KoDay2Page() {
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">
-            콜럼비나의 과거 — Day 2에서 공개
+            콜럼비나의 과거 — Day 2에서 언급
           </h2>
           <p className="text-on-surface-variant text-sm mb-6">
-            상태: ◐ 근거 기반 — 여러 독립적인 출처에서 확인
+            상태: ◐ 커뮤니티 보고 — YouTube 플레이 영상과 커뮤니티 보고; /ko/characters/columbina와 일치
           </p>
           <div className="bg-surface-container border border-primary/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
-              Day 2의 보라색 텐트 꼭두각시 쇼에서 콜럼비나의 과거 핵심 요소가 드러납니다:
+              Day 2 콘텐츠는 콜럼비나의 과거를 언급하는 것으로 보고됩니다. 커뮤니티 보고와 YouTube 플레이 영상은 다음 요소를 묘사합니다:
             </p>
             <ul className="space-y-2 text-on-surface-variant text-sm">
               <li>• 콜럼비나는 피에로의 옛 파트너였습니다</li>
-              <li>• 할리퀸이 콜럼비나를 독살했습니다</li>
-              <li>• 그녀의 유언은 &quot;save me&quot;였으며 할리퀸은 이를 잘못 해석했습니다</li>
-              <li>• MC는 콜럼비나를 닮았고, 그래서 피에로가 집착을 이어갑니다</li>
+              <li>• 할리퀸이 콜럼비나를 독살하고 잡아먹었습니다</li>
+              <li>• 그녀의 유언은 &quot;save me&quot;였으며 할리퀸은 이를 먹어도 된다는 허락으로 잘못 해석했습니다</li>
+              <li>• MC는 콜럼비나를 닮았고, 그래서 피에로가 집착을 MC에게 옮깁니다</li>
             </ul>
             <p className="text-on-surface-variant text-xs mt-4">
-              출처: 플레이어들의 여러 독립적인 보고, 커뮤니티 플레이 스루, /ko/characters/columbina 페이지와 일치
+              출처: YouTube 플레이 영상, 커뮤니티 보고 — /ko/characters/columbina 페이지와 일치. 게임 파일과 한 줄씩 대조 검증되지 않았습니다.
             </p>
           </div>
         </div>
@@ -242,7 +243,7 @@ export default function KoDay2Page() {
           </p>
           <div className="bg-surface-container border border-outline/20 p-6">
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              티켓 테이커의 역할은 Day 2 콘텐츠에서 확장됩니다. 구체적인 메커니즘과 장면은 검증 보류 중입니다. 커뮤니티 일부에서 거울 관련 상호작용에 대해 추측하지만 정확한 세부사항은 검증되지 않았습니다.
+              공식 데브로그(Garula, 2025년 11월)는 2일차 업데이트가 티켓 테이커를 제스터와 닥터와 함께 정식으로 소개함을 확인합니다 — 이는 이전에 1일차 &quot;Missing&quot; 배드 엔딩에서 본 캐릭터입니다. Day 2의 구체적인 메커니즘과 장면은 검증 보류 중입니다. 커뮤니티 일부에서 거울 관련 상호작용을 보고하지만 정확한 세부사항은 미검증입니다.
             </p>
             <p className="text-on-surface-variant text-sm leading-relaxed mt-3">
               캐릭터 전체 분석은 <Link href="/ko/characters/ticket-taker" className="text-primary hover:underline">티켓 테이커 페이지</Link>를 참조하세요.
@@ -261,7 +262,7 @@ export default function KoDay2Page() {
             {[
               {
                 q: "Day 2에서 무슨 일이 일어나나요?",
-                a: "Day 2는 닥터와 제스터를 도입하고 티켓 테이커의 역할을 확장합니다. 알려진 콘텐츠로는 제스터 관련 장면(미러 홀 거울 속 모습, UI 텍스트 오염, 보라색 텐트 꼭두각시 쇼)과 콜럼비나의 과거 공개가 있습니다. 장면 단위의 순서는 아직 검증 중입니다.",
+                a: "Day 2는 닥터와 제스터를 도입하고 티켓 테이커의 역할을 확장합니다. 커뮤니티 보고 콘텐츠로는 제스터 관련 장면(미러 홀 거울 속 모습, 보고된 UI 텍스트 오염, 보라색 텐트 꼭두각시 쇼)과 콜럼비나의 과거 요소가 있습니다. 장면 단위의 순서는 아직 검증 중입니다.",
               },
               {
                 q: "Day 2는 얼마나 걸리나요?",

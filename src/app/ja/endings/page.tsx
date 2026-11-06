@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "確認済みのバッドエンドはどれですか？",
     answer:
-      "「Missing」が、現在のバージョンで存在が確認されている唯一のエンディングです。バッドエンドです。発動条件の正確な詳細は独自に検証されていません。",
+      "「Missing」が、現在のバージョンで存在が確認されている唯一のエンディングです。バッドエンドです。発動条件確認済み: Day 1 冒頭の対峙で「Do nothing」（何もしない）を選択（公式 devlog「Almost there!」+ コミュニティ攻略）。",
   },
   {
     question: "計画中のエンディングはデモに存在しますか？",
@@ -238,9 +238,9 @@ export default function JaEndingsPage() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">バッドエンド</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  ハーレクインルートに関連。プレイヤーキャラクターが姿を消します。正確な条件は独自に検証されておらず、Day 1 序盤の対峙で「Do nothing」（何もしない）を選ぶことと紐づいていることが分かっています。
+                  ハーレクインルートに関連。プレイヤーキャラクターが姿を消します。発動条件確認済み: Day 1 冒頭の対峙で「Do nothing」（何もしない）を選択（公式 devlog「Almost there!」+ 2 本のコミュニティ攻略）。
                 </td>
-                <td className="p-3 text-faint-paper text-xs">YouTube</td>
+                <td className="p-3 text-faint-paper text-xs">itch.io · devlog「Almost there!」</td>
               </tr>
             </tbody>
           </table>
@@ -266,11 +266,11 @@ export default function JaEndingsPage() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">バッドエンド</div>
             <p className="text-faint-paper text-sm mb-4">
-              プレイヤーキャラクターが姿を消し、二度と見つかりません。ハーレクインルートに関連。正確な条件は独自に検証されていません。
+              プレイヤーキャラクターが姿を消し、二度と見つかりません。ハーレクインルートに関連。発動条件確認済み: Day 1 冒頭の対峙で「Do nothing」（何もしない）を選択。
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">出典</div>
-              <p className="text-faint-paper text-xs">YouTube プレイ動画（2026 年 5 月に検証）</p>
+              <p className="text-faint-paper text-xs">itch.io · devlog「Almost there!」（2025年11月）· YouTube プレイ動画</p>
             </div>
           </div>
         </div>
@@ -309,7 +309,7 @@ export default function JaEndingsPage() {
               関連キャラクター: ハーレクイン
             </div>
             <p className="text-faint-paper text-sm mb-3">
-              現在のバージョンで存在が確認されている唯一のエンディングです。コミュニティの報告では、ハーレクインの物語の不気味な結末として描かれ: プレイヤーキャラクターが姿を消します。具体的なプロットの詳細は、まだ独自に検証されていません。
+              現在のバージョンで存在が確認されている唯一のエンディングです。コミュニティの報告では、ハーレクインの物語の不気味な結末として描かれ: プレイヤーキャラクターが姿を消します。発動条件確認済み: Day 1 冒頭の対峙で「Do nothing」（何もしない）を選択。それ以上の物語の詳細はコミュニティ報告の範囲です。
             </p>
             <p className="text-faint-paper text-xs italic">
               ハーレクインルートで初めてプレイする多くのプレイヤーが辿り着くエンディングです。

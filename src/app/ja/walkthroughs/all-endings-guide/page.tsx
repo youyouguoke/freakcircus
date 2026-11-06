@@ -49,8 +49,9 @@ export default function JaAllEndingsGuidePage() {
             全エンディングガイド
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            The Freak Circus の各エンディングについてわかっていることをまとめています。
-            名前が確認できているエンディングは 1 件だけで、残りは名前のないオープンエンドです。
+            現在のビルドには {ENDINGS_TOTAL} 個の確認済みエンディング（「Missing」）があります。開発者は itch.io に{" "}
+            {ENDINGS_PLANNED} 個の計画中エンディングを挙げていますが、どれもまだ実装されていません。{" "}
+            計画中のエンディングにアンロック手順は存在しません。
           </p>
         </div>
       </section>
@@ -72,7 +73,7 @@ export default function JaAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">確認済みエンディング</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">現在のビルドのエンディング</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +81,7 @@ export default function JaAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">オープンエンド（名前なし）</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">計画中エンディング（未実装）</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +89,7 @@ export default function JaAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                出典: 開発者の公式発言 — 「バッドエンド 1 件」（現在のもの）と計画中 4 件
+                出典: 開発者の公式発言 — 「バッドエンド {ENDINGS_BAD} 件」（現在のもの）と計画中 {ENDINGS_PLANNED} 件
               </p>
             </div>
           </section>
@@ -103,6 +104,11 @@ export default function JaAllEndingsGuidePage() {
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
                   YouTube には「バッドエンド」のシーンを収めた動画がいくつかあります。
+                </p>
+                <p>
+                  <strong>到達方法:</strong> エンディング・レジストリによれば、「Missing」は
+                  Day 1 のバッドエンドで、Day 1 冒頭の対峙で「do nothing」（何もしない）を
+                  選ぶと発動します。
                 </p>
                 <p>
                   <strong>関連ルート:</strong> ハーレクインルート — 初回プレイで多くのプレイヤーが辿り着くエンディングです。
@@ -126,7 +132,7 @@ export default function JaAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                開発者は itch.io で<strong>計画中 4 件のエンディング</strong>（ピエロ、ハーレクイン、主人公、
+                開発者は itch.io で<strong>計画中 {ENDINGS_PLANNED} 件のエンディング</strong>（ピエロ、ハーレクイン、主人公、
                 &quot;All together&quot;）を挙げていますが、<strong>現在のビルドにはいずれも実装されていません</strong>。
                 開発者の発言: &quot;the script is still a work in progress, so no endings are
                 fully planned yet&quot;（脚本はまだ制作途中であり、エンディングはまだ完全には決まっていない）。
@@ -176,11 +182,11 @@ export default function JaAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>計画中の 4 エンディングの具体的な内容</span>
+                  <span>計画中の {ENDINGS_PLANNED} エンディングの具体的な内容（どれも未実装のため、アンロック手順は存在しない）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>各オープンエンドに必要な選択肢の正確な組み合わせ</span>
+                  <span>各計画中エンディングに必要な選択肢の正確な組み合わせ（実装後）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>

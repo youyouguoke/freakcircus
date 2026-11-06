@@ -27,7 +27,7 @@ const endingsFaqData = [
   {
     question: "확인된 배드 엔딩은 무엇인가요?",
     answer:
-      "«Missing»이 현재 버전에 존재하는 유일하게 확인된 결말입니다. 배드 엔딩입니다. 정확한 해금 조건은 독립적으로 검증되지 않았습니다.",
+      "«Missing»이 현재 버전에 존재하는 유일하게 확인된 결말입니다. 배드 엔딩입니다. 해금 조건 확인됨: 1일차 오프닝 대결에서 «Do nothing»(아무것도 하지 않기) 선택.",
   },
   {
     question: "계획된 결말들이 데모에 있나요?",
@@ -238,7 +238,7 @@ export default function KoEndingsPage() {
                   <span className="font-label text-[0.6rem] tracking-widest px-2 py-1 border border-circus-red text-circus-red">배드 엔딩</span>
                 </td>
                 <td className="p-3 text-faint-paper text-xs">
-                  Harlequin 루트 관련. 플레이어 캐릭터가 사라집니다. 정확한 조건은 독립적으로 검증되지 않았습니다(Day 1 초반 대결에서 «Do nothing» 선택과 연결되어 있음으로 알려져 있음).
+                  Harlequin 루트 관련. 플레이어 캐릭터가 사라집니다. 해금 조건 확인됨: 1일차 오프닝 대결에서 «Do nothing»(아무것도 하지 않기) 선택(공식 데브로그 «Almost there!» + 두 개의 독립적인 커뮤니티 워크스루).
                 </td>
                 <td className="p-3 text-faint-paper text-xs">YouTube</td>
               </tr>
@@ -266,7 +266,7 @@ export default function KoEndingsPage() {
             <h3 className="font-archive text-lg text-paper mb-2">Missing</h3>
             <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-3">배드 엔딩</div>
             <p className="text-faint-paper text-sm mb-4">
-              플레이어 캐릭터가 사라지고 다시 발견되지 않습니다. Harlequin 루트와 관련. 정확한 조건은 독립적으로 검증되지 않았습니다.
+              플레이어 캐릭터가 사라지고 다시 발견되지 않습니다. Harlequin 루트와 관련. 해금 조건 확인됨: 1일차 오프닝 대결에서 «Do nothing»(아무것도 하지 않기) 선택.
             </p>
             <div className="border-t border-dark-border pt-4">
               <div className="font-label text-[0.6rem] tracking-widest text-circus-red mb-1">출처</div>
@@ -309,7 +309,7 @@ export default function KoEndingsPage() {
               관련 캐릭터: Harlequin
             </div>
             <p className="text-faint-paper text-sm mb-3">
-              현재 버전에 존재하는 유일한 확인된 결말입니다. 커뮤니티 보고는 이를 Harlequin 스토리의 어두운 결말로 설명합니다: 플레이어 캐릭터가 사라집니다. 구체적인 스토리 세부 사항은 아직 독립적으로 검증되지 않았습니다.
+              현재 버전에 존재하는 유일한 확인된 결말입니다. 해금 조건은 확인됨: 1일차 오프닝 대결에서 «Do nothing»(아무것도 하지 않기) 선택. 커뮤니티 보고는 이를 Harlequin 스토리의 어두운 결말로 설명합니다 — 이후의 구체적인 스토리 전개는 커뮤니티 보고에 기반하며 한 줄씩 검증되지 않았습니다.
             </p>
             <p className="text-faint-paper text-xs italic">
               대부분의 플레이어가 첫 플레이에서 Harlequin 루트를 통해 마주치는 결말입니다.

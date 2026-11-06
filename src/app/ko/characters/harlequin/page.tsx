@@ -8,6 +8,8 @@ import {
   HARLEQUIN_EYES,
   HARLEQUIN_GENDER,
   HARLEQUIN_DESCRIPTION,
+  HARLEQUIN_ARCHETYPE,
+  BIRTHDAY_STATUS_LABEL,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -43,6 +45,8 @@ const stats = [
   { label: "눈", value: HARLEQUIN_EYES },
   { label: "엔딩", value: profile.endings },
   { label: "성별", value: HARLEQUIN_GENDER },
+  { label: "아키타입", value: HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "매혹적인 라이벌" : HARLEQUIN_ARCHETYPE },
+  { label: "생일", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "공식 미공개" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const endings = [
@@ -250,7 +254,7 @@ export default function KoHarlequinPage() {
                 루트: {profile.route}
               </span>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
               {stats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

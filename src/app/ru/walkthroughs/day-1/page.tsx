@@ -3,8 +3,10 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import { CURRENT_VERSION, ENDING_REGISTRY, ITCH_IO_URL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const dynamic = "force-static";
 
@@ -63,10 +65,17 @@ export default function RuDay1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">КОРОТКИЙ ОТВЕТ</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              День 1 — это знакомство с Pierrot.
+              День 1 — это знакомство с Pierrot — и у него есть одна подтверждённая концовка: «Missing».
             </p>
-            <p className="text-on-surface-variant text-sm">
-              Суть Дня 1 — первая встреча игрока с Pierrot: стать свидетелем того, как его травят, выбрать, помочь ли ему, и стать объектом его одержимости. День 1 заканчивается, когда Pierrot похищает игрока или когда игрок впервые покидает цирк.
+            <p className="text-on-surface-variant text-sm mb-2">
+              Суть Дня 1 — первая встреча игрока с Pierrot по пути на работу: официальное описание itch.io подтверждает, что именно здесь начинается его одержимость. Согласно реестру концовок этого сайта, единственная подтверждённая концовка Дня 1 — плохая концовка «Missing», активируемая выбором «Do nothing» (ничего не делать) в начальной сцене.
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              Текущая версия: {CURRENT_VERSION} — доступны День 1 и День 2. День 3 запланирован. Статус Дня 3 смотрите в{" "}
+              <Link href="/ru/day-3" className="text-primary hover:underline">
+                трекере выхода Дня 3
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -76,10 +85,10 @@ export default function RuDay1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>Источники:</strong> {ITCH_IO_URL} (официальный) · Несколько независимых сообщений игроков · Перекрёстная проверка с прохождениями сообщества. Последняя проверка: август 2026.
+            <strong>Источники:</strong> {ITCH_IO_URL} (официальная страница itch.io) · Официальный девлог «Almost there!» (ноябрь 2025) · Два независимых прохождения от сообщества, описывающих активацию «Missing» · Несколько независимых сообщений игроков. Последняя проверка: {LAST_VERIFIED_LABEL}.
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Общий ход Дня 1 подтверждён официальным описанием itch.io. Конкретные детали сцен и варианты диалогов взяты из нескольких независимых сообщений игроков и не проверялись построчно по файлам игры.
+            Основной ход Дня 1 (встреча с Pierrot по пути на работу, начало его одержимости, Harlequin как сценический соперник) подтверждён официальным описанием itch.io. Концовка «Missing» и её активация «Do nothing» подтверждены официальным девлогом плюс двумя независимыми прохождениями от сообщества. Все остальные детали сцен и варианты диалогов взяты из сообщений сообщества и не проверялись по файлам игры.
           </p>
         </div>
       </section>
@@ -106,25 +115,28 @@ export default function RuDay1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              Официальный комментарий — финал Дня 1
+              Официальный девлог — концовка «Missing»
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
             <p className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              Перевод: «День 1 заканчивается, когда Pierrot похищает тебя или когда ты впервые покидаешь цирк».
+              Перевод: «Наряду с Pierrot и Harlequin это обновление официально представит вам Ticket Taker, Jester и Doctor — вы, вероятно, помните их по плохой концовке „Missing“».
             </p>
-            <p className="text-on-surface-variant text-xs">
-              Источник: официальные комментарии на itch.io
+            <p className="text-on-surface-variant text-xs mb-3">
+              Источник: официальный девлог «Almost there!» (Garula, ноябрь 2025). Отсюда следует: плохая концовка «Missing» существовала ещё до выхода Дня 2 — то есть это концовка Дня 1 — и в ней появляются Ticket Taker, Jester и Doctor.
+            </p>
+            <p className="text-on-surface-variant text-sm">
+              Активация: два независимых прохождения от сообщества описывают начальную сцену Дня 1 — выбор «Do nothing» (ничего не делать) приводит к концовке «Missing» (статус в реестре концовок: {MISSING_ENDING?.status}).
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>Подтверждённые факты:</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Ядро Дня 1 = игрок встречает Pierrot, начинается его одержимость</li>
-              <li>Harlequin появляется как «сценический соперник» Pierrot</li>
-              <li>Финал Дня 1: похищение Pierrot ИЛИ уход из цирка</li>
-              <li>The Doctor НЕ появляется в Дне 1 (подтверждено: добавлен во Дне 2)</li>
+              <li>Ядро Дня 1 = игрок встречает Pierrot по пути на работу, начинается его одержимость (официальное описание itch.io)</li>
+              <li>Harlequin появляется как «сценический соперник» Pierrot (официальное описание itch.io)</li>
+              <li>Единственная подтверждённая концовка Дня 1 — плохая концовка «Missing», активируемая выбором «Do nothing» в начальной сцене (официальный девлог + два прохождения от сообщества)</li>
+              <li>Ticket Taker, Jester и Doctor появляются в финальной сцене «Missing» (официальный девлог); как персонажи они официально представлены в обновлении Дня 2</li>
             </ul>
           </div>
         </div>
@@ -144,50 +156,50 @@ export default function RuDay1Page() {
               {
                 time: "Утро",
                 title: "Улица — встреча с Pierrot",
-                desc: "Игрок идёт на работу. Становится свидетелем того, как прохожие травят Pierrot. Выбор: помочь ему или пройти мимо.",
-                status: "◐ СООБЩЕСТВО",
+                desc: "Игрок идёт на работу и сталкивается с Pierrot — подтверждено официальным описанием itch.io. Прохождения от сообщества описывают начальную сцену с выбором: выбор «Do nothing» (ничего не делать) здесь активирует плохую концовку «Missing».",
+                status: "✓ ОФИЦИАЛЬНО + ◐ СООБЩЕСТВО",
               },
               {
                 time: "↓",
                 title: "Кафе",
-                desc: "Если игрок помог Pierrot, тот следует за ним в кафе. Короткое взаимодействие — Pierrot даёт понять, что не может говорить во время выступлений. Благодарит игрока.",
-                status: "◐ СООБЩЕСТВО",
+                desc: "Если игрок помог Pierrot, сообщения сообщества описывают, что тот следует за игроком в кафе для короткого взаимодействия. Конкретные утверждения о диалогах (например, что он не может говорить во время выступлений) не подтверждены.",
+                status: "◐ СООБЩЕНИЕ СООБЩЕСТВА",
               },
               {
                 time: "↓",
                 title: "Дом",
-                desc: "Игрок закрывает кафе и возвращается домой. За окном видна фигура (возможно, Pierrot). Далее следует сон — Pierrot выражает свою одержимость.",
+                desc: "Сообщения сообщества описывают, что игрок закрывает кафе и возвращается домой, за окном видна фигура (возможно, Pierrot), а затем следует сновидение. Точное содержание не подтверждено.",
                 status: "◐ СООБЩЕСТВО",
               },
               {
                 time: "↓",
                 title: "Вход в цирк",
-                desc: "Игрок прибывает в цирк по билету. У входа стоит Ticket Taker, проверяющий билеты и выполняющий роль привратника.",
-                status: "◐ СООБЩЕСТВО",
+                desc: "Игрок прибывает в цирк по билету. Сообщения сообщества помещают Ticket Taker у входа, где он проверяет билеты; официальный девлог подтверждает, что Ticket Taker появляется в финальной сцене «Missing».",
+                status: "◐ СООБЩЕНИЕ СООБЩЕСТВА",
               },
               {
                 time: "↓",
                 title: "Палатки",
-                desc: "Игрок может осматривать палатки разных цветов. В разных палатках находятся разные персонажи и линии сюжета.",
+                desc: "Сообщения сообщества описывают, что игрок может осматривать палатки разных цветов, с разными персонажами и линиями сюжета.",
                 status: "◐ СООБЩЕСТВО",
               },
               {
                 time: "↓",
                 title: "Выступление Pierrot",
-                desc: "Игрок наблюдает за выступлением Pierrot в одной из палаток.",
+                desc: "Сообщения сообщества описывают, что игрок наблюдает за выступлением Pierrot в одной из палаток.",
                 status: "◐ СООБЩЕСТВО",
               },
               {
                 time: "↓",
                 title: "Точка ветвления",
-                desc: "Принимает ли игрок еду из цирка — это влияет на исход. Один путь ведёт к тому, что игрока лишают чувств / похищают, и соединяется со Днём 2.",
+                desc: "Сообщения сообщества описывают принятие еды из цирка как точку ветвления; точная механика и исходы не подтверждены (см. раздел «Не проверено» ниже).",
                 status: "◐ СООБЩЕСТВО",
               },
               {
                 time: "Ночь",
                 title: "День 1 завершается",
-                desc: "Игрока похищает Pierrot ИЛИ игрок добровольно покидает цирк. Это соединяется с содержимым Дня 2.",
-                status: "✓ ПОДТВЕРЖДЕНО",
+                desc: "Единственная подтверждённая концовка Дня 1 — «Missing» (плохая концовка, активируется выбором «Do nothing» в начальной сцене). Сообщения сообщества описывают и другие выходы изо Дня 1, но ни один, кроме «Missing», официально не подтверждён.",
+                status: "✓ ОФИЦИАЛЬНО (Missing) / ◐ СООБЩЕСТВО (другие выходы)",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -234,10 +246,10 @@ export default function RuDay1Page() {
               },
               {
                 name: "Ticket Taker",
-                role: "Привратник у входа в цирк",
-                desc: "Появляется у входа в цирк и проверяет билеты. В сцене в кафе не появляется.",
+                role: "Появляется в финальной сцене «Missing»; по сообщениям — у входа в цирк",
+                desc: "Сообщения сообщества помещают его у входа в цирк, где он проверяет билеты. Официальный девлог подтверждает, что он появляется в финальной сцене «Missing» и официально представлен в обновлении Дня 2.",
                 href: "/ru/characters/ticket-taker",
-                status: "◐ СООБЩЕСТВО",
+                status: "◐ СООБЩЕНИЕ СООБЩЕСТВА",
               },
             ].map((char) => (
               <Link
@@ -260,7 +272,7 @@ export default function RuDay1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>Примечание:</strong> The Doctor НЕ появляется в Дне 1. The Doctor — один из трёх персонажей, добавленных в обновлении Дня 2; он появляется в контенте с палатками вместе с Jester и Ticket Taker. Это подтверждено на <Link href="/ru/characters/doctor" className="text-primary hover:underline">странице персонажа The Doctor</Link>.
+              <strong>Примечание:</strong> согласно официальному девлогу «Almost there!», Doctor — наряду с Jester и Ticket Taker — уже появляется в финальной сцене «Missing» Дня 1, которая существовала до обновления Дня 2. В обновлении Дня 2 все трое официально представлены как персонажи. См. <Link href="/ru/characters/doctor" className="text-primary hover:underline">страницу персонажа Doctor</Link>.
             </p>
           </div>
         </div>

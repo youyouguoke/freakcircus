@@ -4,6 +4,16 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { KO_FOOTER_NOTE } from "@/i18n/ko";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  HARLEQUIN_ARCHETYPE,
+  HARLEQUIN_DESCRIPTION,
+  LAST_VERIFIED_LABEL,
+  PLANNED_ENDINGS_LIST,
+  currentBuildSummary,
+} from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -49,9 +59,16 @@ export default function KoHarlequinRoutePage() {
           <h1 className="font-display text-4xl md:text-6xl text-primary mb-4 uppercase">
             할리퀸 루트
           </h1>
-          <p className="text-on-surface-variant text-lg mb-8">
-            매혹적인 라이벌 — The Freak Circus의 두 주요 캐릭터 루트 중 하나.
-            확인된 배드 엔딩 «Missing»의 루트입니다.
+          <p className="text-on-surface-variant text-lg mb-4">
+            매혹적인 라이벌 — 1일차에 등장한 피에로의 무대 위 라이벌. 확인된
+            배드 엔딩 &quot;Missing&quot;의 루트입니다.
+          </p>
+          <p className="text-on-surface-variant text-sm mb-8 border-l-2 border-l-primary pl-4">
+            {currentBuildSummary()} 현재 빌드에는 확인된 엔딩이 {ENDINGS_CONFIRMED}개 있습니다(
+            &quot;Missing&quot;). 개발자는 {ENDINGS_PLANNED}개의 계획된 엔딩(할리퀸의 엔딩 포함:
+            {" "}{PLANNED_ENDINGS_LIST.join(", ")})을 itch.io에 올려 두었지만, 아직 구현된 것은
+            없습니다. {CURRENT_VERSION}에는 &quot;트루 루트&quot;나 트루 엔딩이 존재하지 않습니다 —
+            존재하는 유일한 엔딩은 1일차 배드 엔딩 &quot;Missing&quot;입니다.
           </p>
 
           <UnverifiedBanner level="medium" />
@@ -60,10 +77,10 @@ export default function KoHarlequinRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">개요</h2>
               <p className="text-on-surface-variant text-sm">
-                할리퀸은 1일차에 피에로의 매혹적인 라이벌로 등장합니다. 그는 경쟁적인
-                존재로 이야기에 들어와 욕망, 조종, 심리적 긴장의 삼각 구도를 만듭니다.
-                그의 루트는 두 개의 주요 스토리 라인 중 하나입니다 (다른 하나는 피에로
-                루트). 확인된 배드 엔딩 «Missing»은 할리퀸 루트와 연결됩니다.
+                할리퀸은 1일차에 피에로의 라이벌로 등장합니다. {HARLEQUIN_DESCRIPTION} 2일차의
+                콜롬비나 전설은 피에로와의 갈등의 배경을 설명합니다. 참고: &quot;Missing&quot;은
+                1일차 엔딩입니다 — 엔딩 레지스트리상으로는 할리퀸 루트와 연결되어 있지만,
+                어떤 루트 분기보다 앞선 1일차 오프닝 대결에서 트리거됩니다.
               </p>
             </section>
 
@@ -72,44 +89,57 @@ export default function KoHarlequinRoutePage() {
               <ul className="space-y-3 text-on-surface-variant text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>할리퀸은 1일차에 등장하는 두 주요 캐릭터 중 한 명입니다</span>
+                  <span>할리퀸은 두 주요 캐릭터 중 한 명이며, 1일차에 등장합니다({HARLEQUIN_ARCHETYPE})</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>매혹적이고 조종적이며 집착적인 인물로 묘사됩니다</span>
+                  <span>{HARLEQUIN_DESCRIPTION}</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>배드 엔딩 «Missing»이 그의 루트와 연결된 것으로 확인됐습니다</span>
+                  <span>&quot;Missing&quot;은 확인된 {ENDINGS_CONFIRMED}개의 엔딩 중 하나입니다 — 1일차
+                  배드 엔딩이며, 엔딩 레지스트리상 할리퀸 루트와 연결되어 있습니다</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>YouTube에 «Bad End» 씬 영상이 있어 이 엔딩의 존재가 확인됩니다</span>
+                  <span>&quot;Missing&quot;은 1일차 오프닝 대결에서 &quot;Do nothing&quot;(아무것도 하지
+                  않기)을 선택하면 트리거됩니다(공식 데브로그 + 두 개의 독립적인 워크스루)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>피에로와의 라이벌 관계는 콜롬비나 전설에 의해 움직이는 스토리의 중심 요소입니다</span>
+                  <span>공식 itch.io 페이지는 {ENDINGS_PLANNED}개의 계획된 엔딩 — 할리퀸의 엔딩
+                  포함 —을 올려 두고 있으며, {CURRENT_VERSION}에는 어느 것도 구현되지
+                  않았습니다</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-500 mt-1">✓</span>
+                  <span>2일차의 콜롬비나 전설은 피에로와의 갈등의 배경을 드러냅니다</span>
                 </li>
               </ul>
             </section>
 
             <section>
-              <h2 className="font-display text-2xl font-bold text-foreground mb-4">«Missing» — 확인된 배드 엔딩</h2>
+              <h2 className="font-display text-2xl font-bold text-foreground mb-4">&quot;Missing&quot; — 확인된 배드 엔딩</h2>
               <div className="glass-card p-6 border-l-4 border-l-green-500">
-                <h3 className="font-display text-lg text-on-surface mb-2">엔딩: «Missing»</h3>
+                <h3 className="font-display text-lg text-on-surface mb-2">엔딩: &quot;Missing&quot;</h3>
                 <div className="space-y-3 text-on-surface/60 text-sm">
                   <p>
-                    <strong>상태:</strong> <span className="text-green-500">확인됨</span> — 공식
-                    출처나 위키 어디에서도 이름이 확인된 유일한 엔딩입니다.
+                    <strong>상태:</strong> <span className="text-green-500">확인됨</span> — 현재
+                    빌드에 구현된 유일한 엔딩입니다(전체 계획 {ENDINGS_CONFIRMED + ENDINGS_PLANNED}개
+                    중 {ENDINGS_CONFIRMED}개).
                   </p>
                   <p>
-                    <strong>달성 방법:</strong> 커뮤니티 보고에 따를면 대부분의 플레이어가
-                    할리퀸 루트 첫 플레이에서 도달하는 기본 엔딩입니다. 구체적인 선택지
-                    요구 조건은 아직 독립적으로 검증되지 않았습니다.
+                    <strong>유형:</strong> 배드 엔딩, 1일차.
                   </p>
                   <p>
-                    <strong>출처:</strong> YouTube 게임플레이 영상이 «Missing»을 이름이
-                    확인된 유일한 엔딩으로 확인합니다.
+                    <strong>달성 방법:</strong> 1일차 오프닝 대결에서 &quot;Do nothing&quot;(아무것도
+                    하지 않기)을 선택하세요. 엔딩은 서커스에서 마무리되며, 닥터·제스터·티켓
+                    테이커가 등장합니다 — 2일차 이전 개발자 데브로그 &quot;Almost there!&quot;로
+                    확인되었으며, 두 개의 독립적인 팬 워크스루로 뒷받침됩니다.
+                  </p>
+                  <p>
+                    <strong>출처:</strong> 공식 itch.io 페이지(&quot;1 bad ending&quot;) · 데브로그
+                    &quot;Almost there!&quot; (2025년 11월) · 독립적인 1일차 워크스루.
                   </p>
                 </div>
               </div>
@@ -119,14 +149,15 @@ export default function KoHarlequinRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">커뮤니티 보고 (미검증)</h2>
               <div className="glass-card p-6 border-l-4 border-l-yellow-500">
                 <p className="text-on-surface/60 text-sm mb-4">
-                  아래 내용은 커뮤니티 구성원들이 보고한 것으로, 아직 독립적으로
-                  검증되지 않았습니다:
+                  아래 내용은 커뮤니티 구성원들이 보고한 것(◐ 커뮤니티 보고)이며, 공식
+                  출처나 현재 빌드에서 검증되지 않았습니다. 사실이 아니라 단서로
+                  취급하세요:
                 </p>
                 <ul className="space-y-2 text-on-surface/50 text-sm">
-                  <li>• 플레이어들은 할리퀸 씬에서 공격적(aggressive) 대화와 코믹(comedic) 대화 선택지를 보고합니다</li>
-                  <li>• 보고에 따를면 2일차에 할리퀸과 관련된 텐트 씬이 나옵니다</li>
-                  <li>• 일부 플레이어는 «코미디 vs 공격성» 선택지 시스템이 있다고 설명합니다</li>
-                  <li>• «Missing» 외에 할리퀸과 연결된 엔딩의 정확한 수는 알려져 있지 않습니다</li>
+                  <li>◐ 플레이어들은 할리퀸 씬에서 공격적(aggressive) 대화와 코믹(comedic) 대화 선택지를 보고합니다</li>
+                  <li>◐ 일부 플레이어는 &quot;코미디 vs 공격성&quot; 선택지 시스템이 있다고 설명합니다 — 이 메커니즘을 확인하는 공식 출처는 없습니다</li>
+                  <li>◐ 커뮤니티 플레이 스루에는 2일차 할리퀸 관련 텐트 씬이 묘사되어 있습니다</li>
+                  <li>◐ 할리퀸의 계획된 엔딩에 트리거 데이터가 현재 빌드에 있는지는 알 수 없습니다</li>
                 </ul>
               </div>
             </section>
@@ -135,10 +166,10 @@ export default function KoHarlequinRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">팁</h2>
               <div className="glass-card p-6">
                 <ul className="space-y-3 text-on-surface/60 text-sm">
-                  <li>• 중요한 대화 선택 전에 저장하세요 — 공격적(aggressive) 선택지와 코믹(comedic) 선택지는 서로 다른 결과로 이어질 수 있습니다</li>
-                  <li>• «Missing» 엔딩은 기본 엔딩으로 보입니다 — 다른 선택지를 시도해 대안을 찾아보세요</li>
-                  <li>• 1일차를 먼저 클리어해야 2일차 텐트 콘텐츠가 해금됩니다</li>
-                  <li>• 2일차의 콜롬비나 전설을 이해하면 할리퀸의 동기에 대한 맥락이 풍부해집니다</li>
+                  <li>• 1일차 오프닝 대결 전에 저장하세요 — 그곳에서 &quot;Do nothing&quot;을 선택하면 &quot;Missing&quot; 배드 엔딩으로 이어집니다</li>
+                  <li>• 1일차와 2일차는 출시되었습니다; 3일차와 모든 계획된 엔딩(할리퀸의 엔딩 포함)은 아직 출시되지 않았습니다 — {CURRENT_VERSION}에서는 어떤 가이드로도 해금할 수 없습니다</li>
+                  <li>• 첫 플레이에서 &quot;Missing&quot;을 피하려면, 대결에서 아무것도 하지 않는 대신 상호작용하세요</li>
+                  <li>• 커뮤니티 보고: 주요 할리퀸 대화 선택 전에 저장하세요 — 씬 변형이 나중에 중요할 수 있습니다(미검증)</li>
                 </ul>
               </div>
             </section>
@@ -146,8 +177,10 @@ export default function KoHarlequinRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">출처</h2>
               <div className="text-on-surface/40 text-xs space-y-1">
-                <p>• YouTube 게임플레이 — «Bad End» 씬 확인</p>
-                <p>• 마지막 확인: 2026년 8월</p>
+                <p>• 공식 itch.io 페이지 (Garula) — &quot;1 bad ending&quot;, 계획된 엔딩 {ENDINGS_PLANNED}개</p>
+                <p>• 데브로그 &quot;Almost there!&quot; (2025년 11월) — &quot;Missing&quot;은 2일차보다 앞선 엔딩; 닥터/제스터/티켓 테이커가 등장</p>
+                <p>• 두 개의 독립적인 팬 워크스루 — &quot;do nothing&quot; 트리거 뒷받침</p>
+                <p>• 마지막 확인: {LAST_VERIFIED_LABEL}</p>
               </div>
             </section>
           </div>

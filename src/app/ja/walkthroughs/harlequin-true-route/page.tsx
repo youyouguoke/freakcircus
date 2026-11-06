@@ -4,6 +4,15 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { JA_FOOTER_NOTE } from "@/i18n/ja";
+import {
+  CURRENT_VERSION,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  HARLEQUIN_ARCHETYPE,
+  HARLEQUIN_DESCRIPTION,
+  LAST_VERIFIED_LABEL,
+  PLANNED_ENDINGS_LIST,
+} from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
@@ -49,9 +58,18 @@ export default function JaHarlequinRoutePage() {
           <h1 className="font-display text-4xl md:text-6xl text-primary mb-4 uppercase">
             ハーレクインルート
           </h1>
-          <p className="text-on-surface-variant text-lg mb-8">
-            魅惑のライバル — The Freak Circus の2大キャラクタールートのひとつ。
-            確認済みバッドエンド「Missing」の所在。
+          <p className="text-on-surface-variant text-lg mb-4">
+            {HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "魅惑的なライバル" : HARLEQUIN_ARCHETYPE}
+            {" "}—— ピエロのステージ上のライバルで、Day 1 に登場。確認済みバッドエンド「Missing」の所在。
+          </p>
+          <p className="text-on-surface-variant text-sm mb-8 border-l-2 border-l-primary pl-4">
+            現在のビルド: {CURRENT_VERSION} — Day 1 と Day 2 が利用可能。Day 3 は計画中。現在のビルドには
+            {ENDINGS_CONFIRMED} 個の確認済みエンディング（「Missing」）があります。開発者は itch.io に
+            {ENDINGS_PLANNED} 個の計画中エンディングを挙げていますが、どれもまだ実装されていません。
+            {CURRENT_VERSION} には「トゥルールート」もトゥルーエンドも存在しません：ハーレクイン自身のエンディングは
+            開発者により計画中（{ENDINGS_PLANNED} 個の計画中エンディングのうちの 1 つ:
+            {" "}{PLANNED_ENDINGS_LIST.join("、")}）としてリストされており、どれも現在のビルドでは実装されていません。
+            存在する唯一のエンディングは「Missing」、Day 1 のバッドエンドです。
           </p>
 
           <UnverifiedBanner level="medium" />
@@ -60,10 +78,10 @@ export default function JaHarlequinRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">概要</h2>
               <p className="text-on-surface-variant text-sm">
-                ハーレクインはデイ1でピエロのライバルとして登場する魅惑の男。
-                物語には競争相手として入り込み、欲望と操縦、心理的緊張の三角関係を作り出す。
-                彼のルートは2大メインストーリーラインのひとつ（もうひとつはピエロルート）である。
-                確認済みバッドエンド「Missing」はハーレクインルートに紐づいている。
+                ハーレクインはデイ1でピエロのライバルとして登場する。{HARLEQUIN_DESCRIPTION}
+                {" "}デイ2のコロンビーナの伝説は、ピエロとの対立の背景を明らかにする。注：
+                「Missing」はデイ1のエンディング —— エンディング・レジストリではハーレクインのルートに
+                紐づけられているが、どのルート分岐よりも前のデイ1冒頭の対峙で発動する。
               </p>
             </section>
 
@@ -72,23 +90,27 @@ export default function JaHarlequinRoutePage() {
               <ul className="space-y-3 text-on-surface-variant text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>ハーレクインはデイ1に登場する2大メインキャラクターのひとり</span>
+                  <span>ハーレクインは2人の主要キャラクターのうちの1人で、デイ1に登場（{HARLEQUIN_ARCHETYPE}）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>魅惑的で操縦的、執着心の強い人物として描写されている</span>
+                  <span>{HARLEQUIN_DESCRIPTION}</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>バッドエンド「Missing」は彼のルートに紐づいていることが確認済み</span>
+                  <span>「Missing」は{ENDINGS_CONFIRMED}個の確認済みエンディング —— デイ1のバッドエンドで、エンディング・レジストリではハーレクインのルートに紐づけられている</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>YouTube に「バッドエンド」シーンを確認する動画があり、そのエンドが実在することがわかる</span>
+                  <span>「Missing」はデイ1冒頭の対峙で「Do nothing」（何もしない）を選ぶと発動（公式 devlog + 2本の独立した攻略）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>ピエロとのライバル関係はコロンビーナの伝説が駆動力となり、物語の中核要素</span>
+                  <span>公式の itch.io ページには{ENDINGS_PLANNED}個の計画中エンディング —— ハーレクインのエンディングを含む —— がリストされているが、{CURRENT_VERSION}ではどれも実装されていない</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-500 mt-1">✓</span>
+                  <span>デイ2のコロンビーナの伝説は、ピエロとの対立の背景を明らかにする</span>
                 </li>
               </ul>
             </section>
@@ -99,16 +121,22 @@ export default function JaHarlequinRoutePage() {
                 <h3 className="font-display text-lg text-on-surface mb-2">エンド: 「Missing」</h3>
                 <div className="space-y-3 text-on-surface/60 text-sm">
                   <p>
-                    <strong>ステータス:</strong> <span className="text-green-500">確認済み</span> — 公式情報・wiki
-                    のいずれかで名前が確認されている唯一のエンド。
+                    <strong>ステータス:</strong> <span className="text-green-500">確認済み</span> —{" "}
+                    現在のビルドで実装されている唯一のエンディング（計画を含めた合計{" "}
+                    {ENDINGS_CONFIRMED + ENDINGS_PLANNED} 個のうち {ENDINGS_CONFIRMED} 個）。
                   </p>
                   <p>
-                    <strong>入手方法:</strong> コミュニティの報告では、これはハーレクインルートを初めてプレイした
-                    大半のプレイヤーが辿り着くデフォルトのエンドとのこと。具体的な選択肢の条件は
-                    独立して検証されていない。
+                    <strong>種類:</strong> バッドエンド、デイ1。
                   </p>
                   <p>
-                    <strong>出典:</strong> YouTube のプレイ動画が「Missing」を唯一の名前付きエンドとして確認している。
+                    <strong>入手方法:</strong> デイ1冒頭の対峙で「Do nothing」（何もしない）を選択。
+                    エンディングはサーカスで決着し、ドクター、ジェスター、チケット・テイカーが登場する
+                    —— Day 2 前の開発者の公式 devlog「Almost there!」で確認され、
+                    2 本の独立したファン攻略が裏付けている。
+                  </p>
+                  <p>
+                    <strong>出典:</strong> 公式 itch.io ページ（「1 bad ending」）·
+                    devlog「Almost there!」（2025年11月）· 独立したデイ1攻略。
                   </p>
                 </div>
               </div>
@@ -118,13 +146,14 @@ export default function JaHarlequinRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">コミュニティの報告（未検証）</h2>
               <div className="glass-card p-6 border-l-4 border-l-yellow-500">
                 <p className="text-on-surface/60 text-sm mb-4">
-                  以下の詳細はコミュニティメンバーによる報告であり、独立した検証はされていない:
+                  以下の詳細はコミュニティメンバーによる報告（◐ コミュニティ報告）であり、
+                  公式情報源や現行ビルドに対して検証されていない。手がかりとして扱い、事実として扱わないこと：
                 </p>
                 <ul className="space-y-2 text-on-surface/50 text-sm">
-                  <li>• プレイヤーはハーレクインのシーンに攻撃的な選択肢（aggressive：攻撃的）とコミカルな選択肢（comedic：滑稽）があると報告している</li>
-                  <li>• 報告によると、デイ2ではテントが舞台のシーンにハーレクインが登場する</li>
-                  <li>• 一部のプレイヤーは「コメディ vs 攻撃性」の選択システムがあると説明している</li>
-                  <li>• ハーレクインに紐づくエンドの正確な数は「Missing」以外は不明</li>
+                  <li>◐ プレイヤーはハーレクインのシーンに攻撃的な選択肢とコミカルな選択肢があると報告している</li>
+                  <li>◐ 一部のプレイヤーは「コメディ vs 攻撃性」の選択システムがあると説明している —— このメカニクスを確認する公式情報源はない</li>
+                  <li>◐ デイ2のテントを舞台にしたハーレクインのシーンはコミュニティのプレイ動画で記述されている</li>
+                  <li>◐ ハーレクインの計画中エンディングが現行ビルドで発動データを持っているかどうかは不明</li>
                 </ul>
               </div>
             </section>
@@ -133,10 +162,10 @@ export default function JaHarlequinRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">ヒント</h2>
               <div className="glass-card p-6">
                 <ul className="space-y-3 text-on-surface/60 text-sm">
-                  <li>• 重要な選択肢の前にセーブしておこう — 攻撃的な選択肢（aggressive：攻撃的）とコミカルな選択肢（comedic：滑稽）で結果が変わる可能性がある</li>
-                  <li>• 「Missing」エンドはデフォルトのようだ — 別の選択肢を試して他のエンドを探してみよう</li>
-                  <li>• 先にデイ1をクリアしておくと、デイ2のテントコンテンツがアンロックされる</li>
-                  <li>• デイ2のコロンビーナの伝説を理解すると、ハーレクインの動機に文脈が加わる</li>
+                  <li>• デイ1冒頭の対峙の前にセーブしておこう —— そこで「Do nothing」を選ぶと「Missing」バッドエンドに至る</li>
+                  <li>• デイ1とデイ2はリリース済み。デイ3（およびハーレクインのエンディングを含むすべての計画中エンディング）はまだ未リリース —— {CURRENT_VERSION}ではどのガイドもアンロックできない</li>
+                  <li>• 初回プレイで「Missing」を避けるには、何もしないのではなく対峙に関わろう</li>
+                  <li>• コミュニティ報告：主要なハーレクインの選択肢の前にセーブを —— シーンのバリアントが後で重要になる場合がある（未検証）</li>
                 </ul>
               </div>
             </section>
@@ -144,8 +173,10 @@ export default function JaHarlequinRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">出典</h2>
               <div className="text-on-surface/40 text-xs space-y-1">
-                <p>• YouTube プレイ動画 — 「バッドエンド」シーンの確認</p>
-                <p>• 最終確認: 2026年8月</p>
+                <p>• 公式 itch.io ページ（Garula）—「1 bad ending」、計画中エンディング 4 個</p>
+                <p>• devlog「Almost there!」（2025年11月）—「Missing」はデイ2以前から存在。ドクター／ジェスター／チケット・テイカーが登場</p>
+                <p>• 2 本の独立したファン攻略 ——「Do nothing」発動条件の裏付け</p>
+                <p>• 最終確認: {LAST_VERIFIED_LABEL}</p>
               </div>
             </section>
           </div>

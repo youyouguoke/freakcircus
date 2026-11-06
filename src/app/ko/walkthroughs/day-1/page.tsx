@@ -3,10 +3,12 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import { KO_FOOTER_NOTE } from "@/i18n/ko";
-import { ITCH_IO_URL } from "@/lib/site-facts";
+import { ITCH_IO_URL, currentBuildSummary, ENDING_REGISTRY } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
+
+const MISSING_ENDING = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const metadata: Metadata = {
   title: "Day 1 공략 | Freak Circus — 피에로와의 만남, 카페, 서커스",
@@ -65,13 +67,20 @@ export default function KoDay1Page() {
               <span className="font-[JetBrains_Mono] text-xs text-primary">빠른 답변</span>
             </div>
             <p className="text-foreground text-lg font-bold mb-2">
-              Day 1은 피에로를 만나는 것에 관한 이야기입니다.
+              Day 1은 피에로를 만나는 것에 관한 이야기입니다 — 그리고 확인된 엔딩이 하나 있습니다: &quot;Missing&quot;.
             </p>
-            <p className="text-on-surface-variant text-sm">
-              Day 1의 핵심은 플레이어와 피에로의 첫 만남 — 그가 괴롭힘당하는
-              것을 목격하고, 그를 돕기로 선택하면서 그의 집착의 대상이
-              되는 것입니다. Day 1은 플레이어가 피에로에게 납치되거나 서커스를
-              처음으로 떠날 때 끝납니다.
+            <p className="text-on-surface-variant text-sm mb-2">
+              Day 1의 핵심은 출근 길에 피에로와의 첫 만남입니다 — 공식 itch.io 설명에 따를면
+              그의 집착이 시작되는 지점입니다. 사이트의 엔딩 레지스트리에 따를면 Day 1의
+              유일하게 확인된 엔딩은 배드 엔딩 &quot;Missing&quot;으로, 오프닝 대결에서
+              &quot;do nothing&quot;(아무것도 하지 않기)을 선택하면 트리거됩니다.
+            </p>
+            <p className="text-on-surface-variant text-xs">
+              {currentBuildSummary()} Day 3 상태는{" "}
+              <Link href="/ko/day-3" className="text-primary hover:underline">
+                Day 3 릴리스 트래커
+              </Link>
+              를 참조하세요.
             </p>
           </div>
         </div>
@@ -81,12 +90,10 @@ export default function KoDay1Page() {
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <p className="text-on-surface-variant text-xs leading-relaxed">
-            <strong>출처:</strong> {ITCH_IO_URL} (공식) · 다수의 독립 플레이어 보고 · 커뮤니티 플레이 스루와 교차 검증. 최종 검증: 2026년 8월.
+            <strong>출처:</strong> {ITCH_IO_URL} (공식 itch.io 페이지) · 공식 데브로그 &quot;Almost there!&quot; (2025년 11월) · &quot;Missing&quot; 트리거를 묘사하는 두 개의 독립적인 커뮤니티 워크스루 · 다수의 독립 플레이어 보고. 마지막 검증: 2026년 11월, 사이트 팩트 레지스트리 대조(출처 확인일 2026-09-18).
           </p>
           <p className="text-on-surface-variant text-xs leading-relaxed mt-2">
-            Day 1의 전체 흐름은 itch.io 공식 설명으로 확인됩니다. 각 씬의
-            구체적 세부 사항과 대화 옵션은 다수의 독립 플레이어 보고에서
-            가져온 것으로, 게임 파일과 한 줄씩 대조 검증되지는 않았습니다.
+            Day 1의 핵심 흐름(출근 길에 피에로와 만남, 그의 집착의 시작, 무대 위 라이벌로서의 할리퀸)은 공식 itch.io 설명으로 확인됩니다. &quot;Missing&quot; 엔딩과 그 &quot;do nothing&quot; 트리거는 공식 데브로그와 두 개의 독립적인 커뮤니티 워크스루로 확인됩니다. 그 외의 씬 세부 사항과 대화 옵션은 커뮤니티 보고에서 가져온 것으로, 게임 파일과 한 줄씩 대조 검증되지는 않았습니다.
           </p>
         </div>
       </section>
@@ -116,26 +123,25 @@ export default function KoDay1Page() {
           </div>
           <div className="bg-surface-container border border-primary/20 p-6">
             <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">
-              공식 코멘트 — Day 1의 결말
+              공식 데브로그 — &quot;Missing&quot; 엔딩
             </h3>
             <blockquote className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              &quot;Day 1 ends when you are kidnapped by Pierrot or leave the circus for the first time.&quot;
+              &quot;Alongside Pierrot and Harlequin, this update will properly introduce you to Ticket Taker, Jester, and the Doctor — you probably remember them from the &apos;Missing&apos; bad end.&quot;
             </blockquote>
-            <p className="text-on-surface-variant text-sm leading-relaxed border-l-2 border-primary/40 pl-4 mb-4">
-              번역: «Day 1은 피에로에게 납치되거나 처음으로 서커스를 떠날 때
-              끝납니다.»
+            <p className="text-on-surface-variant text-xs mb-3">
+              출처: 공식 데브로그 &quot;Almost there!&quot; (Garula, 2025년 11월). 이 인용은 &quot;Missing&quot; 배드 엔딩이 2일차 출시보다 앞서 있다는 — 즉 1일차 엔딩이라는 — 사실과, 티켓 테이커·제스터·닥터가 그 안에 등장한다는 사실을 확인합니다.
             </p>
-            <p className="text-on-surface-variant text-xs">
-              출처: itch.io 공식 코멘트
+            <p className="text-on-surface-variant text-sm">
+              트리거: 두 개의 독립적인 커뮤니티 워크스루는 1일차 오프닝 대결에서 &quot;do nothing&quot;(아무것도 하지 않기)을 선택하면 &quot;Missing&quot; 엔딩으로 이어진다고 묘사합니다(엔딩 레지스트리 기준 상태: {MISSING_ENDING?.status}).
             </p>
           </div>
           <div className="mt-6 space-y-2 text-on-surface-variant text-sm">
             <p><strong>확인된 사실:</strong></p>
             <ul className="list-disc list-inside space-y-1 ml-4">
-              <li>Day 1의 핵심 = 플레이어가 피에로를 만나고 그의 집착이 시작됨</li>
-              <li>할리퀸이 피에로의 「무대 위 라이벌」로 등장</li>
-              <li>Day 1 종료: 피에로에게 납치되거나 서커스를 떠남</li>
-              <li>닥터는 Day 1에 등장하지 않음 (Day 2 추가분으로 확인됨)</li>
+              <li>Day 1의 핵심 = 출근 길에 피에로와의 만남, 그의 집착의 시작(공식 itch.io 설명)</li>
+              <li>할리퀸은 피에로의 &quot;무대 위 라이벌&quot;로 등장(공식 itch.io 설명)</li>
+              <li>확인된 1일차 엔딩은 배드 엔딩 &quot;Missing&quot; 하나뿐이며, 오프닝 대결에서 &quot;do nothing&quot;을 선택하면 트리거됨(공식 데브로그 + 두 개의 커뮤니티 워크스루)</li>
+              <li>티켓 테이커, 제스터, 닥터는 &quot;Missing&quot; 엔딩에 등장함(공식 데브로그); 이 세 캐릭터는 2일차 업데이트에서 정식으로 소개됨</li>
             </ul>
           </div>
         </div>
@@ -148,7 +154,7 @@ export default function KoDay1Page() {
             타임라인
           </h2>
           <p className="text-on-surface-variant text-sm mb-8">
-            씬 순서는 다수의 독립 플레이어 보고에 기반합니다. 구체적 대화와 각
+            씬 순서는 커뮤니티 보고에 기반합니다. 구체적 대화와 각
             씬의 정확한 경계는 달라질 수 있습니다.
           </p>
           <div className="relative pl-8 border-l border-outline/20 space-y-8">
@@ -156,50 +162,50 @@ export default function KoDay1Page() {
               {
                 time: "아침",
                 title: "거리 — 피에로와의 만남",
-                desc: "플레이어가 출근 중. 피에로가 행인들에게 괴롭힘당하는 것을 목격. 선택: 돕거나 지나가거나.",
-                status: "◐ 커뮤니티",
+                desc: "플레이어가 출근 중이며 피에로와 교차로를 지나갑니다 — 공식 itch.io 설명으로 확인. 커뮤니티 워크스루는 선택이 있는 오프닝 대결을 묘사하며, 여기서 \"do nothing\"(아무것도 하지 않기)을 선택한 플레이어는 \"Missing\" 배드 엔딩을 트리거합니다.",
+                status: "공식 + 커뮤니티",
               },
               {
                 time: "↓",
                 title: "카페",
-                desc: "피에로를 도왔다면 그가 카페까지 따라옴. 짧은 상호작용 — 피에로는 공연 중에는 말할 수 없다고 암시. 플레이어에게 감사를 표함.",
-                status: "◐ 커뮤니티",
+                desc: "피에로를 도왔다면 커뮤니티 보고는 그가 카페까지 따라오는 짧은 상호작용을 묘사합니다. 구체적인 대화 주장(예: 공연 중에는 말할 수 없다는 설정)은 미검증입니다.",
+                status: "커뮤니티 보고",
               },
               {
                 time: "↓",
                 title: "집",
-                desc: "플레이어가 카페를 닫고 집에 감. 창밖에 (피에로일 가능성이 있는) 인물이 보임. 이어서 꿈 시퀀스 — 피에로가 자신의 집착을 표현.",
-                status: "◐ 커뮤니티",
+                desc: "커뮤니티 보고는 플레이어가 카페를 닫고 집에 가는 것, 창밖에 (피에로일 가능성이 있는) 인물이 보이는 것, 그리고 꿈 시퀀스를 묘사합니다. 정확한 내용은 미검증입니다.",
+                status: "커뮤니티 보고",
               },
               {
                 time: "↓",
                 title: "서커스 입구",
-                desc: "플레이어가 티켓을 들고 서커스에 도착. 티켓 테이커가 입구에서 티켓을 확인하며 관문 역할을 함.",
-                status: "◐ 커뮤니티",
+                desc: "플레이어가 티켓을 들고 서커스에 도착합니다. 커뮤니티 보고는 입구에서 티켓을 확인하는 티켓 테이커를 묘사하며, 공식 데브로그는 티켓 테이커가 \"Missing\" 배드 엔딩에 등장함을 확인합니다.",
+                status: "커뮤니티 보고",
               },
               {
                 time: "↓",
                 title: "텐트들",
-                desc: "플레이어는 색이 다른 여러 텐트를 탐험할 수 있음. 각 텐트에는 서로 다른 캐릭터와 이야기가 있음.",
-                status: "◐ 커뮤니티",
+                desc: "커뮤니티 보고는 플레이어가 색이 다른 여러 텐트를 탐험하며 각 텐트에 서로 다른 캐릭터와 이야기가 있다고 묘사합니다.",
+                status: "커뮤니티 보고",
               },
               {
                 time: "↓",
                 title: "피에로의 공연",
-                desc: "플레이어가 텐트 중 하나에서 피에로의 공연을 관람.",
-                status: "◐ 커뮤니티",
+                desc: "커뮤니티 보고는 플레이어가 텐트 중 하나에서 피에로의 공연을 관람한다고 묘사합니다.",
+                status: "커뮤니티 보고",
               },
               {
                 time: "↓",
                 title: "분기점",
-                desc: "서커스 음식을 받아들이는 것이 결말에 영향을 줌. 한 경로는 약에 취해 납치되는 것으로, Day 2로 연결됨.",
-                status: "◐ 커뮤니티",
+                desc: "커뮤니티 보고는 서커스 음식을 받아들이는 것을 분기점으로 언급하지만, 정확한 메커니즘과 가능한 모든 결과는 미검증입니다(아래 미확인 섹션 참조).",
+                status: "커뮤니티 보고",
               },
               {
                 time: "밤",
                 title: "Day 1 종료",
-                desc: "플레이어가 피에로에게 납치되거나 자발적으로 서커스를 떠남. 이는 Day 2 콘텐츠로 연결됨.",
-                status: "✓ 확인됨",
+                desc: "확인된 1일차 엔딩은 \"Missing\"(배드 엔딩, 오프닝 대결에서 \"do nothing\" 선택으로 트리거) 하나뿐입니다. 커뮤니티 보고는 1일차의 다른 출구도 묘사하지만, \"Missing\" 외에는 공식 확인된 것이 없습니다.",
+                status: "공식 (Missing) / 커뮤니티 (기타 출구)",
               },
             ].map((step, i) => (
               <div key={i} className="relative">
@@ -246,10 +252,10 @@ export default function KoDay1Page() {
               },
               {
                 name: "티켓 테이커",
-                role: "서커스 입구의 관문",
-                desc: "서커스 입구에서 티켓을 확인하며 등장. 카페 씬에는 없음.",
+                role: "\"Missing\" 엔딩에 등장; 서커스 입구에 있다고 보고됨",
+                desc: "커뮤니티 보고는 입구에서 티켓을 확인하는 것으로 묘사합니다. 공식 데브로그는 그가 \"Missing\" 배드 엔딩에 등장하며 2일차 업데이트에서 정식으로 소개됨을 확인합니다.",
                 href: "/ko/characters/ticket-taker",
-                status: "◐ 커뮤니티",
+                status: "커뮤니티 보고",
               },
             ].map((char) => (
               <Link
@@ -272,13 +278,14 @@ export default function KoDay1Page() {
           </div>
           <div className="mt-6 bg-surface-container border border-outline/20 p-4">
             <p className="text-on-surface-variant text-sm">
-              <strong>참고:</strong> 닥터는 Day 1에 등장하지 않습니다. 닥터는
-              Day 2 업데이트에서 추가된 세 캐릭터 중 하나로, 제스터와 티켓
-              테이커와 함께 텐트 콘텐츠에 등장합니다. 이는{" "}
+              <strong>참고:</strong> 공식 데브로그 &quot;Almost there!&quot;에 따를면 닥터는
+              제스터와 티켓 테이커와 함께 1일차의 &quot;Missing&quot; 배드 엔딩에
+              등장하며, 이 엔딩은 2일차 출시보다 앞섭니다. 2일차 업데이트는 이
+              셋을 모두 캐릭터로 정식 소개합니다.{" "}
               <Link href="/ko/characters/doctor" className="text-primary hover:underline">
                 닥터 캐릭터 페이지
               </Link>
-              에서 확인됩니다.
+              를 참조하세요.
             </p>
           </div>
         </div>

@@ -4,14 +4,28 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import { KO_FOOTER_NOTE } from "@/i18n/ko";
+import {
+  CHARACTERS_COUNT,
+  CURRENT_VERSION,
+  ENDING_REGISTRY,
+  ENDINGS_CONFIRMED,
+  ENDINGS_PLANNED,
+  LAST_VERIFIED_LABEL,
+  MAIN_CHARACTERS,
+  PIERROT_ARCHETYPE,
+  PIERROT_DESCRIPTION,
+  PLANNED_ENDINGS_LIST,
+} from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
+
+const pierrotEnding = ENDING_REGISTRY.find((e) => e.id === "pierrot-ending");
+const missingEnding = ENDING_REGISTRY.find((e) => e.id === "missing");
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "Pierrot 루트 가이드 — 커뮤니티 공략 | The Freak Circus 한국어",
-  description:
-    "The Freak Circus의 Pierrot 루트 커뮤니티 가이드. 1일차 등장, 2일차 전개, 그리고 커뮤니티가 발견한 Pierrot의 이야기에 대해 다룹니다.",
+  description: `The Freak Circus의 Pierrot 루트 커뮤니티 가이드(${CURRENT_VERSION}). Pierrot 자신의 엔딩은 개발자가 계획으로 올려 두었지만 아직 구현되지 않았습니다 — 현재 빌드에는 확인된 엔딩이 ${ENDINGS_CONFIRMED}개뿐입니다(&quot;Missing&quot;).`,
   keywords: [
     "Pierrot 루트 공략",
     "Pierrot 워크스루",
@@ -23,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pierrot 루트 가이드 — 커뮤니티 공략 | The Freak Circus 한국어",
     description:
-      "The Freak Circus의 Pierrot 루트 커뮤니티 가이드. 1일차 등장, 2일차 전개, 그리고 커뮤니티가 발견한 Pierrot의 이야기에 대해 다룹니다.",
+      `The Freak Circus의 Pierrot 루트 커뮤니티 가이드. Pierrot의 엔딩은 계획되었지만 ${CURRENT_VERSION}에서 아직 구현되지 않았습니다 — 확인된 것은 &quot;Missing&quot;뿐입니다.`,
     type: "website",
     url: "https://freak-circus.com/ko/walkthroughs/pierrot-main-route",
     siteName: "Freak Circus Hub",
@@ -32,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pierrot 루트 가이드 — 커뮤니티 공략 | The Freak Circus 한국어",
     description:
-      "The Freak Circus의 Pierrot 루트 커뮤니티 가이드. 1일차 등장, 2일차 전개, 그리고 커뮤니티의 발견에 대해 다룹니다.",
+      "The Freak Circus의 Pierrot 루트 커뮤니티 가이드. Pierrot의 엔딩은 계획됨, 아직 미구현 — 확인된 것은 &quot;Missing&quot;뿐.",
   },
 };
 
@@ -48,9 +62,27 @@ export default function KoPierrotMainRoutePage() {
           <h1 className="font-display text-4xl md:text-6xl text-primary mb-4 uppercase">
             Pierrot 루트
           </h1>
-          <p className="text-on-surface-variant text-lg mb-8">
-            우울한 광대 — The Freak Circus의 두 주요 캐릭터 루트 중 하나.
+          <p className="text-on-surface-variant text-lg mb-4">
+            우울한 광대 — The Freak Circus의 {CHARACTERS_COUNT}명의 주요 캐릭터 중 한 명.
           </p>
+
+          {/* 현재 빌드 상태 — ENDING_REGISTRY 기준 */}
+          <div className="glass-card p-4 border-l-4 border-l-primary mb-6">
+            <p className="text-on-surface-variant text-sm">
+              <strong className="text-primary">현재 빌드 ({CURRENT_VERSION}):</strong> 게임에 존재하는
+              엔딩은 {ENDINGS_CONFIRMED}개뿐입니다 — &quot;{missingEnding?.name}&quot;(1일차, 배드
+              엔딩). Pierrot 자신의 엔딩은 개발자가 <strong>계획으로 올려 두었지만 아직
+              구현되지 않았습니다</strong>. 자세한 내용은{" "}
+              <Link href="/ko/endings" className="text-primary hover:underline">
+                엔딩 페이지
+              </Link>
+              또는{" "}
+              <Link href="/ko/day-3" className="text-primary hover:underline">
+                다음에 출시될 내용
+              </Link>
+              을 참조하세요.
+            </p>
+          </div>
 
           <UnverifiedBanner level="medium" />
 
@@ -58,11 +90,13 @@ export default function KoPierrotMainRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">개요</h2>
               <p className="text-on-surface-variant text-sm">
-                Pierrot는 1일차에 침묵하고 우울한 인물로 등장합니다. 그의 루트는
-                게임의 두 가지 주요 스토리 라인 중 하나입니다(다른 하나는 Harlequin의
-                루트). 2일차에는 텐트 루트와 Columbina의 전설을 통해 그의 캐릭터가
-                더 깊이 다뤄지며, 이 전설은 Pierrot과 Harlequin의 라이벌 관계 뒤에
-                숨겨진 이야기를 드러냅니다.
+                Pierrot은 The Freak Circus의 {CHARACTERS_COUNT}명의 주요 캐릭터 중 한 명입니다(
+                {MAIN_CHARACTERS.join(", ")}). 그의 아키타입은 &quot;{PIERROT_ARCHETYPE}&quot; —{" "}
+                {PIERROT_DESCRIPTION} 개발자는 공식 itch.io 페이지에서 &quot;{pierrotEnding?.name}
+                &quot;을 {ENDINGS_PLANNED}개의 계획된 엔딩 중 하나로 올려 두었기 때문에, 커뮤니티
+                가이드는 Pierrot을 두 개의 주요 캐릭터 경로 중 하나(다른 하나는 Harlequin)로
+                취급합니다. 참고: 일자 기반의 캐릭터 분기 루트 구조는 공식이지만, 정확한 분기
+                배치는 개발자가 공식적으로 밝히지 않았습니다.
               </p>
             </section>
 
@@ -71,25 +105,57 @@ export default function KoPierrotMainRoutePage() {
               <ul className="space-y-3 text-on-surface-variant text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>Pierrot는 1일차에 등장하는 두 주요 캐릭터 중 한 명입니다</span>
+                  <span>
+                    Pierrot은 게임의 {CHARACTERS_COUNT}명의 주요 캐릭터 중 한 명입니다(출처: 공식
+                    사이트/itch.io)
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>그는 &quot;얀데레&quot; 캐릭터로 묘사됩니다 — 강박적이고 집착적입니다</span>
+                  <span>
+                    공식 아키타입은 &quot;{PIERROT_ARCHETYPE}&quot; — &quot;quiet, watchful, and deeply
+                    possessive&quot;(조용하고, 경계하며, 깊이 집착하는)(출처: thefreakcircus.my)
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>2일차에 Columbina의 전설이 공개되며, Pierrot과 Harlequin의 라이벌 관계를 설명합니다</span>
+                  <span>
+                    개발자는 공식 itch.io 페이지에서 &quot;{pierrotEnding?.name}&quot;을 계획(PLANNED)으로
+                    올려 두었습니다 — 현재 빌드에는 구현되지 않았습니다
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>여러 엔딩이 그의 루트와 연관되어 있습니다 (구체적인 이름은 미확인)</span>
+                  <span>
+                    {CURRENT_VERSION}에서 존재가 확인된 유일한 엔딩은 &quot;{missingEnding?.name}
+                    &quot;({missingEnding?.day}, 배드 엔딩)이며, 엔딩 레지스트리는 이를 Pierrot이
+                    아닌 Harlequin에 연결합니다
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 mt-1">✓</span>
-                  <span>그는 1일차 이야기에서 Harlequin과 함께 등장합니다</span>
+                  <span>
+                    그는 1일차 이야기에서 Harlequin과 함께 등장합니다(출처: 공식 데브로그 &quot;Almost
+                    there!&quot;, 2025년 11월)
+                  </span>
                 </li>
               </ul>
+            </section>
+
+            <section>
+              <h2 className="font-display text-2xl font-bold text-foreground mb-4">계획된 엔딩 (아직 미구현)</h2>
+              <div className="glass-card p-6 border-l-4 border-l-yellow-500">
+                <p className="text-on-surface/60 text-sm mb-4">
+                  공식 itch.io 페이지는 &quot;What is planned?&quot; 아래 {ENDINGS_PLANNED}개의 계획된
+                  엔딩을 올려 두고 있습니다. 이 중 어느 것도 현재 {CURRENT_VERSION} 빌드에는
+                  포함되어 있지 않습니다 — 개발자는 스크립트가 아직 작업 중이라고 밝혔습니다.
+                </p>
+                <ul className="space-y-2 text-on-surface/50 text-sm">
+                  {PLANNED_ENDINGS_LIST.map((name) => (
+                    <li key={name}>• {name} — 계획됨</li>
+                  ))}
+                </ul>
+              </div>
             </section>
 
             <section>
@@ -101,7 +167,7 @@ export default function KoPierrotMainRoutePage() {
                   않을 수 있습니다.
                 </p>
                 <ul className="space-y-2 text-on-surface/50 text-sm">
-                  <li>• 커뮤니티 멤버들은 관계 결과에 영향을 주는 대화 선택지가 있다고 전합니다</li>
+                  <li>• 커뮤니티 멤버들은 Pierrot과 Harlequin의 관계에 배경을 제공한다는 2일차의 Columbina 전설이 담긴 씬을 묘사합니다 — 공식 확인 없음</li>
                   <li>• 일부 플레이어는 1일차에 &quot;comfort&quot;(위로) vs &quot;confess&quot;(고백) 유형의 선택지가 있다고 보고합니다</li>
                   <li>• 보고에 따른 2일차에는 Pierrot이 출연하는 텐트 기반 씬이 포함됩니다</li>
                   <li>• 결정 지점과 분기 경로의 정확한 수는 알려져 있지 않습니다</li>
@@ -113,10 +179,10 @@ export default function KoPierrotMainRoutePage() {
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">팁</h2>
               <div className="glass-card p-6">
                 <ul className="space-y-3 text-on-surface/60 text-sm">
-                  <li>• 주요 대화 선택 전에 저장하세요 — 일부는 다른 루트를 차단할 수 있습니다</li>
-                  <li>• 2일차 텐트 콘텐츠를 해금하려면 먼저 1일차를 완료하세요</li>
-                  <li>• 2일차의 Columbina의 전설에 주의하세요 — Pierrot의 행동에 대한 배경을 제공합니다</li>
-                  <li>• Pierrot 관련 모든 콘텐츠를 볼 때는 여러 번 플레이가 필요할 수 있습니다</li>
+                  <li>• 세이브 파일을 보관하세요 — 개발자는 Pierrot의 엔딩을 계획으로 올려 두었으므로, 향후 빌드에서 분기가 달라질 수 있습니다</li>
+                  <li>• 현재 빌드에는 1일차와 2일차만 포함되어 있습니다; 그 이상은 계획되었을 뿐 플레이할 수 없습니다</li>
+                  <li>• 유일하게 확인된 엔딩(&quot;Missing&quot;, 1일차)을 보고 싶다면 커뮤니티 보고 기준 트리거는 엔딩 페이지에서 확인하세요</li>
+                  <li>• 선택지 하나하나의 상세 공략은 신중하게 접근하세요 — 일자 구조를 넘어서는 루트 메커니즘은 커뮤니티 보고에 기반합니다</li>
                 </ul>
               </div>
             </section>
@@ -124,8 +190,10 @@ export default function KoPierrotMainRoutePage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">출처</h2>
               <div className="text-on-surface/40 text-xs space-y-1">
-                <p>• YouTube 게임플레이 (Tiffany L., MrClockWorks) — 1일차 및 2일차 콘텐츠 확인</p>
-                <p>• 마지막 검증: 2026년 8월</p>
+                <p>• 공식 itch.io 페이지 (Garula) — {CURRENT_VERSION} 빌드 상태, 확인된 엔딩 1개, 계획된 엔딩 {ENDINGS_PLANNED}개</p>
+                <p>• 공식 데브로그 &quot;Almost there!&quot; (2025년 11월) — 1일차 이야기에서 Pierrot과 Harlequin의 등장</p>
+                <p>• 커뮤니티 플레이어 보고 — 미검증 루트 세부 사항(대화 선택지, 텐트 씬)</p>
+                <p>• 마지막 검증: {LAST_VERIFIED_LABEL}</p>
               </div>
             </section>
           </div>

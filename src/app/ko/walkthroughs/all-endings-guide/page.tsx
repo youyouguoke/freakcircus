@@ -5,7 +5,7 @@ import Link from "next/link";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import ContinueExploring from "@/components/ContinueExploring";
 import { KO_FOOTER_NOTE } from "@/i18n/ko";
-import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL, LAST_VERIFIED_LABEL } from "@/lib/site-facts";
 
 export const dynamic = "force-static";
 
@@ -49,8 +49,9 @@ export default function KoAllEndingsGuidePage() {
             전체 엔딩 가이드
           </h1>
           <p className="text-on-surface/60 text-lg max-w-2xl mb-6 leading-relaxed">
-            The Freak Circus의 각 엔딩에 대해 알려진 내용을 정리했습니다.
-            이름이 확인된 엔딩은 단 하나뿐이며, 나머지는 이름 없는 오픈 엔딩입니다.
+            현재 빌드에는 확인된 엔딩이 {ENDINGS_TOTAL}개 있습니다(«Missing»). 개발자는 itch.io에{" "}
+            {ENDINGS_PLANNED}개의 계획된 엔딩을 올려 두었지만, 아직 구현된 것은 없습니다.{" "}
+            계획된 엔딩에는 해금 절차가 존재하지 않습니다.
           </p>
         </div>
       </section>
@@ -72,7 +73,7 @@ export default function KoAllEndingsGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center">
                   <div className="font-display text-3xl text-primary">{ENDINGS_TOTAL}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">확인된 엔딩</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">현재 빌드의 엔딩</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-green-500">{ENDINGS_BAD}</div>
@@ -80,7 +81,7 @@ export default function KoAllEndingsGuidePage() {
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-yellow-500">{ENDINGS_PLANNED}</div>
-                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">오픈 엔딩 (이름 없음)</div>
+                  <div className="font-mono text-[10px] text-on-surface/40 uppercase">계획된 엔딩 (미구현)</div>
                 </div>
                 <div className="text-center">
                   <div className="font-display text-3xl text-on-surface/30">—</div>
@@ -88,7 +89,7 @@ export default function KoAllEndingsGuidePage() {
                 </div>
               </div>
               <p className="text-on-surface/50 text-xs mt-4 text-center">
-                출처: 개발자의 공식 발언 — 「배드 엔딩 1개」(현재)와 계획 중인 엔딩 4개
+                출처: 개발자의 공식 발언 — 배드 엔딩 {ENDINGS_BAD}개(현재)와 계획된 엔딩 {ENDINGS_PLANNED}개
               </p>
             </div>
           </section>
@@ -102,7 +103,12 @@ export default function KoAllEndingsGuidePage() {
               <h3 className="font-display text-xl text-on-surface mb-2">&quot;Missing&quot; — 배드 엔딩</h3>
               <div className="space-y-3 text-on-surface/70 text-sm">
                 <p>
-                  YouTube에는 「배드 엔딩」 장면을 담은 영상이 여러 개 있습니다.
+                  YouTube에는 &quot;Bad End&quot; 장면을 담은 영상이 여러 개 있습니다.
+                </p>
+                <p>
+                  <strong>달성 방법:</strong> 엔딩 레지스트리에 따를면 &quot;Missing&quot;은 1일차 배드
+                  엔딩으로, 1일차 오프닝 대결에서 &quot;do nothing&quot;(아무것도 하지 않기)을 선택하면
+                  트리거됩니다.
                 </p>
                 <p>
                   <strong>연결된 루트:</strong> Harlequin 루트 — 대부분의 플레이어가 첫 플레이에서
@@ -129,7 +135,7 @@ export default function KoAllEndingsGuidePage() {
             </h2>
             <div className="glass-card p-6 border-l-4 border-l-yellow-500">
               <p className="text-on-surface/70 text-sm mb-4">
-                개발자는 itch.io에서 <strong>계획 중인 엔딩 4개</strong>(Pierrot&apos;s, Harlequin&apos;s,
+                개발자는 itch.io에서 <strong>계획된 엔딩 {ENDINGS_PLANNED}개</strong>(Pierrot&apos;s, Harlequin&apos;s,
                 Protagonist&apos;s, &quot;All together&quot;)를 언급했지만, <strong>현재 빌드에는 어느
                 것도 구현되어 있지 않습니다</strong>. 개발자의 발언: &quot;the script is still a work in
                 progress, so no endings are fully planned yet&quot; (스크립트는 아직 작업 중이므로
@@ -181,15 +187,15 @@ export default function KoAllEndingsGuidePage() {
               <ul className="space-y-3 text-on-surface/60 text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>계획 중인 4개 엔딩의 구체적인 내용</span>
+                  <span>계획된 엔딩 {ENDINGS_PLANNED}개의 구체적인 내용(구현되지 않았으므로 해금 절차도 없음)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>각 오픈 엔딩에 필요한 선택지의 정확한 조합</span>
+                  <span>각 계획된 엔딩에 필요한 선택지의 정확한 조합(구현 이후)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
-                  <span>100% 클리어를 조건으로 하는 「트루 엔딩」이 존재하는지</span>
+                  <span>100% 클리어를 조건으로 하는 &quot;트루 엔딩&quot;이 존재하는지</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-on-surface/30 mt-1">?</span>
@@ -211,8 +217,8 @@ export default function KoAllEndingsGuidePage() {
             <div className="text-on-surface/40 text-xs space-y-1">
               <p>• itch.io (garula) — 게임 다운로드 및 공식 정보</p>
               <p>• YouTube — 커뮤니티 플레이 영상 및 엔딩 확인</p>
-              <p>• YouTube — 「배드 엔딩」과 「굿 엔딩」 장면을 담은 여러 영상이 엔딩의 존재를 확인함</p>
-              <p>• 최종 확인: 2026년 8월</p>
+              <p>• YouTube — &quot;Bad End&quot;와 &quot;Good End&quot; 장면을 담은 여러 영상이 엔딩의 존재를 확인함</p>
+              <p>• 마지막 검증: {LAST_VERIFIED_LABEL}</p>
             </div>
           </section>
         </div>

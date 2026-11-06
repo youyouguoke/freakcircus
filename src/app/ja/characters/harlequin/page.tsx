@@ -7,7 +7,9 @@ import {
   HARLEQUIN_HEIGHT,
   HARLEQUIN_EYES,
   HARLEQUIN_GENDER,
+  HARLEQUIN_ARCHETYPE,
   HARLEQUIN_DESCRIPTION,
+  BIRTHDAY_STATUS_LABEL,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
@@ -40,9 +42,11 @@ const profile = {
 
 const stats = [
   { label: "身長", value: HARLEQUIN_HEIGHT },
-  { label: "目", value: HARLEQUIN_EYES },
+  { label: "目", value: HARLEQUIN_EYES === "Poisonous Green" ? "毒々しい緑" : HARLEQUIN_EYES },
   { label: "エンディング", value: profile.endings },
-  { label: "性別", value: HARLEQUIN_GENDER },
+  { label: "性別", value: HARLEQUIN_GENDER === "Male" ? "男性" : HARLEQUIN_GENDER },
+  { label: "アーキタイプ", value: HARLEQUIN_ARCHETYPE === "Seductive Rival" ? "妖艶なライバル" : HARLEQUIN_ARCHETYPE },
+  { label: "誕生日", value: BIRTHDAY_STATUS_LABEL === "Not officially disclosed" ? "公式に公開されていません" : BIRTHDAY_STATUS_LABEL },
 ];
 
 const endings = [
@@ -250,7 +254,7 @@ export default function JaHarlequinPage() {
                 ルート: {profile.route}
               </span>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl">
               {stats.map((item) => (
                 <div key={item.label} className="bg-void-black p-4">
                   <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

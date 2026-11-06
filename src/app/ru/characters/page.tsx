@@ -5,15 +5,38 @@ import Footer from "@/components/Footer";
 import { RU_FOOTER_NOTE } from "@/i18n/ru";
 import {
   CHARACTERS_COUNT,
+  CHARACTER_PROFILES,
   DAY2_RELEASE_DATE,
   ENDINGS_BAD,
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   PLANNED_ENDINGS_LIST,
+  type CharacterProfile,
 } from "@/lib/site-facts";
 import ContinueExploring from "@/components/ContinueExploring";
 
 export const dynamic = "force-static";
+
+const BIRTHDAY_LABEL_RU = "официально не раскрыт";
+
+function FactCell({ value }: { value?: string }) {
+  if (value) {
+    return (
+      <span className="text-paper">
+        {value} <span className="text-green-500" title="Подтверждено официальным источником или несколькими источниками">✓</span>
+      </span>
+    );
+  }
+  return <span className="text-faint-paper/60">{BIRTHDAY_LABEL_RU}</span>;
+}
+
+const FACT_COLUMNS: { key: keyof CharacterProfile | "birthday"; label: string }[] = [
+  { key: "height", label: "Рост" },
+  { key: "eyes", label: "Глаза" },
+  { key: "gender", label: "Пол" },
+  { key: "archetype", label: "Архетип" },
+  { key: "birthday", label: "День рождения" },
+];
 
 export const metadata: Metadata = {
   title: "Персонажи The Freak Circus — Pierrot, Harlequin, The Doctor и другие | Русский",
@@ -32,6 +55,9 @@ export const metadata: Metadata = {
     "концовки персонажей",
     "отношения персонажей",
     "теории персонажей",
+    "рост персонажей freak circus",
+    "дни рождения персонажей freak circus",
+    "имена персонажей freak circus",
   ],
   openGraph: {
     title: "Персонажи The Freak Circus — Pierrot, Harlequin, The Doctor и другие | Русский",
@@ -142,6 +168,56 @@ export default function RuCharacters() {
               ПОЛНЫЙ ГАЙД →
             </Link>
           </div>
+        </div>
+
+        {/* ── ТАБЛИЦА ФАКТОВ О ПЕРСОНАЖАХ (данные из site-facts CHARACTER_PROFILES) ── */}
+        <div className="mt-16">
+          <div className="font-label text-[0.6rem] tracking-widest text-faint-paper mb-4">
+            {"// ФАКТЫ О ПЕРСОНАЖАХ — ПОДТВЕРЖДЕНО vs ОФИЦИАЛЬНО НЕ РАСКРЫТО"}
+          </div>
+          <h2 className="font-archive text-2xl md:text-3xl mb-3">РОСТ, ГЛАЗА И ДНИ РОЖДЕНИЯ — ЧТО ИЗ ЭТОГО ПОДТВЕРЖДЕНО</h2>
+          <p className="text-faint-paper text-sm mb-6 max-w-3xl">
+            По фанатским вики ходят выдуманные дни рождения, возрасты и параметры персонажей. Эта таблица включает
+            только информацию, прослеживаемую до официального или множественного источника, — всё остальное честно
+            помечено как <em>официально не раскрыт</em>, без домыслов. Данные взяты из единого реестра фактов сайта.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border bg-void-black/70">
+                  <th className="p-3 text-left font-label text-[0.55rem] tracking-widest text-faint-paper uppercase">Персонаж</th>
+                  {FACT_COLUMNS.map((c) => (
+                    <th key={c.label} className="p-3 text-left font-label text-[0.55rem] tracking-widest text-faint-paper uppercase">{c.label}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border/60">
+                    <td className="p-3">
+                      <Link href={`/ru/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {ch.name}
+                      </Link>
+                      <span className="block text-faint-paper/60 text-xs">{ch.role}</span>
+                    </td>
+                    {FACT_COLUMNS.map((c) => (
+                      <td key={c.label} className="p-3 text-xs">
+                        {c.key === "birthday" ? (
+                          <span className="text-faint-paper/60">{BIRTHDAY_LABEL_RU}</span>
+                        ) : (
+                          <FactCell value={ch[c.key] as string | undefined} />
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper/60 text-xs mt-4">
+            Дни рождения ни одного персонажа официально не раскрыты. Если вы нашли официальный источник — отправьте его через{" "}
+            <Link href="/ru/contribute" className="text-circus-red hover:underline">страницу контрибуции</Link>.
+          </p>
         </div>
 
         {/* ═══ ОТНОШЕНИЯ МЕЖДУ ПЕРСОНАЖАМИ ═══ */}

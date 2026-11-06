@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { JA_FOOTER_NOTE } from "@/i18n/ja";
 import {
   CHARACTERS_COUNT,
+  CHARACTER_PROFILES,
   ENDINGS_CONFIRMED,
   ENDINGS_PLANNED,
   MAIN_CHARACTERS,
@@ -24,9 +25,44 @@ export const metadata: Metadata = {
     "ドクター The Freak Circus",
     "ジェスター The Freak Circus",
     "チケット・テイカー",
+    "フリークサーカス キャラクター 身長",
+    "フリークサーカス キャラクター 誕生日",
+    "フリークサーカス キャラクター 名前",
   ],
   alternates: { canonical: "https://freak-circus.com/ja/characters" },
 };
+
+// ファクト・レジストリの値は英語リテラル。プレゼンテーション用にのみ日本語へ変換する。
+// 公式ソースのない項目は正直に「公式に公開されていません」と表記する。
+const JA_VALUE_MAP: Record<string, string> = {
+  Golden: "ゴールデン",
+  "Poisonous Green": "毒々しい緑",
+  Male: "男性",
+  "Silent Yandere": "寡黙なヤンデレ",
+  "Seductive Rival": "妖艶なライバル",
+  "The Clown": "道化師",
+  "The Rival": "ライバル",
+  "The Trickster": "トリックスター",
+  "The Circus Physician": "サーカスの医師",
+  "The Gatekeeper": "門番",
+  "Deceased Performer": "故人の芸人",
+};
+const jaValue = (v?: string) => (v ? (JA_VALUE_MAP[v] ?? v) : undefined);
+
+const JA_NOT_DISCLOSED = "公式に公開されていません";
+
+function FactCell({ value }: { value?: string }) {
+  const v = jaValue(value);
+  if (v) {
+    return (
+      <span className="text-paper">
+        {v}{" "}
+        <span className="text-green-500" title="公式ソースまたは複数ソースの検証により確認">✓</span>
+      </span>
+    );
+  }
+  return <span className="text-faint-paper">{JA_NOT_DISCLOSED}</span>;
+}
 
 const characters = [
   {
@@ -309,6 +345,60 @@ export default function JaCharacters() {
             </Link>
           </div>
         </div>
+
+        {/* ═══ キャラクター事実比較表（CHARACTER_PROFILES データ） ═══ */}
+        <section className="py-12 border-t border-dark-border">
+          <p className="font-label text-circus-red mb-4 flex items-center gap-3">
+            <span className="inline-block w-8 h-px bg-circus-red" />
+            出典ありのデータのみ —— 創作なし
+          </p>
+          <h2 className="font-archive text-2xl md:text-3xl mb-4">
+            身長・目・誕生日 —— 実際に確認されていること
+          </h2>
+          <p className="text-faint-paper text-sm mb-8 max-w-3xl leading-relaxed">
+            ファンの wiki には、これらのキャラクターの誕生日、年齢、サイズの作り話が出回っています。
+            この表は公式ソースまたは複数ソースの根拠に遡るものだけを掲載し —— それ以外は推測で
+            埋めずに <em>公式に公開されていません</em> と表記しています。データはサイト全体の
+            ファクト・レジストリ（英語版と同じソース）に由来します。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-dark-border">
+              <thead>
+                <tr className="border-b border-dark-border">
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">キャラクター</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">身長</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">目</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">性別</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">アーキタイプ</th>
+                  <th className="p-3 text-left font-label text-[0.6rem] tracking-widest text-faint-paper">誕生日</th>
+                </tr>
+              </thead>
+              <tbody>
+                {CHARACTER_PROFILES.map((ch) => (
+                  <tr key={ch.id} className="border-b border-dark-border">
+                    <td className="p-3">
+                      <Link href={`/ja/characters/${ch.id}`} className="text-paper font-bold hover:text-circus-red transition-colors">
+                        {ch.name}
+                      </Link>
+                      <span className="block text-faint-paper text-xs">{jaValue(ch.role) ?? ch.role}</span>
+                    </td>
+                    <td className="p-3 text-xs"><FactCell value={ch.height} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.eyes} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.gender} /></td>
+                    <td className="p-3 text-xs"><FactCell value={ch.archetype} /></td>
+                    <td className="p-3 text-xs">
+                      <span className="text-faint-paper">{JA_NOT_DISCLOSED}</span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-faint-paper text-xs mt-4 leading-relaxed">
+            どのキャラクターの誕生日も、開発者から公式に公開されたものはありません。公式ソースを
+            見つけた場合は、<Link href="/ja/contribute" className="text-circus-red hover:opacity-80">投稿ページ</Link>からお知らせください。
+          </p>
+        </section>
 
         {/* ═══ キャラクター間の関係 ═══ */}
         <section className="py-12 border-t border-dark-border">
