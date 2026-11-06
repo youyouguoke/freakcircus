@@ -42,6 +42,26 @@ export const metadata: Metadata = {
   },
 };
 
+const LAST_VERIFIED = "2026-11-04";
+
+/* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
+const badge = {
+  confirmed: "bg-primary/15 text-primary border-primary/40",
+  unknown: "bg-surface-container text-on-surface-variant border-outline/30",
+  unverified: "bg-blood/10 text-blood border-blood/40",
+  theory: "bg-tertiary/10 text-tertiary border-tertiary/40",
+} as const;
+
+type BadgeKind = keyof typeof badge;
+
+function StatusBadge({ kind, children }: { kind: BadgeKind; children: React.ReactNode }) {
+  return (
+    <span className={`font-[JetBrains_Mono] text-[11px] px-2 py-0.5 border whitespace-nowrap ${badge[kind]}`}>
+      {children}
+    </span>
+  );
+}
+
 const faqData = [
   {
     q: "怪诞马戏团 Day 3 的发布日期是什么时候？",
@@ -52,8 +72,8 @@ const faqData = [
     a: "Day 3 正在积极开发中 —— 这一点由开发者公开的路线图和每周博客更新确认。但「开发中」不等于「已发布」或「已公布日期」。",
   },
   {
-    q: "最新的开发进展是什么？",
-    a: "截至 2026 年 9 月下旬，最新一期周报（9 月 25 日）称开发者已完成 Day 3 beta 测试计划内容的一半左右 —— 这是开发者自评的估计，不是时间表。咖啡馆场景的选项需要更多打磨，因此编程工作推进到了下一个场景，并计划新增草图和背景（背景可能由合作者负责，开发者专注立绘与编程）。开发者还表示，在又一次非法上传事件后，计划在 Google Play 推出官方付费版本，上线时会另行公布。在 8 月的 AMA 中，开发者表示 beta 测试占用了大量时间，希望能在今年内发布这次更新 —— 这是期望，不是承诺。目前没有公布任何官方发布日期、beta 测试窗口或公开版本。",
+    q: "Day 3 有 beta 吗？",
+    a: "封闭 beta 正在进行：开发者于 2026 年 10 月 29 日确认首批 beta 测试已启动，10 月 30 日的周报描述了修复 beta 各部分的工作。目前没有公开 beta 报名、测试窗口或构建版本。",
   },
   {
     q: "我现在能玩到 Day 3 吗？",
@@ -69,11 +89,103 @@ const faqData = [
   },
   {
     q: "YouTube 上的 Day 3 视频是真的吗？",
-    a: "不是。截至 2026 年 8 月，不存在任何公开的 Day 3 版本。声称展示 Day 3 内容、泄露画面或已解锁场景的 YouTube 视频，使用的是伪造、修改或推测性的内容。",
+    a: "不是。截至最近一次核查，不存在任何公开的 Day 3 版本。声称展示 Day 3 内容、泄露画面或已解锁场景的 YouTube 视频，使用的是伪造、修改或推测性的内容。",
   },
   {
     q: "等 Day 3 的时候我该做什么？",
     a: `先玩当前的 ${CURRENT_VERSION} 版本。当前版本有 1 个已确认结局（Missing）。开发者还规划了 ${ENDINGS_PLANNED} 个追加结局，但都尚未实装。阅读设定档案，并在每个重要选项前存档。`,
+  },
+];
+
+/* 发布状态表：条目/状态/依据 */
+const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: string }[] = [
+  { item: "Day 3 发布日期", kind: "unknown", status: "未公布", note: "开发者从未在任何时间点给出日期" },
+  { item: "公开可玩版本", kind: "unknown", status: "无", note: `itch.io 仍提供 ${CURRENT_VERSION}（${RELEASED_DAYS_LABEL}）` },
+  { item: "官方发布声明", kind: "unknown", status: "未作出", note: "官方渠道没有任何发布公告" },
+  { item: "开发进度", kind: "confirmed", status: "活跃 —— 封闭测试中", note: "开发者 2026-10-29 帖文 + 2026-10-30 周报" },
+  { item: "公开 beta", kind: "unknown", status: "不可用", note: "仅限封闭 beta；未公布报名或测试窗口" },
+  { item: "「第三章」可用性", kind: "unknown", status: "未确认", note: "「第三章」是社区对同一次 Day 3 更新的称呼" },
+];
+
+const officiallyConfirmed = [
+  "这次更新由唯一创作者积极开发中（正典澄清帖，2026-10-05）。",
+  "更新剧本已完成；剩余工作是编程和美术（路线图 + 2026 年中以来的周报）。",
+  "封闭 beta 正在进行：首批 beta 测试于 2026-10-29 之前启动；2026-10-30 当周的工作用于修复 beta 各部分的正确性与呈现（官方帖文，2026-10-29 / 2026-10-30）。",
+  "Day 3 beta 大约覆盖这次更新内容的 30–40% —— 这是开发者自己的范围估计，不是时间表（周报，2026-10-16）。",
+  "开发者希望今年内某个时间发布这次更新，但明确表示无法承诺日期（官方 AMA，2026-08-28）。",
+  `当前公开版本为 ${CURRENT_VERSION}，含 1 个已确认结局（Missing）；还规划了 ${ENDINGS_PLANNED} 个追加结局，但尚未实装（官方 FAQ 规划 + 游戏内核实）。`,
+  "只有官方博客和官方社交媒体才算正典确认；管理员的个人博客不算（开发者声明，2026-10-05）。",
+];
+
+/* 辟谣观察：针对说法给证据，不点名任何网站 */
+const misinformationWatch = [
+  {
+    claim: "「Day 3 完整下载」或 Day 3 APK 文件",
+    evidence: `不存在任何公开的 Day 3 版本；唯一合法的发布渠道是官方 itch.io 页面，目前仍提供 ${CURRENT_VERSION}（核查于 ${LAST_VERIFIED}）。未经授权的副本通常捆绑广告软件。`,
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "不实 / 不安全",
+  },
+  {
+    claim: "Day 3 泄露实机画面或已解锁场景视频",
+    evidence: "在不存在公开或泄露版本的情况下，标注为 Day 3 的画面不可能来自真实游戏。该领域常见伪造、修改或推测性内容。",
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "非真实游戏画面",
+  },
+  {
+    claim: "社交媒体上流传的具体 Day 3 发布日期",
+    evidence: "开发者表示没有时间表，无法承诺日期（官方 AMA，2026-08-28）。任何未经官方渠道发布的具体日期都不是来自开发者。",
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "非官方",
+  },
+  {
+    claim: "详细的 Day 3 机制、数值与结局攻略",
+    evidence: "封闭 beta 仅覆盖更新内容的约 30–40%（开发者估计，2026-10-16），对话仍在定稿中（2026-10-30）。发布前出现的完整机制攻略属于推测，不是核实。",
+    verdict: "theory" as BadgeKind,
+    verdictLabel: "推测",
+  },
+  {
+    claim: "「Day 3 已取消 / 已弃坑」",
+    evidence: "与 2026-10-30 之前的每周开发更新以及进行中的封闭 beta 相矛盾（官方帖文）。",
+    verdict: "unverified" as BadgeKind,
+    verdictLabel: "已被推翻",
+  },
+];
+
+const officialSources = [
+  {
+    name: "官方 itch.io 页面",
+    url: "https://garula.itch.io/the-freak-circus",
+    note: "当前公开版本、文件与唯一合法的下载渠道。",
+  },
+  {
+    name: "官方 itch.io devlog",
+    url: "https://garula.itch.io/the-freak-circus/devlog",
+    note: "发布帖文与版本公告，直接来自开发者。",
+  },
+  {
+    name: "官方 TFC Blog",
+    url: null,
+    note: "Day 3 每周开发更新与开发者声明。从官方渠道链接进入 —— 我们不猜测 URL。",
+  },
+  {
+    name: "开发者社交账号",
+    url: null,
+    note: "创作者 Tumblr 路线图与官方 X 账号。按开发者声明（2026-10-05），这些是正典确认渠道。",
+  },
+];
+
+const changeLog = [
+  {
+    date: "2026-11-05",
+    change: "页面重构为发布追踪器：核查状态页头、发布状态表、倒序已核实更新、谣言观察与本变更日志。",
+    source: "编辑（本站）",
+    reason: "让核查状态与更新历史更明确；自上次来源核查以来没有新的官方事实。",
+  },
+  {
+    date: "2026-11-04",
+    change: "核查来源；状态未变：无发布日期、无公开版本。新增 2026-10-29 封闭 beta 声明与 2026-10-30 周报。",
+    source: "官方 TFC Blog（2026-10-29 帖文，2026-10-30 周报）",
+    reason: "按周例行核查官方渠道。",
   },
 ];
 
@@ -204,6 +316,36 @@ const timelineEvents = [
     source: "官方 TFC Blog（「Neko here」）",
     status: "官方正典澄清声明 —— 确认唯一的活跃开发者，不是发布信号",
   },
+  {
+    date: "2026-10-09",
+    signal: "周报：开发者本周专注于编程和商店部分，没有新美术可展示（正在使用占位图）；解释了「先粗后精」的编程流程（场景先按草图编程，美术和打磨在场景确定后进行）；决定新增一个简要提及 Columbina 的极短场景；将尽快设计 Columbina，让闪回场景有清晰的剪影轮廓，同时不透露过多细节；还在为巴西粉丝社区准备一些东西",
+    source: "官方 TFC Blog（「Weekly Quick Update - Day3」）",
+    status: "确认编程/内容进展 —— 不是可玩版本或发布日期公告",
+  },
+  {
+    date: "2026-10-16",
+    signal: "周报（较短）：开发者因一段压力较大的时期休息了几天以恢复健康；Day 3 beta 的一个部分已完成 —— 在可以进行测试之前，只剩另一条选项路线和启用玩家姓名输入选项；beta 覆盖了这次更新大约 30–40% 的内容；通报了 Pierrot 毛绒玩具的仿冒品，官方商店仍为 Gimme Swag",
+    source: "官方 TFC Blog（「Weekly Update! - Day3」）",
+    status: "确认 beta 进展表述 —— beta 的一个部分接近可供测试者体验，不是公开 beta 或发布日期",
+  },
+  {
+    date: "2026-10-23",
+    signal: "周报：玩家姓名输入 bug 仍未解决，暂时通过跳过该部分绕过；beta 将包含的大部分内容已完成并可运行；只剩少量调整，之后将加入承接 Day 2 和 Day 3 先前选项的变量；开发者强调 beta 准备工作（在一切就绪前先让选项可用）是最耗时的环节之一；为背景添加了互动细节以增强氛围",
+    source: "官方 TFC Blog（「Weekly Update! - Day3」）",
+    status: "确认 beta 进展表述 —— beta 大部分内容可运行，不是公开 beta 或发布日期",
+  },
+  {
+    date: "2026-10-29",
+    signal: "开发者社区帖（「Hellu!」）：首批 beta 测试已在进行中，开发者表示很快可以推进到游戏的其余部分 —— 被称为迈向这次更新的又一大步；帖子还包含一份反对欺凌的社区行为声明",
+    source: "官方 TFC Blog（创作者帖）",
+    status: "确认封闭 beta 表述 —— beta 测试进行中不是公开 beta 或发布日期",
+  },
+  {
+    date: "2026-10-30",
+    signal: "周报：本周用于修复 beta 的各个部分，确保一切正常运行且呈现清晰；部分占位图将保留到后续工作，但 beta 基础已就位，开发者预计剩余工作会快得多；部分角色对话尚未完全定稿，可能会有改动",
+    source: "官方 TFC Blog（「Weekly Update! - Day3」）",
+    status: "确认 beta 打磨表述 —— 封闭 beta 进行中，不是公开 beta 或发布日期",
+  },
 ];
 
 export default function ZhDay3ReleaseDatePage() {
@@ -211,7 +353,7 @@ export default function ZhDay3ReleaseDatePage() {
     <main className="min-h-screen bg-surface">
       <Navigation />
 
-      {/* Hero + Quick Answer */}
+      {/* Hero + 核查状态 */}
       <section className="bg-surface min-h-[50vh] flex flex-col justify-center pt-8 pb-16 px-4 md:px-16 relative overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-surface" />
@@ -220,24 +362,31 @@ export default function ZhDay3ReleaseDatePage() {
           <div className="flex flex-wrap gap-3 mb-6">
             <span className="font-[JetBrains_Mono] text-xs px-3 py-1 border border-outline/30 text-on-surface-variant">状态核查</span>
             <span className="font-[JetBrains_Mono] text-xs px-3 py-1 border border-outline/30 text-on-surface-variant">粉丝维护</span>
+            <span className="font-[JetBrains_Mono] text-xs px-3 py-1 border border-primary/50 text-primary">核查优先</span>
           </div>
           <h1 className="font-[Creepster] text-4xl md:text-6xl text-primary mb-6">
-            Day 3 发布日期
+            Day 3 发布追踪器
           </h1>
           <p className="text-on-surface-variant text-lg max-w-2xl mb-8">
-            怪诞马戏团 Day 3 出了吗？本页汇总来自官方渠道、开发者路线图与已核实社区信号的全部信息 —— 当前版本 {CURRENT_VERSION}，Day 3 尚未发布。
+            怪诞马戏团 Day 3 出了吗？有发布日期吗？最新已核实的消息是什么？三个问题，一页回答 —— 已确认的事实与社区推测严格分开。
           </p>
 
-          {/* Quick Answer Box */}
+          {/* 核查状态卡 */}
           <div className="bg-surface-container border-2 border-primary/40 p-6 max-w-2xl">
-            <div className="flex items-center gap-3 mb-4">
-              <span className="font-[JetBrains_Mono] text-xs text-primary">快速回答</span>
+            <div className="flex items-center justify-between gap-3 mb-4 flex-wrap">
+              <span className="font-[JetBrains_Mono] text-xs text-primary">核查状态</span>
+              <span className="font-[JetBrains_Mono] text-xs text-on-surface-variant">
+                最近核查：{LAST_VERIFIED}
+              </span>
             </div>
-            <p className="text-foreground text-lg font-bold mb-2">
-              还没。Day 3 尚未被官方公开确认为可玩状态。
+            <p className="text-foreground text-2xl font-bold mb-2">
+              尚未官方公布。
             </p>
-            <p className="text-on-surface-variant text-sm">
-              官方没有公布任何发布日期、beta 测试窗口或可玩版本。当前公开版本仍是 {CURRENT_VERSION}。请勿相信任何第三方「Day 3 下载」。
+            <p className="text-on-surface-variant text-sm mb-4">
+              没有发布日期、没有公开 beta、没有可玩的 Day 3 版本。当前公开版本仍是 {CURRENT_VERSION}（{RELEASED_DAYS_LABEL}）。封闭 beta 正在进行中。
+            </p>
+            <p className="text-on-surface-variant text-xs border-t border-outline/20 pt-3">
+              我们追踪官方公告，并把已确认信息与社区推测分开。上方的日期只在我们完成对官方来源的真实核查后才会更新 —— 绝不会为了制造「新鲜度」而改动。
             </p>
           </div>
         </div>
@@ -250,23 +399,30 @@ export default function ZhDay3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Current Status Table */}
+      {/* 发布状态 */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-8">当前状态</h2>
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">发布状态</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            每一行回答一个具体问题。任何没有官方来源支撑的内容都标记为 <StatusBadge kind="unknown">未公布</StatusBadge> 或 <StatusBadge kind="theory">推测</StatusBadge> —— 我们不用猜测填补空白。
+          </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-outline/20">
+              <thead>
+                <tr className="border-b border-outline/20 bg-surface-container/70">
+                  <th className="p-4 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase tracking-wider">条目</th>
+                  <th className="p-4 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase tracking-wider">状态</th>
+                  <th className="p-4 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase tracking-wider">依据</th>
+                </tr>
+              </thead>
               <tbody>
-                {[
-                  { field: "已发布？", value: "尚未正式发布" },
-                  { field: "最近核查的进展来源", value: "2026-10-07 —— 官方 TFC Blog 2026 年 10 月 3 日与 5 日的文章（暂停周的进展留言与开发者澄清声明）" },
-                  { field: "官方来源解读", value: "10 月 3 日的留言代替周报：尽管新场景需要新美术，编程仍在稳步前进，但没有公布任何新版本、beta 或日期。在 10 月 5 日的声明中，开发者确认他仍是唯一的创作者和开发者，并澄清只有官方博客和官方社交媒体才算正典确认。截至 9 月 25 日：咖啡馆场景选项正在打磨，编程已推进到下一个场景；开发者估计已完成 beta 测试计划内容的一半左右（自评估计，不是时间表）。在 8 月 28 日的 AMA 中，开发者表示 beta 测试占用了大量时间，希望今年内发布更新，但不做任何承诺。没有公布任何发布日期、公开 beta 或可玩版本" },
-                  { field: "已确认", value: "开发仍在积极进行。进度清单或周报不等于可玩版本、公开 beta 或发布日期公告" },
-                  { field: "未确认", value: "确切发布日期、完整路线改动、结局影响、第三章措辞、公开版本时间、APK、镜像站与转载下载" },
-                ].map((row) => (
-                  <tr key={row.field} className="border-b border-outline/10">
-                    <td className="p-4 text-foreground font-bold bg-surface-container/50 whitespace-nowrap">{row.field}</td>
-                    <td className="p-4 text-on-surface-variant">{row.value}</td>
+                {releaseStatusRows.map((row) => (
+                  <tr key={row.item} className="border-b border-outline/10">
+                    <td className="p-4 text-foreground font-bold">{row.item}</td>
+                    <td className="p-4">
+                      <StatusBadge kind={row.kind}>{row.status}</StatusBadge>
+                    </td>
+                    <td className="p-4 text-on-surface-variant text-xs">{row.note}</td>
                   </tr>
                 ))}
               </tbody>
@@ -275,7 +431,7 @@ export default function ZhDay3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* What to Do While Waiting */}
+      {/* 还没日期？接下来可以做什么 */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">还没日期？接下来可以做什么</h2>
@@ -302,15 +458,33 @@ export default function ZhDay3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Timeline */}
+      {/* 官方已确认的内容 */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">Day 3 公开信号时间线</h2>
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">官方已确认的内容</h2>
           <p className="text-on-surface-variant text-sm mb-8">
-            本时间线追踪与创作者相关及社区观察到的 Day 3 进展信号。每条都是一个公开信号，不是发布确认。
+            仅收录可追溯至官方来源的陈述，每条都注明依据。
+          </p>
+          <ul className="space-y-3">
+            {officiallyConfirmed.map((fact, i) => (
+              <li key={i} className="flex items-start gap-3 bg-surface-container border border-outline/20 p-4">
+                <span className="text-primary mt-0.5">✓</span>
+                <span className="text-on-surface text-sm leading-relaxed">{fact}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 最新已核实更新（倒序） */}
+      <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">最新已核实更新</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            倒序排列 —— 最新在前。每条记录日期、信号、来源及其应有的权重。
           </p>
           <div className="relative pl-8 border-l border-outline/20 space-y-8">
-            {timelineEvents.map((event, i) => (
+            {[...timelineEvents].reverse().map((event, i) => (
               <div key={i} className="relative">
                 <div className="absolute -left-[37px] top-1 w-3 h-3 bg-primary rounded-full" />
                 <span className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-widest block mb-1">
@@ -327,36 +501,89 @@ export default function ZhDay3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Rumor Warning */}
+      {/* 谣言观察 */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-8">传言与未经证实内容警告</h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-surface-container border border-outline/20 p-6">
-              <h3 className="font-[JetBrains_Mono] text-xs text-blood uppercase tracking-wider mb-3">⚠️ 未经证实</h3>
-              <ul className="space-y-2 text-on-surface-variant text-sm">
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> YouTube 上「Day 3 泄露」或「已解锁场景」视频</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> 声称是 Day 3 的 APK 下载</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> Play 商店或第三方转载的本游戏</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> 没有官方来源的「已确认发布日期」说法</li>
-                <li className="flex items-start gap-2"><span className="text-blood mt-1">✗</span> 非官方渠道流出的截图或 CG 预览</li>
-              </ul>
-            </div>
-            <div className="bg-surface-container border border-outline/20 p-6">
-              <h3 className="font-[JetBrains_Mono] text-xs text-primary uppercase tracking-wider mb-3">✓ 已核实来源</h3>
-              <ul className="space-y-2 text-on-surface-variant text-sm">
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> 官方 itch.io 页面与 devlog</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> 官方 TFC Blog 每周更新</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> 创作者 Tumblr 路线图清单</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> Patreon 抢先体验更新（创作者关联）</li>
-                <li className="flex items-start gap-2"><span className="text-primary mt-1">✓</span> 本页面（Freak Circus Hub）—— 信息源自以上渠道</li>
-              </ul>
-            </div>
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">谣言观察</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            针对流传中的常见说法，与可核实的证据对照。我们针对说法本身，不点名任何网站。
+          </p>
+          <div className="space-y-4">
+            {misinformationWatch.map((item, i) => (
+              <div key={i} className="bg-surface-container border border-outline/20 p-6">
+                <div className="flex items-start justify-between gap-3 flex-wrap mb-3">
+                  <h3 className="font-[Epilogue] text-foreground font-bold text-sm">{item.claim}</h3>
+                  <StatusBadge kind={item.verdict}>{item.verdictLabel}</StatusBadge>
+                </div>
+                <p className="text-on-surface-variant text-sm leading-relaxed">
+                  <span className="font-[JetBrains_Mono] text-xs text-primary block mb-1">证据</span>
+                  {item.evidence}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* FAQ */}
+      {/* 在哪里查看官方消息 */}
+      <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">在哪里查看官方消息</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            只有这些渠道发布的声明我们才视为已确认。无法追溯到此处的说法一律保持未证实。
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {officialSources.map((s) => (
+              <div key={s.name} className="bg-surface-container border border-outline/20 p-6">
+                <h3 className="font-[Epilogue] text-foreground font-bold mb-2">
+                  {s.url ? (
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                      {s.name} ↗
+                    </a>
+                  ) : (
+                    s.name
+                  )}
+                </h3>
+                <p className="text-on-surface-variant text-sm">{s.note}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 变更日志 */}
+      <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-4">变更日志</h2>
+          <p className="text-on-surface-variant text-sm mb-8">
+            本页面的改动、时间与原因。顶部的「最近核查」日期只在有真实来源核查记录于此处时才会变动。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-outline/20">
+              <thead>
+                <tr className="border-b border-outline/20 bg-surface-container/70">
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">日期</th>
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">变更</th>
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">来源</th>
+                  <th className="p-3 text-left font-[JetBrains_Mono] text-xs text-on-surface-variant uppercase">原因</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[...changeLog].reverse().map((row, i) => (
+                  <tr key={i} className="border-b border-outline/10 align-top">
+                    <td className="p-3 font-[JetBrains_Mono] text-xs text-primary whitespace-nowrap">{row.date}</td>
+                    <td className="p-3 text-on-surface text-xs">{row.change}</td>
+                    <td className="p-3 text-on-surface-variant text-xs">{row.source}</td>
+                    <td className="p-3 text-on-surface-variant text-xs">{row.reason}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* 常见问题 */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-8">常见问题</h2>
@@ -374,7 +601,7 @@ export default function ZhDay3ReleaseDatePage() {
         </div>
       </section>
 
-      {/* Related Guides */}
+      {/* 相关指南 */}
       <section className="bg-surface py-16 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-[Epilogue] text-2xl md:text-3xl font-bold text-primary mb-6">相关指南</h2>
@@ -392,7 +619,7 @@ export default function ZhDay3ReleaseDatePage() {
       <section className="py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {ZH_FOOTER_NOTE} 复核于 2026 年 10 月 7 日。
+            {ZH_FOOTER_NOTE} 复核于 2026 年 11 月 4 日。
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/zh/" className="text-circus-red hover:opacity-80">
