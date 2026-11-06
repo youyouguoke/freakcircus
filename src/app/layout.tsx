@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { SiteJsonLd } from "@/components/JsonLd";
 import HreflangLinks from "@/components/HreflangLinks";
+import AdsterraLoader from "@/components/AdsterraLoader";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -81,6 +82,8 @@ export default function RootLayout({
           data-cfasync="false"
           src="//scripts.scriptwrapper.com/tags/c7a4326c-0b25-4287-aad0-924f98f5c658.js"
         />
+        {/* Adsterra — download-intent pages only (popunder on download family, social bar on play-online) */}
+        <AdsterraLoader />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
