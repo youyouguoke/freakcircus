@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import CharacterPageNav from '@/components/archive/CharacterPageNav';
-import { PLAYTIME_LABEL, CURRENT_VERSION } from '@/lib/site-facts';
+import { PLAYTIME_LABEL, CURRENT_VERSION, PIERROT_HEIGHT, PIERROT_EYES, PIERROT_ARCHETYPE, BIRTHDAY_STATUS_LABEL } from '@/lib/site-facts';
 import EvidenceMatrix from '@/components/character/EvidenceMatrix';
 import DecisionLinks from '@/components/character/DecisionLinks';
 
@@ -28,7 +28,10 @@ const profile = {
 
 export default function PierrotClient({ faqData }: { faqData: { question: string; answer: string }[] }) {
   const [visible, setVisible] = useState(false);
-  useEffect(() => { setVisible(true); }, []);
+  useEffect(() => {
+    const raf = requestAnimationFrame(() => setVisible(true));
+    return () => cancelAnimationFrame(raf);
+  }, []);
 
   return (
     <article>
@@ -61,12 +64,13 @@ export default function PierrotClient({ faqData }: { faqData: { question: string
               </span>
             </div>
           </div>
-          <div className={`grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl transition-all duration-1000 delay-300 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
+          <div className={`grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl transition-all duration-1000 delay-300 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
             {[
-              { label: 'HEIGHT', value: '198cm' },
-              { label: 'EYES', value: 'Golden' },
+              { label: 'HEIGHT', value: PIERROT_HEIGHT },
+              { label: 'EYES', value: PIERROT_EYES },
               { label: 'ENDINGS', value: profile.endings },
-              { label: 'ARCHETYPE', value: 'Silent Yandere' },
+              { label: 'ARCHETYPE', value: PIERROT_ARCHETYPE },
+              { label: 'BIRTHDAY', value: BIRTHDAY_STATUS_LABEL },
             ].map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

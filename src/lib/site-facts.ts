@@ -236,3 +236,48 @@ export const PLANNED_ENDINGS_LIST = [
   "All together (MC with both Pierrot and Harlequin)",
 ] as const;
 export const UNVERIFIED_STAT_LABEL = "Only 'Missing' confirmed by name";
+
+// ── Character Profile Registry (V4) ─────────────────────────────
+// Single source for character facts. Fields WITHOUT an official or
+// multi-source basis stay undefined — pages must render them as
+// "Not officially disclosed", never invent values.
+export interface CharacterProfile {
+  id: string;
+  name: string;
+  role: string;
+  height?: string;
+  eyes?: string;
+  gender?: string;
+  archetype?: string;
+  /** No official birthday has been disclosed for ANY character. */
+  birthday?: string;
+  sources: readonly string[];
+}
+
+export const BIRTHDAY_STATUS_LABEL = "Not officially disclosed";
+
+export const CHARACTER_PROFILES: readonly CharacterProfile[] = [
+  {
+    id: "pierrot",
+    name: "Pierrot",
+    role: "The Clown",
+    height: PIERROT_HEIGHT,
+    eyes: PIERROT_EYES,
+    archetype: PIERROT_ARCHETYPE,
+    sources: ["thefreakcircus.my"],
+  },
+  {
+    id: "harlequin",
+    name: "Harlequin",
+    role: "The Rival",
+    height: HARLEQUIN_HEIGHT,
+    eyes: HARLEQUIN_EYES,
+    gender: HARLEQUIN_GENDER,
+    archetype: HARLEQUIN_ARCHETYPE,
+    sources: ["thefreakcircus.my", "VNDB listing (gender)"],
+  },
+  { id: "jester", name: "Jester", role: "The Trickster", sources: [] },
+  { id: "doctor", name: "The Doctor", role: "The Circus Physician", sources: [] },
+  { id: "ticket-taker", name: "Ticket Taker", role: "The Gatekeeper", sources: [] },
+  { id: "columbina", name: "Columbina", role: "Deceased Performer", sources: [] },
+] as const;

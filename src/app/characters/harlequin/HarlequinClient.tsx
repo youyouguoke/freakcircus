@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import EvidenceMatrix from "@/components/character/EvidenceMatrix";
 import DecisionLinks from "@/components/character/DecisionLinks";
+import { HARLEQUIN_HEIGHT, HARLEQUIN_EYES, HARLEQUIN_GENDER, HARLEQUIN_ARCHETYPE, BIRTHDAY_STATUS_LABEL } from "@/lib/site-facts";
 
 const accent = "var(--harlequin)";
 
@@ -45,7 +46,10 @@ const theories = [
 
 export default function HarlequinClient({ faqData }: { faqData: { question: string; answer: string }[] }) {
   const [visible, setVisible] = useState(false);
-  useEffect(() => { setVisible(true); }, []);
+  useEffect(() => {
+    const raf = requestAnimationFrame(() => setVisible(true));
+    return () => cancelAnimationFrame(raf);
+  }, []);
 
   return (
     <article>
@@ -69,12 +73,14 @@ export default function HarlequinClient({ faqData }: { faqData: { question: stri
               <span className="font-label text-[0.55rem] px-2.5 py-1 text-status-confirmed border border-status-confirmed/30 bg-status-confirmed/8">ROUTE: {profile.route}</span>
             </div>
           </div>
-          <div className={`grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-border max-w-2xl transition-all duration-1000 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
+          <div className={`grid grid-cols-2 md:grid-cols-5 gap-px bg-dark-border max-w-3xl transition-all duration-1000 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
             {[
-              { label: "HEIGHT", value: "187cm" },
-              { label: "EYES", value: "Poisonous Green" },
+              { label: "HEIGHT", value: HARLEQUIN_HEIGHT },
+              { label: "EYES", value: HARLEQUIN_EYES },
               { label: "ENDINGS", value: profile.endings },
-              { label: "GENDER", value: "Male" },
+              { label: "GENDER", value: HARLEQUIN_GENDER },
+              { label: "ARCHETYPE", value: HARLEQUIN_ARCHETYPE },
+              { label: "BIRTHDAY", value: BIRTHDAY_STATUS_LABEL },
             ].map((item) => (
               <div key={item.label} className="bg-void-black p-4">
                 <div className="font-label text-[0.5rem] text-faint-paper mb-1">{item.label}</div>

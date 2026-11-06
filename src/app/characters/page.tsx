@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
 import CharactersHero from "@/components/characters/CharactersHero";
 import CharacterCards from "@/components/characters/CharacterCards";
+import CharacterFactsTable from "@/components/characters/CharacterFactsTable";
 import CharacterRelationships from "@/components/characters/CharacterRelationships";
 import CharacterPopularity from "@/components/characters/CharacterPopularity";
 import CharacterRouteHub from "@/components/characters/CharacterRouteHub";
@@ -44,6 +45,9 @@ export const metadata: Metadata = {
     "Freak Circus routes",
     "character endings",
     "character walkthroughs",
+    "freak circus character heights",
+    "freak circus characters birthdays",
+    "freak circus characters names",
   ],
   openGraph: {
     title: "Freak Circus Characters — Pierrot, Harlequin, Jester, Doctor & Columbina Guide",
@@ -78,6 +82,7 @@ export default function CharactersPage() {
         <UnverifiedBanner level="medium" />
       </div>
       <CharacterCards />
+      <CharacterFactsTable />
       <CharacterRelationships />
       <CharacterPopularity />
       <CharacterRouteHub />
