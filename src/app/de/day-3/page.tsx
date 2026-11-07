@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* Status-Badge: Farben wie EN-Version, Texte auf Deutsch (DE_STATUS_LABELS wo vorhanden) */
 const badge = {
@@ -109,7 +109,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Tag-3-Veröffentlichungsdatum", kind: "unknown", status: badgeLabel.unknown, note: "Zu keinem Zeitpunkt von der Entwicklerin genannt" },
   { item: "Spielbare öffentliche Build", kind: "unknown", status: "Keine", note: `itch.io bietet weiterhin ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Offizielle Veröffentlichungsankündigung", kind: "unknown", status: "Nicht erfolgt", note: "Kein Release-Post in offiziellen Kanälen" },
-  { item: "Entwicklungsfortschritt", kind: "confirmed", status: badgeLabel.confirmed, note: "Aktiv — geschlossene Beta läuft (Entwicklerpost 2026-10-29 + Wochen-Update 2026-10-30)" },
+  { item: "Entwicklungsfortschritt", kind: "confirmed", status: "Tag-3-Beta-Tests laufen (seit Oktober 2026)", note: "Entwicklerpost 2026-10-29 + Wochen-Updates 2026-10-30 / 2026-11-06" },
   { item: "Öffentliche Beta", kind: "unknown", status: "Nicht verfügbar", note: "Nur geschlossene Beta; keine Anmeldung und kein Zeitfenster angekündigt" },
   { item: "Verfügbarkeit von «Kapitel 3»", kind: "unknown", status: "Nicht bestätigt", note: "«Kapitel 3» ist der Community-Name für dasselbe Tag-3-Update" },
 ];
@@ -192,6 +192,12 @@ const changeLog = [
     date: "2026-11-04",
     change: "Quellen geprüft; Status unverändert: kein Veröffentlichungsdatum, keine öffentliche Build. Aussage zur geschlossenen Beta vom 29.10.2026 und Wochen-Update vom 30.10.2026 ergänzt.",
     source: "Offizielles TFC-Blog (Post vom 29.10.2026, Wochen-Update vom 30.10.2026)",
+    reason: "Geplante wöchentliche Verifizierung gegen offizielle Kanäle.",
+  },
+  {
+    date: "2026-11-07",
+    change: "Quellen gegen offizielle Kanäle geprüft; 4 verifizierte Timeline-Einträge ergänzt (06.11.2026, 30.10.2026, 23.10.2026, 16.10.2026, alle aus dem offiziellen TFC-Blog Weekly Update); Entwicklungsfortschritt aktualisiert: Tag-3-Beta-Tests laufen (seit Oktober 2026).",
+    source: "Offizielles TFC-Blog (Weekly Update, per RSS geprüft)",
     reason: "Geplante wöchentliche Verifizierung gegen offizielle Kanäle.",
   },
 ];
@@ -352,6 +358,12 @@ const timelineEvents = [
     signal: "Wochen-Update: Die Woche mit der Fehlerbehebung an verschiedenen Beta-Teilen verbracht, damit alles richtig funktioniert und klar präsentiert wird; einige Platzhalter bleiben für spätere Arbeit, aber mit dem Beta-Fundament erwartet die Entwicklerin, dass der Rest deutlich schneller geht; manche Charakterdialoge sind noch nicht endgültig und können sich ändern",
     source: "Offizielles TFC-Blog («Weekly Update! - Day3»)",
     status: "Bestätigte Beta-Polish-Aussage — geschlossene Beta läuft, keine öffentliche Beta und kein Datum",
+  },
+  {
+    date: "06.11.2026",
+    signal: "Entwicklerin: Die Tag-3-Beta-Tests haben begonnen; derzeit werden Probleme behoben, die in den ersten Beta-Builds gefunden wurden; eine neue Columbina-Szene wurde hinzugefügt; die Übergangsanimation der neuen Szene enthält einen starken Shake-Effekt (wird abgeschwächt).",
+    source: "Offizielles TFC-Blog (Weekly Update)",
+    status: "Verifiziert",
   },
 ];
 

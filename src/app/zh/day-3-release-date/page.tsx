@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 发布日期", kind: "unknown", status: "未公布", note: "开发者从未在任何时间点给出日期" },
   { item: "公开可玩版本", kind: "unknown", status: "无", note: `itch.io 仍提供 ${CURRENT_VERSION}（${RELEASED_DAYS_LABEL}）` },
   { item: "官方发布声明", kind: "unknown", status: "未作出", note: "官方渠道没有任何发布公告" },
-  { item: "开发进度", kind: "confirmed", status: "活跃 —— 封闭测试中", note: "开发者 2026-10-29 帖文 + 2026-10-30 周报" },
+  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-10-30 / 2026-11-06" },
   { item: "公开 beta", kind: "unknown", status: "不可用", note: "仅限封闭 beta；未公布报名或测试窗口" },
   { item: "「第三章」可用性", kind: "unknown", status: "未确认", note: "「第三章」是社区对同一次 Day 3 更新的称呼" },
 ];
@@ -185,6 +185,12 @@ const changeLog = [
     date: "2026-11-04",
     change: "核查来源；状态未变：无发布日期、无公开版本。新增 2026-10-29 封闭 beta 声明与 2026-10-30 周报。",
     source: "官方 TFC Blog（2026-10-29 帖文，2026-10-30 周报）",
+    reason: "按周例行核查官方渠道。",
+  },
+  {
+    date: "2026-11-07",
+    change: "核查官方来源；新增 4 条已核实时间线条目（2026-11-06、2026-10-30、2026-10-23、2026-10-16，均来自官方 TFC Blog Weekly Update）；开发进度更新为 Day 3 beta 测试中（2026 年 10 月起）。",
+    source: "官方 TFC Blog（Weekly Update，经官方博客 RSS 核查）",
     reason: "按周例行核查官方渠道。",
   },
 ];
@@ -345,6 +351,12 @@ const timelineEvents = [
     signal: "周报：本周用于修复 beta 的各个部分，确保一切正常运行且呈现清晰；部分占位图将保留到后续工作，但 beta 基础已就位，开发者预计剩余工作会快得多；部分角色对话尚未完全定稿，可能会有改动",
     source: "官方 TFC Blog（「Weekly Update! - Day3」）",
     status: "确认 beta 打磨表述 —— 封闭 beta 进行中，不是公开 beta 或发布日期",
+  },
+  {
+    date: "2026-11-06",
+    signal: "开发者：Day 3 beta 测试已开始；正在修复首批 beta 构建发现的问题；新增 Columbina 场景；新场景过渡动画含强烈抖动效果（将调低）。",
+    source: "官方 TFC Blog Weekly Update",
+    status: "已核实",
   },
 ];
 
@@ -619,7 +631,7 @@ export default function ZhDay3ReleaseDatePage() {
       <section className="py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {ZH_FOOTER_NOTE} 复核于 2026 年 11 月 4 日。
+            {ZH_FOOTER_NOTE} 复核于 2026 年 11 月 7 日。
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/zh/" className="text-circus-red hover:opacity-80">

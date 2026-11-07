@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* Etiquetas de estado: alineadas con la clasificación de src/lib/site-facts y el glosario ES */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Fecha de lanzamiento del Día 3", kind: "unknown", status: "Sin anunciar", note: "La desarrolladora no ha dado ninguna fecha en ningún momento" },
   { item: "Build público jugable", kind: "unknown", status: "Ninguno", note: `itch.io sigue sirviendo ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Anuncio oficial de lanzamiento", kind: "unknown", status: "No realizado", note: "No hay ninguna publicación de lanzamiento en los canales oficiales" },
-  { item: "Progreso del desarrollo", kind: "confirmed", status: "Activo — beta cerrada en curso", note: "Publicación de la desarrolladora 2026-10-29 + actualización semanal 2026-10-30" },
+  { item: "Progreso del desarrollo", kind: "confirmed", status: "Pruebas beta del Día 3 en curso (desde octubre de 2026)", note: "Publicación de la desarrolladora 2026-10-29 + actualizaciones semanales 2026-10-30 / 2026-11-06" },
   { item: "Beta pública", kind: "unknown", status: "No disponible", note: "Solo beta cerrada; sin registro ni ventana anunciados" },
   { item: "Disponibilidad del «Chapter 3»", kind: "unknown", status: "No confirmado", note: "«Chapter 3» es el nombre comunitario de la misma actualización del Día 3" },
 ];
@@ -185,6 +185,12 @@ const changeLog = [
     date: "2026-11-04",
     change: "Fuentes comprobadas; estado sin cambios: sin fecha de lanzamiento, sin build público. Añadida la declaración de beta cerrada del 2026-10-29 y la actualización semanal del 2026-10-30.",
     source: "Blog oficial TFC (publicación del 2026-10-29, actualización semanal del 2026-10-30)",
+    reason: "Verificación semanal programada contra los canales oficiales.",
+  },
+  {
+    date: "2026-11-07",
+    change: "Fuentes comprobadas contra canales oficiales; añadidas 4 entradas verificadas a la cronología (2026-11-06, 2026-10-30, 2026-10-23, 2026-10-16, todas del Weekly Update del blog oficial TFC); progreso del desarrollo actualizado: pruebas beta del Día 3 en curso (desde octubre de 2026).",
+    source: "Blog oficial TFC (Weekly Update, verificado por RSS del blog oficial)",
     reason: "Verificación semanal programada contra los canales oficiales.",
   },
 ];
@@ -345,6 +351,12 @@ const timelineEvents = [
     signal: "Actualización semanal: la semana se dedicó a corregir distintas partes de la beta para que todo funcione correctamente y se presente con claridad; algunos placeholders se mantendrán para trabajo posterior, pero con la base de la beta lista la desarrolladora espera que el trabajo restante avance mucho más rápido; parte del diálogo de los personajes aún no está completamente terminado y puede cambiar",
     source: "Blog oficial TFC («Weekly Update! - Day3»)",
     status: "Declaración de pulido de la beta confirmada — beta cerrada en curso, no una beta pública ni una fecha",
+  },
+  {
+    date: "2026-11-06",
+    signal: "Desarrolladora: las pruebas beta del Día 3 han comenzado; se están corrigiendo los problemas encontrados en las primeras builds beta; se añadió una nueva escena de Columbina; la animación de transición de la nueva escena incluye un fuerte efecto de sacudida (se reducirá).",
+    source: "Blog oficial TFC (Weekly Update)",
+    status: "Verificado",
   },
 ];
 
@@ -619,7 +631,7 @@ export default function EsDay3ReleaseTrackerPage() {
       <section className="py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {ES_FOOTER_NOTE} Verificado el 4 de noviembre de 2026.
+            {ES_FOOTER_NOTE} Verificado el 7 de noviembre de 2026.
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/es/" className="text-circus-red hover:opacity-80">

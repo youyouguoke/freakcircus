@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -98,7 +98,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 release date", kind: "unknown", status: "Not announced", note: "No date given by the developer at any point" },
   { item: "Playable public build", kind: "unknown", status: "None", note: `itch.io still serves ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Official release announcement", kind: "unknown", status: "Not made", note: "No release post on official channels" },
-  { item: "Development progress", kind: "confirmed", status: "Active — closed beta in progress", note: "Developer post 2026-10-29 + weekly update 2026-10-30" },
+  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer weekly update 2026-11-06 + beta-start post 2026-10-29" },
   { item: "Public beta", kind: "unknown", status: "Not available", note: "Closed beta only; no signup or window announced" },
   { item: "\"Chapter 3\" availability", kind: "unknown", status: "Not confirmed", note: "\"Chapter 3\" is the community name for the same Day 3 update" },
 ];
@@ -171,6 +171,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-07",
+    change: "Sources checked: official TFC Blog weekly update 2026-11-06 added — Day 3 beta testing begun, issues from first beta build being fixed, new Columbina scene added, new shaking scene-transition animation (to be toned down). Status unchanged: no release date, no public build.",
+    source: "Official TFC Blog (2026-11-06 weekly update)",
+    reason: "Scheduled weekly verification against official channels.",
+  },
   {
     date: "2026-11-05",
     change: "Page restructured into a Release Tracker: verification status header, release status table, reverse-chronological verified updates, misinformation watch, and this change log.",
@@ -341,6 +347,12 @@ const timelineEvents = [
     signal: "Weekly update: week spent fixing different parts of the beta so everything works properly and is presented clearly; some placeholders will be kept for later work, but with the beta foundation in place the developer expects remaining work to go much faster; some character dialogue is still not completely finalized and may change",
     source: "Official TFC Blog (\"Weekly Update! - Day3\")",
     status: "Confirmed beta-polish statement — closed beta in progress, not a public beta or release date",
+  },
+  {
+    date: "2026-11-06",
+    signal: "Weekly update: Day 3 beta testing has begun; the developer is fixing issues from the first beta build; a new Columbina scene was added; a new scene-transition animation with intense shaking was introduced (the developer says it will be toned down)",
+    source: "Official TFC Blog (\"Weekly Update\")",
+    status: "VERIFIED — official source; beta-testing progress, not a public beta or release date",
   },
 ];
 

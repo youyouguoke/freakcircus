@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "3일차 출시일", kind: "unknown", status: "발표 없음", note: "개발자가 어떤 시점에도 날짜를 밝힌 적 없음" },
   { item: "플레이 가능한 공개 빌드", kind: "unknown", status: "없음", note: `itch.io는 여전히 ${CURRENT_VERSION}(${RELEASED_DAYS_LABEL})를 제공` },
   { item: "공식 출시 발표", kind: "unknown", status: "없음", note: "공식 채널에 출시 포스트 없음" },
-  { item: "개발 진행", kind: "confirmed", status: "활발 — 비공개 베타 진행 중", note: "개발자 2026-10-29 포스트 + 2026-10-30 주간 업데이트" },
+  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "개발자 주간 업데이트 2026-11-06 + 베타 시작 포스트 2026-10-29" },
   { item: "공개 베타", kind: "unknown", status: "불가", note: "비공개 베타만 진행; 모집이나 테스트 기간 발표 없음" },
   { item: "'챕터 3' 사용 가능 여부", kind: "unknown", status: "미확인", note: "'챕터 3'은 커뮤니티가 같은 3일차 업데이트를 부르는 이름" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-07",
+    change: "출처 확인: 공식 TFC Blog 2026-11-06 주간 업데이트 추가 — 3일차 베타 테스트 시작, 첫 베타 빌드 문제 수정, 새 Columbina 씬 추가, 강한 흔들림의 새 씬 전환 애니메이션(이후 완화 예정). 상태 동일: 출시일 없음, 공개 빌드 없음.",
+    source: "공식 TFC Blog(2026-11-06 주간 업데이트)",
+    reason: "공식 채널 대상 주간 정기 검증.",
+  },
   {
     date: "2026-11-05",
     change: "페이지를 릴리스 트래커로 재구성: 검증 상태 헤더, 릴리스 상태 표, 최신순 검증된 업데이트, 잘못된 정보 감시, 본 변경 로그.",
@@ -345,6 +351,12 @@ const timelineEvents = [
     signal: "주간 업데이트: 이번 주는 베타 각 부분을 수정해 모두 올바르게 작동하고 명확하게 연출되도록 함; 일부 플레이스홀더는 후속 작업까지 유지하지만 베타 기반이 마련되어 개발자는 남은 작업이 훨씬 빨라질 것으로 기대; 일부 캐릭터 대사는 아직 완전히 확정되지 않았으며 바뀔 수 있음",
     source: "공식 TFC Blog('Weekly Update! - Day3')",
     status: "베타 다듬기 성명 확인 — 비공개 베타 진행 중이며 공개 베타나 출시일 아님",
+  },
+  {
+    date: "2026-11-06",
+    signal: "주간 업데이트: 3일차 베타 테스트가 시작됨; 개발자가 첫 베타 빌드의 문제를 수정 중; 새 Columbina 씬이 추가됨; 강한 흔들림이 포함된 새 씬 전환 애니메이션이 도입됨(개발자가 이후 완화할 예정이라고 밝힘)",
+    source: "공식 TFC Blog('Weekly Update')",
+    status: "검증됨 — 공식 출처; 베타 테스트 진행 상황이며 공개 베타나 출시일 아님",
   },
 ];
 

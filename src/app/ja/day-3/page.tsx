@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* 検証状態バッジ：全サイト共通（src/lib/site-facts の分類と一致） */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 リリース日", kind: "unknown", status: "未発表", note: "開発者はいかなる時点でも日付を提示していない" },
   { item: "公開プレイ可能ビルド", kind: "unknown", status: "なし", note: `itch.io は ${CURRENT_VERSION}（${RELEASED_DAYS_LABEL}）を提供中` },
   { item: "公式リリース発表", kind: "unknown", status: "なし", note: "公式チャネルにリリース告知は存在しない" },
-  { item: "開発進捗", kind: "confirmed", status: "活発 — クローズドベータ進行中", note: "開発者投稿 2026-10-29＋週報 2026-10-30" },
+  { item: "開発進捗", kind: "confirmed", status: "Day 3 ベータ テスト中（2026年10月〜）", note: "開発者週報 2026-11-06＋ベータ開始の投稿 2026-10-29" },
   { item: "公開ベータ", kind: "unknown", status: "利用不可", note: "クローズドベータのみ；申し込みや期間は未発表" },
   { item: "「チャプター 3」の可用性", kind: "unknown", status: "未確認", note: "「チャプター 3」はコミュニティが同じ Day 3 アップデートに使う呼称" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-07",
+    change: "ソースを確認：公式 TFC ブログ 2026-11-06 週報を追加 — Day 3 のベータテスト開始、最初のベータビルドの問題修正、新しい Columbina シーン追加、激しい揺れの新しいシーン遷移アニメーション（後で調整予定）。状態は変わらず：リリース日なし、公開ビルドなし。",
+    source: "公式 TFC ブログ（2026-11-06 週報）",
+    reason: "公式チャネルに対する週次の定期確認。",
+  },
   {
     date: "2026-11-05",
     change: "ページをリリース追跡形式に再構成：検証ステータスのヘッダー、リリース状態表、逆順の検証済み更新、デマ・誤情報ウォッチ、およびこの変更ログ。",
@@ -345,6 +351,12 @@ const timelineEvents = [
     signal: "週報：今週はベータのさまざまな部分を修正し、すべてが正しく動作し、明確に提示されるようにすることに費やされた；一部のプレースホルダーは後の作業のために残されるが、ベータの基盤が整ったため、開発者は残りの作業がはるかに速く進むと予想；一部のキャラクターの会話はまだ完全に確定しておらず、変更される可能性がある",
     source: "公式 TFC ブログ（「Weekly Update! - Day3」）",
     status: "ベータの磨き上げの発言を確認 — クローズドベータ進行中で、公開ベータやリリース日ではない",
+  },
+  {
+    date: "2026-11-06",
+    signal: "週報：Day 3 のベータテストが開始；開発者は最初のベータビルドの問題を修正中；新しい Columbina のシーンが追加された；激しい揺れを伴う新しいシーン遷移アニメーションが導入された（開発者は後で控えめに調整すると述べている）",
+    source: "公式 TFC ブログ（「Weekly Update」）",
+    status: "検証済み — 公式ソース；ベータテストの進捗であって、公開ベータやリリース日ではない",
   },
 ];
 

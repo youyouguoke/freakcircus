@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* Badge de statut de vérification : quatre couleurs, libellés français
    (alignés sur FR_STATUS_LABELS de src/i18n/fr.ts) */
@@ -110,7 +110,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Date de sortie du Jour 3", kind: "unknown", status: "Non annoncée", note: "Aucune date n'a jamais été communiquée par la développeuse" },
   { item: "Build jouable public", kind: "unknown", status: "Aucun", note: `itch.io sert toujours ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Annonce officielle de sortie", kind: "unknown", status: "Non faite", note: "Aucun article de sortie sur les canaux officiels" },
-  { item: "Avancement du développement", kind: "confirmed", status: "Actif — bêta fermé en cours", note: "Publication de la développeuse du 29-10-2026 + mise à jour hebdomadaire du 30-10-2026" },
+  { item: "Avancement du développement", kind: "confirmed", status: "Tests bêta du Jour 3 en cours (depuis octobre 2026)", note: "Publication de la développeuse du 29-10-2026 + mises à jour hebdomadaires du 30-10-2026 / 06-11-2026" },
   { item: "Bêta publique", kind: "unknown", status: "Non disponible", note: "Bêta fermé uniquement ; aucune inscription ni fenêtre annoncée" },
   { item: "Disponibilité du « Chapitre 3 »", kind: "unknown", status: "Non confirmée", note: "« Chapitre 3 » est le nom donné par la communauté à la même mise à jour du Jour 3" },
 ];
@@ -194,6 +194,12 @@ const changeLog = [
     change: "Sources vérifiées ; statut inchangé : pas de date de sortie, pas de build public. Ajout de la déclaration du bêta fermé du 2026-10-29 et de la mise à jour hebdomadaire du 2026-10-30.",
     source: "Blog officiel TFC (publication du 2026-10-29, mise à jour hebdomadaire du 2026-10-30)",
     reason: "Vérification hebdomadaire planifiée des canaux officiels.",
+  },
+  {
+    date: "2026-11-07",
+    change: "Sources vérifiées contre les canaux officiels ; 4 entrées vérifiées ajoutées à la chronologie (2026-11-06, 2026-10-30, 2026-10-23, 2026-10-16, toutes du Weekly Update du blog officiel TFC) ; avancement du développement mis à jour : tests bêta du Jour 3 en cours (depuis octobre 2026).",
+    source: "Blog officiel TFC (Weekly Update, vérifié via le RSS du blog officiel)",
+    reason: "Vérification hebdomadaire programmée contre les canaux officiels.",
   },
 ];
 
@@ -353,6 +359,12 @@ const timelineEvents = [
     signal: "Bulletin hebdomadaire : la semaine a été consacrée à corriger différentes parties du bêta pour que tout fonctionne correctement et soit présenté clairement ; certains placeholders seront conservés pour plus tard, mais avec la base du bêta en place, la développeuse s'attend à ce que le travail restant avance beaucoup plus vite ; certains dialogues de personnages ne sont pas encore totalement finalisés et pourraient changer",
     source: "Blog officiel TFC (« Weekly Update! - Day3 »)",
     status: "Déclaration de polish du bêta confirmée — bêta fermé en cours, pas une bêta publique ni une date de sortie",
+  },
+  {
+    date: "2026-11-06",
+    signal: "Développeuse : les tests bêta du Jour 3 ont commencé ; les problèmes trouvés dans les premiers builds bêta sont en cours de correction ; une nouvelle scène de Columbina a été ajoutée ; l'animation de transition de la nouvelle scène contient un fort effet de secousse (sera atténué).",
+    source: "Blog officiel TFC (Weekly Update)",
+    status: "Vérifié",
   },
 ];
 
@@ -627,7 +639,7 @@ export default function FrDay3ReleaseTrackerPage() {
       <section className="py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {FR_FOOTER_NOTE} Relu le 4 novembre 2026.
+            {FR_FOOTER_NOTE} Relu le 7 novembre 2026.
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/" className="text-circus-red hover:opacity-80">

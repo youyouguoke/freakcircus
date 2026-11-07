@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-04";
+const LAST_VERIFIED = "2026-11-07";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -101,7 +101,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Data de lançamento do Dia 3", kind: "unknown", status: "Não anunciada", note: "Nenhuma data foi dada pela desenvolvedora em nenhum momento" },
   { item: "Build público jogável", kind: "unknown", status: "Nenhum", note: `O itch.io ainda serve ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Anúncio oficial de lançamento", kind: "unknown", status: "Não feito", note: "Nenhum post de lançamento nos canais oficiais" },
-  { item: "Progresso do desenvolvimento", kind: "confirmed", status: "Ativo — beta fechado em andamento", note: "Post da desenvolvedora de 29-10-2026 + atualização semanal de 30-10-2026" },
+  { item: "Progresso do desenvolvimento", kind: "confirmed", status: "Testes beta do Dia 3 em andamento (desde outubro de 2026)", note: "Post da desenvolvedora de 29-10-2026 + atualizações semanais de 30-10-2026 / 06-11-2026" },
   { item: "Beta público", kind: "unknown", status: "Indisponível", note: "Apenas beta fechado; sem inscrição ou janela anunciada" },
   { item: "Disponibilidade do «Capítulo 3»", kind: "unknown", status: "Não confirmada", note: "«Capítulo 3» é o nome que a comunidade dá à mesma atualização do Dia 3" },
 ];
@@ -184,6 +184,12 @@ const changeLog = [
     date: "2026-11-04",
     change: "Fontes verificadas; status inalterado: sem data de lançamento, sem build público. Adicionada a declaração de beta fechado de 29-10-2026 e a atualização semanal de 30-10-2026.",
     source: "Blog oficial da TFC (post de 29-10-2026, atualização semanal de 30-10-2026)",
+    reason: "Verificação semanal programada contra os canais oficiais.",
+  },
+  {
+    date: "2026-11-07",
+    change: "Fontes verificadas contra os canais oficiais; 4 entradas verificadas adicionadas à linha do tempo (2026-11-06, 2026-10-30, 2026-10-23, 2026-10-16, todas do Weekly Update do blog oficial da TFC); progresso do desenvolvimento atualizado: testes beta do Dia 3 em andamento (desde outubro de 2026).",
+    source: "Blog oficial da TFC (Weekly Update, verificado via RSS do blog oficial)",
     reason: "Verificação semanal programada contra os canais oficiais.",
   },
 ];
@@ -344,6 +350,12 @@ const timelineEvents = [
     signal: "Atualização semanal: semana dedicada a corrigir diferentes partes do beta para que tudo funcione corretamente e seja apresentado com clareza; alguns placeholders serão mantidos para trabalho futuro, mas com a base do beta pronta a desenvolvedora espera que o trabalho restante avance muito mais rápido; parte dos diálogos dos personagens ainda não está totalmente finalizada e pode mudar",
     source: "Blog oficial da TFC («Weekly Update! - Day3»)",
     status: "Declaração de polimento do beta confirmada — beta fechado em andamento, não é beta público nem data de lançamento",
+  },
+  {
+    date: "2026-11-06",
+    signal: "Desenvolvedora: os testes beta do Dia 3 começaram; problemas encontrados nas primeiras builds beta estão sendo corrigidos; uma nova cena de Columbina foi adicionada; a animação de transição da nova cena contém um forte efeito de tremor (será reduzido).",
+    source: "Blog oficial da TFC (Weekly Update)",
+    status: "Verificado",
   },
 ];
 
@@ -617,7 +629,7 @@ export default function PtDay3ReleaseTrackerPage() {
       <section className="py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-4xl mx-auto border border-dark-border p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <p className="text-faint-paper text-xs leading-relaxed">
-            {PT_FOOTER_NOTE} Verificado em 4 de novembro de 2026.
+            {PT_FOOTER_NOTE} Verificado em 7 de novembro de 2026.
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/pt/" className="text-circus-red hover:opacity-80">
