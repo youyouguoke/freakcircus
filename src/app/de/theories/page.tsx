@@ -109,7 +109,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "Die offenen Enden bilden ein Muster",
+    title: "Die 4 geplanten Enden bilden ein Muster (unbestätigte Spekulation)",
     status: "🧠 THEORIE",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",

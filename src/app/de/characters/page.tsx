@@ -145,12 +145,12 @@ const endingsByChar = [
   {
     name: "Harlequin",
     tag: "✓ BESTÄTIGT",
-    desc: "Das Böseende «Missing» ist bestätigt. Möglicherweise auch mit einem offenen Ende verknüpft.",
+    desc: "Das Böseende «Missing» ist bestätigt. «Harlequin's ending» ist als geplantes Ende gelistet, ohne Details.",
   },
   {
     name: "Der Doktor",
     tag: "△ UNBESTÄTIGT",
-    desc: "Möglicherweise mit einem offenen Ende verknüpft. Unbestätigt.",
+    desc: "Kein bestätigtes Ende bekannt. Details sind unbekannt.",
   },
   {
     name: "Jester",

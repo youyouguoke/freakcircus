@@ -109,7 +109,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "Os finais abertos formam um padrão",
+    title: "Os 4 finais planejados formarão um padrão (especulação não verificada)",
     status: "🧠 TEORIA",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",

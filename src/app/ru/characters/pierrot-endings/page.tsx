@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Концовки Pierrot — что известно | The Freak Circus на русском",
   description:
-    "Что известно о концовках, связанных с Pierrot в The Freak Circus. Только «Missing» подтверждена по имени — остальные безымянные открытые концовки.",
+    "Что известно о концовках, связанных с Pierrot в The Freak Circus. Только «Missing» подтверждена по имени. Разработчик опубликовал 4 запланированных концовки на itch.io, но ни одна пока не реализована.",
   keywords: [
     "концовки Pierrot",
     "The Freak Circus концовки Pierrot",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Концовки Pierrot — что известно | The Freak Circus на русском",
     description:
-      "Что известно о концовках, связанных с Pierrot в The Freak Circus. Только «Missing» подтверждена по имени — остальные безымянные открытые концовки.",
+      "Что известно о концовках, связанных с Pierrot в The Freak Circus. Только «Missing» подтверждена по имени. Разработчик опубликовал 4 запланированных концовки на itch.io, но ни одна пока не реализована.",
     type: "website",
     url: "https://freak-circus.com/ru/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Концовки Pierrot — что известно | The Freak Circus на русском",
     description:
-      "Что известно о концовках, связанных с Pierrot в The Freak Circus. Только «Missing» подтверждена по имени — остальные безымянные открытые концовки.",
+      "Что известно о концовках, связанных с Pierrot в The Freak Circus. Только «Missing» подтверждена по имени. Разработчик опубликовал 4 запланированных концовки на itch.io, но ни одна пока не реализована.",
   },
 };
 
@@ -77,11 +77,11 @@ export default function RuPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Считается, что Pierrot связан по крайней мере с одной открытой концовкой, но это не подтверждено</span>
+                    <span>Разработчик упомянул запланированную концовку для Pierrot на itch.io, но деталей и даты выхода нет</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Конкретные названия и условия концовок, связанных с Pierrot, неизвестны</span>
+                    <span>Запланированная концовка Pierrot не имеет раскрытого названия и опубликованных условий разблокировки</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>

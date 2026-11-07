@@ -7,14 +7,14 @@ import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Pierrot Endings — What We Know | Freak Circus Hub",
-  description: "What we know about endings associated with Pierrot in The Freak Circus. Only 'Missing' has been confirmed by name — the rest are unnamed open endings.",
+  description: "What we know about endings associated with Pierrot in The Freak Circus. Only 'Missing' is confirmed (Day 1 bad ending). Four endings are listed as planned but none are implemented yet — there is no 'unnamed open endings' category.",
   keywords: ["Pierrot endings", "Freak Circus Pierrot endings", "Pierrot route endings"],
   alternates: {
     canonical: "https://freak-circus.com/characters/pierrot-endings",
   },
   openGraph: {
     title: "Pierrot Endings — What We Know | Freak Circus Hub",
-    description: "What we know about endings associated with Pierrot in The Freak Circus. Only 'Missing' has been confirmed by name — the rest are unnamed open endings.",
+    description: "What we know about endings associated with Pierrot in The Freak Circus. Only 'Missing' is confirmed (Day 1 bad ending). Four endings are listed as planned but none are implemented yet — there is no 'unnamed open endings' category.",
     type: "website",
     url: "https://freak-circus.com/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Pierrot Endings — What We Know | Freak Circus Hub",
-    description: "What we know about endings associated with Pierrot in The Freak Circus. Only 'Missing' has been confirmed by name — the rest are unnamed open endings.",
+    description: "What we know about endings associated with Pierrot in The Freak Circus. Only 'Missing' is confirmed (Day 1 bad ending). Four endings are listed as planned but none are implemented yet — there is no 'unnamed open endings' category.",
   },
 };
 
@@ -55,15 +55,15 @@ export default function PierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Pierrot is believed to be associated with at least one open ending, but this is unverified</span>
+                    <span>Pierrot&apos;s ending is one of the 4 endings the developer has listed as planned on itch.io — planned, not yet implemented in the current build</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>The specific names and conditions of Pierrot-related endings are unknown</span>
+                    <span>No unlock conditions or dates have been released for any of the planned endings</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>
-                    <span>Previously listed ending names (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;) were unverified and have been removed</span>
+                    <span>Previously listed ending names (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;) and any &quot;unnamed open endings&quot; framing were unverified and have been removed</span>
                   </li>
                 </ul>
               </div>

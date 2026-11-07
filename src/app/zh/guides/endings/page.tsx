@@ -96,7 +96,7 @@ export default function ZhGuidesEndingsPage() {
             <div key={e.id} className="archive-card flex flex-col">
               <div className="flex items-start justify-between gap-3 mb-4">
                 <h2 className="font-heading text-xl md:text-2xl text-paper">
-                  {e.name ?? "未命名结局"}
+                  {e.name ?? "名称未公开的结局"}
                 </h2>
                 <span className={`font-label text-[0.55rem] px-2 py-0.5 border whitespace-nowrap ${statusStyle[e.status]}`}>
                   {statusLabel[e.status] ?? e.status}

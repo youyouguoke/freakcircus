@@ -239,7 +239,7 @@ const faqData = [
   {
     question: "Harlequin 相关结局有哪些？",
     answer:
-      "已确认的坏结局“Missing”与 Harlequin 的路线相关。这是任何官方来源中唯一按名字确认的结局。社区报告显示，至少还有一个开放式结局也与他的路线相关。",
+      "已确认的坏结局“Missing”与 Harlequin 的路线相关，这是任何官方来源中唯一按名字确认的结局。开发者还公布了一个 Harlequin 的规划结局，但尚未实装，也没有任何细节。所谓「开放式结局」类别并不存在。",
   },
   {
     question: "Harlequin 可以攻略吗？",

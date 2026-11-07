@@ -143,12 +143,12 @@ const endingsByChar = [
   {
     name: "Harlequin",
     tag: "✓ Confirmado",
-    desc: "O final ruim «Missing» é confirmado. Também pode estar associado a um final aberto.",
+    desc: "O final ruim «Missing» é confirmado. O desenvolvedor também anunciou um final planejado do Harlequin — ainda não implementado, sem detalhes.",
   },
   {
     name: "O Doutor",
     tag: "△ Não verificado",
-    desc: "Pode estar associado a um final aberto. Não verificado.",
+    desc: "Sem finais confirmados; não está entre os 4 finais planejados anunciados pelo desenvolvedor.",
   },
   {
     name: "Jester",

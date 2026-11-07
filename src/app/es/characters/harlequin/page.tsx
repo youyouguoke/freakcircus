@@ -182,7 +182,7 @@ const faqData = [
   {
     question: "¿Qué finales están asociados a Harlequin?",
     answer:
-      "El final malo confirmado «Missing» está asociado a la ruta de Harlequin. Es el único final confirmado por nombre en cualquier fuente oficial. Los informes de la comunidad sugieren que al menos un final abierto también está vinculado a su ruta.",
+      "El final malo confirmado «Missing» está asociado a la ruta de Harlequin. Es el único final confirmado por nombre en cualquier fuente oficial. La desarrolladora también ha listado un final planeado para Harlequin en itch.io, sin detalles publicados todavía.",
   },
   {
     question: "¿Se puede tener un romance con Harlequin?",

@@ -10,7 +10,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "ピエロのエンディング — わかっていること | 日本語版 The Freak Circus",
   description:
-    "The Freak Circus でピエロに関連するエンディングについてわかっていること。名前で確認されているのは「Missing」のみ——残りは名前のないオープンエンディングです。",
+    "The Freak Circus でピエロに関連するエンディングについてわかっていること。名前で確認されているのは「Missing」のみ——残りは未実装の計画中エンディング（PLANNED）です。",
   keywords: [
     "ピエロ エンディング",
     "The Freak Circus ピエロ エンディング",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ピエロのエンディング — わかっていること | 日本語版 The Freak Circus",
     description:
-      "The Freak Circus でピエロに関連するエンディングについてわかっていること。名前で確認されているのは「Missing」のみ——残りは名前のないオープンエンディングです。",
+      "The Freak Circus でピエロに関連するエンディングについてわかっていること。名前で確認されているのは「Missing」のみ——残りは未実装の計画中エンディング（PLANNED）です。",
     type: "website",
     url: "https://freak-circus.com/ja/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ピエロのエンディング — わかっていること | 日本語版 The Freak Circus",
     description:
-      "The Freak Circus でピエロに関連するエンディングについてわかっていること。名前で確認されているのは「Missing」のみ——残りは名前のないオープンエンディングです。",
+      "The Freak Circus でピエロに関連するエンディングについてわかっていること。名前で確認されているのは「Missing」のみ——残りは未実装の計画中エンディング（PLANNED）です。",
   },
 };
 
@@ -76,7 +76,7 @@ export default function JaPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>ピエロは少なくとも 1 つのオープンエンディングに関連付けられていると考えられていますが、未検証です</span>
+                    <span>開発者は「ピエロのエンディング」を計画中と発表していますが、名前・条件などの詳細は未公開です</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
@@ -84,7 +84,7 @@ export default function JaPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>
-                    <span>以前掲載されていたエンディング名（&quot;Open Ending B&quot;、&quot;Open Ending C&quot;）は未検証のため削除されました</span>
+                    <span>以前掲載されていたエンディング名（&quot;Open Ending B&quot;、&quot;Open Ending C&quot;）は未検証のため削除されました。「オープンエンディング」というカテゴリは公式には存在しません。</span>
                   </li>
                 </ul>
               </div>

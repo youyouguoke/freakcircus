@@ -109,7 +109,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "Les fins ouvertes forment un motif",
+    title: "Les 4 fins planifiées formeront un motif (spéculation non vérifiée)",
     status: "🧠 THÉORIE",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
@@ -206,8 +206,8 @@ export default function FrTheoriesPage() {
               SPÉCULATION ET ANALYSE DE FANS
             </p>
             <p className="text-faint-paper text-sm leading-relaxed max-w-2xl mb-8">
-              Théories de la communauté sur The Freak Circus — une visual novel d'horreur
-              psychologique 18+ de {DEVELOPER}. Aucune de ces théories n'a été confirmée. Le Jour 3
+              Théories de la communauté sur The Freak Circus — une visual novel d&apos;horreur
+              psychologique 18+ de {DEVELOPER}. Aucune de ces théories n&apos;a été confirmée. Le Jour 3
               est planifié, mais non publié.
             </p>
             <div className="grid grid-cols-3 gap-px bg-dark-border max-w-2xl">
@@ -264,7 +264,7 @@ export default function FrTheoriesPage() {
           </div>
           <p className="text-faint-paper text-sm leading-relaxed mb-6">
             La seule théorie avec un certain soutien vérifié : la légende de Colombine au Jour 2 est
-            confirmée comme l'explication de la rivalité entre Pierrot et Arlequin. Colombine a été
+            confirmée comme l&apos;explication de la rivalité entre Pierrot et Arlequin. Colombine a été
             assassinée par Arlequin, et cet événement impulse le conflit central du jeu.
           </p>
           <div className="archive-card">
@@ -290,7 +290,7 @@ export default function FrTheoriesPage() {
             Les 6 théories de la communauté
           </h2>
           <p className="text-faint-paper text-sm mb-8 max-w-2xl">
-            Théories de fans sur The Freak Circus. Aucune n'a été confirmée par la développeuse.
+            Théories de fans sur The Freak Circus. Aucune n&apos;a été confirmée par la développeuse.
             Ce sont des spéculations de la communauté basées sur des observations de gameplay. Les étiquettes{" "}
             <strong className="text-paper">🧠 THÉORIE</strong> sont des interprétations de la communauté :
             <strong className="text-paper"> elles ne doivent jamais être traitées comme des faits</strong>.
@@ -415,7 +415,7 @@ export default function FrTheoriesPage() {
             Allégations non vérifiées
           </h2>
           <p className="text-faint-paper text-sm mb-8">
-            Allégations qui circulent dans la communauté, mais qui N'ONT PAS été vérifiées de manière indépendante.
+            Allégations qui circulent dans la communauté, mais qui N&apos;ONT PAS été vérifiées de manière indépendante.
             Traitez-les avec scepticisme.
           </p>
           <div className="space-y-4">
@@ -558,7 +558,7 @@ export default function FrTheoriesPage() {
         <div className="max-w-4xl mx-auto">
           <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
             <span className="inline-block w-6 h-px" style={{ background: accent }} />
-            SALLE D'ENQUÊTE
+            SALLE D&apos;ENQUÊTE
           </div>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-4">
             Discussion de la communauté
@@ -645,7 +645,7 @@ export default function FrTheoriesPage() {
         <div className="max-w-4xl mx-auto">
           <div className="font-label text-[0.6rem] mb-3 flex items-center gap-3" style={{ color: accent }}>
             <span className="inline-block w-6 h-px" style={{ background: accent }} />
-            NOUVELLE ENTRÉE DANS L'ARCHIVE
+            NOUVELLE ENTRÉE DANS L&apos;ARCHIVE
           </div>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
             Soumettre une nouvelle enquête
@@ -710,7 +710,7 @@ export default function FrTheoriesPage() {
             </div>
 
             <button className="px-6 py-3 border border-circus-red text-circus-red hover:bg-circus-red hover:text-void-black transition-colors font-label text-[0.6rem] tracking-widest">
-              SOUMETTRE L'ENQUÊTE
+              SOUMETTRE L&apos;ENQUÊTE
             </button>
           </div>
         </div>
@@ -772,13 +772,13 @@ export default function FrTheoriesPage() {
           </h2>
           <p className="text-faint-paper text-sm mb-8 max-w-2xl mx-auto">
             Enquêtez sur des routes cachées, des anomalies de replay et des schémas psychologiques
-            enterrés dans l'archive de The Freak Circus.
+            enterrés dans l&apos;archive de The Freak Circus.
           </p>
           <Link
             href="/lore"
             className="inline-block px-6 py-3 border border-circus-red font-label text-[0.6rem] tracking-widest hover:bg-circus-red hover:text-void-black transition-colors"
           >
-            CONTINUER L'ENQUÊTE →
+            CONTINUER L&apos;ENQUÊTE →
           </Link>
         </div>
       </section>
@@ -791,7 +791,7 @@ export default function FrTheoriesPage() {
           </p>
           <div className="flex gap-5 font-label text-[0.6rem] tracking-widest">
             <Link href="/fr/" className="text-circus-red hover:opacity-80">
-              ← RETOUR À L'ACCUEIL FR /FR/
+              ← RETOUR À L&apos;ACCUEIL FR /FR/
             </Link>
             <Link href="/theories" className="text-faint-paper hover:text-paper">
               ENGLISH VERSION →

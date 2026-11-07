@@ -234,11 +234,11 @@ const endingsRows = [
   },
   {
     name: "Harlequin",
-    text: "已确认 \u201cMissing\u201d 坏结局。可能还关联一个开放式结局。",
+    text: "已确认 \u201cMissing\u201d 坏结局。开发者还公布了一个 Harlequin 的规划结局，但尚未实装，也没有任何细节。",
   },
   {
     name: "The Doctor",
-    text: "可能关联一个开放式结局。△ 未证实。",
+    text: "尚无已确认结局，也不在开发者公布的 4 个规划结局之列。",
   },
   {
     name: "Jester",
@@ -334,7 +334,7 @@ const faqs = [
   },
   {
     q: "每个角色有多少个结局？",
-    a: `只有 \u201cMissing\u201d（与 Harlequin 相关）被按名字确认，共 ${ENDINGS_CONFIRMED} 个。此外还有 3 个未命名的开放式结局。哪个角色对应哪个开放式结局尚未证实。`,
+    a: `只有 \u201cMissing\u201d（与 Harlequin 相关，Day 1 开场对峙中选择什么都不做可触发）被按名字确认，共 ${ENDINGS_CONFIRMED} 个。开发者还公布了 ${ENDINGS_PLANNED} 个规划中的结局，但均未实装，也没有任何细节。所谓「未命名 / 开放式结局」类别并不存在。`,
   },
   {
     q: "应该从哪个角色开始？",

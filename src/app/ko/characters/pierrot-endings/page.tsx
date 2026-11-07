@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Pierrot 엔딩 — 우리가 아는 것 | The Freak Circus 한국어",
   description:
-    "The Freak Circus에서 Pierrot와 관련된 엔딩에 대해 우리가 아는 것. 이름으로 확인된 엔딩은 «Missing»뿐이며, 나머지는 이름 없는 오픈 엔딩입니다.",
+    "The Freak Circus에서 Pierrot와 관련된 엔딩에 대해 우리가 아는 것. 이름으로 확인된 엔딩은 «Missing»뿐이며, 나머지는 아직 구현되지 않은 계획된 엔딩(PLANNED)입니다.",
   keywords: [
     "Pierrot 엔딩",
     "The Freak Circus Pierrot 엔딩",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pierrot 엔딩 — 우리가 아는 것 | The Freak Circus 한국어",
     description:
-      "The Freak Circus에서 Pierrot와 관련된 엔딩에 대해 우리가 아는 것. 이름으로 확인된 엔딩은 «Missing»뿐이며, 나머지는 이름 없는 오픈 엔딩입니다.",
+      "The Freak Circus에서 Pierrot와 관련된 엔딩에 대해 우리가 아는 것. 이름으로 확인된 엔딩은 «Missing»뿐이며, 나머지는 아직 구현되지 않은 계획된 엔딩(PLANNED)입니다.",
     type: "website",
     url: "https://freak-circus.com/ko/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pierrot 엔딩 — 우리가 아는 것 | The Freak Circus 한국어",
     description:
-      "The Freak Circus에서 Pierrot와 관련된 엔딩에 대해 우리가 아는 것. 이름으로 확인된 엔딩은 «Missing»뿐이며, 나머지는 이름 없는 오픈 엔딩입니다.",
+      "The Freak Circus에서 Pierrot와 관련된 엔딩에 대해 우리가 아는 것. 이름으로 확인된 엔딩은 «Missing»뿐이며, 나머지는 아직 구현되지 않은 계획된 엔딩(PLANNED)입니다.",
   },
 };
 
@@ -77,7 +77,7 @@ export default function KoPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Pierrot가 하나 이상의 오픈 엔딩과 연관되어 있다고 알려져 있지만, 이는 검증되지 않았습니다.</span>
+                    <span>개발자는 Pierrot용 엔딩을 계획 중이라고 밝혔지만, 이름이나 조건 등 세부 사항은 공개되지 않았습니다.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
@@ -85,7 +85,7 @@ export default function KoPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>
-                    <span>이전에 목록에 있던 엔딩 이름 (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;)은 검증되지 않아 제거되었습니다.</span>
+                    <span>이전에 목록에 있던 엔딩 이름 (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;)은 검증되지 않아 제거되었습니다. &quot;오픈 엔딩&quot;이라는 분류는 공식적으로 존재하지 않습니다.</span>
                   </li>
                 </ul>
               </div>

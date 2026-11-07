@@ -15,7 +15,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Fins de Pierrot — Ce que nous savons | The Freak Circus en Français",
   description:
-    "Ce que nous savons des fins associées à Pierrot dans The Freak Circus. Seule « Missing » a été confirmée par son nom — le reste sont des fins ouvertes sans nom.",
+    "Ce que nous savons des fins associées à Pierrot dans The Freak Circus. Seule « Missing » est confirmée (mauvaise fin du Jour 1). Quatre fins sont listées comme planifiées, mais aucune n'est encore implémentée — il n'existe pas de catégorie « fins ouvertes sans nom ».",
   keywords: [
     "fins de Pierrot",
     "The Freak Circus fins de Pierrot",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fins de Pierrot — Ce que nous savons | The Freak Circus en Français",
     description:
-      "Ce que nous savons des fins associées à Pierrot dans The Freak Circus. Seule « Missing » a été confirmée par son nom — le reste sont des fins ouvertes sans nom.",
+      "Ce que nous savons des fins associées à Pierrot dans The Freak Circus. Seule « Missing » est confirmée (mauvaise fin du Jour 1). Quatre fins sont listées comme planifiées, mais aucune n'est encore implémentée — il n'existe pas de catégorie « fins ouvertes sans nom ».",
     type: "website",
     url: "https://freak-circus.com/fr/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Fins de Pierrot — Ce que nous savons | The Freak Circus en Français",
     description:
-      "Ce que nous savons des fins associées à Pierrot dans The Freak Circus. Seule « Missing » a été confirmée par son nom — le reste sont des fins ouvertes sans nom.",
+      "Ce que nous savons des fins associées à Pierrot dans The Freak Circus. Seule « Missing » est confirmée (mauvaise fin du Jour 1). Quatre fins sont listées comme planifiées, mais aucune n'est encore implémentée — il n'existe pas de catégorie « fins ouvertes sans nom ».",
   },
 };
 
@@ -78,20 +78,20 @@ export default function FrPierrotEndingsPage() {
                   <li className="flex items-start gap-2">
                     <span className="text-green-500 mt-1">✓</span>
                     <span>
-                      La version actuelle a {ENDINGS_CONFIRMED} fin confirmée (« Missing »). La développeuse a publié {ENDINGS_PLANNED} fins planifiées sur itch.io, mais aucune n&apos;est encore implémentée.
+                      La version actuelle a {ENDINGS_CONFIRMED} fin confirmée (« Missing », mauvaise fin du Jour 1, déclenchée en ne faisant rien lors de la confrontation d&apos;ouverture — source : devlog « Almost there! »). La développeuse a publié {ENDINGS_PLANNED} fins planifiées sur itch.io, dont « Pierrot&apos;s ending », mais aucune n&apos;est encore implémentée.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>On pense que Pierrot est associé à au moins une fin ouverte, mais cela n&apos;est pas vérifié</span>
+                    <span>Aucune condition de déblocage ni date n&apos;a été publiée pour les fins planifiées</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Les noms et les conditions spécifiques des fins liées à Pierrot sont inconnus</span>
+                    <span>On ne sait pas si d&apos;autres fins de Pierrot sont planifiées — il n&apos;existe pas de catégorie « fins ouvertes sans nom »</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>
-                    <span>Des noms de fins précédemment listés (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;) n&apos;étaient pas vérifiés et ont été supprimés</span>
+                    <span>Des noms de fins précédemment listés (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;) et la formulation « fins ouvertes sans nom » n&apos;étaient pas vérifiés et ont été supprimés</span>
                   </li>
                 </ul>
               </div>

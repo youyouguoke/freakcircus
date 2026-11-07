@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const faqData = [
   { question: "Who is Harlequin in The Freak Circus?", answer: "Harlequin is one of the two main characters in The Freak Circus, introduced in Day 1 as Pierrot\'s seductive rival. He is described as manipulative and obsessive, creating a triangle of desire with the player character." },
-  { question: "What endings are associated with Harlequin?", answer: "The confirmed bad ending \'Missing\' is associated with Harlequin\'s route. This is the only ending confirmed by name in any official source. Community reports suggest at least one open ending is also tied to his route." },
+  { question: "What endings are associated with Harlequin?", answer: "The confirmed bad ending \'Missing\' is associated with Harlequin\'s route. This is the only ending confirmed by name in any official source. The developer has also listed \'Harlequin\'s ending\' as one of 4 planned endings on itch.io, but no details or unlock conditions have been released." },
   { question: "Is Harlequin romanceable?", answer: "Harlequin is one of the main character routes in The Freak Circus. The game features branching paths based on player choices, and Harlequin\'s route is one of the primary story paths alongside Pierrot." },
   { question: "What is the Mirror Scene?", answer: "The Mirror Scene is a key story moment in Day 2 that is confirmed to exist by multiple YouTube playthroughs. It appears to be a turning point in the narrative involving Pierrot and Harlequin\'s rivalry." },
   { question: "What is Harlequin\'s relationship with Pierrot?", answer: "Harlequin and Pierrot are rivals. The Columbina legend in Day 2 reveals the backstory behind their animosity. This rivalry is a central plot element of the game." },

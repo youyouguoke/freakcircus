@@ -108,7 +108,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "Открытые концовки образуют паттерн",
+    title: "Запланированные концовки образуют паттерн (непроверенная теория)",
     status: "🧠 ТЕОРИЯ",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",

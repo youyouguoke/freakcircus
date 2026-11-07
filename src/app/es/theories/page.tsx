@@ -109,7 +109,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "Los finales abiertos forman un patrón",
+    title: "Los 4 finales planeados formarán un patrón (especulación sin verificar)",
     status: "🧠 TEORÍA",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",

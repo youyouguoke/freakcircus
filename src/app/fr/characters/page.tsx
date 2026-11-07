@@ -194,12 +194,12 @@ const endingsByChar = [
   {
     name: "Arlequin",
     tag: "✓ Confirmé",
-    desc: "La mauvaise fin « Missing » est confirmée. Il peut aussi être associé à une fin ouverte.",
+    desc: "La mauvaise fin « Missing » est confirmée. « Harlequin's ending » est listée comme fin planifiée, sans détails.",
   },
   {
     name: "le Docteur",
     tag: "△ Non confirmé",
-    desc: "Il pourrait être associé à une fin ouverte. Non confirmé.",
+    desc: "Aucune fin confirmée connue. Les détails sont inconnus.",
   },
   {
     name: "le Bouffon",

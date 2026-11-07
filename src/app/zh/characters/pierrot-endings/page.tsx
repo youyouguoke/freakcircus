@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Pierrot 结局 — 已知信息 | 怪诞马戏团中文资料站",
   description:
-    "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认——其余均为未命名的开放式结局。",
+    "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认；开发者还公布了 4 个规划中的结局，但均未实装，也没有任何细节。",
   keywords: [
     "Pierrot 结局",
     "怪诞马戏团 Pierrot 结局",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pierrot 结局 — 已知信息 | 怪诞马戏团中文资料站",
     description:
-      "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认——其余均为未命名的开放式结局。",
+      "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认；开发者还公布了 4 个规划中的结局，但均未实装，也没有任何细节。",
     type: "website",
     url: "https://freak-circus.com/zh/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pierrot 结局 — 已知信息 | 怪诞马戏团中文资料站",
     description:
-      "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认。",
+      "怪诞马戏团（The Freak Circus）中与 Pierrot 相关的结局信息。目前只有“Missing”一个结局被官方确认；另有 4 个规划中的结局尚未实装。",
   },
 };
 
@@ -77,11 +77,11 @@ export default function ZhPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>据信 Pierrot 至少关联一个开放式结局，但这一点未经核实</span>
+                    <span>开发者公布的 4 个规划中结局包含「Pierrot’s ending」，但均未实装，也没有任何细节</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>与 Pierrot 相关结局的具体名称和触发条件未知</span>
+                    <span>规划中结局的触发条件、路线与内容完全未知——因为根本还不存在</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>

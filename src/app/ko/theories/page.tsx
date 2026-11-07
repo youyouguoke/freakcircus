@@ -109,7 +109,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "오픈 엔딩들은 하나의 패턴을 이룬다",
+    title: "계획된 엔딩들은 하나의 패턴을 이룬다 (미검증 커뮤니티 이론)",
     status: "🧠 이론",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",

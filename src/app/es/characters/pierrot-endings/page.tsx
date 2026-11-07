@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Finales de Pierrot — Lo que sabemos | The Freak Circus en Español",
   description:
-    "Lo que sabemos sobre los finales asociados a Pierrot en The Freak Circus. Solo «Missing» ha sido confirmado por nombre — el resto son finales abiertos sin nombre.",
+    "Lo que sabemos sobre los finales asociados a Pierrot en The Freak Circus. Solo «Missing» está confirmado por nombre. La desarrolladora ha listado 4 finales planeados en itch.io, pero ninguno está implementado todavía.",
   keywords: [
     "finales de Pierrot",
     "The Freak Circus finales de Pierrot",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Finales de Pierrot — Lo que sabemos | The Freak Circus en Español",
     description:
-      "Lo que sabemos sobre los finales asociados a Pierrot en The Freak Circus. Solo «Missing» ha sido confirmado por nombre — el resto son finales abiertos sin nombre.",
+      "Lo que sabemos sobre los finales asociados a Pierrot en The Freak Circus. Solo «Missing» está confirmado por nombre. La desarrolladora ha listado 4 finales planeados en itch.io, pero ninguno está implementado todavía.",
     type: "website",
     url: "https://freak-circus.com/es/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Finales de Pierrot — Lo que sabemos | The Freak Circus en Español",
     description:
-      "Lo que sabemos sobre los finales asociados a Pierrot en The Freak Circus. Solo «Missing» ha sido confirmado por nombre — el resto son finales abiertos sin nombre.",
+      "Lo que sabemos sobre los finales asociados a Pierrot en The Freak Circus. Solo «Missing» está confirmado por nombre. La desarrolladora ha listado 4 finales planeados en itch.io, pero ninguno está implementado todavía.",
   },
 };
 
@@ -77,11 +77,11 @@ export default function EsPierrotEndingsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Se cree que Pierrot está asociado al menos a un final abierto, pero esto no está verificado</span>
+                    <span>La desarrolladora ha listado un final planeado para Pierrot en itch.io, pero no hay detalles ni fecha de implementación</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Se desconocen los nombres y las condiciones específicas de los finales relacionados con Pierrot</span>
+                    <span>El final planeado de Pierrot no tiene nombre revelado ni condiciones de desbloqueo publicadas</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>

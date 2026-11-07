@@ -352,11 +352,11 @@ export default function EsCharacters() {
               },
               {
                 char: "Harlequin",
-                text: "El final malo «Missing» está confirmado. También podría asociarse con un final abierto.",
+                text: "El final malo «Missing» está confirmado. La desarrolladora también ha listado un final planeado para Harlequin en itch.io.",
               },
               {
                 char: "El Doctor",
-                text: "Podría asociarse con un final abierto. Sin verificar.",
+                text: "Sin finales confirmados. Ninguno de los 4 finales planeados está asignado a El Doctor por nombre.",
               },
               {
                 char: "Jester",

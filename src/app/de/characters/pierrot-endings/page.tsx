@@ -10,7 +10,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Pierrot-Enden — Was wir wissen | The Freak Circus auf Deutsch",
   description:
-    "Was wir über die mit Pierrot verbundenen Enden in The Freak Circus wissen. Nur «Missing» wurde namentlich bestätigt — der Rest sind unbenannte offene Enden.",
+    "Was wir über die mit Pierrot verbundenen Enden in The Freak Circus wissen. Nur «Missing» ist bestätigt (böses Ende, Tag 1). Vier Enden sind als geplant gelistet, aber noch keines ist implementiert — es gibt keine Kategorie «unbenannte offene Enden».",
   keywords: [
     "Pierrot-Enden",
     "The Freak Circus Pierrot-Enden",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pierrot-Enden — Was wir wissen | The Freak Circus auf Deutsch",
     description:
-      "Was wir über die mit Pierrot verbundenen Enden in The Freak Circus wissen. Nur «Missing» wurde namentlich bestätigt — der Rest sind unbenannte offene Enden.",
+      "Was wir über die mit Pierrot verbundenen Enden in The Freak Circus wissen. Nur «Missing» ist bestätigt (böses Ende, Tag 1). Vier Enden sind als geplant gelistet, aber noch keines ist implementiert — es gibt keine Kategorie «unbenannte offene Enden».",
     type: "website",
     url: "https://freak-circus.com/de/characters/pierrot-endings",
     siteName: "Freak Circus Hub",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pierrot-Enden — Was wir wissen | The Freak Circus auf Deutsch",
     description:
-      "Was wir über die mit Pierrot verbundenen Enden in The Freak Circus wissen. Nur «Missing» wurde namentlich bestätigt — der Rest sind unbenannte offene Enden.",
+      "Was wir über die mit Pierrot verbundenen Enden in The Freak Circus wissen. Nur «Missing» ist bestätigt (böses Ende, Tag 1). Vier Enden sind als geplant gelistet, aber noch keines ist implementiert — es gibt keine Kategorie «unbenannte offene Enden».",
   },
 };
 
@@ -71,20 +71,20 @@ export default function DePierrotEndingsPage() {
                   <li className="flex items-start gap-2">
                     <span className="text-green-500 mt-1">✓</span>
                     <span>
-                      Die aktuelle Version enthält 0 bestätigte Enden für Pierrot. Der Entwickler hat auf itch.io 1 geplantes Ende für Pierrot gelistet, aber es ist noch nicht implementiert.
+                      Die aktuelle Version enthält 1 bestätigtes Ende («Missing», böses Ende am Tag 1, ausgelöst durch «Nichts tun» in der Eröffnungskonfrontation). Die Entwicklerin hat 4 Enden als geplant gelistet, darunter «Pierrot&apos;s ending» — noch keines davon ist implementiert.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Es wird vermutet, dass Pierrot mit mindestens einem offenen Ende verbunden ist, doch das ist unbestätigt</span>
+                    <span>Zu den geplanten Enden wurden keine Freischaltbedingungen oder Termine veröffentlicht</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-yellow-500 mt-1">?</span>
-                    <span>Die konkreten Namen und Bedingungen der Pierrot-Enden sind unbekannt</span>
+                    <span>Ob weitere Pierrot-Enden geplant sind, ist nicht bekannt — eine Kategorie «unbenannte offene Enden» existiert nicht</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-400 mt-1">✗</span>
-                    <span>Zuvor genannte Endnamen (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;) waren unbestätigt und wurden entfernt</span>
+                    <span>Zuvor genannte Endnamen (&quot;Open Ending B&quot;, &quot;Open Ending C&quot;) und die Formulierung «unbenannte offene Enden» waren unbestätigt und wurden entfernt</span>
                   </li>
                 </ul>
               </div>

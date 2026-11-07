@@ -109,7 +109,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "オープンエンドはパターンを形成する",
+    title: "計画中のエンディングはひとつのパターンを形成する（未検証のコミュニティ理論）",
     status: "🧠 理論",
     statusClass:
       "text-status-corrupted/80 border border-status-corrupted/25 bg-status-corrupted/8",
