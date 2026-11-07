@@ -19,6 +19,44 @@ const nextConfig: NextConfig = {
       destination: "/day-3-release-date",
       permanent: true,
     },
+    // Locale-prefixed release-date slugs that never existed → locale tracker home
+    // (GSC 404 report 2026-11-06: external traffic hits these; only EN + zh have
+    // the /day-3-release-date route, all other locales keep /day-3)
+    {
+      source: "/de/day-3-release-date",
+      destination: "/de/day-3",
+      permanent: true,
+    },
+    {
+      source: "/es/day-3-release-date",
+      destination: "/es/day-3",
+      permanent: true,
+    },
+    {
+      source: "/fr/day-3-release-date",
+      destination: "/fr/day-3",
+      permanent: true,
+    },
+    {
+      source: "/ja/day-3-release-date",
+      destination: "/ja/day-3",
+      permanent: true,
+    },
+    {
+      source: "/ko/day-3-release-date",
+      destination: "/ko/day-3",
+      permanent: true,
+    },
+    {
+      source: "/pt/day-3-release-date",
+      destination: "/pt/day-3",
+      permanent: true,
+    },
+    {
+      source: "/ru/day-3-release-date",
+      destination: "/ru/day-3",
+      permanent: true,
+    },
     // Columbina orphan pages → her character page (preserve link equity)
       {
         source: "/walkthroughs/columbina-fractured-route",
