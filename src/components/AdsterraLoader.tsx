@@ -6,17 +6,19 @@ import { useEffect, useState } from "react";
 
 /**
  * Adsterra — restricted to download-intent pages only (user decision 2026-11-07:
- * keep Journey everywhere else). Format split:
+ * keep Journey everywhere else; download-intent pages are Journey-free via
+ * JourneyLoader). Format split:
  *   - download family (/download, /android-installation + locale variants) → Popunder
  *   - play-online (/play-online + locale variants) → Social Bar
  *
- * Keys come from env so codes can be rotated without a code change:
- *   NEXT_PUBLIC_ADSTERRA_POPUNDER_KEY
- *   NEXT_PUBLIC_ADSTERRA_SOCIALBAR_KEY
- * When a key is unset the corresponding format silently does nothing.
+ * Script URLs come from env (full URL — Adsterra rotates CDN domains):
+ *   NEXT_PUBLIC_ADSTERRA_POPUNDER_SRC
+ *   NEXT_PUBLIC_ADSTERRA_SOCIALBAR_SRC
+ * Unset = silent no-op.
  *
- * NOTE (Mediavine policy): popunders on pages that also run Journey ads can
- * breach Mediavine terms — accepted risk, scoped to download pages only.
+ * NOTE (Mediavine policy): page-isolation keeps a single network per page;
+ * accepted residual risk is Safe Browsing flags on download pages — monitor
+ * Search Console weekly.
  */
 
 const LOCALES = "(?:es|ru|pt|zh|de|ja|ko|fr)";
@@ -34,25 +36,27 @@ export default function AdsterraLoader() {
 
   if (!mounted || !pathname) return null;
 
-  const popunderKey = process.env.NEXT_PUBLIC_ADSTERRA_POPUNDER_KEY;
-  const socialBarKey = process.env.NEXT_PUBLIC_ADSTERRA_SOCIALBAR_KEY;
+  const popunderSrc = process.env.NEXT_PUBLIC_ADSTERRA_POPUNDER_SRC;
+  const socialBarSrc = process.env.NEXT_PUBLIC_ADSTERRA_SOCIALBAR_SRC;
 
-  if (popunderKey && DOWNLOAD_RE.test(pathname)) {
+  if (popunderSrc && DOWNLOAD_RE.test(pathname)) {
     return (
       <Script
         id="adsterra-popunder"
         strategy="afterInteractive"
-        src={`https://www.profitableratecpm.com/${popunderKey}/invoke.js`}
+        data-cfasync="false"
+        src={popunderSrc}
       />
     );
   }
 
-  if (socialBarKey && PLAYONLINE_RE.test(pathname)) {
+  if (socialBarSrc && PLAYONLINE_RE.test(pathname)) {
     return (
       <Script
         id="adsterra-socialbar"
         strategy="afterInteractive"
-        src={`https://pl25951878.profitablecpmrate.com/${socialBarKey}/invoke.js`}
+        data-cfasync="false"
+        src={socialBarSrc}
       />
     );
   }
