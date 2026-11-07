@@ -8,6 +8,7 @@ import EndingArchiveGrid from "@/components/endings/EndingArchiveGrid";
 import RouteGraph from "@/components/endings/RouteGraph";
 import CommunityDiscoveries from "@/components/endings/CommunityDiscoveries";
 import EndingTimeline from "@/components/endings/EndingTimeline";
+import MisinformationWatch from "@/components/endings/MisinformationWatch";
 import EndingsFAQ from "@/components/endings/EndingsFAQ";
 import EndingExplained from "@/components/endings/EndingExplained";
 import PopularEndingGuides from "@/components/endings/PopularEndingGuides";
@@ -108,6 +109,7 @@ export default function EndingsPage() {
       <RouteGraph />
       <CommunityDiscoveries />
       <EndingTimeline />
+      <MisinformationWatch />
       <EndingsFAQ />
       <PopularEndingGuides />
       <ArchiveIndex />

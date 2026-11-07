@@ -16,7 +16,7 @@ const connections = [
   {
     lore: "Mirror Hall",
     loreHref: "/lore/mirror-hall",
-    ending: "Open Ending (unnamed)",
+    ending: "Planned endings (4, not implemented)",
     endingHref: "/endings",
     theory: "Mirror Identity",
     theoryHref: "/theories",

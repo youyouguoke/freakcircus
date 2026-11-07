@@ -4,8 +4,8 @@ import Link from "next/link";
 
 const related = [
   { lore: "Columbina Legend", ending: "Missing (Bad Ending)", walkthrough: "harlequin-true-route" },
-  { lore: "Mirror Hall", ending: "Open Ending (unnamed)", walkthrough: "pierrot-main-route" },
-  { lore: "Day 2 Tents", ending: "Open Endings (3 total)", walkthrough: "all-endings-guide" },
+  { lore: "Mirror Hall", ending: "\"Missing\" (Bad Ending) context", walkthrough: "pierrot-main-route" },
+  { lore: "Day 2 Tents", ending: "4 planned endings (not implemented)", walkthrough: "all-endings-guide" },
 ];
 
 export default function RelatedRoutes() {

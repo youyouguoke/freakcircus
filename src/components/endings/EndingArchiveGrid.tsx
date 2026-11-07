@@ -38,7 +38,7 @@ export default function EndingArchiveGrid() {
           ))}
         </div>
 
-        {/* Unnamed open endings note */}
+        {/* Planned endings note (registry口径: no unnamed/open endings category) */}
         <div className="bg-surface-container border border-amber-500/30 p-6">
           <div className="font-[JetBrains_Mono] text-xs text-amber-400 mb-2">⚠️ 4 PLANNED ENDINGS — NOT YET IMPLEMENTED</div>
           <p className="text-on-surface-variant text-sm leading-relaxed">

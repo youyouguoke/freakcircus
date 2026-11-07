@@ -22,7 +22,7 @@ export default function CharacterEndingsHub() {
             </div>
             <div className="flex items-start gap-3">
               <span className="font-mono text-xs text-primary shrink-0 w-20">Doctor</span>
-              <span className="text-on-surface/60 text-sm">May be associated with an open ending. Unverified.</span>
+              <span className="text-on-surface/60 text-sm">Developer has announced a planned Harlequin ending — not yet implemented. Unverified.</span>
             </div>
             <div className="flex items-start gap-3">
               <span className="font-mono text-xs text-primary shrink-0 w-20">Jester</span>

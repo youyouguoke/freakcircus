@@ -45,7 +45,7 @@ export default function RouteGraph() {
             <ul className="space-y-3 text-on-surface/50 text-sm">
               <li className="flex items-start gap-2">
                 <span className="text-yellow-500 mt-1">?</span>
-                <span>Which specific open ending is tied to which route</span>
+                <span>Which planned ending will belong to which route</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-yellow-500 mt-1">?</span>

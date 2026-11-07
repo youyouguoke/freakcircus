@@ -45,7 +45,7 @@ const theories = [
   },
   {
     id: "T_05",
-    title: "The 3 Open Endings Form a Pattern",
+    title: "The 4 Planned Endings Will Form a Pattern",
     status: "SPECULATION",
     confidence: 0,
     character: "All",

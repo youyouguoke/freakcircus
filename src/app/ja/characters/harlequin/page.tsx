@@ -18,14 +18,14 @@ export const dynamic = "force-static";
 const accent = "var(--harlequin)";
 
 export const metadata: Metadata = {
-  title: "The Freak Circus の Harlequin — エンディング «Missing» とキャラクターガイド | 日本語",
+  title: "The Freak Circus の ハーレクイン — エンディング «Missing» とキャラクターガイド | 日本語",
   description:
-    "Harlequin は The Freak Circus の主要キャラクターの一人で、確認済みエンディング «Missing» に関連するルートを持つキャラクターです。検証済みの事実、Day 1–2 での登場、ルート情報を確認できます。",
+    "ハーレクイン は The Freak Circus の主要キャラクターの一人で、確認済みエンディング «Missing» に関連するルートを持つキャラクターです。検証済みの事実、Day 1–2 での登場、ルート情報を確認できます。",
   keywords: [
     "The Freak Circus Harlequin",
     "Harlequin",
     "Harlequin ルートガイド",
-    "Harlequin キャラクター",
+    "ハーレクイン キャラクター", "Harlequin キャラクター",
     "Freak Circus キャラクター",
     "Missing エンディング",
   ],
@@ -53,10 +53,10 @@ const endings = [
   {
     name: "Missing (バッドエンド)",
     type: "確認済み",
-    desc: "名前が確認されている唯一のエンディング。Harlequin のルートに関連付けられています。多くのプレイヤーは初回プレイでこのエンディングに到達します。",
+    desc: "名前が確認されている唯一のエンディング。ハーレクイン のルートに関連付けられています。多くのプレイヤーは初回プレイでこのエンディングに到達します。",
   },
   {
-    name: "Harlequin エンディング (計画中)",
+    name: "ハーレクイン エンディング (計画中)",
     type: "計画中",
     desc: "開発者が itch.io の «What is planned?» に掲載しているエンディング。現在のビルドではまだ実装されていません。",
   },
@@ -64,27 +64,27 @@ const endings = [
 
 const verifiedFacts = [
   {
-    title: "Harlequin は主要キャラクターの一人",
+    title: "ハーレクイン は主要キャラクターの一人",
     desc: "Day 1 で Pierrot と共に登場。ゲームの主要キャラクタールートのうちの一つです。",
   },
   {
-    title: "エンディング «Missing» は Harlequin に関連付けられている",
+    title: "エンディング «Missing» は ハーレクイン に関連付けられている",
     desc: "公式ソースや Wiki で名前が確認されている唯一のエンディング。コミュニティの報告や YouTube のプレイ動画がこれを裏付けています。",
   },
   {
-    title: "Harlequin は Columbina を殺害した",
-    desc: "Harlequin は Columbina (Pierrot の元パートナー) を毒殺して食べました。この出来事が Pierrot と Harlequin のライバル関係の中心となるイベントです。",
+    title: "ハーレクイン は コロンビーナ を殺害した",
+    desc: "ハーレクイン は コロンビーナ (Pierrot の元パートナー) を毒殺して食べました。この出来事が Pierrot と ハーレクイン のライバル関係の中心となるイベントです。",
   },
   {
     title: "Day 2 にテントのシーンが存在する",
-    desc: "Harlequin は Day 2 にテントでのシーンを持っています。具体的な発動条件や分岐ダイアログは検証されていません。",
+    desc: "ハーレクイン は Day 2 にテントでのシーンを持っています。具体的な発動条件や分岐ダイアログは検証されていません。",
   },
 ];
 
 const unverifiedReports = [
   {
     title: "繰り返しプレイでの «You again» ダイアログ",
-    desc: "一部のプレイヤーは、繰り返しプレイで Harlequin が «You again» と言うと報告しています。それが実際のゲーム内セリフなのか、コミュニティの創作なのかは検証されていません。",
+    desc: "一部のプレイヤーは、繰り返しプレイで ハーレクイン が «You again» と言うと報告しています。それが実際のゲーム内セリフなのか、コミュニティの創作なのかは検証されていません。",
   },
   {
     title: "攻撃的かつコミカルな選択肢システム",
@@ -92,7 +92,7 @@ const unverifiedReports = [
   },
   {
     title: "複数のエンディングルート",
-    desc: "Harlequin のルートが現在のビルドで複数のエンディングを持つかどうか (確認済みの «Missing» を除く) は不明です。",
+    desc: "ハーレクイン のルートが現在のビルドで複数のエンディングを持つかどうか (確認済みの «Missing» を除く) は不明です。",
   },
 ];
 
@@ -101,25 +101,25 @@ const evidenceRows = [
     fact: "主要キャラクターの一人で、プロトタイプ v0.2 の Day 1 から登場",
     status: "✓ 確認済み",
     detail:
-      "itch.io の公式ページはプロトタイプ v0.2 に Day 1 のコンテンツが含まれると記載しており、Harlequin は Day 1 から Pierrot と共に登場します。ソース: itch-page。2026-09-18 レビュー済み。",
+      "itch.io の公式ページはプロトタイプ v0.2 に Day 1 のコンテンツが含まれると記載しており、ハーレクイン は Day 1 から Pierrot と共に登場します。ソース: itch-page。2026-09-18 レビュー済み。",
   },
   {
     fact: "Day 2 にテントでのシーンを持つ",
     status: "✓ 確認済み",
     detail:
-      "Day 2 は 2025-12-03 に公式リリースされ、このページは Day 2 の Harlequin のテントコンテンツを文書化しています。2026-09-18 レビュー済み。",
+      "Day 2 は 2025-12-03 に公式リリースされ、このページは Day 2 の ハーレクイン のテントコンテンツを文書化しています。2026-09-18 レビュー済み。",
   },
   {
-    fact: "Columbina を殺害 (毒殺して食べた)。Pierrot とのライバル関係の原点",
+    fact: "コロンビーナ を殺害 (毒殺して食べた)。Pierrot とのライバル関係の原点",
     status: "◐ 根拠あり",
     detail:
-      "Day 2 (2025-12-03 リリース) の Columbina の伝説を通じてゲーム内で提示されています。ゲーム自体以外に開発者からの声明はありません。2026-09-18 レビュー済み。",
+      "Day 2 (2025-12-03 リリース) の コロンビーナ の伝説を通じてゲーム内で提示されています。ゲーム自体以外に開発者からの声明はありません。2026-09-18 レビュー済み。",
   },
   {
-    fact: "Harlequin の計画中エンディングが itch.io に掲載されている",
+    fact: "ハーレクイン の計画中エンディングが itch.io に掲載されている",
     status: "✓ 確認済み",
     detail:
-      "itch.io の «What is planned?» セクションに Harlequin のエンディングが記載されています。現在のビルドではまだ実装されていません。ソース: itch-page。2026-09-18 レビュー済み。",
+      "itch.io の «What is planned?» セクションに ハーレクイン のエンディングが記載されています。現在のビルドではまだ実装されていません。ソース: itch-page。2026-09-18 レビュー済み。",
   },
   {
     fact: "男性、187cm、Poisonous Green の目",
@@ -128,7 +128,7 @@ const evidenceRows = [
       "このページで引用されている身体的特徴 (性別は VNDB の記録によるもので、開発者の公式ソースではありません)。コミュニティの報告であり、公式素材に対して独立して検証されていません。",
   },
   {
-    fact: "エンディング «Missing» は Harlequin のルートに関連している",
+    fact: "エンディング «Missing» は ハーレクイン のルートに関連している",
     status: "△ コミュニティ",
     detail:
       "このサイトのガイドページは、その関連付けをコミュニティの観察として記述しています。公式ソースによる確認はありません。ソース: このサイト内のガイド/コミュニティ報告。",
@@ -144,79 +144,79 @@ const evidenceRows = [
 const personalityTraits = [
   {
     title: "カオスなエネルギー",
-    text: "Harlequin のダイアログは、茶目っ気のある喜劇と本物の脅威の間を予測不能に揺れ動きます。プレイヤーは常に、今どちらの顔と話しているのか確信が持てません。",
+    text: "ハーレクイン のダイアログは、茶目っ気のある喜劇と本物の脅威の間を予測不能に揺れ動きます。プレイヤーは常に、今どちらの顔と話しているのか確信が持てません。",
   },
   {
     title: "魅惑的なライバル",
     text: "«すべての相互作用を危険な試験に変えるカリスマ的なライバル» と描写されています。プレイヤーの注目を Pierrot と競い合います。",
   },
   {
-    title: "Columbina の伝説に突き動かされる",
-    text: "Day 2 の Columbina の伝説が、Harlequin が Columbina を殺害したこと (毒殺して食べた) を明らかにします。この出来事が Pierrot と Harlequin のライバル関係の原点です。",
+    title: "コロンビーナ の伝説に突き動かされる",
+    text: "Day 2 の コロンビーナ の伝説が、ハーレクイン が コロンビーナ を殺害したこと (毒殺して食べた) を明らかにします。この出来事が Pierrot と ハーレクイン のライバル関係の原点です。",
   },
   {
     title: "男性キャラクター",
-    text: "Harlequin は男性です (VNDB により確認)。«魅惑的なライバル» という描写から、コミュニティの一部のメンバーは当初逆だと想定していました。",
+    text: "ハーレクイン は男性です (VNDB により確認)。«魅惑的なライバル» という描写から、コミュニティの一部のメンバーは当初逆だと想定していました。",
   },
 ];
 
 const theories = [
   {
-    title: "Harlequin は過去のプレイを覚えている",
+    title: "ハーレクイン は過去のプレイを覚えている",
     status: "未検証",
-    desc: "一部のプレイヤーは、繰り返しプレイでダイアログが変化すると報告しています。Harlequin が Pierrot と同様の «繰り返しへの認識» を持つかどうかは検証されていません。",
+    desc: "一部のプレイヤーは、繰り返しプレイでダイアログが変化すると報告しています。ハーレクイン が Pierrot と同様の «繰り返しへの認識» を持つかどうかは検証されていません。",
   },
   {
-    title: "Columbina の死がすべてを動かしている",
+    title: "コロンビーナ の死がすべてを動かしている",
     status: "部分的に確認済み",
-    desc: "Columbina の伝説が Day 2 に登場することが確認されています。Harlequin は Columbina を殺害しており、それが Pierrot との中心的なライバル関係を説明します。これはゲームの物語構造について最も裏付けのある説です。",
+    desc: "コロンビーナ の伝説が Day 2 に登場することが確認されています。ハーレクイン は コロンビーナ を殺害しており、それが Pierrot との中心的なライバル関係を説明します。これはゲームの物語構造について最も裏付けのある説です。",
   },
 ];
 
 const faqData = [
   {
-    question: "The Freak Circus の Harlequin は誰?",
+    question: "The Freak Circus の ハーレクイン は誰?",
     answer:
-      "Harlequin は The Freak Circus の主要キャラクターの一人で、Day 1 に Pierrot の魅惑的なライバルとして登場します。操作的で執着的なキャラクターとして描写され、プレイヤーキャラクターとの間に欲望のトライアングルを作り出します。",
+      "ハーレクイン は The Freak Circus の主要キャラクターの一人で、Day 1 に Pierrot の魅惑的なライバルとして登場します。操作的で執着的なキャラクターとして描写され、プレイヤーキャラクターとの間に欲望のトライアングルを作り出します。",
   },
   {
-    question: "Harlequin に関連付けられているエンディングは?",
+    question: "ハーレクイン に関連付けられているエンディングは?",
     answer:
-      "確認済みのバッドエンド «Missing» が Harlequin のルートに関連付けられています。これは公式ソースで名前が確認されている唯一のエンディングです。開発者は Harlequin 向けの計画中エンディングも発表していますが、名前や条件などの詳細は未公開です。",
+      "確認済みのバッドエンド «Missing» が ハーレクイン のルートに関連付けられています。これは公式ソースで名前が確認されている唯一のエンディングです。開発者は ハーレクイン 向けの計画中エンディングも発表していますが、名前や条件などの詳細は未公開です。",
   },
   {
-    question: "Harlequin と恋愛関係になれる?",
+    question: "ハーレクイン と恋愛関係になれる?",
     answer:
-      "Harlequin は The Freak Circus の主要キャラクタールートの一つです。ゲームにはプレイヤーの選択に基づく分岐ルートがあり、Harlequin のルートは Pierrot のルートと並ぶ主要な物語の経路の一つです。",
+      "ハーレクイン は The Freak Circus の主要キャラクタールートの一つです。ゲームにはプレイヤーの選択に基づく分岐ルートがあり、ハーレクイン のルートは Pierrot のルートと並ぶ主要な物語の経路の一つです。",
   },
   {
     question: "ミラーシーンとは?",
     answer:
-      "ミラーシーンは Day 2 の物語の重要な瞬間で、複数の YouTube プレイ動画により確認されています。Pierrot と Harlequin のライバル関係に関わる物語の転換点と思われます。",
+      "ミラーシーンは Day 2 の物語の重要な瞬間で、複数の YouTube プレイ動画により確認されています。Pierrot と ハーレクイン のライバル関係に関わる物語の転換点と思われます。",
   },
   {
-    question: "Harlequin と Pierrot の関係は?",
+    question: "ハーレクイン と Pierrot の関係は?",
     answer:
-      "Harlequin と Pierrot はライバル関係です。Day 2 の Columbina の伝説が、二人の敵意の背後にある物語を明らかにします。このライバル関係はゲームのプロットの中心的な要素です。",
+      "ハーレクイン と Pierrot はライバル関係です。Day 2 の コロンビーナ の伝説が、二人の敵意の背後にある物語を明らかにします。このライバル関係はゲームのプロットの中心的な要素です。",
   },
 ];
 
 const relatedLinks = [
   { l: "Pierrot キャラクター", h: "/ja/characters/pierrot" },
-  { l: "Columbina (故人)", h: "/ja/characters/columbina" },
+  { l: "コロンビーナ (故人)", h: "/ja/characters/columbina" },
   { l: "全エンディング", h: "/ja/endings" },
   { l: "考察", h: "/ja/theories" },
-  { l: "Harlequin ルートガイド", h: "/ja/walkthroughs/harlequin-true-route" },
+  { l: "ハーレクイン ルートガイド", h: "/ja/walkthroughs/harlequin-true-route" },
 ];
 
 const decisionLinks = [
-  { label: "ルート情報を見る", href: "/ja/walkthroughs/harlequin-true-route", note: "Harlequin ルートのコミュニティ製ウォークスルーと «Missing» エンディングの文脈" },
+  { label: "ルート情報を見る", href: "/ja/walkthroughs/harlequin-true-route", note: "ハーレクイン ルートのコミュニティ製ウォークスルーと «Missing» エンディングの文脈" },
   { label: "エンディングの状況を見る", href: "/ja/guides/endings", note: "ゲーム全体の確認済みと計画中のエンディング" },
   { label: "関連ウォークスルー", href: "/ja/walkthroughs/day-1", note: "バッドエンド «Missing» へ繋がる Day 1 の選択肢" },
   { label: "証拠を送信", href: "/ja/contribute", note: "このキャラクターに関する主張の検証にご協力ください" },
 ];
 
-export default function JaHarlequinPage() {
+export default function JaハーレクインPage() {
   return (
     <main className="min-h-screen bg-void-black text-paper">
       <Navigation />
@@ -277,33 +277,33 @@ export default function JaHarlequinPage() {
                 対象分析
               </div>
               <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-6">
-                Harlequin とは誰か?
+                ハーレクイン とは誰か?
               </h2>
               <div className="archive-card mb-6" style={{ borderLeft: `3px solid ${accent}` }}>
                 <div className="font-label text-[0.55rem] mb-2" style={{ color: accent }}>
                   簡単な答え
                 </div>
                 <p className="text-faint-paper text-sm leading-relaxed">
-                  <strong className="text-paper">Harlequin</strong> は {HARLEQUIN_HEIGHT}、
+                  <strong className="text-paper">ハーレクイン</strong> は {HARLEQUIN_HEIGHT}、
                   Poisonous Green の目を持つ。Pierrot の魅惑的なライバルで、確認済みのバッドエンド
-                  «Missing» に関連するキャラクター。Harlequin は Columbina を殺害 (毒殺して食べ)
-                  しており、これが Pierrot と Harlequin のライバル関係の中心となるイベントです。
+                  «Missing» に関連するキャラクター。ハーレクイン は コロンビーナ を殺害 (毒殺して食べ)
+                  しており、これが Pierrot と ハーレクイン のライバル関係の中心となるイベントです。
                 </p>
               </div>
               <p className="text-faint-paper text-sm leading-relaxed mb-4">
-                Harlequin は The Freak Circus の主要キャラクターの一人で、Day 1 に登場。{HARLEQUIN_DESCRIPTION}
-                Day 2 の Columbina の伝説が、Pierrot との対立の背後にある物語を明らかにします。
+                ハーレクイン は The Freak Circus の主要キャラクターの一人で、Day 1 に登場。{HARLEQUIN_DESCRIPTION}
+                Day 2 の コロンビーナ の伝説が、Pierrot との対立の背後にある物語を明らかにします。
               </p>
               <p className="text-faint-paper text-sm leading-relaxed">
-                確認済みエンディング «Missing» は Harlequin のルートに関連付けられています。開発者は
-                itch.io に Harlequin の計画中エンディングも掲載していますが、まだ実装されていません。
+                確認済みエンディング «Missing» は ハーレクイン のルートに関連付けられています。開発者は
+                itch.io に ハーレクイン の計画中エンディングも掲載していますが、まだ実装されていません。
               </p>
             </div>
             <div className="md:col-span-2">
               <div className="relative overflow-hidden">
                 <img
                   src="/harlequin-hero-new.webp"
-                  alt="Harlequin の肖像"
+                  alt="ハーレクイン の肖像"
                   className="w-full object-cover img-cinematic"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-void-black via-transparent to-transparent opacity-60" />
@@ -424,7 +424,7 @@ export default function JaHarlequinPage() {
               エンディング一覧
             </div>
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-paper mb-8">
-              Harlequin ルートのエンディング
+              ハーレクイン ルートのエンディング
             </h2>
             <div className="grid md:grid-cols-2 gap-4">
               {endings.map((e, i) => (

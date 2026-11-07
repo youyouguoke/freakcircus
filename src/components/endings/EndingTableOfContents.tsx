@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const sections = [
   { name: "Confirmed Ending", href: "#confirmed" },
-  { name: "Open Endings (Unnamed)", href: "#open-endings" },
+  { name: "Planned Endings", href: "#open-endings" },
   { name: "Ending Analysis", href: "#explained" },
 ];
 

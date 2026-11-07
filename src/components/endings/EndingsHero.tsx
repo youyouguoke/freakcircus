@@ -27,6 +27,10 @@ export default function EndingsHero() {
           The developer has planned 4 additional endings (Pierrot&apos;s, Harlequin&apos;s, Protagonist&apos;s, and &quot;All together&quot;),
           but these are not yet implemented. The developer states: &quot;the script is still a work in progress, so no endings are fully planned yet.&quot;
         </p>
+        <p className="font-[JetBrains_Mono] text-xs text-on-surface/40">
+          Last verified: 2026-11-07 — official itch.io page, developer devlog &amp; official blog
+          (freakcircusofhorrors.tumblr.com). Ending facts above re-checked against all three.
+        </p>
       </div>
     </section>
   );
