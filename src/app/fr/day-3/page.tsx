@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-07";
+const LAST_VERIFIED = "2026-11-11";
 
 /* Badge de statut de vérification : quatre couleurs, libellés français
    (alignés sur FR_STATUS_LABELS de src/i18n/fr.ts) */
