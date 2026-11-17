@@ -16,35 +16,42 @@ export const metadata: Metadata = {
 const faqData = [
   {
     question: "Who is Ticket Taker in The Freak Circus?",
-    answer: "Ticket Taker is a character who appears at the boundary of The Freak Circus narrative. Community members have reported encountering Ticket Taker at the circus entrance and in mirror-related scenes. Whether Ticket Taker has a dedicated route, specific endings, or deeper narrative significance is unverified.",
-  },
-  {
-    question: "Does Ticket Taker have a route?",
-    answer: "Whether Ticket Taker has a dedicated playable route with specific endings is unverified. Community members speculate about hidden mechanics, but no independent verification exists. The developer has not confirmed a Ticket Taker route.",
-  },
-  {
-    question: "Is Ticket Taker connected to The Doctor?",
-    answer: "Both characters appear in Day 2 content. Whether they have a deeper connection is unverified community speculation. Claims about shared physical characteristics or vocal patterns are unverified.",
-  },
-  {
-    question: "Is Ticket Taker the same as Jester?",
-    answer: "Community debate continues. Some theorists believe Ticket Taker and Jester are the same entity in different forms. Others argue they are distinct entities with separate roles. No official confirmation exists either way.",
-  },
-  {
-    question: "What is the mirror scene?",
-    answer: "Community members have described a scene where the player sees themselves wearing Ticket Taker's mask. Whether this is a confirmed game mechanic or player interpretation is unverified against the current build. Some players have connected this to theories about time loops, but this connection is speculative.",
-  },
-  {
-    question: "Does Ticket Taker have endings?",
-    answer: `${ENDINGS_STATUS_SENTENCE} Whether any are specifically tied to Ticket Taker is unverified. For the complete endings list, see the Endings Archive.`,
+    answer:
+      "Ticket Taker is a mysterious figure associated with the entrance to The Freak Circus, often described as a gatekeeper. The character was properly introduced with the Day 2 update (December 2025) and is referenced in the Day 1 'Missing' bad ending per the developer's devlog. Players also report entrance and mirror-scene appearances, but those remain unverified. No dedicated route or ending is confirmed.",
   },
   {
     question: "What does Ticket Taker look like?",
-    answer: "No officially confirmed visual description has been published by the developer. The in-game sprite shows a figure associated with the circus entrance, but specific details beyond that are unverified.",
+    answer:
+      "No officially confirmed visual description has been published by the developer. The in-game sprite shows a masked, gatekeeper-like figure, and the character's mask is central to player reports (see the mask section above). Specific physical details beyond that are unverified — third-party descriptions conflict and should not be treated as authoritative.",
   },
   {
-    question: "What is Ticket Taker's role in the story?",
-    answer: "Ticket Taker appears to function as a boundary or threshold character in the narrative. Whether this role has deeper significance, meta-narrative meaning, or connections to other characters is unverified community speculation.",
+    question: "Does Ticket Taker have a route?",
+    answer:
+      "No dedicated playable route for Ticket Taker is confirmed, and the developer has not announced one. None of the four planned endings listed on itch.io is attributed to Ticket Taker. Claims circulating in the community about route data files have no publicly verifiable source and should not be treated as evidence of development progress.",
+  },
+  {
+    question: "Does Ticket Taker have an ending?",
+    answer: `No confirmed ending belongs to Ticket Taker. ${ENDINGS_STATUS_SENTENCE} None of the planned endings is a Ticket Taker ending. See the Endings Archive for the complete, current list.`,
+  },
+  {
+    question: "What is the Ticket Taker mirror scene?",
+    answer:
+      "Some players have reported a mirror-related scene involving an image of the player wearing Ticket Taker's mask. However, this report has not been independently verified against the current game build. Its exact trigger, reproducibility, and narrative meaning remain unknown, and no screenshot or video evidence is publicly documented.",
+  },
+  {
+    question: "Is Ticket Taker the same as Jester?",
+    answer:
+      "Some fans theorize that Ticket Taker and Jester may be two forms of the same entity, citing overlapping dialogue patterns and mirrored narrative positions. However, there is currently no official confirmation or conclusive in-game evidence establishing that they are the same character. The only confirmed fact is that both were properly introduced in the same Day 2 update. See the Jester character guide for that side of the debate.",
+  },
+  {
+    question: "Is Ticket Taker connected to The Doctor?",
+    answer:
+      "Both characters appear in Day 2 content and were properly introduced in the same update, per the official devlog. Whether they share scenes, dialogue, or any deeper narrative connection is unverified community speculation — shared Day 2 presence alone does not establish a relationship. See The Doctor character guide for the other side.",
+  },
+  {
+    question: "What is Ticket Taker's role in The Freak Circus?",
+    answer:
+      "Ticket Taker is best described as a boundary figure: associated with the circus entrance, present at thresholds rather than inside the main storylines. Whether that gatekeeper positioning is intentional characterization with a confirmed payoff, or a pattern players have assembled from brief reports, is not settled. The narrative-role analysis on this page lays out the reading without presenting it as official setting.",
   },
 ];
 
