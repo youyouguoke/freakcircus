@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ContinueExploring from "@/components/ContinueExploring";
 import JesterClient from "./JesterClient";
-import { ENDINGS_CONFIRMED, ENDINGS_TOTAL } from "@/lib/site-facts";
+import { ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 export const metadata: Metadata = {
   title: "Jester in The Freak Circus — Character Guide & Route Status",
@@ -29,61 +29,41 @@ const faqData = [
   {
     question: "Who is Jester in The Freak Circus?",
     answer:
-      "Jester operates at the edges of the narrative — watching, commenting, and delivering lines dense with double meanings that fuel theory-crafting. Unlike other characters, Jester has no confirmed route and appears in the peripheral vision of other characters' stories. Some community members theorize Jester may be the circus's central orchestrator, but this remains unconfirmed.",
-  },
-  {
-    question: "Does Jester have a route?",
-    answer:
-      "No confirmed route exists for Jester in the current version. Community dataminers have found placeholder dialogue files labeled 'JESTER_ROUTE' but they are empty. The developer has listed Jester as currently unromanceable alongside Ticket Taker, The Doctor, and Boss.",
-  },
-  {
-    question: "Is Jester the same as Ticket Taker?",
-    answer:
-      "Community debate continues. Some theorists believe Jester and Ticket Taker are the same entity in different forms — pointing to overlapping dialogue patterns and the fact that both appear at the edges of other characters' routes. Others argue they are distinct entities with separate roles. No official confirmation exists either way. See the full Ticket Taker profile for comparison.",
-  },
-  {
-    question: "What happens with Jester on Day 2?",
-    answer:
-      "Several Day 2 scenes feature Jester in a peripheral but notable capacity. Community reports describe Jester appearing in Mirror Hall reflections, UI text corruption occurring while Jester is on-screen, and a puppet show in the purple tent that reveals elements of Columbina's backstory. ⚠️ These details are sourced from multiple community reports and have not been independently verified against the current game build.",
-  },
-  {
-    question: "Is Jester a villain or antagonist?",
-    answer:
-      "The evidence is insufficient to classify Jester as a straightforward antagonist. While some community sources describe Jester as the circus's 'leader' or 'main villain,' these claims originate from unverified third-party wikis that contradict each other on fundamental details like gender and appearance. Jester's dialogue does contain manipulative undertones, but so does every character in The Freak Circus. The 'antagonist' label is a community interpretation, not a confirmed narrative fact.",
+      "Jester is the trickster of The Freak Circus — a masked figure who works from the edges of the story, commenting on events rather than driving them. Jester was properly introduced with the Day 2 update (December 2025), appears in the Day 1 'Missing' bad ending per the developer's devlog, and has no confirmed route or ending.",
   },
   {
     question: "What does Jester look like?",
     answer:
-      "No officially confirmed visual description has been published by the developer. Community sources give conflicting accounts — some describe purple eyes and long dark hair, others describe a completely different appearance. The in-game sprite shows a masked figure, but details beyond that are unreliable until verified against official character art or developer statements.",
+      "The in-game sprite shows a masked figure, but no official visual description has been published by the developer. Third-party sources give conflicting accounts — some describe purple eyes and long dark hair, others a different appearance entirely. Until official character art or a developer statement exists, treat any detailed physical description as unreliable.",
   },
   {
-    question: "What is Jester's relationship with other characters?",
+    question: "Does Jester have a route?",
     answer:
-      "Jester's confirmed interactions are limited. Jester appears peripherally in other characters' scenes, delivering commentary rather than direct action. Community theories suggest Jester has specific connections to The Doctor (strategic alignment), Harlequin (Harlequin may fear or defer to Jester), and Ticket Taker (possible shared identity). ⚠️ Most relationship details are speculative and sourced from 1-2 community reports.",
+      "No dedicated playable route for Jester is confirmed, and no official announcement of one exists. The developer's devlog only states that the Day 2 update would 'properly introduce' Jester. None of the four planned endings listed on itch.io is attributed to Jester, and no target date for a Jester route has been given.",
   },
   {
-    question: "Does Jester break the fourth wall?",
+    question: "Does Jester have an ending?",
+    answer: `No confirmed ending belongs to Jester. ${ENDINGS_STATUS_SENTENCE} None of the planned endings is a Jester ending. Claims about placeholder route data circulating in the community have no publicly verifiable source and should not be treated as evidence of development progress.`,
+  },
+  {
+    question: "Where can you find Jester in The Freak Circus?",
     answer:
-      "Some players interpret Jester's dialogue as meta-awareness — lines like 'the one watching' and 'you chose to come here' could reference the player rather than the protagonist. Whether this constitutes true fourth-wall breaking or is simply Jester's trickster persona speaking in riddles is debated and unverified.",
+      "In the Day 1 'Missing' bad ending — the devlog says players 'probably remember them from the Missing bad end' — and in Day 2 content, where Jester is properly introduced. Specific Day 2 scene names and trigger conditions are community-reported and not fully documented. See the Day 1 and Day 2 walkthroughs for verified progression.",
   },
   {
-    question: "Is Jester aware of the time loop?",
+    question: "Is Jester the same as Ticket Taker?",
     answer:
-      "Community members have noted Jester's dialogue includes lines like 'again?' and 'you always start here' that could suggest awareness of repeated cycles. However, whether this represents actual loop awareness or is part of Jester's trickster persona is unverified. Unlike Pierrot, Jester never explicitly states remembering past playthroughs.",
+      "Community debate continues. Some players argue Jester and Ticket Taker are the same entity in different forms, citing overlapping dialogue patterns and mirrored narrative positions; others consider them distinct. The only confirmed fact is that both were properly introduced in the same Day 2 update. No official confirmation exists either way.",
   },
   {
-    question: "When will Jester's route be added to the game?",
+    question: "Is Jester the main villain?",
     answer:
-      "No official timeline has been announced. The Day 3 Status page lists Jester's route as 'planned' without a target date. Placeholder files suggest the developer has begun preliminary work, but empty dialogue trees indicate it is not in active development. We will update this page when official information is released.",
+      "The evidence is insufficient. Claims that Jester is the circus's 'leader' or 'main villain' come from unverified third-party wikis that contradict each other on basic details like gender and appearance. Jester's reported dialogue has manipulative undertones, but the villain label is a community interpretation, not a confirmed narrative fact.",
   },
   {
-    question: "What does Jester's mask symbolize?",
+    question: "Does Jester know about the time loop?",
     answer:
-      "Masks are a recurring symbol throughout The Freak Circus, connected to the 'Masks Hide The Same Face' theory — the idea that all characters may be fragments of the same entity. Jester's mask is the most concealing of any character's, which theorists interpret as either hiding the most important identity or having the least to hide. See the Lore Archive's symbol analysis for the full breakdown.",
-  },
-  {
-    question: "How many endings does The Freak Circus have?",
-    answer: `The Freak Circus has ${ENDINGS_TOTAL} documented endings — ${ENDINGS_CONFIRMED} confirmed and ${ENDINGS_TOTAL - ENDINGS_CONFIRMED} unverified. Jester has no confirmed endings associated with a dedicated route. For the complete endings list, see the Endings Archive.`,
+      "This is an unverified theory. Players read reported lines like 'again?' as awareness of repeated cycles, but unlike the replay-awareness debates around Pierrot, nothing has been confirmed. It could equally be the trickster persona speaking in riddles. The theory is discussed on the Theories Hub, labeled as speculation.",
   },
 ];
 
@@ -117,7 +97,6 @@ export default function JesterPage() {
       <ContinueExploring />
       <Footer />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jesterJsonLd) }} />
-      
     </main>
   );
 }
