@@ -14,11 +14,13 @@ export const metadata: Metadata = {
 };
 
 const faqData = [
-  { question: "Who is The Doctor in The Freak Circus?", answer: "The Doctor is a circus physician introduced in Day 2. He appears in tent-based horror scenes alongside Ticket Taker. His character is clinical and detached." },
-  { question: "Does The Doctor have a route?", answer: "The Doctor appears in Day 2 tent routes. Whether he has a dedicated playable route with specific endings is unverified. Community members speculate about hidden mechanics, but no independent verification exists." },
-  { question: "Is The Doctor connected to Ticket Taker?", answer: "Both appear in Day 2 tent routes. Whether they have a deeper connection is unverified community speculation." },
-  { question: "Does The Doctor have endings?", answer: `${ENDINGS_STATUS_SENTENCE} Whether any are tied to The Doctor is unverified.` },
-  { question: "What is The Doctor's role in the story?", answer: "The Doctor is one of three characters added in the Day 2 update. He appears in tent-based content alongside Jester and Ticket Taker." },
+  { question: "Who is The Doctor in The Freak Circus?", answer: "The Doctor is the circus physician in The Freak Circus, properly introduced in Day 2 tent-based story content. He is characterized by a clinical, detached manner that players find unsettling. He has no confirmed dedicated route or ending, and any deeper narrative role remains community speculation." },
+  { question: "When does The Doctor appear in The Freak Circus?", answer: "The Doctor is properly introduced in Day 2 tent-based content, per the official devlog. He is also reported to appear in the Day 1 'Missing' bad ending scene — the developer's devlog references players remembering him 'from the Missing bad end'. His presence in that scene does not make Missing his ending." },
+  { question: "Does The Doctor have a route?", answer: "No dedicated playable route for The Doctor is confirmed. He appears in Day 1–2 story content, including tent scenes, but the developer has not announced a Doctor route, and none of the four planned endings listed on itch.io belongs to him." },
+  { question: "Does The Doctor have a dedicated ending?", answer: `No. ${ENDINGS_STATUS_SENTENCE} None of the planned endings is attributed to The Doctor. The 'Missing' ending — the one scene he is reported to appear in — is a Day 1 bad ending, not a Doctor route ending.` },
+  { question: "Is The Doctor connected to Ticket Taker?", answer: "The only documented connection is that both characters appear in Day 2 tent-based content, added in the same update. Whether they share scenes, dialogue, or a deeper narrative link is unverified community speculation. See the Ticket Taker character guide for that character's side." },
+  { question: "Is The Doctor aware of the player?", answer: "Some players interpret The Doctor's dialogue as meta-awareness or foreshadowing, but there is no official statement confirming this. The evidence matrix labels this as theory-level speculation — a community reading of his clinical dialogue, not confirmed characterization." },
+  { question: "How do you meet The Doctor in The Freak Circus?", answer: "Through story progression: he is reported in the Day 1 'Missing' bad ending scene and properly appears in Day 2 tent content. No verified independent trigger steps or hidden-meeting method has been documented, so be skeptical of any guide claiming exact unlock conditions for hidden Doctor content." },
 ];
 
 export default function DoctorPage() {
@@ -28,7 +30,6 @@ export default function DoctorPage() {
       <DoctorClient faqData={faqData} />
       <ContinueExploring />
       <Footer />
-      
     </main>
   );
 }
