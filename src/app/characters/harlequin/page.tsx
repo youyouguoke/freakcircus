@@ -13,11 +13,16 @@ export const metadata: Metadata = {
 };
 
 const faqData = [
-  { question: "Who is Harlequin in The Freak Circus?", answer: "Harlequin is one of the two main characters in The Freak Circus, introduced in Day 1 as Pierrot\'s seductive rival. He is described as manipulative and obsessive, creating a triangle of desire with the player character." },
-  { question: "What endings are associated with Harlequin?", answer: "The confirmed bad ending \'Missing\' is associated with Harlequin\'s route. This is the only ending confirmed by name in any official source. The developer has also listed \'Harlequin\'s ending\' as one of 4 planned endings on itch.io, but no details or unlock conditions have been released." },
-  { question: "Is Harlequin romanceable?", answer: "Harlequin is one of the main character routes in The Freak Circus. The game features branching paths based on player choices, and Harlequin\'s route is one of the primary story paths alongside Pierrot." },
-  { question: "What is the Mirror Scene?", answer: "The Mirror Scene is a key story moment in Day 2 that is confirmed to exist by multiple YouTube playthroughs. It appears to be a turning point in the narrative involving Pierrot and Harlequin\'s rivalry." },
-  { question: "What is Harlequin\'s relationship with Pierrot?", answer: "Harlequin and Pierrot are rivals. The Columbina legend in Day 2 reveals the backstory behind their animosity. This rivalry is a central plot element of the game." },
+  { question: "Who is Harlequin in The Freak Circus?", answer: "Harlequin is one of the two main characters in The Freak Circus, introduced in Day 1 as Pierrot's seductive rival. He is described as a charismatic rival who turns every interaction into a dangerous test. He competes with Pierrot for the player's attention, and Day 2's Columbina legend reveals the history behind their conflict." },
+  { question: "How tall is Harlequin?", answer: "Harlequin is listed as 187cm tall. Note that the physical details on this page (height, eye color, gender) are cited from community-maintained databases such as VNDB rather than official developer material, so they are marked as supported rather than fully verified." },
+  { question: "What color are Harlequin's eyes?", answer: "Harlequin's eyes are described as poisonous green. Like his height and gender, this detail comes from community-maintained sources (VNDB and player reports) rather than official developer statements, so it is labeled as supported rather than confirmed." },
+  { question: "Is Harlequin a yandere?", answer: "There is no official 'yandere' label for Harlequin. Official material describes him as a charismatic rival who turns every interaction into a dangerous test. Some players read his manipulative charm and dangerous streak as yandere-adjacent, but that is a community interpretation, not confirmed characterization." },
+  { question: "Is Harlequin a villain?", answer: "The game does not officially label Harlequin a villain. He is framed as a rival. That said, the Columbina legend in Day 2 reveals he poisoned and ate Columbina, Pierrot's former partner — an act that gives the rivalry its dark weight. Whether that makes him a villain is left to player interpretation." },
+  { question: "What happened between Harlequin and Columbina?", answer: "According to the Columbina legend presented in Day 2, Harlequin poisoned and ate Columbina, who was Pierrot's former partner. This event is the origin of the Pierrot–Harlequin rivalry. Details beyond what the legend states — motives and exact circumstances — are not confirmed in official material." },
+  { question: "Why does Harlequin hate Pierrot?", answer: "The game frames Harlequin and Pierrot as rivals rather than stating outright hatred. The documented origin is the Columbina legend: Harlequin killed Columbina, Pierrot's former partner. On top of that history, both compete for the player's attention. Whether personal hatred or pure competition drives Harlequin is interpretation, not confirmed fact." },
+  { question: "Does Harlequin have a good ending?", answer: "No good or romantic ending for Harlequin is confirmed in the current build. The only confirmed ending is 'Missing', a Day 1 bad ending that community playthroughs associate with his route. The developer has listed 'Harlequin's ending' as one of four planned endings on itch.io, but it is not yet implemented." },
+  { question: "What is Harlequin's Missing ending?", answer: "'Missing' is the only ending confirmed by name in the current build. The ending registry classifies it as a Day 1 bad ending, triggered by choosing 'do nothing' at the Day 1 opening confrontation. Community playthroughs associate it with Harlequin's route, but no official source states that link." },
+  { question: "Is Harlequin's route fully available?", answer: "Not completely. Day 1–2 content featuring Harlequin is playable, including tent-based scenes in Day 2. However, his dedicated ending is only planned (listed on itch.io under 'What is planned?') and not yet implemented. Route content being present is not the same as a complete route with an ending." },
 ];
 
 export default function HarlequinPage() {
@@ -27,7 +32,6 @@ export default function HarlequinPage() {
       <HarlequinClient faqData={faqData} />
       <ContinueExploring />
       <Footer />
-      
     </main>
   );
 }
