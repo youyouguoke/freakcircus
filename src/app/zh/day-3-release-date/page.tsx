@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-18",
+    change: "核查官方来源；新增官方博客节奏条目 —— 2026-11-13（停电/网络延迟通知）与 2026-11-17（Patreon 角色投票番外「Echoes of the Past」填补延期空档；进度周报仍待发布）。状态不变：无发布日期，无公开构建。",
+    source: "官方 TFC Blog（2026-11-13 通知、2026-11-17 帖文）",
+    reason: "定期周度核查官方渠道。",
+  },
   {
     date: "2026-11-05",
     change: "页面重构为发布追踪器：核查状态页头、发布状态表、倒序已核实更新、谣言观察与本变更日志。",
@@ -357,6 +363,18 @@ const timelineEvents = [
     signal: "开发者：Day 3 beta 测试已开始；正在修复首批 beta 构建发现的问题；新增 Columbina 场景；新场景过渡动画含强烈抖动效果（将调低）。",
     source: "官方 TFC Blog Weekly Update",
     status: "已核实",
+  },
+  {
+    date: "2026-11-13",
+    signal: "博客通知（管理团队）：开发者遇到网络连接问题（停电），本周帖文——包括周报——将延迟发布",
+    source: "官方 TFC Blog 通知",
+    status: "仅节奏说明 —— 无开发信号",
+  },
+  {
+    date: "2026-11-17",
+    signal: "官方博客发布角色回忆番外（「Echoes of the Past」，Patreon 角色投票系列），填补停电延期空档；帖文称延期的帖文预计次日发布；11 月的进度周报仍未发布",
+    source: "官方 TFC Blog",
+    status: "番外内容＋节奏说明 —— 不是进度周报，也不是发布信号",
   },
 ];
 

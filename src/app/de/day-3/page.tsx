@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* Status-Badge: Farben wie EN-Version, Texte auf Deutsch (DE_STATUS_LABELS wo vorhanden) */
 const badge = {
@@ -182,6 +182,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "18.11.2026",
+    change: "Quellen geprüft: Rhythmus-Einträge des offiziellen Blogs ergänzt — 13.11.2026 (Hinweis auf Verzögerung durch Stromausfall/Verbindungsprobleme) und 17.11.2026 (Patreon-Voting-Beigabe „Echoes of the Past“ als Überbrückung; Fortschritts-Wochen-Update weiterhin ausstehend). Status unverändert: kein Release-Datum, kein öffentlicher Build.",
+    source: "Offizielles TFC-Blog (Hinweis 13.11.2026, Post 17.11.2026)",
+    reason: "Geplante wöchentliche Prüfung der offiziellen Kanäle.",
+  },
   {
     date: "2026-11-05",
     change: "Seite als Release Tracker neu strukturiert: Kopfzeile mit Verifizierungsstatus, Release-Status-Tabelle, verifizierte Updates in umgekehrter Chronologie, Fehlinfo-Watch und dieses Änderungsprotokoll.",
@@ -364,6 +370,18 @@ const timelineEvents = [
     signal: "Entwicklerin: Die Tag-3-Beta-Tests haben begonnen; derzeit werden Probleme behoben, die in den ersten Beta-Builds gefunden wurden; eine neue Columbina-Szene wurde hinzugefügt; die Übergangsanimation der neuen Szene enthält einen starken Shake-Effekt (wird abgeschwächt).",
     source: "Offizielles TFC-Blog (Weekly Update)",
     status: "Verifiziert",
+  },
+  {
+    date: "13.11.2026",
+    signal: "Blog-Hinweis (Mod-Team): Die Entwicklerin hat Verbindungsprobleme (Stromausfall), daher werden die Posts dieser Woche — einschließlich des Wochen-Updates — verschoben",
+    source: "Offizielles TFC-Blog (Hinweis)",
+    status: "Nur Rhythmus-Hinweis — kein Entwicklungssignal",
+  },
+  {
+    date: "17.11.2026",
+    signal: "Das offizielle Blog veröffentlichte eine Charakter-Erinnerungs-Beigabe („Echoes of the Past“ aus der Patreon-Charaktervoting-Reihe), um die Verzögerung nach dem Stromausfall zu überbrücken; der Post weist darauf hin, dass die verschobenen Posts am Folgetag erwartet werden; das Wochen-Update mit Fortschritt für November steht weiterhin aus",
+    source: "Offizielles TFC-Blog",
+    status: "Bonus-Content + Rhythmus-Hinweis — kein Fortschritts-Wochen-Update und kein Release-Signal",
   },
 ];
 

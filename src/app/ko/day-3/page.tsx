@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-18",
+    change: "출처 확인: 공식 블로그 일정 항목 추가 — 2026-11-13(통신/정전 지연 공지) 및 2026-11-17(Patreon 캐릭터 투표 외전 Echoes of the Past로 지연 메움; 진척 주간 업데이트 여전히 대기). 상태 동일: 출시일 없음, 공개 빌드 없음.",
+    source: "공식 TFC Blog(2026-11-13 공지, 2026-11-17 게시물)",
+    reason: "공식 채널 대상 주간 정기 검증.",
+  },
   {
     date: "2026-11-07",
     change: "출처 확인: 공식 TFC Blog 2026-11-06 주간 업데이트 추가 — 3일차 베타 테스트 시작, 첫 베타 빌드 문제 수정, 새 Columbina 씬 추가, 강한 흔들림의 새 씬 전환 애니메이션(이후 완화 예정). 상태 동일: 출시일 없음, 공개 빌드 없음.",
@@ -357,6 +363,18 @@ const timelineEvents = [
     signal: "주간 업데이트: 3일차 베타 테스트가 시작됨; 개발자가 첫 베타 빌드의 문제를 수정 중; 새 Columbina 씬이 추가됨; 강한 흔들림이 포함된 새 씬 전환 애니메이션이 도입됨(개발자가 이후 완화할 예정이라고 밝힘)",
     source: "공식 TFC Blog('Weekly Update')",
     status: "검증됨 — 공식 출처; 베타 테스트 진행 상황이며 공개 베타나 출시일 아님",
+  },
+  {
+    date: "2026-11-13",
+    signal: "블로그 공지(운영팀): 개발자가 통신 문제(정전)를 겪고 있어 이번 주 게시물 — 주간 업데이트 포함 — 이 지연됨",
+    source: "공식 TFC Blog 공지",
+    status: "일정 안내일 뿐 — 개발 신호 아님",
+  },
+  {
+    date: "2026-11-17",
+    signal: "공식 블로그가 정전 지연을 메우기 위해 Patreon 캐릭터 투표 시리즈의 캐릭터 회상 외전(Echoes of the Past)을 게시; 지연된 게시물은 다음 날 공개 예정이라고 안내; 11월 진척 주간 업데이트는 아직 미발표",
+    source: "공식 TFC Blog",
+    status: "외전 콘텐츠 + 일정 안내 — 진척 주간 업데이트가 아니며 출시 신호도 아님",
   },
 ];
 

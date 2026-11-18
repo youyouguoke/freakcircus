@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* Badge de statut de vérification : quatre couleurs, libellés français
    (alignés sur FR_STATUS_LABELS de src/i18n/fr.ts) */
@@ -183,6 +183,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-18",
+    change: "Sources vérifiées : ajout des entrées de rythme du blog officiel — 2026-11-13 (avis de retard lié à la coupure de courant/connexion) et 2026-11-17 (extra « Echoes of the Past » issu du vote Patreon, comblant le retard ; hebdo de progression toujours en attente). Statut inchangé : pas de date de sortie, pas de build public.",
+    source: "Blog officiel TFC (avis du 2026-11-13, post du 2026-11-17)",
+    reason: "Vérification hebdomadaire programmée des canaux officiels.",
+  },
   {
     date: "2026-11-05",
     change: "Page restructurée en Tracker de sortie : en-tête de statut de vérification, tableau de statut de sortie, mises à jour vérifiées en ordre chronologique inverse, veille sur la désinformation, et ce journal des modifications.",
@@ -365,6 +371,18 @@ const timelineEvents = [
     signal: "Développeuse : les tests bêta du Jour 3 ont commencé ; les problèmes trouvés dans les premiers builds bêta sont en cours de correction ; une nouvelle scène de Columbina a été ajoutée ; l'animation de transition de la nouvelle scène contient un fort effet de secousse (sera atténué).",
     source: "Blog officiel TFC (Weekly Update)",
     status: "Vérifié",
+  },
+  {
+    date: "2026-11-13",
+    signal: "Avis sur le blog (équipe de modération) : la développeuse rencontre des problèmes de connexion (coupure de courant), donc les publications de la semaine — y compris la mise à jour hebdomadaire — sont retardées",
+    source: "Blog officiel TFC (avis)",
+    status: "Simple note de rythme — aucun signal de développement",
+  },
+  {
+    date: "2026-11-17",
+    signal: "Le blog officiel a publié un extra de souvenir de personnage (« Echoes of the Past », issu de la série de votes de personnages sur Patreon) pour combler le retard dû à la coupure ; le post indique que les publications retardées sont attendues le jour suivant ; la mise à jour hebdomadaire de progression de novembre est toujours en attente",
+    source: "Blog officiel TFC",
+    status: "Contenu bonus + note de rythme — ni hebdo de progression, ni signal de sortie",
   },
 ];
 

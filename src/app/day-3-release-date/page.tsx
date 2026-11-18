@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -171,6 +171,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-18",
+    change: "Sources checked: added official blog cadence entries — 2026-11-13 (connectivity/power-outage delay notice) and 2026-11-17 (Patreon character-vote extra \"Echoes of the Past\" bridging the delay; weekly progress update still pending). Status unchanged: no release date, no public build.",
+    source: "Official TFC Blog (2026-11-13 notice, 2026-11-17 post)",
+    reason: "Scheduled weekly verification against official channels.",
+  },
   {
     date: "2026-11-07",
     change: "Sources checked: official TFC Blog weekly update 2026-11-06 added — Day 3 beta testing begun, issues from first beta build being fixed, new Columbina scene added, new shaking scene-transition animation (to be toned down). Status unchanged: no release date, no public build.",
@@ -353,6 +359,18 @@ const timelineEvents = [
     signal: "Weekly update: Day 3 beta testing has begun; the developer is fixing issues from the first beta build; a new Columbina scene was added; a new scene-transition animation with intense shaking was introduced (the developer says it will be toned down)",
     source: "Official TFC Blog (\"Weekly Update\")",
     status: "VERIFIED — official source; beta-testing progress, not a public beta or release date",
+  },
+  {
+    date: "2026-11-13",
+    signal: "Blog notice (mod team): the developer is having connectivity issues (power outage), so this week's posts — including the weekly update — are delayed",
+    source: "Official TFC Blog notice",
+    status: "Cadence note only — no development signal either way",
+  },
+  {
+    date: "2026-11-17",
+    signal: "Official blog published a character-memory extra (\"Echoes of the Past\", from the Patreon character-vote series) to bridge the outage delay; the post notes the delayed posts are expected the next day; the November weekly progress update is still pending",
+    source: "Official TFC Blog",
+    status: "Extra content + cadence note — not a progress weekly, not a release signal",
   },
 ];
 

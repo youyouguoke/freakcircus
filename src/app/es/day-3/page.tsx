@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* Etiquetas de estado: alineadas con la clasificación de src/lib/site-facts y el glosario ES */
 const badge = {
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-18",
+    change: "Fuentes comprobadas: añadidas entradas de ritmo del blog oficial — 2026-11-13 (aviso de retraso por corte de luz/conexión) y 2026-11-17 (extra «Echoes of the Past» de la votación de Patreon cubriendo el retraso; semanal de progreso aún pendiente). Estado sin cambios: sin fecha de lanzamiento, sin build público.",
+    source: "Blog oficial TFC (aviso 2026-11-13, publicación 2026-11-17)",
+    reason: "Comprobación semanal programada de canales oficiales.",
+  },
   {
     date: "2026-11-05",
     change: "Página reestructurada como Tracker de Lanzamiento: cabecera de estado de verificación, tabla de estado de lanzamiento, actualizaciones verificadas en orden cronológico inverso, vigilancia de desinformación y este registro de cambios.",
@@ -357,6 +363,18 @@ const timelineEvents = [
     signal: "Desarrolladora: las pruebas beta del Día 3 han comenzado; se están corrigiendo los problemas encontrados en las primeras builds beta; se añadió una nueva escena de Columbina; la animación de transición de la nueva escena incluye un fuerte efecto de sacudida (se reducirá).",
     source: "Blog oficial TFC (Weekly Update)",
     status: "Verificado",
+  },
+  {
+    date: "2026-11-13",
+    signal: "Aviso en el blog (equipo de moderación): la desarrolladora tiene problemas de conexión (corte de luz), así que las publicaciones de la semana — incluida la actualización semanal — se retrasan",
+    source: "Blog oficial TFC (aviso)",
+    status: "Solo nota de ritmo — sin señal de desarrollo",
+  },
+  {
+    date: "2026-11-17",
+    signal: "El blog oficial publicó un extra de recuerdo de personaje («Echoes of the Past», de la serie de votaciones de personajes en Patreon) para cubrir el retraso del corte; la publicación indica que las entradas retrasadas se esperan al día siguiente; la actualización semanal de progreso de noviembre sigue pendiente",
+    source: "Blog oficial TFC",
+    status: "Contenido extra + nota de ritmo — no es una semanal de progreso ni señal de lanzamiento",
   },
 ];
 

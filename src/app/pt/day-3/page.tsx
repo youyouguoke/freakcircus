@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-11";
+const LAST_VERIFIED = "2026-11-18";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -174,6 +174,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-18",
+    change: "Fontes verificadas: adicionadas entradas de cronograma do blog oficial — 2026-11-13 (aviso de atraso por queda de energia/conexão) e 2026-11-17 (extra \"Echoes of the Past\" da votação de personagens no Patreon, preenchendo o atraso; semanal de progresso ainda pendente). Status inalterado: sem data de lançamento, sem build público.",
+    source: "Blog oficial da TFC (aviso de 2026-11-13, postagem de 2026-11-17)",
+    reason: "Verificação semanal programada contra os canais oficiais.",
+  },
   {
     date: "2026-11-05",
     change: "Página reestruturada como Rastreador de Lançamento: cabeçalho de status de verificação, tabela de status, atualizações verificadas em ordem cronológica reversa, observatório de desinformação e este registro de alterações.",
@@ -356,6 +362,18 @@ const timelineEvents = [
     signal: "Desenvolvedora: os testes beta do Dia 3 começaram; problemas encontrados nas primeiras builds beta estão sendo corrigidos; uma nova cena de Columbina foi adicionada; a animação de transição da nova cena contém um forte efeito de tremor (será reduzido).",
     source: "Blog oficial da TFC (Weekly Update)",
     status: "Verificado",
+  },
+  {
+    date: "2026-11-13",
+    signal: "Aviso no blog (equipe de moderação): a desenvolvedora está com problemas de conexão (queda de energia), então as publicações da semana — incluindo a atualização semanal — estão atrasadas",
+    source: "Blog oficial da TFC (aviso)",
+    status: "Apenas nota de cronograma — sem sinal de desenvolvimento",
+  },
+  {
+    date: "2026-11-17",
+    signal: "O blog oficial publicou um extra de memória de personagem (\"Echoes of the Past\", da série de votação de personagens no Patreon) para preencher o atraso causado pela queda de energia; a publicação informa que os posts atrasados devem sair no dia seguinte; a atualização semanal de progresso de novembro ainda está pendente",
+    source: "Blog oficial da TFC",
+    status: "Conteúdo extra + nota de cronograma — não é uma semanal de progresso nem sinal de lançamento",
   },
 ];
 
