@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-18";
+const LAST_VERIFIED = "2026-11-25";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 发布日期", kind: "unknown", status: "未公布", note: "开发者从未在任何时间点给出日期" },
   { item: "公开可玩版本", kind: "unknown", status: "无", note: `itch.io 仍提供 ${CURRENT_VERSION}（${RELEASED_DAYS_LABEL}）` },
   { item: "官方发布声明", kind: "unknown", status: "未作出", note: "官方渠道没有任何发布公告" },
-  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-10-30 / 2026-11-06" },
+  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-10-30 / 2026-11-06 + 2026-11-20 简报" },
   { item: "公开 beta", kind: "unknown", status: "不可用", note: "仅限封闭 beta；未公布报名或测试窗口" },
   { item: "「第三章」可用性", kind: "unknown", status: "未确认", note: "「第三章」是社区对同一次 Day 3 更新的称呼" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-25",
+    change: "核查官方来源；新增官方博客 2026-11-20 简报（本次更新进展显著；周边商店支付集成出问题、测试中；承诺下周发带图详细更新）与创作者 Bluesky 2026-11-24 回归（官宣与 EpicDesk / SnowDay Media 合作的官方 TFC 桌垫——两款设计，售至 12 月 31 日，两款同购 8 折；恢复每周五规律发帖）。状态不变：无发布日期，无公开构建。",
+    source: "官方 TFC Blog（2026-11-20 简报）、创作者 Bluesky（2026-11-24）",
+    reason: "定期周度核查官方渠道。",
+  },
   {
     date: "2026-11-18",
     change: "核查官方来源；新增官方博客节奏条目 —— 2026-11-13（停电/网络延迟通知）与 2026-11-17（Patreon 角色投票番外「Echoes of the Past」填补延期空档；进度周报仍待发布）。状态不变：无发布日期，无公开构建。",
@@ -375,6 +381,18 @@ const timelineEvents = [
     signal: "官方博客发布角色回忆番外（「Echoes of the Past」，Patreon 角色投票系列），填补停电延期空档；帖文称延期的帖文预计次日发布；11 月的进度周报仍未发布",
     source: "官方 TFC Blog",
     status: "番外内容＋节奏说明 —— 不是进度周报，也不是发布信号",
+  },
+  {
+    date: "2026-11-20",
+    signal: "官方博客「Quick Update!」简报：本次更新进展显著；周边商店支付集成出现问题、正在测试；预告将给巴西粉丝社区的消息；周末计划再发一篇「Echoes of the Past」番外；承诺「下周」发布带图的详细更新",
+    source: "官方 TFC Blog（Quick Update!）",
+    status: "简报／节奏说明 —— 详细周报仍待发布；非发布信号",
+  },
+  {
+    date: "2026-11-24",
+    signal: "创作者 Bluesky 停更约 5 个月后恢复发帖（连发 3 条）：官宣与 EpicDesk、SnowDay Media 合作的官方 TFC 桌垫——两款设计，售至 12 月 31 日，两款同购 8 折；首个实物样品已收到；创作者表示将恢复每周五规律发帖",
+    source: "创作者 Bluesky（@nekoblackcat）",
+    status: "官方周边消息＋社交账号回归 —— 无 Day 3 发布信号",
   },
 ];
 

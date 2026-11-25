@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-18";
+const LAST_VERIFIED = "2026-11-25";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -98,7 +98,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 release date", kind: "unknown", status: "Not announced", note: "No date given by the developer at any point" },
   { item: "Playable public build", kind: "unknown", status: "None", note: `itch.io still serves ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Official release announcement", kind: "unknown", status: "Not made", note: "No release post on official channels" },
-  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer weekly update 2026-11-06 + beta-start post 2026-10-29" },
+  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer weekly update 2026-11-06 + quick update 2026-11-20 + beta-start post 2026-10-29" },
   { item: "Public beta", kind: "unknown", status: "Not available", note: "Closed beta only; no signup or window announced" },
   { item: "\"Chapter 3\" availability", kind: "unknown", status: "Not confirmed", note: "\"Chapter 3\" is the community name for the same Day 3 update" },
 ];
@@ -171,6 +171,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-25",
+    change: "Sources checked: added official blog quick update 2026-11-20 (significant progress on the update; merch-store payment integration having issues and in testing; a detailed update with images promised for the following week) and creator Bluesky return 2026-11-24 (official The Freak Circus deskmats announced in collaboration with EpicDesk and SnowDay Media — two designs, available until December 31, 20% off when buying both; regular Friday posts resuming). Status unchanged: no release date, no public build.",
+    source: "Official TFC Blog (2026-11-20 quick update), creator Bluesky (2026-11-24)",
+    reason: "Scheduled weekly verification against official channels.",
+  },
   {
     date: "2026-11-18",
     change: "Sources checked: added official blog cadence entries — 2026-11-13 (connectivity/power-outage delay notice) and 2026-11-17 (Patreon character-vote extra \"Echoes of the Past\" bridging the delay; weekly progress update still pending). Status unchanged: no release date, no public build.",
@@ -371,6 +377,18 @@ const timelineEvents = [
     signal: "Official blog published a character-memory extra (\"Echoes of the Past\", from the Patreon character-vote series) to bridge the outage delay; the post notes the delayed posts are expected the next day; the November weekly progress update is still pending",
     source: "Official TFC Blog",
     status: "Extra content + cadence note — not a progress weekly, not a release signal",
+  },
+  {
+    date: "2026-11-20",
+    signal: "Quick update (official blog): progress on the update has been significant; the merch store's payment integration is having issues and is being tested; a message for the Brazilian fandom was teased; another \"Echoes of the Past\" extra was planned for the weekend; a detailed update with images was promised \"next week\"",
+    source: "Official TFC Blog (\"Quick Update!\")",
+    status: "Brief cadence/progress note — detailed weekly update still pending; not a release signal",
+  },
+  {
+    date: "2026-11-24",
+    signal: "Creator's Bluesky resumed posting after a ~5-month hiatus (3 posts): official The Freak Circus deskmats announced in collaboration with EpicDesk and SnowDay Media — two designs, available until December 31, 20% off when buying both; the first physical sample has been received; the creator says regular Friday posts will resume",
+    source: "Creator Bluesky (@nekoblackcat)",
+    status: "Official merch news + social return — no Day 3 release signal",
   },
 ];
 

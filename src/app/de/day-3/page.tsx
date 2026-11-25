@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-18";
+const LAST_VERIFIED = "2026-11-25";
 
 /* Status-Badge: Farben wie EN-Version, Texte auf Deutsch (DE_STATUS_LABELS wo vorhanden) */
 const badge = {
@@ -109,7 +109,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Tag-3-Veröffentlichungsdatum", kind: "unknown", status: badgeLabel.unknown, note: "Zu keinem Zeitpunkt von der Entwicklerin genannt" },
   { item: "Spielbare öffentliche Build", kind: "unknown", status: "Keine", note: `itch.io bietet weiterhin ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Offizielle Veröffentlichungsankündigung", kind: "unknown", status: "Nicht erfolgt", note: "Kein Release-Post in offiziellen Kanälen" },
-  { item: "Entwicklungsfortschritt", kind: "confirmed", status: "Tag-3-Beta-Tests laufen (seit Oktober 2026)", note: "Entwicklerpost 2026-10-29 + Wochen-Updates 2026-10-30 / 2026-11-06" },
+  { item: "Entwicklungsfortschritt", kind: "confirmed", status: "Tag-3-Beta-Tests laufen (seit Oktober 2026)", note: "Entwicklerpost 2026-10-29 + Wochen-Updates 2026-10-30 / 2026-11-06 + Kurzupdate 2026-11-20" },
   { item: "Öffentliche Beta", kind: "unknown", status: "Nicht verfügbar", note: "Nur geschlossene Beta; keine Anmeldung und kein Zeitfenster angekündigt" },
   { item: "Verfügbarkeit von «Kapitel 3»", kind: "unknown", status: "Nicht bestätigt", note: "«Kapitel 3» ist der Community-Name für dasselbe Tag-3-Update" },
 ];
@@ -182,6 +182,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "25.11.2026",
+    change: "Quellen geprüft: Kurzupdate des offiziellen Blogs vom 20.11.2026 ergänzt (erhebliche Fortschritte am Update; Zahlungsintegration des Merch-Shops mit Problemen und im Test; ausführliches Update mit Bildern für die folgende Woche versprochen) sowie Rückkehr des Bluesky der Entwicklerin am 24.11.2026 (offizielle The-Freak-Circus-Desk-Mats mit EpicDesk und SnowDay Media angekündigt — zwei Designs, bis 31. Dezember erhältlich, 20 % Rabatt beim Kauf beider; reguläre Freitags-Posts werden fortgesetzt). Status unverändert: kein Release-Datum, kein öffentlicher Build.",
+    source: "Offizielles TFC-Blog (Kurzupdate 20.11.2026), Bluesky der Entwicklerin (24.11.2026)",
+    reason: "Geplante wöchentliche Prüfung der offiziellen Kanäle.",
+  },
   {
     date: "18.11.2026",
     change: "Quellen geprüft: Rhythmus-Einträge des offiziellen Blogs ergänzt — 13.11.2026 (Hinweis auf Verzögerung durch Stromausfall/Verbindungsprobleme) und 17.11.2026 (Patreon-Voting-Beigabe „Echoes of the Past“ als Überbrückung; Fortschritts-Wochen-Update weiterhin ausstehend). Status unverändert: kein Release-Datum, kein öffentlicher Build.",
@@ -382,6 +388,18 @@ const timelineEvents = [
     signal: "Das offizielle Blog veröffentlichte eine Charakter-Erinnerungs-Beigabe („Echoes of the Past“ aus der Patreon-Charaktervoting-Reihe), um die Verzögerung nach dem Stromausfall zu überbrücken; der Post weist darauf hin, dass die verschobenen Posts am Folgetag erwartet werden; das Wochen-Update mit Fortschritt für November steht weiterhin aus",
     source: "Offizielles TFC-Blog",
     status: "Bonus-Content + Rhythmus-Hinweis — kein Fortschritts-Wochen-Update und kein Release-Signal",
+  },
+  {
+    date: "20.11.2026",
+    signal: "Kurzupdate im offiziellen Blog: Die Fortschritte am Update sind erheblich; die Zahlungsintegration des Merch-Shops hat Probleme und wird getestet; eine Botschaft für das brasilianische Fandom wurde angekündigt; ein weiterer „Echoes of the Past“-Extra war fürs Wochenende geplant; ein ausführliches Update mit Bildern wurde „für nächste Woche“ versprochen",
+    source: "Offizielles TFC-Blog („Quick Update!“)",
+    status: "Kurze Rhythmus-/Fortschrittsnotiz — ausführliches Wochen-Update weiter ausstehend; kein Release-Signal",
+  },
+  {
+    date: "24.11.2026",
+    signal: "Der Bluesky der Entwicklerin hat nach ~5 Monaten wieder angefangen zu posten (3 Posts): offizielle The-Freak-Circus-Desk-Mats in Zusammenarbeit mit EpicDesk und SnowDay Media angekündigt — zwei Designs, erhältlich bis 31. Dezember, 20 % Rabatt beim Kauf beider; erstes physisches Sample erhalten; die Entwicklerin kündigte an, freitags wieder regelmäßig zu posten",
+    source: "Bluesky der Entwicklerin (@nekoblackcat)",
+    status: "Offizielle Merch-News + Rückkehr in soziale Netzwerke — kein Tag-3-Release-Signal",
   },
 ];
 

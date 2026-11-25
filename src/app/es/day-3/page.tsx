@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-18";
+const LAST_VERIFIED = "2026-11-25";
 
 /* Etiquetas de estado: alineadas con la clasificación de src/lib/site-facts y el glosario ES */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Fecha de lanzamiento del Día 3", kind: "unknown", status: "Sin anunciar", note: "La desarrolladora no ha dado ninguna fecha en ningún momento" },
   { item: "Build público jugable", kind: "unknown", status: "Ninguno", note: `itch.io sigue sirviendo ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Anuncio oficial de lanzamiento", kind: "unknown", status: "No realizado", note: "No hay ninguna publicación de lanzamiento en los canales oficiales" },
-  { item: "Progreso del desarrollo", kind: "confirmed", status: "Pruebas beta del Día 3 en curso (desde octubre de 2026)", note: "Publicación de la desarrolladora 2026-10-29 + actualizaciones semanales 2026-10-30 / 2026-11-06" },
+  { item: "Progreso del desarrollo", kind: "confirmed", status: "Pruebas beta del Día 3 en curso (desde octubre de 2026)", note: "Publicación de la desarrolladora 2026-10-29 + actualizaciones semanales 2026-10-30 / 2026-11-06 + actualización rápida 2026-11-20" },
   { item: "Beta pública", kind: "unknown", status: "No disponible", note: "Solo beta cerrada; sin registro ni ventana anunciados" },
   { item: "Disponibilidad del «Chapter 3»", kind: "unknown", status: "No confirmado", note: "«Chapter 3» es el nombre comunitario de la misma actualización del Día 3" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-25",
+    change: "Fuentes comprobadas: añadida la actualización rápida del blog oficial de 2026-11-20 (progreso significativo en la actualización; integración de pagos de la tienda de merch con problemas y en pruebas; actualización detallada con imágenes prometida para la semana siguiente) y el regreso del Bluesky del creador el 2026-11-24 (desk mats oficiales de The Freak Circus anunciados en colaboración con EpicDesk y SnowDay Media — dos diseños, disponibles hasta el 31 de diciembre, 20 % de descuento al comprar ambos; publicaciones regulares los viernes retomadas). Estado sin cambios: sin fecha de lanzamiento, sin build público.",
+    source: "Blog oficial TFC (actualización rápida 2026-11-20), Bluesky del creador (2026-11-24)",
+    reason: "Comprobación semanal programada de canales oficiales.",
+  },
   {
     date: "2026-11-18",
     change: "Fuentes comprobadas: añadidas entradas de ritmo del blog oficial — 2026-11-13 (aviso de retraso por corte de luz/conexión) y 2026-11-17 (extra «Echoes of the Past» de la votación de Patreon cubriendo el retraso; semanal de progreso aún pendiente). Estado sin cambios: sin fecha de lanzamiento, sin build público.",
@@ -375,6 +381,18 @@ const timelineEvents = [
     signal: "El blog oficial publicó un extra de recuerdo de personaje («Echoes of the Past», de la serie de votaciones de personajes en Patreon) para cubrir el retraso del corte; la publicación indica que las entradas retrasadas se esperan al día siguiente; la actualización semanal de progreso de noviembre sigue pendiente",
     source: "Blog oficial TFC",
     status: "Contenido extra + nota de ritmo — no es una semanal de progreso ni señal de lanzamiento",
+  },
+  {
+    date: "2026-11-20",
+    signal: "Actualización rápida en el blog oficial: el progreso en la actualización ha sido significativo; la integración de pagos de la tienda de merch tiene problemas y está en pruebas; se anunció un mensaje para el fandom brasileño; otro extra «Echoes of the Past» estaba previsto para el fin de semana; se prometió una actualización detallada con imágenes «para la próxima semana»",
+    source: "Blog oficial TFC («Quick Update!»)",
+    status: "Nota breve de ritmo/progreso — semanal detallada aún pendiente; no es señal de lanzamiento",
+  },
+  {
+    date: "2026-11-24",
+    signal: "El Bluesky del creador volvió tras ~5 meses (3 publicaciones): desk mats oficiales de The Freak Circus anunciados en colaboración con EpicDesk y SnowDay Media — dos diseños, disponibles hasta el 31 de diciembre, 20 % de descuento al comprar ambos; recibida la primera muestra física; el creador anunció que volverá a publicar cada viernes",
+    source: "Bluesky del creador (@nekoblackcat)",
+    status: "Noticia de merch oficial + regreso a redes — sin señal de lanzamiento del Día 3",
   },
 ];
 

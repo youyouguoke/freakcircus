@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-18";
+const LAST_VERIFIED = "2026-11-25";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "3일차 출시일", kind: "unknown", status: "발표 없음", note: "개발자가 어떤 시점에도 날짜를 밝힌 적 없음" },
   { item: "플레이 가능한 공개 빌드", kind: "unknown", status: "없음", note: `itch.io는 여전히 ${CURRENT_VERSION}(${RELEASED_DAYS_LABEL})를 제공` },
   { item: "공식 출시 발표", kind: "unknown", status: "없음", note: "공식 채널에 출시 포스트 없음" },
-  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "개발자 주간 업데이트 2026-11-06 + 베타 시작 포스트 2026-10-29" },
+  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "개발자 주간 업데이트 2026-11-06 + 속보 2026-11-20 + 베타 시작 포스트 2026-10-29" },
   { item: "공개 베타", kind: "unknown", status: "불가", note: "비공개 베타만 진행; 모집이나 테스트 기간 발표 없음" },
   { item: "'챕터 3' 사용 가능 여부", kind: "unknown", status: "미확인", note: "'챕터 3'은 커뮤니티가 같은 3일차 업데이트를 부르는 이름" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-11-25",
+    change: "출처 확인: 공식 블로그 2026-11-20 속보(업데이트 진전 상당; 굿즈 스토어 결제 연동 문제 테스트 중; 다음 주 그림 포함 상세 업데이트 약속)와 창작자 Bluesky 2026-11-24 복귀(EpicDesk/SnowDay Media 협업 공식 TFC 데스크매트 공개 — 디자인 2종, 12월 31일까지 판매, 2종 구매 시 20% 할인; 매주 금요일 정기 게시 재개) 추가. 상태 동일: 출시일 없음, 공개 빌드 없음.",
+    source: "공식 TFC Blog(2026-11-20 속보), 창작자 Bluesky(2026-11-24)",
+    reason: "공식 채널 대상 주간 정기 검증.",
+  },
   {
     date: "2026-11-18",
     change: "출처 확인: 공식 블로그 일정 항목 추가 — 2026-11-13(통신/정전 지연 공지) 및 2026-11-17(Patreon 캐릭터 투표 외전 Echoes of the Past로 지연 메움; 진척 주간 업데이트 여전히 대기). 상태 동일: 출시일 없음, 공개 빌드 없음.",
@@ -375,6 +381,18 @@ const timelineEvents = [
     signal: "공식 블로그가 정전 지연을 메우기 위해 Patreon 캐릭터 투표 시리즈의 캐릭터 회상 외전(Echoes of the Past)을 게시; 지연된 게시물은 다음 날 공개 예정이라고 안내; 11월 진척 주간 업데이트는 아직 미발표",
     source: "공식 TFC Blog",
     status: "외전 콘텐츠 + 일정 안내 — 진척 주간 업데이트가 아니며 출시 신호도 아님",
+  },
+  {
+    date: "2026-11-20",
+    signal: "공식 블로그 'Quick Update!' 속보: 이번 업데이트 진전이 상당함; 굿즈 스토어 결제 연동에 문제가 있어 테스트 중; 브라질 팬 커뮤니티를 위한 메시지 예고; 주말에 'Echoes of the Past' 추가 편 예정; 그림 포함 상세 업데이트는 '다음 주' 약속",
+    source: "공식 TFC Blog(Quick Update!)",
+    status: "속보／일정 안내 — 상세 주간 업데이트는 여전히 대기 중; 출시 신호 아님",
+  },
+  {
+    date: "2026-11-24",
+    signal: "창작자 Bluesky가 약 5개월 만에 게시 재개(3개 연속 게시): EpicDesk 및 SnowDay Media와의 공식 TFC 데스크매트 콜라보 공개 — 디자인 2종, 12월 31일까지 판매, 2종 함께 구매 시 20% 할인; 첫 실물 샘플 수령; 창작자는 매주 금요일 규칙적 게시 재개 예정",
+    source: "창작자 Bluesky(@nekoblackcat)",
+    status: "공식 굿즈 소식 + SNS 복귀 — Day 3 출시 신호 없음",
   },
 ];
 
