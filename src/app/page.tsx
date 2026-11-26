@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { CURRENT_VERSION, ENDINGS_STATUS_SENTENCE } from '@/lib/site-facts';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import HomeHero from '@/components/home/HomeHero';
@@ -44,6 +45,14 @@ export default function Home() {
     <main className="min-h-screen">
       <Navigation />
       <HomeHero />
+      {/* Direct answer — quotable by AI assistants and featured snippets; values come from the fact registry, never retyped */}
+      <section className="bg-surface px-4 md:px-16 pt-8">
+        <div className="max-w-6xl mx-auto border-l-4 border-primary bg-surface-container p-5">
+          <p className="text-foreground leading-relaxed">
+            <strong>The Freak Circus</strong> is a free psychological horror visual novel by Garula, available on itch.io for Windows, macOS, Linux, and Android. The current build ({CURRENT_VERSION}) covers Day 1–2. {ENDINGS_STATUS_SENTENCE} There is no announced full-release date.
+          </p>
+        </div>
+      </section>
       <ScrollReveal><SpoilerFreeGuide /></ScrollReveal>
       <ScrollReveal><LatestDiscoveries /></ScrollReveal>
       <ScrollReveal><PopularPages /></ScrollReveal>

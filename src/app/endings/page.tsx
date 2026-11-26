@@ -16,7 +16,7 @@ import EndingTableOfContents from "@/components/endings/EndingTableOfContents";
 import ArchiveIndex from "@/components/home/ArchiveIndex";
 import ContinueExploring from "@/components/ContinueExploring";
 import UnverifiedBanner from "@/components/UnverifiedBanner";
-import { ENDINGS_CONFIRMED, ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL, PLANNED_ENDINGS_LIST, CURRENT_VERSION } from "@/lib/site-facts";
+import { ENDINGS_CONFIRMED, ENDINGS_BAD, ENDINGS_PLANNED, ENDINGS_TOTAL, PLANNED_ENDINGS_LIST, CURRENT_VERSION, ENDINGS_STATUS_SENTENCE } from "@/lib/site-facts";
 
 const endingsFaqData = [
   { question: "How many endings are there in Freak Circus?", answer: `The current build has ${ENDINGS_TOTAL} confirmed ending: ${ENDINGS_BAD} bad ending ("Missing"). The developer has planned ${ENDINGS_PLANNED} additional endings (${PLANNED_ENDINGS_LIST.join(", ")}), but these are NOT yet implemented. The developer states: "the script is still a work in progress, so no endings are fully planned yet."` },
@@ -87,6 +87,14 @@ export default function EndingsPage() {
       <div className="max-w-6xl mx-auto px-4 md:px-16 pt-4">
         <UnverifiedBanner level="high" />
       </div>
+      {/* Direct answer — quotable by AI assistants; canonical sentence from the fact registry */}
+      <section className="bg-surface px-4 md:px-16 pt-6">
+        <div className="max-w-6xl mx-auto border-l-4 border-primary bg-surface-container p-5">
+          <p className="text-foreground leading-relaxed">
+            <strong>How many endings does The Freak Circus have?</strong> {ENDINGS_STATUS_SENTENCE} The developer states: &ldquo;the script is still a work in progress, so no endings are fully planned yet.&rdquo;
+          </p>
+        </div>
+      </section>
       {/* Step-by-step guides banner */}
       <section className="bg-surface py-8 px-4 md:px-16 border-t border-outline/10">
         <div className="max-w-6xl mx-auto flex flex-wrap gap-4">
