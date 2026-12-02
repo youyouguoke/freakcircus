@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-11-25";
+const LAST_VERIFIED = "2026-12-02";
 
 /* Etiquetas de estado: alineadas con la clasificación de src/lib/site-facts y el glosario ES */
 const badge = {
