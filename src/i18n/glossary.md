@@ -35,3 +35,12 @@
 | △ Unverified | △ Sin verificar | △ Не проверено | △ Não verificado | △ Chưa xác minh | △ 未证实 |
 | 🧠 Theory | 🧠 Teoría | 🧠 Теория | 🧠 Teoria | 🧠 Giả thuyết | 🧠 推测 |
 | ⏳ Outdated | ⏳ Desactualizado | ⏳ Устарело | ⏳ Desatualizado | ⏳ Đã lỗi thờ | ⏳ 已过时 |
+
+## Vietnamese (vi) additions
+- Register: "bạn" (friendly informal), gaming tone.
+- Never translate: character names stay EN (Pierrot, Harlequin, Doctor, Jester, Ticket Taker, Columbina — no official vi localization), "Missing", The Freak Circus, Neko Bueno, itch.io, Day N, in-game choice strings (keep EN + vi gloss).
+- Evidence labels: ✓Đã xác nhận / ◐Cộng đồng báo cáo / △Chưa xác minh / 🧠Thuyết / ⏳Thông tin cũ — never upgrade.
+- Dates: long form "ngày 8 tháng 12 năm 2026"; ISO stays for data fields.
+- Footer review sentence (verbatim): «Rà soát lần cuối: 8 tháng 12 năm 2026.»
+- Thousands separator: dấu chấm — 3.007 (not 3,007).
+- Vietnamese diacritics: write NFC Unicode; never strip tone marks.

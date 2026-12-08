@@ -109,6 +109,20 @@ const I18N: Record<string, { title: string; items: { label: string; description:
       { label: "Statut du Day 3", description: "Statut officiel et feuille de route du Day 3" },
     ],
   },
+  vi: {
+    title: "Khám phá thêm",
+    items: [
+      { label: "Nhân vật", description: "Gặp gỡ tất cả các nghệ sĩ của rạp xiếc" },
+      { label: "Hướng dẫn", description: "Hướng dẫn từng ngày cho mọi tuyến" },
+      { label: "Kết thúc", description: "Tất cả các ending và điều kiện mở khóa" },
+      { label: "Hồ sơ lore", description: "Niên biểu, biểu tượng và ý nghĩa ẩn" },
+      { label: "Thuyết", description: "Điều tra cộng đồng và thuyết của fan" },
+      { label: "Tải xuống", description: "Lấy demo chính thức trên itch.io" },
+      { label: "Đóng góp", description: "Gửi thuyết, sửa lỗi và phát hiện mới" },
+      { label: "Tài nguyên", description: "Đồ thị nhúng, bài đăng mạng xã hội, liên kết" },
+      { label: "Tình trạng Day 3", description: "Trạng thái chính thức và lộ trình của Day 3" },
+    ],
+  },
   zh: {
     title: "继续探索",
     items: [
