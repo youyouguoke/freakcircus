@@ -64,7 +64,7 @@ const endings = [
   {
     name: "Missing (kết thúc xấu)",
     type: "ĐÃ XÁC NHẬN",
-    desc: "Kết thúc duy nhất được xác nhận bằng tên. Gắn với tuyến của Harlequin. Đa số ngưởi chơi đạt kết thúc này ngay ở lượt chơi đầu tiên.",
+    desc: "Kết thúc duy nhất được xác nhận bằng tên. Gắn với tuyến của Harlequin. Đa số người chơi đạt kết thúc này ngay ở lượt chơi đầu tiên.",
   },
   {
     name: "Kết thúc của Harlequin (theo kế hoạch)",
@@ -95,7 +95,7 @@ const verifiedFacts = [
 const unverifiedReports = [
   {
     title: "Câu thoại «You again» khi chơi lại nhiều lần",
-    desc: "Một số ngưởi chơi báo cáo rằng Harlequin nói «You again» khi chơi lại. Chưa xác minh được đây là câu thoại thật trong game hay do cộng đồng bịa ra.",
+    desc: "Một số người chơi báo cáo rằng Harlequin nói «You again» khi chơi lại. Chưa xác minh được đây là câu thoại thật trong game hay do cộng đồng bịa ra.",
   },
   {
     title: "Hệ thống lựa chọn hung hăng vs hài hước",
@@ -148,7 +148,7 @@ const evidenceRows = [
     fact: "Ý thức về các lần chơi lại — câu thoại «You again» và hội thoại thay đổi khi chơi lại",
     status: `△ ${VI_STATUS_LABELS.unverified}`,
     detail:
-      "Chỉ có báo cáo từ ngưởi chơi; chưa xác minh được câu thoại là nội dung thật của game hay do cộng đồng bịa ra. Báo cáo cộng đồng.",
+      "Chỉ có báo cáo từ người chơi; chưa xác minh được câu thoại là nội dung thật của game hay do cộng đồng bịa ra. Báo cáo cộng đồng.",
   },
 ];
 
@@ -159,7 +159,7 @@ const personalityTraits = [
   },
   {
     title: "Đối thủ quyến rũ",
-    text: "Được mô tả là «một đối thủ đầy sức quyến rũ, biến mọi tương tác thành một bài kiểm tra nguy hiểm». Anh cạnh tranh với Pierrot để giành sự chú ý của ngưởi chơi.",
+    text: "Được mô tả là «một đối thủ đầy sức quyến rũ, biến mọi tương tác thành một bài kiểm tra nguy hiểm». Anh cạnh tranh với Pierrot để giành sự chú ý của người chơi.",
   },
   {
     title: "Bị chi phối bởi truyền thuyết Columbina",
@@ -175,7 +175,7 @@ const theories = [
   {
     title: "Harlequin nhớ các lượt chơi trước",
     status: "CHƯA XÁC MINH",
-    desc: "Một số ngưởi chơi báo cáo hội thoại thay đổi khi chơi lại. Chưa xác minh được Harlequin có «ý thức về các lần chơi lại» giống như điều được báo cáo về Pierrot hay không.",
+    desc: "Một số người chơi báo cáo hội thoại thay đổi khi chơi lại. Chưa xác minh được Harlequin có «ý thức về các lần chơi lại» giống như điều được báo cáo về Pierrot hay không.",
   },
   {
     title: "Cái chết của Columbina là động lực của mọi thứ",
@@ -188,7 +188,7 @@ const faqData = [
   {
     question: "Harlequin là ai trong The Freak Circus?",
     answer:
-      "Harlequin là một trong hai nhân vật chính của The Freak Circus, xuất hiện từ Day 1 với vai trò đối thủ quyến rũ của Pierrot. Anh được mô tả là kẻ thao túng và ám ảnh, tạo nên một tam giác dục vọng với nhân vật ngưởi chơi.",
+      "Harlequin là một trong hai nhân vật chính của The Freak Circus, xuất hiện từ Day 1 với vai trò đối thủ quyến rũ của Pierrot. Anh được mô tả là kẻ thao túng và ám ảnh, tạo nên một tam giác dục vọng với nhân vật người chơi.",
   },
   {
     question: "Những kết thúc nào gắn với Harlequin?",
@@ -198,7 +198,7 @@ const faqData = [
   {
     question: "Có thể romance với Harlequin không?",
     answer:
-      "Harlequin là một trong các tuyến nhân vật chính của The Freak Circus. Game có các nhánh rẽ theo lựa chọn của ngưởi chơi, và tuyến của Harlequin là một trong những hướng đi chính của câu chuyện bên cạnh tuyến của Pierrot.",
+      "Harlequin là một trong các tuyến nhân vật chính của The Freak Circus. Game có các nhánh rẽ theo lựa chọn của người chơi, và tuyến của Harlequin là một trong những hướng đi chính của câu chuyện bên cạnh tuyến của Pierrot.",
   },
   {
     question: "Cảnh Gương là gì?",

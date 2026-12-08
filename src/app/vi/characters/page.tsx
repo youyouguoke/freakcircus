@@ -162,7 +162,7 @@ const communityInterest = [
   { char: "Harlequin", interest: "Được bàn tán nhiều thứ hai — sở hữu kết thúc xấu đã xác nhận \"Missing\"." },
   { char: "Columbina", interest: "Mức quan tâm cao dù cô đã khuất — truyền thuyết của cô gánh câu chuyện." },
   { char: "Doctor", interest: "Mức quan tâm vừa phải — các cảnh kinh dị ở Day 2 gây nhiều thảo luận." },
-  { char: "Jester", interest: "Mức quan tâm đang tăng — vai trò ngưởi kể chuyện ở Day 2, ít được ghi chép hơn các nhân vật khác." },
+  { char: "Jester", interest: "Mức quan tâm đang tăng — vai trò người kể chuyện ở Day 2, ít được ghi chép hơn các nhân vật khác." },
   { char: "Ticket Taker", interest: "Mức quan tâm vừa phải — nhân vật đầu tiên bạn gặp; ý nghĩa của tấm vé hồng vẫn đang tranh cãi." },
 ];
 
@@ -188,7 +188,7 @@ const routes = [
   {
     name: "Jester",
     status: "Nhân vật Day 2",
-    desc: "Nhân vật ngưởi kể chuyện ra mắt ở Day 2. Thuộc nội dung các tuyến lều.",
+    desc: "Nhân vật người kể chuyện ra mắt ở Day 2. Thuộc nội dung các tuyến lều.",
     href: "/vi/characters/jester",
   },
 ];
@@ -219,7 +219,7 @@ const endingsByChar = [
 const theories = [
   {
     char: "Pierrot",
-    theory: "Một số ngưởi chơi báo cáo hội thoại thay đổi sau nhiều lần chơi, gợi ý một kiểu \"ý thức về ngưởi chơi lại\" — nhưng chưa có cơ chế ẩn nào được xác minh.",
+    theory: "Một số người chơi báo cáo hội thoại thay đổi sau nhiều lần chơi, gợi ý một kiểu \"ý thức về người chơi lại\" — nhưng chưa có cơ chế ẩn nào được xác minh.",
   },
   {
     char: "Harlequin",
@@ -227,7 +227,7 @@ const theories = [
   },
   {
     char: "Doctor",
-    theory: "Một số ngưởi suy đoán Doctor có ý thức siêu việt (meta) về trò chơi. Điều này dựa trên vai trò quan sát của anh ở Day 2, nhưng chưa có hội thoại cụ thể nào được xác minh.",
+    theory: "Một số người suy đoán Doctor có ý thức siêu việt (meta) về trò chơi. Điều này dựa trên vai trò quan sát của anh ở Day 2, nhưng chưa có hội thoại cụ thể nào được xác minh.",
   },
   {
     char: "Columbina",

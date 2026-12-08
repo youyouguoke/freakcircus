@@ -42,7 +42,7 @@ const confirmedFacts = [
 
 const communityReads = [
   <>Một số thành viên cộng đồng diễn giải chiếc gương như biểu tượng của sự tự soi chiếu hoặc tính nhị nguyên</>,
-  <>Những ngưởi khác liên hệ nó với cuộc đối đầu Pierrot–Harlequin và chủ đề bản sắc</>,
+  <>Những người khác liên hệ nó với cuộc đối đầu Pierrot–Harlequin và chủ đề bản sắc</>,
   <>Việc chiếc gương có cơ chế ẩn hay không (ví dụ: hiển thị những hình phản chiếu khác nhau tùy theo lựa chọn) vẫn chưa được xác minh</>,
   <>Các số thứ tự cảnh cụ thể và chi tiết kỹ thuật do thành viên cộng đồng báo cáo chưa được xác nhận độc lập</>,
 ];
