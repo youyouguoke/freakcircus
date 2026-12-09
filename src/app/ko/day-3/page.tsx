@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-02";
+const LAST_VERIFIED = "2026-12-09";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {

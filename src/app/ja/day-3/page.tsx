@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-02";
+const LAST_VERIFIED = "2026-12-09";
 
 /* 検証状態バッジ：全サイト共通（src/lib/site-facts の分類と一致） */
 const badge = {

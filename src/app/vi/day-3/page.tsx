@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-02";
+const LAST_VERIFIED = "2026-12-09";
 
 /* Huy hiệu trạng thái xác minh: bốn màu, nhãn tiếng Việt
    (khớp với VI_STATUS_LABELS trong src/i18n/vi.ts) */

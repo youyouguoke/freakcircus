@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-02";
+const LAST_VERIFIED = "2026-12-09";
 
 /* Статус-бейджи: те же цвета, что в EN-версии (классификация из src/lib/site-facts) */
 const badge = {
