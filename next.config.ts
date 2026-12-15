@@ -7,12 +7,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
   return [
-    // Mediavine ads.txt → Mediavine-hosted file (auto-updated partner list, dashboard-recommended)
-    {
-      source: "/ads.txt",
-      destination: "https://adstxt.journeymv.com/sites/c7a4326c-0b25-4287-aad0-924f98f5c658/ads.txt",
-      permanent: true,
-    },
     // Stale duplicate Day 3 page → maintained tracker (V3 audit 2026-09-28, user-approved)
     {
       source: "/day-3",

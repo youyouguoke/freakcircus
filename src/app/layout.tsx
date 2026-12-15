@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { SiteJsonLd } from "@/components/JsonLd";
 import HreflangLinks from "@/components/HreflangLinks";
 import AdsterraLoader from "@/components/AdsterraLoader";
-import JourneyLoader from "@/components/JourneyLoader";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -74,9 +73,7 @@ export default function RootLayout({
       <head>
         <SiteJsonLd />
         <HreflangLinks />
-        {/* Mediavine Journey — page-isolated: skipped on download-intent pages (Adsterra-only there) */}
-        <JourneyLoader />
-        {/* Adsterra — download-intent pages only (popunder on download family, social bar on play-online) */}
+        {/* Adsterra — sole ad network: popunder on download family, social bar everywhere else */}
         <AdsterraLoader />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
