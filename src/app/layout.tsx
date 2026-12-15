@@ -3,6 +3,7 @@ import { SiteJsonLd } from "@/components/JsonLd";
 import HreflangLinks from "@/components/HreflangLinks";
 import AdsterraLoader from "@/components/AdsterraLoader";
 import AdsterraNativeBanner from "@/components/AdsterraNativeBanner";
+import AdsterraBanner from "@/components/AdsterraBanner";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -112,6 +113,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <div className="grain-overlay" />
         {children}
+        <AdsterraBanner />
         <AdsterraNativeBanner />
         <script
           dangerouslySetInnerHTML={{
