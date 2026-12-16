@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-09";
+const LAST_VERIFIED = "2026-12-16";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 发布日期", kind: "unknown", status: "未公布", note: "开发者从未在任何时间点给出日期" },
   { item: "公开可玩版本", kind: "unknown", status: "无", note: `itch.io 仍提供 ${CURRENT_VERSION}（${RELEASED_DAYS_LABEL}）` },
   { item: "官方发布声明", kind: "unknown", status: "未作出", note: "官方渠道没有任何发布公告" },
-  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-10-30 / 2026-11-06 + 2026-11-20 简报" },
+  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-11-27（一条路线画面/对白/音效跑通、一个新增结局完成）+ 2026-12-11 编程进度更新（仅编程接近一半）" },
   { item: "公开 beta", kind: "unknown", status: "不可用", note: "仅限封闭 beta；未公布报名或测试窗口" },
   { item: "「第三章」可用性", kind: "unknown", status: "未确认", note: "「第三章」是社区对同一次 Day 3 更新的称呼" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-16",
+    change: "核查官方来源；新增官方博客 2026-11-27 周报（一条路线的画面、对白与音效联动跑通；剧本新增一个已 100% 完成的结局；转向另一条路线；开场与姓名输入可用）、2026-12-04 帖文（确认隔周更新节奏、商店测试中、Harlequin 赢得 Patreon 投票、筹备抽奖）与 2026-12-11 简报（仅编程进度接近一半；先编程对白后画美术，暂多为黑屏对话），以及创作者 Bluesky 2026-12-13 桌垫抽奖（6 名获奖者，免费参与，巴西时间 12 月 20 日截止）。itch.io 仍提供 v0.2 四个文件，devlog 无变化。状态不变：无发布日期，无公开构建。",
+    source: "官方 TFC Blog（2026-11-27、2026-12-04、2026-12-11）、创作者 Bluesky（2026-12-13）、官方 itch.io 页面与 devlog",
+    reason: "定期周度核查官方渠道。",
+  },
   {
     date: "2026-11-25",
     change: "核查官方来源；新增官方博客 2026-11-20 简报（本次更新进展显著；周边商店支付集成出问题、测试中；承诺下周发带图详细更新）与创作者 Bluesky 2026-11-24 回归（官宣与 EpicDesk / SnowDay Media 合作的官方 TFC 桌垫——两款设计，售至 12 月 31 日，两款同购 8 折；恢复每周五规律发帖）。状态不变：无发布日期，无公开构建。",
@@ -393,6 +399,30 @@ const timelineEvents = [
     signal: "创作者 Bluesky 停更约 5 个月后恢复发帖（连发 3 条）：官宣与 EpicDesk、SnowDay Media 合作的官方 TFC 桌垫——两款设计，售至 12 月 31 日，两款同购 8 折；首个实物样品已收到；创作者表示将恢复每周五规律发帖",
     source: "创作者 Bluesky（@nekoblackcat）",
     status: "官方周边消息＋社交账号回归 —— 无 Day 3 发布信号",
+  },
+  {
+    date: "2026-11-27",
+    signal: "周报（Bluesky 于 2026-11-28 UTC 同步）：整周赶工完成其中一条路线；画面、对白与音效终于联动跑通；剧本扩充新增一个已 100% 完成的结局；接下来制作另一条路线；类似 Day 2 的开场介绍与玩家姓名输入已可用；承诺近期再次展示路线图",
+    source: "官方 TFC Blog（「Weekly Update 💚」）",
+    status: "确认路线/结局进展 —— 单个结局或路线段落完成不等于整次更新完成、公开构建或发布日期",
+  },
+  {
+    date: "2026-12-04",
+    signal: "官方博客帖文（「Hello again everyone!」）：确认按隔周节奏更新，下周带来新消息；周边商店已进入测试阶段，正在修复问题；Harlequin 赢得本周 Patreon 投票，将制作其「Echoes of the Past」番外；正筹备 EpicDesk/SnowDay 抽奖活动",
+    source: "官方 TFC Blog",
+    status: "节奏说明＋社区/周边动态 —— 无 Day 3 发布信号",
+  },
+  {
+    date: "2026-12-11",
+    signal: "「Small update」简报：本周遇到挫折且比平时忙；因先编程对白再制作美术，暂无新图（目前多为黑屏对话）；预计下周有更多展示；「就编程而言，非常接近整个游戏的一半进度」；预告周日的惊喜",
+    source: "官方 TFC Blog（「Small update」）",
+    status: "确认编程进展 —— 一半进度的估计仅指编程，不代表整体完成度、公开构建或发布日期",
+  },
+  {
+    date: "2026-12-13",
+    signal: "创作者 Bluesky（连发 3 条）：官宣 EpicDesk × SnowDay Media 桌垫抽奖 —— 6 名获奖者各任选一款官方桌垫/游戏垫（「Welcome to the Show」或「Double Trouble」）；Gleam 免费参与，巴西时间 12 月 20 日 23:59 截止（兑现 12-11 帖预告的周日惊喜）",
+    source: "创作者 Bluesky（@nekoblackcat）",
+    status: "官方周边/社区活动 —— 无 Day 3 开发或发布信号",
   },
 ];
 

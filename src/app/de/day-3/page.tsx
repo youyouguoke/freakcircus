@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-09";
+const LAST_VERIFIED = "2026-12-16";
 
 /* Status-Badge: Farben wie EN-Version, Texte auf Deutsch (DE_STATUS_LABELS wo vorhanden) */
 const badge = {
@@ -109,7 +109,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Tag-3-Veröffentlichungsdatum", kind: "unknown", status: badgeLabel.unknown, note: "Zu keinem Zeitpunkt von der Entwicklerin genannt" },
   { item: "Spielbare öffentliche Build", kind: "unknown", status: "Keine", note: `itch.io bietet weiterhin ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Offizielle Veröffentlichungsankündigung", kind: "unknown", status: "Nicht erfolgt", note: "Kein Release-Post in offiziellen Kanälen" },
-  { item: "Entwicklungsfortschritt", kind: "confirmed", status: "Tag-3-Beta-Tests laufen (seit Oktober 2026)", note: "Entwicklerpost 2026-10-29 + Wochen-Updates 2026-10-30 / 2026-11-06 + Kurzupdate 2026-11-20" },
+  { item: "Entwicklungsfortschritt", kind: "confirmed", status: "Tag-3-Beta-Tests laufen (seit Oktober 2026)", note: "Entwicklerpost 2026-10-29 + Wochen-Update 2026-11-27 (Bilder, Dialoge und Sound einer Route laufen zusammen; ein hinzugefügtes Ende fertiggestellt) + Programmier-Update 2026-12-11 (nur Programmierung nahe der Hälfte)" },
   { item: "Öffentliche Beta", kind: "unknown", status: "Nicht verfügbar", note: "Nur geschlossene Beta; keine Anmeldung und kein Zeitfenster angekündigt" },
   { item: "Verfügbarkeit von «Kapitel 3»", kind: "unknown", status: "Nicht bestätigt", note: "«Kapitel 3» ist der Community-Name für dasselbe Tag-3-Update" },
 ];
@@ -182,6 +182,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "16.12.2026",
+    change: "Quellen geprüft: Wochen-Update des offiziellen Blogs vom 27.11.2026 hinzugefügt (Bilder, Dialoge und Sound einer Route funktionieren endlich zusammen; ein dem Skript hinzugefügtes Ende zu 100 % fertig; Wechsel zu einer anderen Route; Intro im Stil von Tag 2 und Namenseingabe funktionieren), dazu der Post vom 04.12.2026 (Zweiwochen-Rhythmus bestätigt, Shop im Testbetrieb, Harlequin gewinnt die Patreon-Abstimmung für das nächste „Echoes of the Past“, EpicDesk/SnowDay-Gewinnspiele in Vorbereitung) und das Kurzupdate vom 11.12.2026 (Programmierung der Hälfte des Spiels sehr nahe – nur in Bezug auf Programmierung; Dialoge werden vor den Artworks programmiert, daher vorerst überwiegend schwarze Bildschirme mit Text), sowie das Bluesky-Gewinnspiel der Entwicklerin vom 13.12.2026 mit EpicDesk/SnowDay (6 Gewinner, kostenlose Teilnahme, endet am 20. Dezember 23:59 Uhr brasilianischer Zeit). Offizielles itch.io liefert weiterhin die vier v0.2-Dateien; Devlog unverändert. Status unverändert: kein Releasedatum, kein öffentlicher Build.",
+    source: "Offizieller TFC-Blog (27.11.2026, 04.12.2026, 11.12.2026), Bluesky der Entwicklerin (13.12.2026), offizielle itch.io-Seite & Devlog",
+    reason: "Wöchentliche planmäßige Prüfung offizieller Kanäle.",
+  },
   {
     date: "25.11.2026",
     change: "Quellen geprüft: Kurzupdate des offiziellen Blogs vom 20.11.2026 ergänzt (erhebliche Fortschritte am Update; Zahlungsintegration des Merch-Shops mit Problemen und im Test; ausführliches Update mit Bildern für die folgende Woche versprochen) sowie Rückkehr des Bluesky der Entwicklerin am 24.11.2026 (offizielle The-Freak-Circus-Desk-Mats mit EpicDesk und SnowDay Media angekündigt — zwei Designs, bis 31. Dezember erhältlich, 20 % Rabatt beim Kauf beider; reguläre Freitags-Posts werden fortgesetzt). Status unverändert: kein Release-Datum, kein öffentlicher Build.",
@@ -400,6 +406,30 @@ const timelineEvents = [
     signal: "Der Bluesky der Entwicklerin hat nach ~5 Monaten wieder angefangen zu posten (3 Posts): offizielle The-Freak-Circus-Desk-Mats in Zusammenarbeit mit EpicDesk und SnowDay Media angekündigt — zwei Designs, erhältlich bis 31. Dezember, 20 % Rabatt beim Kauf beider; erstes physisches Sample erhalten; die Entwicklerin kündigte an, freitags wieder regelmäßig zu posten",
     source: "Bluesky der Entwicklerin (@nekoblackcat)",
     status: "Offizielle Merch-News + Rückkehr in soziale Netzwerke — kein Tag-3-Release-Signal",
+  },
+  {
+    date: "27.11.2026",
+    signal: "Wochen-Update (auf Bluesky am 28.11.2026 UTC gespiegelt): ganze Woche unter Zeitdruck eine der Routen fertiggestellt; Bilder, Dialoge und Sound laufen endlich synchron zusammen; Skript um ein weiteres Ende erweitert, das bereits zu 100 % fertig ist; Wechsel zu einer anderen Route; Intro im Stil von Tag 2 und Namenseingabe funktionieren; aktualisierte Routenkarten-Vorschau bald versprochen",
+    source: "Offizieller TFC-Blog („Weekly Update 💚“)",
+    status: "Bestätigter Routen-/Enden-Fortschritt – ein fertiges Ende ist nicht der Abschluss des gesamten Updates, ein öffentlicher Build oder ein Releasedatum",
+  },
+  {
+    date: "04.12.2026",
+    signal: "Post im offiziellen Blog („Hello again everyone!“): Updates erscheinen alle zwei Wochen, weitere Neuigkeiten für die Folgewoche versprochen; Merch-Shop bereits im Testbetrieb, Probleme werden bearbeitet; Harlequin gewann die Patreon-Abstimmung für das nächste „Echoes of the Past“; EpicDesk/SnowDay-Gewinnspiele werden vorbereitet",
+    source: "Offizieller TFC-Blog",
+    status: "Rhythmus-Hinweis + Community/Merch – kein Tag-3-Release-Signal",
+  },
+  {
+    date: "11.12.2026",
+    signal: "Kurzupdate („Small update“): Rückschläge und mehr Arbeit als üblich in dieser Woche; keine Bilder zu zeigen, weil Dialoge vor den Artworks programmiert werden (derzeit überwiegend schwarze Bildschirme mit Dialogen); nächste Woche mehr zu zeigen; „der Hälfte des Spiels in Bezug auf Programmierung sehr nahe“; etwas für Sonntag angekündigt",
+    source: "Offizieller TFC-Blog („Small update“)",
+    status: "Bestätigter Programmier-Fortschritt – die Halbzeit-Schätzung betrifft nur die Programmierung, nicht den Gesamtfortschritt, einen öffentlichen Build oder ein Releasedatum",
+  },
+  {
+    date: "13.12.2026",
+    signal: "Bluesky der Entwicklerin (3 Posts): EpicDesk-×-SnowDay-Media-Gewinnspiel angekündigt – sechs Gewinner wählen jeweils ein offizielles Deskmat/Playmat („Welcome to the Show“ oder „Double Trouble“); kostenlose Teilnahme via Gleam, Einsendeschluss 20. Dezember um 23:59 Uhr brasilianischer Zeit (löst die Sonntags-Ankündigung vom 11.12 ein)",
+    source: "Bluesky der Entwicklerin (@nekoblackcat)",
+    status: "Offizielle Merch-/Community-Aktion – kein Tag-3-Fortschritt oder Release-Signal",
   },
 ];
 

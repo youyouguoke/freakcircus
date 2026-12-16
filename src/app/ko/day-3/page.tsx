@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-09";
+const LAST_VERIFIED = "2026-12-16";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "3일차 출시일", kind: "unknown", status: "발표 없음", note: "개발자가 어떤 시점에도 날짜를 밝힌 적 없음" },
   { item: "플레이 가능한 공개 빌드", kind: "unknown", status: "없음", note: `itch.io는 여전히 ${CURRENT_VERSION}(${RELEASED_DAYS_LABEL})를 제공` },
   { item: "공식 출시 발표", kind: "unknown", status: "없음", note: "공식 채널에 출시 포스트 없음" },
-  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "개발자 주간 업데이트 2026-11-06 + 속보 2026-11-20 + 베타 시작 포스트 2026-10-29" },
+  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "베타 시작 포스트 2026-10-29 + 주간 업데이트 2026-11-27(한 루트의 영상·대사·사운드 연동, 추가 엔딩 1개 완성) + 2026-12-11 프로그래밍 진행(프로그래밍 기준 절반 근접)" },
   { item: "공개 베타", kind: "unknown", status: "불가", note: "비공개 베타만 진행; 모집이나 테스트 기간 발표 없음" },
   { item: "'챕터 3' 사용 가능 여부", kind: "unknown", status: "미확인", note: "'챕터 3'은 커뮤니티가 같은 3일차 업데이트를 부르는 이름" },
 ];
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-16",
+    change: "소스 확인: 공식 블로그 2026-11-27 주간 업데이트(한 루트의 영상·대사·사운드가 연동되어 작동; 스크립트에 추가된 엔딩 1개 100% 완성; 다음 루트로 이동; Day 2와 같은 인트로와 이름 입력 작동)와 2026-12-04 포스트(격주 업데이트 재확인, 굿즈 스토어 테스트 중, Harlequin이 Patreon 투표에서 차기 'Echoes of the Past'로 선정, EpicDesk/SnowDay 경품 행사 준비), 2026-12-11 짧은 업데이트(아트보다 대사를 먼저 프로그래밍해 현재는 검은 화면 위주; 프로그래밍 기준으로만 게임 전체의 절반에 근접), 창작자 Bluesky 2026-12-13 데스크매트 경품 행사(6명 당첨, 묵료 참가, 브라질 시간 12월 20일 마감)를 추가. itch.io는 여전히 v0.2 파일 4개를 제공하며 devlog 변경 없음. 상태 동일: 출시일 없음, 공개 빌드 없음.",
+    source: "공식 TFC Blog(2026-11-27, 2026-12-04, 2026-12-11), 창작자 Bluesky(2026-12-13), 공식 itch.io 페이지 및 devlog",
+    reason: "공식 채널에 대한 주간 정기 확인.",
+  },
   {
     date: "2026-11-25",
     change: "출처 확인: 공식 블로그 2026-11-20 속보(업데이트 진전 상당; 굿즈 스토어 결제 연동 문제 테스트 중; 다음 주 그림 포함 상세 업데이트 약속)와 창작자 Bluesky 2026-11-24 복귀(EpicDesk/SnowDay Media 협업 공식 TFC 데스크매트 공개 — 디자인 2종, 12월 31일까지 판매, 2종 구매 시 20% 할인; 매주 금요일 정기 게시 재개) 추가. 상태 동일: 출시일 없음, 공개 빌드 없음.",
@@ -393,6 +399,30 @@ const timelineEvents = [
     signal: "창작자 Bluesky가 약 5개월 만에 게시 재개(3개 연속 게시): EpicDesk 및 SnowDay Media와의 공식 TFC 데스크매트 콜라보 공개 — 디자인 2종, 12월 31일까지 판매, 2종 함께 구매 시 20% 할인; 첫 실물 샘플 수령; 창작자는 매주 금요일 규칙적 게시 재개 예정",
     source: "창작자 Bluesky(@nekoblackcat)",
     status: "공식 굿즈 소식 + SNS 복귀 — Day 3 출시 신호 없음",
+  },
+  {
+    date: "2026-11-27",
+    signal: "주간 업데이트(Bluesky 2026-11-28 UTC 미러): 이번 주 루트 하나를 마무리하는 데 집중; 영상·대사·사운드가 마침내 연동되어 작동; 스크립트를 확장해 추가 엔딩 하나가 100% 완성됨; 다음 루트로 이동; Day 2와 같은 인트로와 이름 입력 기능 작동; 업데이트된 루트 맵 미리보기를 곧 공개하겠다고 약속",
+    source: "공식 TFC Blog(\"Weekly Update 💚\")",
+    status: "루트／엔딩 진행 확인 — 완성된 엔딩 하나가 업데이트 전체 완성, 공개 빌드 또는 출시일을 뜻하지는 않음",
+  },
+  {
+    date: "2026-12-04",
+    signal: "공식 블로그 포스트(\"Hello again everyone!\"): 격주 업데이트 일정을 재확인하고 다음 주 새 소식 예고; 굿즈 스토어가 테스트 단계에 들어가 문제를 해결 중; Harlequin이 Patreon 투표에서 이겨 다음 'Echoes of the Past'를 담당; EpicDesk/SnowDay 경품 행사 준비 중",
+    source: "공식 TFC Blog",
+    status: "업로드 일정＋커뮤니티／굿즈 안내 — Day 3 출시 신호 아님",
+  },
+  {
+    date: "2026-12-11",
+    signal: "\"Small update\": 이번 주 차질과 예상보다 바쁜 일정; 아트 작업 전에 대사를 프로그래밍하기 때문에 공개할 이미지 없음(현재는 검은 화면에 대사 위주); 다음 주에는 더 보여줄 것이 생길 예정; \"프로그래밍 면에서는 게임 전체의 절반에 아주 가까워지고 있다\"고 언급; 일요일에 무언가 준비했다고 예고",
+    source: "공식 TFC Blog(\"Small update\")",
+    status: "프로그래밍 진행 확인 — 절반 추정치는 프로그래밍에만 해당하며 전체 완성도, 공개 빌드 또는 출시일이 아님",
+  },
+  {
+    date: "2026-12-13",
+    signal: "창작자 Bluesky(3연속 게시): EpicDesk × SnowDay Media 데스크매트 경품 행사 발표 — 6명의 당첨자가 공식 데스크매트／플레이매트(\"Welcome to the Show\" 또는 \"Double Trouble\") 중 하나 선택; Gleam 통해 묵료 참가, 브라질 시간 12월 20일 오후 11시 59분 마감(12-11 포스트의 일요일 예고에 해당)",
+    source: "창작자 Bluesky(@nekoblackcat)",
+    status: "공식 굿즈／커뮤니티 활동 — Day 3 진행 또는 출시 신호 아님",
   },
 ];
 

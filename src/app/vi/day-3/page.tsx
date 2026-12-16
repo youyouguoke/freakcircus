@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-09";
+const LAST_VERIFIED = "2026-12-16";
 
 /* Huy hiệu trạng thái xác minh: bốn màu, nhãn tiếng Việt
    (khớp với VI_STATUS_LABELS trong src/i18n/vi.ts) */
@@ -110,7 +110,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Ngày phát hành Day 3", kind: "unknown", status: "Chưa công bố", note: "Nhà phát triển chưa từng đưa ra ngày nào" },
   { item: "Bản build công khai chơi được", kind: "unknown", status: "Không có", note: `itch.io vẫn phục vụ ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Thông báo phát hành chính thức", kind: "unknown", status: "Chưa có", note: "Không có bài đăng phát hành trên các kênh chính thức" },
-  { item: "Tiến độ phát triển", kind: "confirmed", status: "Beta Day 3 đang được kiểm thử (từ tháng 10 năm 2026)", note: "Bản cập nhật tuần của nhà phát triển 2026-11-06 + bản cập nhật nhanh 2026-11-20 + bài đăng bắt đầu beta 2026-10-29" },
+  { item: "Tiến độ phát triển", kind: "confirmed", status: "Beta Day 3 đang được kiểm thử (từ tháng 10 năm 2026)", note: "Bài đăng bắt đầu beta 2026-10-29 + bản cập nhật tuần 2026-11-27 (hình ảnh, hội thoại và âm thanh của một tuyến chạy đồng bộ; một kết thúc bổ sung đã hoàn thành) + bản cập nhật lập trình 2026-12-11 (riêng lập trình gần nửa chặng)" },
   { item: "Beta công khai", kind: "unknown", status: "Chưa có", note: "Chỉ có beta kín; chưa công bố đăng ký hay khung thời gian" },
   { item: "Khả năng có của «Chapter 3»", kind: "unknown", status: "Chưa xác nhận", note: "«Chapter 3» là tên cộng đồng đặt cho cùng bản cập nhật Day 3" },
 ];
@@ -183,6 +183,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-16",
+    change: "Đã kiểm tra nguồn: thêm bản cập nhật tuần của blog chính thức 2026-11-27 (hình ảnh, hội thoại và âm thanh của một tuyến cuối cùng đã chạy đồng bộ; một kết thúc bổ sung trong kịch bản đã hoàn thành 100%; chuyển sang tuyến khác; phần mở đầu và nhập tên kiểu Day 2 đã hoạt động), bài đăng 2026-12-04 (xác nhận nhịp cập nhật hai tuần/lần, cửa hàng merch đang thử nghiệm, Harlequin thắng bình chọn Patreon cho phần \"Echoes of the Past\" tiếp theo, chuẩn bị giveaway EpicDesk/SnowDay) và bản cập nhật ngắn 2026-12-11 (riêng về lập trình đang rất gần nửa trò chơi; hội thoại được lập trình trước artwork nên hiện chủ yếu là màn hình đen có thoại), cùng giveaway trên Bluesky của nhà sáng tạo 2026-12-13 với EpicDesk/SnowDay (6 ngưởi thắng, tham gia miễn phí, đóng ngày 20/12 giờ Brasília). Trang itch.io chính thức vẫn phục vụ bốn tệp v0.2; devlog không đổi. Trạng thái không đổi: không có ngày phát hành, không có bản build công khai.",
+    source: "Blog TFC chính thức (2026-11-27, 2026-12-04, 2026-12-11), Bluesky của nhà sáng tạo (2026-12-13), trang itch.io và devlog chính thức",
+    reason: "Kiểm tra định kỳ hằng tuần với các kênh chính thức.",
+  },
   {
     date: "2026-11-25",
     change: "Đã kiểm tra nguồn: thêm bản cập nhật nhanh trên blog chính thức 2026-11-20 (tiến độ đáng kể trên bản cập nhật; tích hợp thanh toán của cửa hàng merch đang gặp vấn đề và đang được thử nghiệm; hứa một bản cập nhật chi tiết kèm hình ảnh cho tuần sau) và sự trở lại của Bluesky nhà sáng tạo 2026-11-24 (công bố desk mat chính thức The Freak Circus hợp tác với EpicDesk và SnowDay Media — hai thiết kế, có sẵn đến ngày 31 tháng 12, giảm 20% khi mua cả hai; các bài đăng thứ Sáu đều đặn sẽ trở lại). Trạng thái không đổi: không ngày phát hành, không bản build công khai.",
@@ -401,6 +407,30 @@ const timelineEvents = [
     signal: "Bluesky của nhà sáng tạo đăng trở lại sau ~5 tháng vắng mặt (3 bài): công bố desk mat chính thức The Freak Circus hợp tác với EpicDesk và SnowDay Media — hai thiết kế, có sẵn đến ngày 31 tháng 12, giảm 20% khi mua cả hai; đã nhận mẫu vật lý đầu tiên; nhà sáng tạo nói các bài đăng thứ Sáu đều đặn sẽ trở lại",
     source: "Bluesky nhà sáng tạo (@nekoblackcat)",
     status: "Tin merch chính thức + trở lại mạng xã hội — không có tín hiệu phát hành Day 3",
+  },
+  {
+    date: "2026-11-27",
+    signal: "Bản cập nhật tuần (đăng đồng bộ trên Bluesky 2026-11-28 UTC): cả tuần gấp rút hoàn thiện một trong các tuyến; hình ảnh, hội thoại và âm thanh cuối cùng đã chạy đồng bộ; kịch bản mở rộng thêm một kết thúc mới đã hoàn thành 100%; chuyển sang làm tuyến khác; phần giới thiệu và tùy chọn nhập tên giống Day 2 đã hoạt động; hứa sớm công bố lại bản đồ tuyến đã cập nhật",
+    source: "Blog TFC chính thức (\"Weekly Update 💚\")",
+    status: "Xác nhận tiến độ tuyến/kết thúc — một kết thúc hoàn thành không đồng nghĩa với toàn bộ bản cập nhật hoàn thành, bản build công khai hay ngày phát hành",
+  },
+  {
+    date: "2026-12-04",
+    signal: "Bài đăng trên blog chính thức (\"Hello again everyone!\"): xác nhận đăng cập nhật hai tuần một lần, hứa tin mới vào tuần tới; cửa hàng merch đã vào giai đoạn thử nghiệm, đang xử lý các vấn đề; Harlequin thắng bình chọn Patreon cho phần \"Echoes of the Past\" tiếp theo; đang chuẩn bị các giveaway EpicDesk/SnowDay",
+    source: "Blog TFC chính thức",
+    status: "Ghi chú nhịp đăng + tin cộng đồng/merch — không có tín hiệu phát hành Day 3",
+  },
+  {
+    date: "2026-12-11",
+    signal: "Bản cập nhật ngắn (\"Small update\"): tuần này có trục trặc và bận hơn bình thường; chưa có hình ảnh mới vì hội thoại được lập trình trước artwork (hiện chủ yếu là màn hình đen có thoại); tuần tới sẽ có thêm điều để chia sẻ; \"riêng về lập trình, đang rất gần nửa trò chơi\"; hẹn có điều bất ngờ vào Chủ nhật",
+    source: "Blog TFC chính thức (\"Small update\")",
+    status: "Xác nhận tiến độ lập trình — ước tính nửa chặng chỉ nói về lập trình, không phải tiến độ tổng thể, bản build công khai hay ngày phát hành",
+  },
+  {
+    date: "2026-12-13",
+    signal: "Bluesky của nhà sáng tạo (3 bài đăng): công bố giveaway EpicDesk × SnowDay Media — sáu ngưởi thắng mỗi ngưởi chọn một deskmat/playmat chính thức (\"Welcome to the Show\" hoặc \"Double Trouble\"); tham gia miễn phí qua Gleam, đóng nhận bài ngày 20/12 lúc 23:59 giờ Brasília (thực hiện lời hẹn Chủ nhật từ bài 11-12)",
+    source: "Bluesky của nhà sáng tạo (@nekoblackcat)",
+    status: "Hoạt động merch/cộng đồng chính thức — không có tiến độ Day 3 hay tín hiệu phát hành",
   },
 ];
 

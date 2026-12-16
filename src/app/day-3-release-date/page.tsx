@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-09";
+const LAST_VERIFIED = "2026-12-16";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -98,7 +98,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 release date", kind: "unknown", status: "Not announced", note: "No date given by the developer at any point" },
   { item: "Playable public build", kind: "unknown", status: "None", note: `itch.io still serves ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Official release announcement", kind: "unknown", status: "Not made", note: "No release post on official channels" },
-  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer weekly update 2026-11-06 + quick update 2026-11-20 + beta-start post 2026-10-29" },
+  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer beta-start post 2026-10-29 + weekly update 2026-11-27 (one route's images, dialogue and sound working together; one added ending finished) + programming update 2026-12-11 (programming only near halfway)" },
   { item: "Public beta", kind: "unknown", status: "Not available", note: "Closed beta only; no signup or window announced" },
   { item: "\"Chapter 3\" availability", kind: "unknown", status: "Not confirmed", note: "\"Chapter 3\" is the community name for the same Day 3 update" },
 ];
@@ -171,6 +171,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-16",
+    change: "Sources checked: added official blog weekly update 2026-11-27 (one route's images, dialogue and sound working together; one added ending 100% finished; work moving to another route; Day 2-style intro and name entry working), 2026-12-04 post (biweekly cadence confirmed, shop in testing, Harlequin wins Patreon poll for next Echoes of the Past, giveaways being organized), and 2026-12-11 small update (programming getting very close to the halfway point in terms of programming only; dialogue programmed before artwork so mostly black screens for now), plus creator Bluesky 2026-12-13 EpicDesk/SnowDay giveaway (6 winners, free entry, closes Dec 20 Brasilia time). Official itch.io listing still serves v0.2 (four files); devlog unchanged. Status unchanged: no release date, no public build.",
+    source: "Official TFC Blog (2026-11-27, 2026-12-04, 2026-12-11), creator Bluesky (2026-12-13), official itch.io listing & devlog",
+    reason: "Scheduled weekly verification against official channels.",
+  },
   {
     date: "2026-11-25",
     change: "Sources checked: added official blog quick update 2026-11-20 (significant progress on the update; merch-store payment integration having issues and in testing; a detailed update with images promised for the following week) and creator Bluesky return 2026-11-24 (official The Freak Circus deskmats announced in collaboration with EpicDesk and SnowDay Media — two designs, available until December 31, 20% off when buying both; regular Friday posts resuming). Status unchanged: no release date, no public build.",
@@ -389,6 +395,30 @@ const timelineEvents = [
     signal: "Creator's Bluesky resumed posting after a ~5-month hiatus (3 posts): official The Freak Circus deskmats announced in collaboration with EpicDesk and SnowDay Media — two designs, available until December 31, 20% off when buying both; the first physical sample has been received; the creator says regular Friday posts will resume",
     source: "Creator Bluesky (@nekoblackcat)",
     status: "Official merch news + social return — no Day 3 release signal",
+  },
+  {
+    date: "2026-11-27",
+    signal: "Weekly update (mirrored on Bluesky 2026-11-28 UTC): rushed to finish one of the routes; images, dialogue and sound finally working together; script expanded with one additional ending already 100% finished; moving on to another route; Day 2-style introduction and name input working; updated route-map preview promised soon",
+    source: "Official TFC Blog (\"Weekly Update 💚\")",
+    status: "Confirmed route/ending progress — a finished ending or route section is not full-update completion, a public build, or a release date",
+  },
+  {
+    date: "2026-12-04",
+    signal: "Official blog post (\"Hello again everyone!\"): updates are posted every other week with more news promised next week; merch shop already in testing with issues being worked on; Harlequin won the Patreon poll for the next \"Echoes of the Past\" extra; EpicDesk/SnowDay giveaways being organized",
+    source: "Official TFC Blog",
+    status: "Cadence + community/merch notes — no Day 3 release signal",
+  },
+  {
+    date: "2026-12-11",
+    signal: "Small update: setbacks and a busier-than-usual week; no images to show because dialogue is programmed before artwork (mostly black screens with dialogue for now); more to show next week; \"getting very close to the halfway point of the game in terms of programming\"; teased something for Sunday",
+    source: "Official TFC Blog (\"Small update\")",
+    status: "Confirmed programming progress — the halfway estimate covers programming only, not overall completion, a public build, or a release date",
+  },
+  {
+    date: "2026-12-13",
+    signal: "Creator's Bluesky (3 posts): EpicDesk × SnowDay Media giveaway announced — six winners each choose one official deskmat/playmat (\"Welcome to the Show\" or \"Double Trouble\"); free entry via Gleam, closing December 20 at 11:59 PM Brasilia time (fulfills the Sunday tease from the 12-11 post)",
+    source: "Creator Bluesky (@nekoblackcat)",
+    status: "Official merch/community activity — no Day 3 progress or release signal",
   },
 ];
 
