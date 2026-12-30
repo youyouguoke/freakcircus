@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-23";
+const LAST_VERIFIED = "2026-12-30";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-30",
+    change: "소스 확인: 2026-12-23 \"Quick note about Lolja!\"(Lolja가 해외 주문 건별 이메일 확인, 2+1 프로모션+포스터는 2027-01-07까지), 2026-12-25 명절 게시물(팀 명절 인사, 개발 정보 없음), 2026-12-26 창작자 Patreon \"Sorry guys\"(주간 업데이트를 12월 30일 수요일로 연기, \"보여줄 게 많다\" 약속), 2026-12-29 \"Last call before the curtain falls~\"(공식 데스크매트 프로모션 12월 31일 마감) 추가. Patreon sitemap도 확인: 최신 활동은 2026-12-24 \"Echoes of the past - Doctor\" 번외와 2026-12-29 \"Echoes of the Past - vote\" 투표로 개발 포스트 없음. 공식 itch.io는 여전히 v0.2(파일 4개); devlog 변경 없음; 창작자 Bluesky 최신 게시 2026-12-16. 상태 동일: 출시일 없음, 공개 빌드 없음.",
+    source: "공식 TFC Blog(2026-12-23, 2026-12-25, 2026-12-29), 창작자 Patreon(2026-12-26), Patreon sitemap, 공식 itch.io 페이지와 devlog",
+    reason: "공식 채널에 대한 주간 정기 확인.",
+  },
   {
     date: "2026-12-23",
     change: "소스 확인: 공식 블로그 주간 업데이트 2026-12-19(\"More update - Day 3\": 업데이트가 전체적으로 \"실제로 절반 완료\" — 모두 정상 작동, 남은 아트 소량; 배드 엔딩 2개, 새 전환·텍스트 효과; 코드 최소 2,314줄, 새 이미지 30장 이상; 상점 문제 해결 전 AMA 보류), 2026-12-18 Harlequin \"Echoes of the past\" 번외(Patreon 투표 우승작), 2026-12-21 \"Official translators results #2\"(벵골어·한국어·스페인어·터키어 추가 — 공식 번역 언어 17개, 잔여 언어 접수 지속), 2026-12-21 \"Prorrogação!\"(Lolja 굿즈 프로모션 2027-01-07까지 연장)를 추가. 공식 itch.io는 여전히 v0.2(파일 4개) 제공; devlog 변경 없음; 창작자 Bluesky 최신 게시 2026-12-16. 상태 동일: 출시일 없음, 공개 빌드 없음.",
@@ -451,6 +457,30 @@ const timelineEvents = [
   {
     date: "2026-12-21",
     signal: "공식 블로그 포스트(\"Prorrogação!\"): Lolja 공식 굿즈 프로모션(티셔츠 2장 구매 시 1장 증정 + 포스터)을 2027년 1월 7일까지 연장(굿즈 운영)",
+    source: "공식 TFC Blog",
+    status: "공식 굿즈 소식 — Day 3 진행이나 출시 신호 아님",
+  },
+  {
+    date: "2026-12-23",
+    signal: "공식 블로그 공지(\"Quick note about Lolja!\"): Lolja가 해외 주문을 발송 전 건별로 이메일 확인(이름/배송지/서류); 티셔츠 2장 구매 시 1장 무료 프로모션(코드 GANHECAMISETA)+포스터 사은품은 2027-01-07까지(굿즈 물류)",
+    source: "공식 TFC Blog",
+    status: "공식 굿즈 소식 — Day 3 진행이나 출시 신호 아님",
+  },
+  {
+    date: "2026-12-25",
+    signal: "공식 블로그 명절 게시물(\"As the year draws to a close…\"): 팀의 명절 인사와 커뮤니티 감사 표명; 개발·출시 정보 없음(팀 게시물, mod darth)",
+    source: "공식 TFC Blog(mod darth)",
+    status: "명절/커뮤니티 게시물 — 개발이나 출시 신호 아님",
+  },
+  {
+    date: "2026-12-26",
+    signal: "창작자 Patreon 포스트(\"Sorry guys\"): 주간 업데이트 연기 — 창작자가 일에 치여 당일 준비하지 못해 12월 30일 수요일로 변경, \"보여줄 게 많다\"고 약속(게시 연기이지 게임 업데이트 자체의 연기가 아님)",
+    source: "창작자 Patreon(Neko Bueno)",
+    status: "게시 일정 관련 안내 — 주간 업데이트는 12-30으로 연기; 출시나 지연 신호 아님",
+  },
+  {
+    date: "2026-12-29",
+    signal: "공식 블로그 포스트(\"Last call before the curtain falls~\"): EpicDesk·SnowDay Media와의 공식 데스크매트/플레이매트 프로모션(\"Welcome to the Show\"/\"Double Trouble\" 디자인)이 12월 31일 종료, 이후 해당 디자인은 재판 없다는 최종 안내(굿즈 마감)",
     source: "공식 TFC Blog",
     status: "공식 굿즈 소식 — Day 3 진행이나 출시 신호 아님",
   },

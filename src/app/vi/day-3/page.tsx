@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-23";
+const LAST_VERIFIED = "2026-12-30";
 
 /* Huy hiệu trạng thái xác minh: bốn màu, nhãn tiếng Việt
    (khớp với VI_STATUS_LABELS trong src/i18n/vi.ts) */
@@ -183,6 +183,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-30",
+    change: "Đã kiểm tra nguồn: thêm ghi chú ngày 2026-12-23 \"Quick note about Lolja!\" (Lolja kiểm tra từng đơn quốc tế qua email; khuyến mãi 2+1 kèm poster đến 07-01-2027), bài lễ hội ngày 2026-12-25 (lời chúc của đội ngũ — không có thông tin phát triển), bài Patreon của nhà sáng tạo ngày 2026-12-26 (\"Sorry guys\": bản cập nhật tuần dời sang thứ Tư 30 tháng 12, hứa \"rất nhiều thứ để показ\") và bài ngày 2026-12-29 \"Last call before the curtain falls~\" (chiến dịch deskmat chính thức với EpicDesk và SnowDay Media kết thúc 31-12-2026). Sitemap Patreon cũng đã kiểm: hoạt động mới nhất là phần bổ sung \"Echoes of the past - Doctor\" ngày 24-12-2026 và bình chọn \"Echoes of the Past - vote\" ngày 29-12-2026 — không có bài phát triển. Trang itch.io chính thức vẫn phục vụ v0.2 (bốn tệp); devlog không đổi; bài Bluesky mới nhất của nhà sáng tạo là 2026-12-16. Trạng thái không đổi: không có ngày phát hành, không có bản build công khai.",
+    source: "Blog TFC chính thức (2026-12-23, 2026-12-25, 2026-12-29), Patreon của nhà sáng tạo (2026-12-26), sitemap Patreon, trang và devlog itch.io chính thức",
+    reason: "Kiểm tra định kỳ hằng tuần với các kênh chính thức.",
+  },
   {
     date: "2026-12-23",
     change: "Đã kiểm tra nguồn: thêm bản cập nhật tuần của blog chính thức 2026-12-19 (\"More update - Day 3\": bản cập nhật \"thực sự hoàn thành một nửa\" về tổng thể — mọi thứ chạy, chỉ còn vài artwork; hai bad endings, chuyển cảnh và hiệu ứng chữ mới; ít nhất 2.314 dòng mã và hơn 30 hình mới; AMA tạm ngừng đến khi xử lý xong cửa hàng), phần bổ sung \"Echoes of the past\" của Harlequin ngày 2026-12-18 (người thắng bình chọn Patreon), \"Official translators results #2\" ngày 2026-12-21 (thêm tiếng Bengal, Hàn, Tây Ban Nha, Thổ Nhĩ Kỳ — 17 ngôn ngữ có phiên dịch viên chính thức; tiếp tục nhận đơn) và bài \"Prorrogação!\" ngày 2026-12-21 (khuyến mãi Lolja kéo dài đến 07-01-2027). Trang itch.io chính thức vẫn phục vụ v0.2 (bốn tệp); devlog không đổi; bài Bluesky mới nhất của nhà sáng tạo là 2026-12-16. Trạng thái không đổi: không có ngày phát hành, không có bản build công khai.",
@@ -459,6 +465,30 @@ const timelineEvents = [
   {
     date: "2026-12-21",
     signal: "Bài đăng blog chính thức (\"Prorrogação!\"): chương trình khuyến mãi chính thức của Lolja (mua 2 áo nhận 1 miễn phí + poster) kéo dài đến ngày 7 tháng 1 năm 2027 (vận hành merch)",
+    source: "Blog TFC chính thức",
+    status: "Tin merch chính thức — không có tiến độ Day 3 hay tín hiệu phát hành",
+  },
+  {
+    date: "2026-12-23",
+    signal: "Ghi chú của blog chính thức (\"Quick note about Lolja!\"): Lolja đang kiểm tra từng đơn quốc tế qua email (tên, địa chỉ giao hàng, giấy tờ) trước khi gửi; khuyến mãi mua 2 áo được 1 miễn phí (mã GANHECAMISETA) kèm poster tiếp tục đến ngày 7 tháng 1 năm 2027 (vận hành merch)",
+    source: "Blog TFC chính thức",
+    status: "Tin merch chính thức — không có tiến độ Day 3 hay tín hiệu phát hành",
+  },
+  {
+    date: "2026-12-25",
+    signal: "Bài đăng lễ hội của blog chính thức (\"As the year draws to a close…\"): lời chúc của đội ngũ và lời cảm ơn cộng đồng; không có thông tin phát triển hay phát hành (bài của đội ngũ, mod darth)",
+    source: "Blog TFC chính thức (mod darth)",
+    status: "Bài lễ hội/cộng đồng — không có tín hiệu phát triển hay phát hành",
+  },
+  {
+    date: "2026-12-26",
+    signal: "Bài Patreon của nhà sáng tạo (\"Sorry guys\"): bản cập nhật tuần bị hoãn — nhà sáng tạo quá bận và không thể hoàn thiện kịp ngày hôm đó, dời sang thứ Tư 30 tháng 12, hứa hẹn \"rất nhiều thứ để показ\" (hoãn bài đăng, không phải hoãn bản cập nhật trò chơi)",
+    source: "Patreon của nhà sáng tạo (Neko Bueno)",
+    status: "Ghi chú lịch đăng — bản cập nhật tuần dời sang 30-12; không phải tín hiệu phát hành hay trì hoãn",
+  },
+  {
+    date: "2026-12-29",
+    signal: "Bài đăng blog chính thức (\"Last call before the curtain falls~\"): nhắc lần cuối rằng chiến dịch deskmat/playmat chính thức với EpicDesk và SnowDay Media (thiết kế \"Welcome to the Show\" / \"Double Trouble\") kết thúc ngày 31 tháng 12 năm 2026 — sau đó các thiết kế sẽ không quay lại (hạn merch)",
     source: "Blog TFC chính thức",
     status: "Tin merch chính thức — không có tiến độ Day 3 hay tín hiệu phát hành",
   },

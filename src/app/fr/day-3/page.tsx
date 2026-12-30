@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-23";
+const LAST_VERIFIED = "2026-12-30";
 
 /* Badge de statut de vérification : quatre couleurs, libellés français
    (alignés sur FR_STATUS_LABELS de src/i18n/fr.ts) */
@@ -183,6 +183,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-30",
+    change: "Sources vérifiées : ajout de la note du 2026-12-23 « Quick note about Lolja! » (Lolja vérifie une à une les commandes internationales par e-mail ; promo 2 pour 1 avec poster jusqu'au 2027-01-07), du post de fêtes du 2026-12-25 (vœux de l'équipe — aucune info de développement), du post Patreon de la créatrice du 2026-12-26 (« Sorry guys » : mise à jour hebdomadaire reportée au mercredi 30 décembre, « beaucoup à montrer » promis) et du post du 2026-12-29 « Last call before the curtain falls~ » (la campagne officielle de deskmats avec EpicDesk et SnowDay Media se termine le 31-12-2026). Sitemap Patreon également vérifié : l'activité la plus récente est l'extra « Echoes of the past - Doctor » du 24-12-2026 et le vote « Echoes of the Past - vote » du 29-12-2026 — aucun post de développement. L'itch.io officiel sert toujours v0.2 (quatre fichiers) ; devlog inchangé ; dernier post Bluesky de la créatrice le 2026-12-16. Statut inchangé : aucune date de sortie, aucun build public.",
+    source: "Blog officiel TFC (2026-12-23, 2026-12-25, 2026-12-29), Patreon de la créatrice (2026-12-26), sitemap Patreon, page et devlog officiels itch.io",
+    reason: "Vérification hebdomadaire programmée des canaux officiels.",
+  },
   {
     date: "2026-12-23",
     change: "Sources vérifiées : ajout de la mise à jour hebdomadaire du blog officiel du 2026-12-19 (« More update - Day 3 » : la mise à jour est « réellement à moitié terminée » dans son ensemble — tout fonctionne, quelques artworks restants ; deux fins mauvaises, nouvelles transitions et effets de texte ; au moins 2 314 lignes de code et plus de 30 nouvelles images ; AMA suspendue jusqu'à la résolution des problèmes de boutique), de l'extra « Echoes of the past » de Harlequin du 2026-12-18 (gagnant du vote Patreon), de « Official translators results #2 » du 2026-12-21 (bengali, coréen, espagnol et turc — 17 langues avec traducteur officiel ; candidatures ouvertes) et du post « Prorrogação! » du 2026-12-21 (promotion Lolja prolongée jusqu'au 2027-01-07). L'itch.io officiel sert toujours v0.2 (quatre fichiers) ; devlog inchangé ; dernier post Bluesky de la créatrice le 2026-12-16. Statut inchangé : aucune date de sortie, aucun build public.",
@@ -459,6 +465,30 @@ const timelineEvents = [
   {
     date: "2026-12-21",
     signal: "Post du blog officiel (« Prorrogação! ») : la promotion officielle Lolja (2 t-shirts achetés, 1 offert + poster) prolongée jusqu'au 7 janvier 2027 (opération merch)",
+    source: "Blog officiel TFC",
+    status: "Nouvelle officielle merch — aucun progrès du Jour 3 ni signal de sortie",
+  },
+  {
+    date: "2026-12-23",
+    signal: "Note du blog officiel (« Quick note about Lolja! ») : Lolja vérifie individuellement par e-mail toutes les commandes internationales (nom, adresse de livraison, documents) avant expédition ; la promo 2 t-shirts pour 1 (code GANHECAMISETA) avec poster offert se poursuit jusqu'au 7 janvier 2027 (logistique merch)",
+    source: "Blog officiel TFC",
+    status: "Nouvelle officielle merch — aucun progrès du Jour 3 ni signal de sortie",
+  },
+  {
+    date: "2026-12-25",
+    signal: "Post de fêtes du blog officiel (« As the year draws to a close… ») : vœux de l'équipe et remerciements à la communauté ; aucune information de développement ou de sortie (post d'équipe, mod darth)",
+    source: "Blog officiel TFC (mod darth)",
+    status: "Post de fêtes/communauté — aucun signal de développement ou de sortie",
+  },
+  {
+    date: "2026-12-26",
+    signal: "Post Patreon de la créatrice (« Sorry guys ») : la mise à jour hebdomadaire prévue est reportée — la créatrice était débordée et n'a pas pu la préparer ce jour-là ; elle passe au mercredi 30 décembre, avec « beaucoup de choses à montrer » promis (un report de publication, pas un retard de la mise à jour du jeu elle-même)",
+    source: "Patreon de la créatrice (Neko Bueno)",
+    status: "Note de cadence — mise à jour hebdo reportée au 30-12 ; pas un signal de sortie ni de retard",
+  },
+  {
+    date: "2026-12-29",
+    signal: "Post du blog officiel (« Last call before the curtain falls~ ») : dernier rappel que la campagne officielle de deskmats/playmats avec EpicDesk et SnowDay Media (designs « Welcome to the Show » / « Double Trouble ») se termine le 31 décembre 2026 — après, les designs ne reviendront pas (échéance merch)",
     source: "Blog officiel TFC",
     status: "Nouvelle officielle merch — aucun progrès du Jour 3 ni signal de sortie",
   },

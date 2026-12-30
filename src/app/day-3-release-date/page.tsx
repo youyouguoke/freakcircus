@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-23";
+const LAST_VERIFIED = "2026-12-30";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -171,6 +171,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-30",
+    change: "Sources checked: added the 2026-12-23 \"Quick note about Lolja!\" post (Lolja verifying international orders individually by email; buy-2-get-1 promo plus poster runs to January 7, 2027), the 2026-12-25 holiday post (team holiday wishes — no development info), the 2026-12-26 creator Patreon post (\"Sorry guys\": weekly update postponed to Wednesday December 30, \"plenty to show\" promised), and the 2026-12-29 \"Last call before the curtain falls~\" post (official deskmat/playmat campaign with EpicDesk and SnowDay Media ends December 31, 2026). Patreon sitemap also checked: latest activity is the 2026-12-24 \"Echoes of the past - Doctor\" extra and the 2026-12-29 \"Echoes of the Past - vote\" poll — no development post. Official itch.io listing still serves v0.2 (four files); devlog unchanged; creator Bluesky latest post 2026-12-16. Status unchanged: no release date, no public build.",
+    source: "Official TFC Blog (2026-12-23, 2026-12-25, 2026-12-29), creator Patreon (2026-12-26), Patreon sitemap, official itch.io listing & devlog",
+    reason: "Scheduled weekly verification against official channels.",
+  },
   {
     date: "2026-12-23",
     change: "Sources checked: added official blog weekly update 2026-12-19 (\"More update - Day 3\": update \"actually halfway done\" overall — everything working, only a few artworks left; two bad endings, new transitions and text effects; at least 2,314 lines of code and 30+ new images; AMA on hold until shop issues resolved), the 2026-12-18 Harlequin \"Echoes of the past\" extra (Patreon poll winner), 2026-12-21 \"Official translators results #2\" (Bengali, Korean, Spanish and Turkish added — 17 languages with official translators; remaining applications open), and the 2026-12-21 \"Prorrogação!\" post (Lolja merch promo extended to 2027-01-07). Official itch.io listing still serves v0.2 (four files); devlog unchanged; creator Bluesky latest post 2026-12-16. Status unchanged: no release date, no public build.",
@@ -447,6 +453,30 @@ const timelineEvents = [
   {
     date: "2026-12-21",
     signal: "Official blog post (\"Prorrogação!\"): the Lolja official merch promotion (buy 2 T-shirts get 1 free plus a poster) extended through January 7, 2027 (merch operations)",
+    source: "Official TFC Blog",
+    status: "Official merch news — no Day 3 progress or release signal",
+  },
+  {
+    date: "2026-12-23",
+    signal: "Official blog note (\"Quick note about Lolja!\"): Lolja is individually double-checking all international orders by email (name, shipping address, documents) before dispatch; the buy-2-get-1-free T-shirt promo (code GANHECAMISETA) plus free poster continues through January 7, 2027 (merch logistics)",
+    source: "Official TFC Blog",
+    status: "Official merch news — no Day 3 progress or release signal",
+  },
+  {
+    date: "2026-12-25",
+    signal: "Official blog holiday post (\"As the year draws to a close…\"): team holiday wishes and thanks to the community; no development or release information (team post by mod darth)",
+    source: "Official TFC Blog (mod darth)",
+    status: "Holiday/community post — no development or release signal",
+  },
+  {
+    date: "2026-12-26",
+    signal: "Creator Patreon post (\"Sorry guys\"): the planned weekly update is postponed — the creator is overwhelmed and could not put it together that day, moving it to Wednesday, December 30, with \"plenty to show\" promised (a posting delay, not a delay of the game update itself)",
+    source: "Creator Patreon (Neko Bueno)",
+    status: "Cadence note — update post postponed to Dec 30; not a release or delay signal",
+  },
+  {
+    date: "2026-12-29",
+    signal: "Official blog post (\"Last call before the curtain falls~\"): final reminder that the official deskmat/playmat campaign with EpicDesk and SnowDay Media (\"Welcome to the Show\" / \"Double Trouble\" designs) ends December 31, 2026 — after that the designs will not return (merch deadline)",
     source: "Official TFC Blog",
     status: "Official merch news — no Day 3 progress or release signal",
   },

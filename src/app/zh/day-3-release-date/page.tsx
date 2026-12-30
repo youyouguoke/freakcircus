@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-23";
+const LAST_VERIFIED = "2026-12-30";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-30",
+    change: "核查来源：新增 2026-12-23「Quick note about Lolja!」（Lolja 国际订单逐一邮件核对；买 2 送 1 促销加赠海报至 2027-01-07）、2026-12-25 节日帖（团队节日祝福，无开发信息）、2026-12-26 创作者 Patreon 帖（「Sorry guys」：周报顺延至周三 12 月 30 日，承诺届时大量展示）与 2026-12-29「Last call before the curtain falls~」（官方桌垫活动 12 月 31 日截单）。另核查 Patreon sitemap：最新动态为 2026-12-24「Echoes of the past - Doctor」番外与 2026-12-29「Echoes of the Past - vote」投票，无开发帖。官方 itch.io 仍提供 v0.2（四个文件）；devlog 未变；创作者 Bluesky 最新帖为 2026-12-16。状态不变：无发布日期、无公开版本。",
+    source: "官方 TFC Blog（2026-12-23、2026-12-25、2026-12-29）、创作者 Patreon（2026-12-26）、Patreon sitemap、官方 itch.io 页面与 devlog",
+    reason: "按计划对官方渠道进行每周核查。",
+  },
   {
     date: "2026-12-23",
     change: "核查来源：新增官方博客周报 2026-12-19（「More update - Day 3」：更新整体「已完成一半」—— 一切运行正常、仅剩少量美术；两个 bad endings、新增转场与文字特效；代码至少 2,314 行、新图 30+ 张；AMA 在商店问题解决前暂停）、2026-12-18 Harlequin「Echoes of the past」番外（Patreon 投票获胜者）、2026-12-21「Official translators results #2」（新增孟加拉语/韩语/西语/土耳其语译者，官方译者语言合计 17 种，其余申请继续开放）与 2026-12-21「Prorrogação!」（Lolja 周边促销延长至 2027-01-07）。官方 itch.io 仍提供 v0.2（四个文件）；devlog 未变；创作者 Bluesky 最新帖为 2026-12-16。状态不变：无发布日期、无公开版本。",
@@ -451,6 +457,30 @@ const timelineEvents = [
   {
     date: "2026-12-21",
     signal: "官方博客帖文（「Prorrogação!」）：Lolja 官方周边促销（买 2 件 T 恤送 1 件加赠海报）延长至 2027 年 1 月 7 日（周边运营）",
+    source: "官方 TFC Blog",
+    status: "官方周边动态 —— 无 Day 3 进展或发布信号",
+  },
+  {
+    date: "2026-12-23",
+    signal: "官方博客通知（「Quick note about Lolja!」）：Lolja 对国际订单逐一经邮件核对（姓名/收货地址/证件）后再发货；买 2 送 1 T 恤促销（码 GANHECAMISETA）加赠海报持续至 2027-01-07（周边物流）",
+    source: "官方 TFC Blog",
+    status: "官方周边动态 —— 无 Day 3 进展或发布信号",
+  },
+  {
+    date: "2026-12-25",
+    signal: "官方博客节日帖（「As the year draws to a close…」）：团队节日祝福并感谢社区；无开发或发布信息（团队帖，mod darth）",
+    source: "官方 TFC Blog（mod darth）",
+    status: "节日/社区帖 —— 无开发或发布信号",
+  },
+  {
+    date: "2026-12-26",
+    signal: "创作者 Patreon 帖（「Sorry guys」）：周报顺延 —— 创作者事务繁重无法当天整理，改为周三 12 月 30 日发布，承诺「届时有很多东西可展示」（发帖顺延，非游戏更新本身延期）",
+    source: "创作者 Patreon（Neko Bueno）",
+    status: "节奏说明 —— 周报顺延至 12-30；非发布或延期信号",
+  },
+  {
+    date: "2026-12-29",
+    signal: "官方博客帖文（「Last call before the curtain falls~」）：最后提醒官方桌垫/键鼠垫活动（与 EpicDesk、SnowDay Media 合作，「Welcome to the Show」/「Double Trouble」两设计）12 月 31 日截止，之后不再返场（周边截单）",
     source: "官方 TFC Blog",
     status: "官方周边动态 —— 无 Day 3 进展或发布信号",
   },
