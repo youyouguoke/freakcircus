@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-16";
+const LAST_VERIFIED = "2026-12-23";
 
 /* Huy hiệu trạng thái xác minh: bốn màu, nhãn tiếng Việt
    (khớp với VI_STATUS_LABELS trong src/i18n/vi.ts) */
@@ -110,7 +110,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Ngày phát hành Day 3", kind: "unknown", status: "Chưa công bố", note: "Nhà phát triển chưa từng đưa ra ngày nào" },
   { item: "Bản build công khai chơi được", kind: "unknown", status: "Không có", note: `itch.io vẫn phục vụ ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Thông báo phát hành chính thức", kind: "unknown", status: "Chưa có", note: "Không có bài đăng phát hành trên các kênh chính thức" },
-  { item: "Tiến độ phát triển", kind: "confirmed", status: "Beta Day 3 đang được kiểm thử (từ tháng 10 năm 2026)", note: "Bài đăng bắt đầu beta 2026-10-29 + bản cập nhật tuần 2026-11-27 (hình ảnh, hội thoại và âm thanh của một tuyến chạy đồng bộ; một kết thúc bổ sung đã hoàn thành) + bản cập nhật lập trình 2026-12-11 (riêng lập trình gần nửa chặng)" },
+  { item: "Tiến độ phát triển", kind: "confirmed", status: "Beta Day 3 đang được kiểm thử (từ tháng 10 năm 2026)", note: "Bài đăng bắt đầu beta 2026-10-29 + bản cập nhật tuần 2026-11-27 (hình ảnh, hội thoại và âm thanh của một tuyến chạy đồng bộ; một kết thúc bổ sung đã hoàn thành) + bản cập nhật lập trình 2026-12-11 (riêng lập trình gần nửa chặng) + bản cập nhật tiến độ tổng thể 2026-12-19 (\"thực sự hoàn thành một nửa\" — mọi thứ chạy, chỉ còn vài artwork; gồm hai bad endings)" },
   { item: "Beta công khai", kind: "unknown", status: "Chưa có", note: "Chỉ có beta kín; chưa công bố đăng ký hay khung thời gian" },
   { item: "Khả năng có của «Chapter 3»", kind: "unknown", status: "Chưa xác nhận", note: "«Chapter 3» là tên cộng đồng đặt cho cùng bản cập nhật Day 3" },
 ];
@@ -153,7 +153,7 @@ const misinformationWatch = [
   },
   {
     claim: "«Day 3 đã bị hủy / bị bỏ rơi»",
-    evidence: "Bị bác bởi các bản cập nhật phát triển hàng tuần đến 2026-10-30 và bản beta kín đang diễn ra (bài đăng chính thức).",
+    evidence: "Bị bác bởi các bản cập nhật phát triển hàng tuần đến 2026-12-19 và bản beta kín đang diễn ra (bài đăng chính thức).",
     verdict: "unverified" as BadgeKind,
     verdictLabel: "BỊ BÁC BỎ",
   },
@@ -183,6 +183,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-23",
+    change: "Đã kiểm tra nguồn: thêm bản cập nhật tuần của blog chính thức 2026-12-19 (\"More update - Day 3\": bản cập nhật \"thực sự hoàn thành một nửa\" về tổng thể — mọi thứ chạy, chỉ còn vài artwork; hai bad endings, chuyển cảnh và hiệu ứng chữ mới; ít nhất 2.314 dòng mã và hơn 30 hình mới; AMA tạm ngừng đến khi xử lý xong cửa hàng), phần bổ sung \"Echoes of the past\" của Harlequin ngày 2026-12-18 (người thắng bình chọn Patreon), \"Official translators results #2\" ngày 2026-12-21 (thêm tiếng Bengal, Hàn, Tây Ban Nha, Thổ Nhĩ Kỳ — 17 ngôn ngữ có phiên dịch viên chính thức; tiếp tục nhận đơn) và bài \"Prorrogação!\" ngày 2026-12-21 (khuyến mãi Lolja kéo dài đến 07-01-2027). Trang itch.io chính thức vẫn phục vụ v0.2 (bốn tệp); devlog không đổi; bài Bluesky mới nhất của nhà sáng tạo là 2026-12-16. Trạng thái không đổi: không có ngày phát hành, không có bản build công khai.",
+    source: "Blog TFC chính thức (2026-12-18, 2026-12-19, 2026-12-21 ×2), Bluesky của nhà sáng tạo (2026-12-16), trang itch.io và devlog chính thức",
+    reason: "Kiểm tra định kỳ hằng tuần với các kênh chính thức.",
+  },
   {
     date: "2026-12-16",
     change: "Đã kiểm tra nguồn: thêm bản cập nhật tuần của blog chính thức 2026-11-27 (hình ảnh, hội thoại và âm thanh của một tuyến cuối cùng đã chạy đồng bộ; một kết thúc bổ sung trong kịch bản đã hoàn thành 100%; chuyển sang tuyến khác; phần mở đầu và nhập tên kiểu Day 2 đã hoạt động), bài đăng 2026-12-04 (xác nhận nhịp cập nhật hai tuần/lần, cửa hàng merch đang thử nghiệm, Harlequin thắng bình chọn Patreon cho phần \"Echoes of the Past\" tiếp theo, chuẩn bị giveaway EpicDesk/SnowDay) và bản cập nhật ngắn 2026-12-11 (riêng về lập trình đang rất gần nửa trò chơi; hội thoại được lập trình trước artwork nên hiện chủ yếu là màn hình đen có thoại), cùng giveaway trên Bluesky của nhà sáng tạo 2026-12-13 với EpicDesk/SnowDay (6 ngưởi thắng, tham gia miễn phí, đóng ngày 20/12 giờ Brasília). Trang itch.io chính thức vẫn phục vụ bốn tệp v0.2; devlog không đổi. Trạng thái không đổi: không có ngày phát hành, không có bản build công khai.",
@@ -431,6 +437,30 @@ const timelineEvents = [
     signal: "Bluesky của nhà sáng tạo (3 bài đăng): công bố giveaway EpicDesk × SnowDay Media — sáu ngưởi thắng mỗi ngưởi chọn một deskmat/playmat chính thức (\"Welcome to the Show\" hoặc \"Double Trouble\"); tham gia miễn phí qua Gleam, đóng nhận bài ngày 20/12 lúc 23:59 giờ Brasília (thực hiện lời hẹn Chủ nhật từ bài 11-12)",
     source: "Bluesky của nhà sáng tạo (@nekoblackcat)",
     status: "Hoạt động merch/cộng đồng chính thức — không có tiến độ Day 3 hay tín hiệu phát hành",
+  },
+  {
+    date: "2026-12-18",
+    signal: "Blog chính thức đăng phần bổ sung được Patreon bình chọn \"Echoes of the past - Harlequin\" (người thắng được công bố 2026-12-05), tiếp nối loạt chuyện quá khứ nhân vật không ảnh hưởng cốt truyện chính",
+    source: "Blog TFC chính thức",
+    status: "Nội dung bổ sung — không có tiến độ Day 3 hay tín hiệu phát hành",
+  },
+  {
+    date: "2026-12-19",
+    signal: "Bản cập nhật tuần (\"More update - Day 3\"): nhà phát triển lần đầu nói bản cập nhật \"thực sự đã hoàn thành một nửa\" về tổng thể — mọi thứ đều chạy, chỉ còn vài artwork chưa xong; bản cập nhật hiện có hai bad endings, chuyển cảnh mới và hiệu ứng chữ mới; đã đạt ít nhất 2.314 dòng mã và hơn 30 hình mới; mỗi tuyến và lựa chọn đều có hậu quả riêng; AMA tiếp tục tạm ngừng đến khi xử lý xong vấn đề cửa hàng (\"một nửa tổng thể\" là lần đầu xuất hiện — phát biểu 11-12 chỉ nói riêng lập trình)",
+    source: "Blog TFC chính thức (\"More update - Day 3\")",
+    status: "Xác nhận tiến độ tổng thể — hoàn thành một nửa không phải hoàn tất toàn bộ, bản build công khai hay ngày phát hành",
+  },
+  {
+    date: "2026-12-21",
+    signal: "Blog chính thức công bố \"Official translators results #2\": thêm 4 phiên dịch viên chính thức cho tiếng Bengal, Hàn, Tây Ban Nha và Thổ Nhĩ Kỳ, nâng tổng số ngôn ngữ có phiên dịch viên chính thức lên 17; đơn ứng tuyển cho các ngôn ngữ còn lại vẫn mở (mở rộng đội ngũ dịch thuật, nhiều khả năng chuẩn bị cho Day 3 đa ngôn ngữ — không phải tín hiệu ngày phát hành)",
+    source: "Blog TFC chính thức (mod yucu)",
+    status: "Tin chính thức về đội ngũ/cộng đồng — không có tiến độ Day 3 hay tín hiệu phát hành",
+  },
+  {
+    date: "2026-12-21",
+    signal: "Bài đăng blog chính thức (\"Prorrogação!\"): chương trình khuyến mãi chính thức của Lolja (mua 2 áo nhận 1 miễn phí + poster) kéo dài đến ngày 7 tháng 1 năm 2027 (vận hành merch)",
+    source: "Blog TFC chính thức",
+    status: "Tin merch chính thức — không có tiến độ Day 3 hay tín hiệu phát hành",
   },
 ];
 

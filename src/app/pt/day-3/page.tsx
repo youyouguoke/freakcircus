@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-16";
+const LAST_VERIFIED = "2026-12-23";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -101,7 +101,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Data de lançamento do Dia 3", kind: "unknown", status: "Não anunciada", note: "Nenhuma data foi dada pela desenvolvedora em nenhum momento" },
   { item: "Build público jogável", kind: "unknown", status: "Nenhum", note: `O itch.io ainda serve ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Anúncio oficial de lançamento", kind: "unknown", status: "Não feito", note: "Nenhum post de lançamento nos canais oficiais" },
-  { item: "Progresso do desenvolvimento", kind: "confirmed", status: "Testes beta do Dia 3 em andamento (desde outubro de 2026)", note: "Post da desenvolvedora de 29-10-2026 + atualização semanal de 27-11-2026 (imagens, diálogos e som de uma rota funcionando juntos; um final adicional concluído) + atualização de programação de 11-12-2026 (programação apenas perto da metade)" },
+  { item: "Progresso do desenvolvimento", kind: "confirmed", status: "Testes beta do Dia 3 em andamento (desde outubro de 2026)", note: "Post da desenvolvedora de 29-10-2026 + atualização semanal de 27-11-2026 (imagens, diálogos e som de uma rota funcionando juntos; um final adicional concluído) + atualização de programação de 11-12-2026 (programação apenas perto da metade) + atualização de progresso geral de 19-12-2026 (atualização \"de fato na metade\" — tudo funcionando, faltam só algumas artes; dois finais ruins incluídos)" },
   { item: "Beta público", kind: "unknown", status: "Indisponível", note: "Apenas beta fechado; sem inscrição ou janela anunciada" },
   { item: "Disponibilidade do «Capítulo 3»", kind: "unknown", status: "Não confirmada", note: "«Capítulo 3» é o nome que a comunidade dá à mesma atualização do Dia 3" },
 ];
@@ -144,7 +144,7 @@ const misinformationWatch = [
   },
   {
     claim: "«O Dia 3 foi cancelado / abandonado»",
-    evidence: "Contradito pelas atualizações semanais de desenvolvimento até 30-10-2026 e pelo beta fechado em andamento (posts oficiais).",
+    evidence: "Contradito pelas atualizações semanais de desenvolvimento até 19-12-2026 e pelo beta fechado em andamento (posts oficiais).",
     verdict: "unverified" as BadgeKind,
     verdictLabel: "CONTRADITADO",
   },
@@ -174,6 +174,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-23",
+    change: "Fontes verificadas: adicionada a atualização semanal do blog oficial de 19-12-2026 (\"More update - Day 3\": a atualização está \"de fato na metade\" no geral — está tudo funcionando, restam apenas algumas artes; dois finais ruins, novas transições e efeitos de texto; pelo menos 2.314 linhas de código e mais de 30 imagens novas; AMA suspensa até resolver a loja), o extra \"Echoes of the past\" do Harlequin de 18-12-2026 (vencedor da votação Patreon), \"Official translators results #2\" de 21-12-2026 (bengali, coreano, espanhol e turco — 17 idiomas com tradutor oficial; inscrições abertas) e o post \"Prorrogação!\" de 21-12-2026 (promoção Lolja prorrogada até 07-01-2027). A página oficial no itch.io segue com v0.2 (quatro arquivos); devlog inalterado; último post do Bluesky do criador em 16-12-2026. Status inalterado: sem data de lançamento, sem build público.",
+    source: "Blog oficial da TFC (18-12-2026, 19-12-2026, 21-12-2026 ×2), Bluesky do criador (16-12-2026), página e devlog oficiais do itch.io",
+    reason: "Verificação semanal programada dos canais oficiais.",
+  },
   {
     date: "2026-12-16",
     change: "Fontes verificadas: adicionadas a atualização semanal do blog oficial de 2026-11-27 (imagens, diálogos e som de uma rota finalmente funcionando em sincronia; um final adicional na história já 100% concluído; trabalho passando para outra rota; introdução ao estilo do Dia 2 e entrada de nome funcionando), a postagem de 2026-12-04 (cadência quinzenal confirmada, loja em testes, Harlequin venceu a enquete do Patreon para o próximo \"Echoes of the Past\", sorteios EpicDesk/SnowDay em preparação) e a breve atualização de 2026-12-11 (programação se aproximando da metade do jogo em termos de programação apenas; diálogos programados antes da arte, por isso a maior parte são telas pretas com falas), além do sorteio de 2026-12-13 no Bluesky do criador com EpicDesk/SnowDay (6 vencedores, participação gratuita, encerra em 20 de dezembro no horário de Brasília). O itch.io oficial continua servindo os quatro arquivos da v0.2; devlog inalterado. Status inalterado: sem data de lançamento, sem build público.",
@@ -422,6 +428,30 @@ const timelineEvents = [
     signal: "Bluesky do criador (3 posts): sorteio EpicDesk × SnowDay Media anunciado — seis vencedores escolhem um deskmat/playmat oficial (\"Welcome to the Show\" ou \"Double Trouble\"); participação gratuita via Gleam, encerra em 20 de dezembro às 23h59 no horário de Brasília (cumpre a promessa de domingo do post de 11-12)",
     source: "Bluesky do criador (@nekoblackcat)",
     status: "Atividade oficial de merch/comunidade — sem progresso do Dia 3 nem sinal de lançamento",
+  },
+  {
+    date: "2026-12-18",
+    signal: "Blog oficial publicou o extra escolhido na votação do Patreon \"Echoes of the past - Harlequin\" (o vencedor anunciado em 2026-12-05), dando continuidade à série de passados dos personagens que não afeta a história principal",
+    source: "Blog oficial da TFC",
+    status: "Conteúdo extra — sem progresso do Dia 3 nem sinal de lançamento",
+  },
+  {
+    date: "2026-12-19",
+    signal: "Atualização semanal (\"More update - Day 3\"): a desenvolvedora diz que a atualização está \"de fato na metade\" no geral — está tudo funcionando e restam apenas algumas artes; a atualização agora tem dois finais ruins, novas transições e novos efeitos de texto; já tem pelo menos 2.314 linhas de código e mais de 30 imagens novas; cada rota e escolha tem suas próprias consequências; a AMA segue suspensa até os problemas da loja serem resolvidos (primeira afirmação de \"metade geral\" — a de 11-12 cobria só a programação)",
+    source: "Blog oficial da TFC (\"More update - Day 3\")",
+    status: "Progresso geral confirmado — estar na metade não é conclusão total, build público ou data de lançamento",
+  },
+  {
+    date: "2026-12-21",
+    signal: "Blog oficial anunciou \"Official translators results #2\": novos tradutores oficiais de bengali, coreano, espanhol e turco, elevando a cobertura para 17 idiomas com tradutor oficial; inscrições para os demais idiomas seguem abertas (ampliação do time de tradução, provável base para o Dia 3 multilíngue — não é sinal de data)",
+    source: "Blog oficial da TFC (mod yucu)",
+    status: "Notícia oficial de equipe/comunidade — sem progresso do Dia 3 nem sinal de lançamento",
+  },
+  {
+    date: "2026-12-21",
+    signal: "Post do blog oficial (\"Prorrogação!\"): a promoção oficial da Lolja (compre 2 camisetas e ganhe 1 + pôster) prorrogada até 7 de janeiro de 2027 (operação de merch)",
+    source: "Blog oficial da TFC",
+    status: "Notícia oficial de merch — sem progresso do Dia 3 nem sinal de lançamento",
   },
 ];
 

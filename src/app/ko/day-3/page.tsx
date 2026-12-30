@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-16";
+const LAST_VERIFIED = "2026-12-23";
 
 /* 검증 상태 배지: 전 사이트 통일 분류 (src/lib/site-facts 기준) */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "3일차 출시일", kind: "unknown", status: "발표 없음", note: "개발자가 어떤 시점에도 날짜를 밝힌 적 없음" },
   { item: "플레이 가능한 공개 빌드", kind: "unknown", status: "없음", note: `itch.io는 여전히 ${CURRENT_VERSION}(${RELEASED_DAYS_LABEL})를 제공` },
   { item: "공식 출시 발표", kind: "unknown", status: "없음", note: "공식 채널에 출시 포스트 없음" },
-  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "베타 시작 포스트 2026-10-29 + 주간 업데이트 2026-11-27(한 루트의 영상·대사·사운드 연동, 추가 엔딩 1개 완성) + 2026-12-11 프로그래밍 진행(프로그래밍 기준 절반 근접)" },
+  { item: "개발 진행", kind: "confirmed", status: "Day 3 베타 테스트 중 (2026년 10월부터)", note: "베타 시작 포스트 2026-10-29 + 주간 업데이트 2026-11-27(한 루트의 영상·대사·사운드 연동, 추가 엔딩 1개 완성) + 2026-12-11 프로그래밍 진행(프로그래밍 기준 절반 근접) + 2026-12-19 전체 진행 업데이트(업데이트가 실제로 절반 완료 — 모두 정상 작동, 남은 아트 소량; 배드 엔딩 2개 포함)" },
   { item: "공개 베타", kind: "unknown", status: "불가", note: "비공개 베타만 진행; 모집이나 테스트 기간 발표 없음" },
   { item: "'챕터 3' 사용 가능 여부", kind: "unknown", status: "미확인", note: "'챕터 3'은 커뮤니티가 같은 3일차 업데이트를 부르는 이름" },
 ];
@@ -145,7 +145,7 @@ const misinformationWatch = [
   },
   {
     claim: "'3일차 취소 / 개발 중단됨'",
-    evidence: "2026-10-30까지 이어진 주간 개발 업데이트와 진행 중인 비공개 베타와 모순됩니다(공식 포스트).",
+    evidence: "2026-12-19까지 이어진 주간 개발 업데이트와 진행 중인 비공개 베타와 모순됩니다(공식 포스트).",
     verdict: "unverified" as BadgeKind,
     verdictLabel: "반박됨",
   },
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-23",
+    change: "소스 확인: 공식 블로그 주간 업데이트 2026-12-19(\"More update - Day 3\": 업데이트가 전체적으로 \"실제로 절반 완료\" — 모두 정상 작동, 남은 아트 소량; 배드 엔딩 2개, 새 전환·텍스트 효과; 코드 최소 2,314줄, 새 이미지 30장 이상; 상점 문제 해결 전 AMA 보류), 2026-12-18 Harlequin \"Echoes of the past\" 번외(Patreon 투표 우승작), 2026-12-21 \"Official translators results #2\"(벵골어·한국어·스페인어·터키어 추가 — 공식 번역 언어 17개, 잔여 언어 접수 지속), 2026-12-21 \"Prorrogação!\"(Lolja 굿즈 프로모션 2027-01-07까지 연장)를 추가. 공식 itch.io는 여전히 v0.2(파일 4개) 제공; devlog 변경 없음; 창작자 Bluesky 최신 게시 2026-12-16. 상태 동일: 출시일 없음, 공개 빌드 없음.",
+    source: "공식 TFC Blog(2026-12-18, 2026-12-19, 2026-12-21 2건), 창작자 Bluesky(2026-12-16), 공식 itch.io 페이지 및 devlog",
+    reason: "공식 채널에 대한 주간 정기 확인.",
+  },
   {
     date: "2026-12-16",
     change: "소스 확인: 공식 블로그 2026-11-27 주간 업데이트(한 루트의 영상·대사·사운드가 연동되어 작동; 스크립트에 추가된 엔딩 1개 100% 완성; 다음 루트로 이동; Day 2와 같은 인트로와 이름 입력 작동)와 2026-12-04 포스트(격주 업데이트 재확인, 굿즈 스토어 테스트 중, Harlequin이 Patreon 투표에서 차기 'Echoes of the Past'로 선정, EpicDesk/SnowDay 경품 행사 준비), 2026-12-11 짧은 업데이트(아트보다 대사를 먼저 프로그래밍해 현재는 검은 화면 위주; 프로그래밍 기준으로만 게임 전체의 절반에 근접), 창작자 Bluesky 2026-12-13 데스크매트 경품 행사(6명 당첨, 묵료 참가, 브라질 시간 12월 20일 마감)를 추가. itch.io는 여전히 v0.2 파일 4개를 제공하며 devlog 변경 없음. 상태 동일: 출시일 없음, 공개 빌드 없음.",
@@ -423,6 +429,30 @@ const timelineEvents = [
     signal: "창작자 Bluesky(3연속 게시): EpicDesk × SnowDay Media 데스크매트 경품 행사 발표 — 6명의 당첨자가 공식 데스크매트／플레이매트(\"Welcome to the Show\" 또는 \"Double Trouble\") 중 하나 선택; Gleam 통해 묵료 참가, 브라질 시간 12월 20일 오후 11시 59분 마감(12-11 포스트의 일요일 예고에 해당)",
     source: "창작자 Bluesky(@nekoblackcat)",
     status: "공식 굿즈／커뮤니티 활동 — Day 3 진행 또는 출시 신호 아님",
+  },
+  {
+    date: "2026-12-18",
+    signal: "공식 블로그에서 Patreon 투표로 선정된 번외 \"Echoes of the past - Harlequin\" 공개(2026-12-05 발표된 투표 우승작), 본편에 영향을 주지 않는 캐릭터 과거 이야기 시리즈 지속",
+    source: "공식 TFC Blog",
+    status: "번외 콘텐츠 — Day 3 진행이나 출시 신호 아님",
+  },
+  {
+    date: "2026-12-19",
+    signal: "주간 업데이트(\"More update - Day 3\"): 개발자가 업데이트 전체적으로 \"실제로 절반을 완료\"했다고 처음 밝힘 — 모든 것이 정상 작동하고 남은 것은 소수의 아트뿐; 이번 업데이트에는 두 개의 배드 엔딩, 새 전환 효과, 새 텍스트 효과 포함; 코드는 이미 최소 2,314줄, 새 이미지 30장 이상; 모든 루트와 선택에 각자의 결과가 있음; 상점 문제 해결 전까지 AMA 계속 보류(전체 절반 완료는 첫 표현 — 12-11의 절반 발언은 프로그래밍만 해당)",
+    source: "공식 TFC Blog(\"More update - Day 3\")",
+    status: "전체 진행 확인 — 절반 완성은 전체 완성, 공개 빌드, 출시일이 아님",
+  },
+  {
+    date: "2026-12-21",
+    signal: "공식 블로그 \"Official translators results #2\" 발표: 벵골어·한국어·스페인어·터키어 4명의 공식 번역자 추가로 공식 번역 언어 총 17개; 나머지 언어 지원 계속 접수(번역자 확대는 Day 3 다국어 업데이트 준비로 보이나 일정 신호는 아님)",
+    source: "공식 TFC Blog(mod yucu)",
+    status: "공식 팀/커뮤니티 소식 — Day 3 진행이나 출시 신호 아님",
+  },
+  {
+    date: "2026-12-21",
+    signal: "공식 블로그 포스트(\"Prorrogação!\"): Lolja 공식 굿즈 프로모션(티셔츠 2장 구매 시 1장 증정 + 포스터)을 2027년 1월 7일까지 연장(굿즈 운영)",
+    source: "공식 TFC Blog",
+    status: "공식 굿즈 소식 — Day 3 진행이나 출시 신호 아님",
   },
 ];
 

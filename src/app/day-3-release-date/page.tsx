@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-16";
+const LAST_VERIFIED = "2026-12-23";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -98,7 +98,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 release date", kind: "unknown", status: "Not announced", note: "No date given by the developer at any point" },
   { item: "Playable public build", kind: "unknown", status: "None", note: `itch.io still serves ${CURRENT_VERSION} (${RELEASED_DAYS_LABEL})` },
   { item: "Official release announcement", kind: "unknown", status: "Not made", note: "No release post on official channels" },
-  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer beta-start post 2026-10-29 + weekly update 2026-11-27 (one route's images, dialogue and sound working together; one added ending finished) + programming update 2026-12-11 (programming only near halfway)" },
+  { item: "Development progress", kind: "confirmed", status: "Day 3 beta in testing (since Oct 2026)", note: "Developer beta-start post 2026-10-29 + weekly update 2026-11-27 (one route's images, dialogue and sound working together; one added ending finished) + programming update 2026-12-11 (programming only near halfway) + overall-progress update 2026-12-19 (update \"actually halfway done\" — everything working, only a few artworks left; two bad endings included)" },
   { item: "Public beta", kind: "unknown", status: "Not available", note: "Closed beta only; no signup or window announced" },
   { item: "\"Chapter 3\" availability", kind: "unknown", status: "Not confirmed", note: "\"Chapter 3\" is the community name for the same Day 3 update" },
 ];
@@ -141,7 +141,7 @@ const misinformationWatch = [
   },
   {
     claim: "\"Day 3 is cancelled / abandoned\"",
-    evidence: "Contradicted by weekly development updates through 2026-10-30 and the in-progress closed beta (official posts).",
+    evidence: "Contradicted by weekly development updates through 2026-12-19 and the in-progress closed beta (official posts).",
     verdict: "unverified" as BadgeKind,
     verdictLabel: "CONTRADICTED",
   },
@@ -171,6 +171,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-23",
+    change: "Sources checked: added official blog weekly update 2026-12-19 (\"More update - Day 3\": update \"actually halfway done\" overall — everything working, only a few artworks left; two bad endings, new transitions and text effects; at least 2,314 lines of code and 30+ new images; AMA on hold until shop issues resolved), the 2026-12-18 Harlequin \"Echoes of the past\" extra (Patreon poll winner), 2026-12-21 \"Official translators results #2\" (Bengali, Korean, Spanish and Turkish added — 17 languages with official translators; remaining applications open), and the 2026-12-21 \"Prorrogação!\" post (Lolja merch promo extended to 2027-01-07). Official itch.io listing still serves v0.2 (four files); devlog unchanged; creator Bluesky latest post 2026-12-16. Status unchanged: no release date, no public build.",
+    source: "Official TFC Blog (2026-12-18, 2026-12-19, 2026-12-21 ×2), creator Bluesky (2026-12-16), official itch.io listing & devlog",
+    reason: "Scheduled weekly verification against official channels.",
+  },
   {
     date: "2026-12-16",
     change: "Sources checked: added official blog weekly update 2026-11-27 (one route's images, dialogue and sound working together; one added ending 100% finished; work moving to another route; Day 2-style intro and name entry working), 2026-12-04 post (biweekly cadence confirmed, shop in testing, Harlequin wins Patreon poll for next Echoes of the Past, giveaways being organized), and 2026-12-11 small update (programming getting very close to the halfway point in terms of programming only; dialogue programmed before artwork so mostly black screens for now), plus creator Bluesky 2026-12-13 EpicDesk/SnowDay giveaway (6 winners, free entry, closes Dec 20 Brasilia time). Official itch.io listing still serves v0.2 (four files); devlog unchanged. Status unchanged: no release date, no public build.",
@@ -419,6 +425,30 @@ const timelineEvents = [
     signal: "Creator's Bluesky (3 posts): EpicDesk × SnowDay Media giveaway announced — six winners each choose one official deskmat/playmat (\"Welcome to the Show\" or \"Double Trouble\"); free entry via Gleam, closing December 20 at 11:59 PM Brasilia time (fulfills the Sunday tease from the 12-11 post)",
     source: "Creator Bluesky (@nekoblackcat)",
     status: "Official merch/community activity — no Day 3 progress or release signal",
+  },
+  {
+    date: "2026-12-18",
+    signal: "Official blog published the community-voted extra \"Echoes of the past - Harlequin\" (the Patreon poll winner announced 2026-12-05), continuing the character-past series that does not affect the main story",
+    source: "Official TFC Blog",
+    status: "Extra content — not a Day 3 progress or release signal",
+  },
+  {
+    date: "2026-12-19",
+    signal: "Weekly update (\"More update - Day 3\"): the developer says the update is \"actually halfway done\" overall — everything is working and only a few pieces of artwork remain; the update now includes two bad endings, new transitions, and new text effects; it already has at least 2,314 lines of code and more than 30 new images; every route and choice has its own consequences; AMA stays on hold until shop issues are resolved (first \"overall halfway\" statement — previous 12-11 statement covered programming only)",
+    source: "Official TFC Blog (\"More update - Day 3\")",
+    status: "Confirmed overall progress — halfway done is not full completion, a public build, or a release date",
+  },
+  {
+    date: "2026-12-21",
+    signal: "Official blog announced \"Official translators results #2\": new official translators for Bengali, Korean, Spanish and Turkish, bringing official translator coverage to 17 languages; applications for remaining languages stay open (translator expansion, likely groundwork for multi-language Day 3 — not a date signal)",
+    source: "Official TFC Blog (mod yucu)",
+    status: "Official team/community news — not a Day 3 progress or release signal",
+  },
+  {
+    date: "2026-12-21",
+    signal: "Official blog post (\"Prorrogação!\"): the Lolja official merch promotion (buy 2 T-shirts get 1 free plus a poster) extended through January 7, 2027 (merch operations)",
+    source: "Official TFC Blog",
+    status: "Official merch news — no Day 3 progress or release signal",
   },
 ];
 

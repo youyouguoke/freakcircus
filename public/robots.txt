@@ -1,0 +1,35 @@
+# Policy: allow search engines + AI search/assistant crawlers (citation traffic).
+# Google-Extended is ALLOWED: blocking it opts out of Gemini grounding (answers),
+# not just training — citation traffic is the priority for this site.
+# Other AI *training* crawlers stay blocked. Cloudflare "Bot Preference Sync" is OFF
+# — this file is the only robots.txt source.
+
+User-Agent: *
+Allow: /
+
+User-Agent: Baiduspider
+User-Agent: KimiBot
+User-Agent: PerplexityBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Claude-Web
+User-Agent: anthropic-ai
+User-Agent: CCBot
+User-Agent: meta-externalagent
+User-Agent: cohere-ai
+User-Agent: MistralAI-Training
+User-Agent: Applebot-Extended
+User-Agent: Bytespider
+User-Agent: Diffbot
+User-Agent: omgili
+Disallow: /
+
+# Content signals (contentsignals.org): AI may search and answer from this content, not train on it
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://freak-circus.com/sitemap.xml

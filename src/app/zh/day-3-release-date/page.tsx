@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_VERIFIED = "2026-12-16";
+const LAST_VERIFIED = "2026-12-23";
 
 /* 验证状态徽标：全站统一口径（与 src/lib/site-facts 的分类一致） */
 const badge = {
@@ -102,7 +102,7 @@ const releaseStatusRows: { item: string; kind: BadgeKind; status: string; note: 
   { item: "Day 3 发布日期", kind: "unknown", status: "未公布", note: "开发者从未在任何时间点给出日期" },
   { item: "公开可玩版本", kind: "unknown", status: "无", note: `itch.io 仍提供 ${CURRENT_VERSION}（${RELEASED_DAYS_LABEL}）` },
   { item: "官方发布声明", kind: "unknown", status: "未作出", note: "官方渠道没有任何发布公告" },
-  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-11-27（一条路线画面/对白/音效跑通、一个新增结局完成）+ 2026-12-11 编程进度更新（仅编程接近一半）" },
+  { item: "开发进度", kind: "confirmed", status: "Day 3 beta 测试中（2026 年 10 月起）", note: "开发者 2026-10-29 帖文 + 周报 2026-11-27（一条路线画面/对白/音效跑通、一个新增结局完成）+ 2026-12-11 编程进度更新（仅编程接近一半）+ 2026-12-19 整体进度周报（更新「已完成一半」—— 一切运行正常、仅剩少量美术；已含两个 bad endings）" },
   { item: "公开 beta", kind: "unknown", status: "不可用", note: "仅限封闭 beta；未公布报名或测试窗口" },
   { item: "「第三章」可用性", kind: "unknown", status: "未确认", note: "「第三章」是社区对同一次 Day 3 更新的称呼" },
 ];
@@ -145,7 +145,7 @@ const misinformationWatch = [
   },
   {
     claim: "「Day 3 已取消 / 已弃坑」",
-    evidence: "与 2026-10-30 之前的每周开发更新以及进行中的封闭 beta 相矛盾（官方帖文）。",
+    evidence: "与 2026-12-19 为止的每周开发更新以及进行中的封闭 beta 相矛盾（官方帖文）。",
     verdict: "unverified" as BadgeKind,
     verdictLabel: "已被推翻",
   },
@@ -175,6 +175,12 @@ const officialSources = [
 ];
 
 const changeLog = [
+  {
+    date: "2026-12-23",
+    change: "核查来源：新增官方博客周报 2026-12-19（「More update - Day 3」：更新整体「已完成一半」—— 一切运行正常、仅剩少量美术；两个 bad endings、新增转场与文字特效；代码至少 2,314 行、新图 30+ 张；AMA 在商店问题解决前暂停）、2026-12-18 Harlequin「Echoes of the past」番外（Patreon 投票获胜者）、2026-12-21「Official translators results #2」（新增孟加拉语/韩语/西语/土耳其语译者，官方译者语言合计 17 种，其余申请继续开放）与 2026-12-21「Prorrogação!」（Lolja 周边促销延长至 2027-01-07）。官方 itch.io 仍提供 v0.2（四个文件）；devlog 未变；创作者 Bluesky 最新帖为 2026-12-16。状态不变：无发布日期、无公开版本。",
+    source: "官方 TFC Blog（2026-12-18、2026-12-19、2026-12-21 两帖）、创作者 Bluesky（2026-12-16）、官方 itch.io 页面与 devlog",
+    reason: "按计划对官方渠道进行每周核查。",
+  },
   {
     date: "2026-12-16",
     change: "核查官方来源；新增官方博客 2026-11-27 周报（一条路线的画面、对白与音效联动跑通；剧本新增一个已 100% 完成的结局；转向另一条路线；开场与姓名输入可用）、2026-12-04 帖文（确认隔周更新节奏、商店测试中、Harlequin 赢得 Patreon 投票、筹备抽奖）与 2026-12-11 简报（仅编程进度接近一半；先编程对白后画美术，暂多为黑屏对话），以及创作者 Bluesky 2026-12-13 桌垫抽奖（6 名获奖者，免费参与，巴西时间 12 月 20 日截止）。itch.io 仍提供 v0.2 四个文件，devlog 无变化。状态不变：无发布日期，无公开构建。",
@@ -423,6 +429,30 @@ const timelineEvents = [
     signal: "创作者 Bluesky（连发 3 条）：官宣 EpicDesk × SnowDay Media 桌垫抽奖 —— 6 名获奖者各任选一款官方桌垫/游戏垫（「Welcome to the Show」或「Double Trouble」）；Gleam 免费参与，巴西时间 12 月 20 日 23:59 截止（兑现 12-11 帖预告的周日惊喜）",
     source: "创作者 Bluesky（@nekoblackcat）",
     status: "官方周边/社区活动 —— 无 Day 3 开发或发布信号",
+  },
+  {
+    date: "2026-12-18",
+    signal: "官方博客发布 Patreon 投票选出的番外「Echoes of the past - Harlequin」（即 2026-12-05 宣布的投票获胜者），延续不影响主线的角色过去篇系列",
+    source: "官方 TFC Blog",
+    status: "番外内容 —— 无 Day 3 进展或发布信号",
+  },
+  {
+    date: "2026-12-19",
+    signal: "周报（「More update - Day 3」）：开发者首次表示更新整体「已经完成一半」—— 一切运行正常，只剩少量美术待完成；本次更新现有两个 bad endings、新增转场与文字特效；代码已至少 2,314 行、新图超过 30 张；每条路线与选择都有各自后果；AMA 在商店问题解决前继续暂停（这是首次「整体过半」表述 —— 12-11 的过半说法仅指编程）",
+    source: "官方 TFC Blog（「More update - Day 3」）",
+    status: "确认整体进度 —— 「完成一半」不等于全部完成、公开构建或发布日期",
+  },
+  {
+    date: "2026-12-21",
+    signal: "官方博客发布「Official translators results #2」：新增孟加拉语、韩语、西班牙语、土耳其语 4 位官方译者，官方译者语言合计 17 种；其余语言申请继续开放（译者扩容或为 Day 3 多语言更新铺路 —— 非日期信号）",
+    source: "官方 TFC Blog（mod yucu）",
+    status: "官方团队/社区动态 —— 无 Day 3 进展或发布信号",
+  },
+  {
+    date: "2026-12-21",
+    signal: "官方博客帖文（「Prorrogação!」）：Lolja 官方周边促销（买 2 件 T 恤送 1 件加赠海报）延长至 2027 年 1 月 7 日（周边运营）",
+    source: "官方 TFC Blog",
+    status: "官方周边动态 —— 无 Day 3 进展或发布信号",
   },
 ];
 
