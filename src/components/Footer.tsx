@@ -120,6 +120,15 @@ export default function Footer() {
             </a>
           </p>
           <div className="flex items-center gap-6">
+            <Link href="/about" className="font-label text-[0.55rem] text-dim-paper hover:text-faint-paper transition-colors">
+              ABOUT
+            </Link>
+            <a
+              href="mailto:hello@freak-circus.com"
+              className="font-label text-[0.55rem] text-dim-paper hover:text-faint-paper transition-colors"
+            >
+              CONTACT
+            </a>
             <Link href="/privacy-policy" className="font-label text-[0.55rem] text-dim-paper hover:text-faint-paper transition-colors">
               PRIVACY
             </Link>

@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/android-installation", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/resources", priority: 0.5, changeFrequency: "monthly" as const },
     { path: "/contribute", priority: 0.4, changeFrequency: "monthly" as const },
+    { path: "/about", priority: 0.3, changeFrequency: "yearly" as const },
     { path: "/faq", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/day-3-release-date", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" as const },
